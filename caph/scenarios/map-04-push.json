@@ -1,0 +1,18 @@
+{
+ "name": "map-04-push",
+ "covers": "Historical level 4 (push.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1003
+  ],
+  [
+   "load",
+   "push.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

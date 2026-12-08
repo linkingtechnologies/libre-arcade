@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!--
+  SPDX-FileCopyrightText: 2026 Libre Arcade contributors
+  SPDX-License-Identifier: GPL-3.0-or-later
+
+  Caph 1.1 physics diagnostic page (M1). Not the game: no drawing of new objects, no sound, no menus. It runs the
+  JavaScript translation of phys.c on the historical levels in the original's logical coordinates (1024 x 768 map
+  units), shows points, links and object identities, and records a trace in the native harness's format
+  (tools/oracle/harness.c), which can be exported or compared on screen with a native trace.
+
+  Serve the caph folder (npm run diagnostic) and open /diagnostic/.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Caph 1.1 physics diagnostic</title>
+<style>
+  :root { color-scheme: light; font: 13px/1.4 system-ui, sans-serif; }
+  body { margin: 0; background: #ddd; color: #111; }
+  header { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; padding: 8px 10px; background: #f4f4f4; border-bottom: 1px solid #bbb; }
+  header label { white-space: nowrap; }
+  button { font: inherit; padding: 2px 8px; }
+  main { display: flex; flex-wrap: wrap; gap: 10px; padding: 10px; align-items: flex-start; }
+  #view { background: #fbf8ef; box-shadow: 0 0 0 1px #999; width: min(100%, 1024px); height: auto; aspect-ratio: 4 / 3; cursor: crosshair; }
+  #status { font: 12px/1.5 ui-monospace, monospace; white-space: pre; background: #fff; padding: 8px 10px; box-shadow: 0 0 0 1px #bbb; min-width: 300px; }
+  .ok { color: #070; } .bad { color: #b00; }
+  .keys { color: #555; }
+</style>
+</head>
+<body>
+<header>
+  <label>Level <select id="level"></select></label>
+  <button id="restart" title="New engine, seed, load the level: tick 0">Restart</button>
+  <button id="reload" title="Reload the level in the same engine, like the game's R key">Reload</button>
+  <button id="run">Run</button>
+  <button id="step" title="One tick of 1/128 s">Step</button>
+  <button id="step16">Step 16</button>
+  <label>Seed <input id="seed" type="number" value="1000" style="width:6em" title="srand() value; the map scenarios of the parity tests use 1000"></label>
+  <label><input id="showPoints" type="checkbox" checked> points</label>
+  <label><input id="showLinks" type="checkbox"> links</label>
+  <label><input id="showIds" type="checkbox"> ids</label>
+  <label title="Native harness trace (.jsonl or .jsonl.gz), e.g. traces/native-original/map-01-start.jsonl">Native overlay <input id="overlay" type="file" accept=".jsonl,.gz"></label>
+  <button id="export">Export trace</button>
+  <span class="keys">Space run/pause, S or &rarr; step, R restart. Drag a point while running to pull it (the editor&#39;s pick: the engine moves it during its steps).</span>
+</header>
+<main>
+  <canvas id="view" width="1024" height="768"></canvas>
+  <div id="status"></div>
+</main>
+<script type="module" src="diagnostic.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+--- a/src/phys.c
++++ b/src/phys.c
+@@ -44,6 +44,10 @@
+ 
+ static int		glob_cd;
+ 
++/* HARNESS INSTRUMENTATION: contacts resolved in each collision pass. */
++int			phys_trace_cd[PHYS_CCD_PASSES_MAX];
++int			phys_trace_passes;
++
+ static link_t		*glob_lns;
+ static int		glob_ln;
+ 
+@@ -1518,6 +1522,7 @@
+ 	/* Collision detection */
+ 
+ 	it = PHYS_CCD_PASSES_MAX;
++	phys_trace_passes = 0;	/* HARNESS INSTRUMENTATION */
+ 
+ 	do {
+ 		curr = all;
+@@ -1536,6 +1541,8 @@
+ 		}
+ 		while (curr != all);
+ 
++		phys_trace_cd[phys_trace_passes++] = glob_cd;	/* HARNESS INSTRUMENTATION */
++
+ 		--it;
+ 	}
+ 	while (glob_cd && it);

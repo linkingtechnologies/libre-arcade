@@ -1,0 +1,37 @@
+{
+ "name": "01-free-fall",
+ "covers": "Free fall: Verlet integration and gravity of a solid triangle with no other object, 128 ticks (one second). The world is 1024 units tall so that the object stays inside it (0.1 * 128 * 129 / 2 = 825.6 units of fall).",
+ "commands": [
+  [
+   "seed",
+   1
+  ],
+  [
+   "empty",
+   1024,
+   1024
+  ],
+  [
+   "insert",
+   "00000000",
+   [
+    [
+     500,
+     10
+    ],
+    [
+     540,
+     10
+    ],
+    [
+     520,
+     40
+    ]
+   ]
+  ],
+  [
+   "step",
+   128
+  ]
+ ]
+}

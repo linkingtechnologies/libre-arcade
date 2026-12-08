@@ -1,0 +1,4 @@
+# map-22-infinity: Historical level 22 (infinity.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1021
+load infinity.map
+step 1024

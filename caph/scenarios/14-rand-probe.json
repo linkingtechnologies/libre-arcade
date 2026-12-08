@@ -1,0 +1,30 @@
+{
+ "name": "14-rand-probe",
+ "covers": "The C library generator: the first values of glibc rand() for three seeds.",
+ "commands": [
+  [
+   "seed",
+   1
+  ],
+  [
+   "rand_probe",
+   64
+  ],
+  [
+   "seed",
+   12345
+  ],
+  [
+   "rand_probe",
+   64
+  ],
+  [
+   "seed",
+   4294967295
+  ],
+  [
+   "rand_probe",
+   64
+  ]
+ ]
+}

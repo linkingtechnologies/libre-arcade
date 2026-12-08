@@ -1,0 +1,4 @@
+# map-25-downfall: Historical level 25 (downfall.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1024
+load downfall.map
+step 1024

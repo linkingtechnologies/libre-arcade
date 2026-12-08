@@ -1,0 +1,4 @@
+# map-18-cave2: Historical level 18 (cave2.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1017
+load cave2.map
+step 1024

@@ -1,0 +1,59 @@
+{
+ "name": "03-slide-friction",
+ "covers": "Sliding and friction: a box on a motionless slope (tangential friction term of phys_push_point_line).",
+ "commands": [
+  [
+   "seed",
+   1
+  ],
+  [
+   "empty",
+   1024,
+   768
+  ],
+  [
+   "insert",
+   "00000010",
+   [
+    [
+     60,
+     250
+    ],
+    [
+     980,
+     600
+    ]
+   ]
+  ],
+  [
+   "insert",
+   "00000000",
+   [
+    [
+     150,
+     220
+    ],
+    [
+     210,
+     220
+    ],
+    [
+     210,
+     260
+    ],
+    [
+     150,
+     260
+    ],
+    [
+     150,
+     220.5
+    ]
+   ]
+  ],
+  [
+   "step",
+   900
+  ]
+ ]
+}

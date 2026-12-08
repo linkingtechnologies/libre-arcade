@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Generated build output (npm run build, from M2)
+/game/
+
+# Local Claude Code session/runtime metadata
+.claude/
+
+# Native and JavaScript traces of the parity runs (about 1.4 GB; tools/oracle.mjs regenerates them). The committed
+# evidence is evidence/parity-report.json and test/fixtures/parity/.
+/traces/
+
+# Archives kept for comparison only, not redistributed (Windows executables and DLLs, the AmigaOS port, the OS/2 fork);
+# SOURCE-MANIFEST.json records their URLs and hashes.
+/reference/local/
+
+# Full-size screenshots of the original game (tools/evidence-images.mjs); the contact sheets and hashes are committed.
+/evidence/game/local/
+/evidence/game-gl/local/
+
+*.log
+.DS_Store
+Thumbs.db

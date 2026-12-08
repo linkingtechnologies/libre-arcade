@@ -1,0 +1,68 @@
+{
+ "run": "progression",
+ "screenshots": [
+  {
+   "file": "prog-01-drawing-in.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "864a731dda5de284128cca5d010196f0ec02ed3f4ee3d9b1270b14d8a6881ac6"
+  },
+  {
+   "file": "prog-02-start-level.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "e563eda1afaa8d8c8fc5ba6b3f02469a0e81178daf2ed2274c769f014ce3f2ca"
+  },
+  {
+   "file": "prog-03-stroke.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "59823b2965f367e5fe54e2c82e99afaec4c81643b28ffa11decaa50944d009cb"
+  },
+  {
+   "file": "prog-04-object.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "711a2c3a70d23ab9b733dfc079cb3db7f220dd4e232b3aac8aec07b9230254c5"
+  },
+  {
+   "file": "prog-05-falling.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "a53cfbe270d2d8f7d45d596f13d5a6d788a8ea42ee81811b7e9dae7ba4c2437b"
+  },
+  {
+   "file": "prog-06-contact.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "e9f8364eb6c1be9bb23bed52f78050e8d14f1fbb671d1622624e22ff32920dc6"
+  },
+  {
+   "file": "prog-07-fade.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "dcdfacce8e70e95479acadb2285f17003da8a1cfd14399bef7a5d0af420271df"
+  },
+  {
+   "file": "prog-08-next-level.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "cd27fff21c70a42ac2513750664d908ce158d76810b35e952b190a1a70e5f768"
+  },
+  {
+   "file": "prog-09-move-level.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "c552cce816cf870c4f70b467909c6ee74f50fbd3b0c9c2c0f792fa843974b794"
+  }
+ ]
+}

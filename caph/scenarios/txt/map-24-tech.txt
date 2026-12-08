@@ -1,0 +1,4 @@
+# map-24-tech: Historical level 24 (tech.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1023
+load tech.map
+step 1024

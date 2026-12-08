@@ -1,0 +1,4 @@
+# map-20-winter: Historical level 20 (winter.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1019
+load winter.map
+step 1024

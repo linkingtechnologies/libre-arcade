@@ -1,0 +1,205 @@
+{
+ "run": "levels",
+ "screenshots": [
+  {
+   "file": "level-01.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "c05539106b068368bfd7d89f143082e0d7daa3407642b3a56e97ef897823f21a",
+   "rgbSha256": "5ec42a2ec7f88b2423a6fec44db754dfe6b2a95aef96a2626bb0bc8d34d3c4d5"
+  },
+  {
+   "file": "level-02.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "59b83279597f0638a5c9ed0f2016525250d78997879a4424508ec0361f9ad7cc",
+   "rgbSha256": "deb57b41c2e902450f44e989f9b4f4b494790895b86b8a67a8e2eccfa54fcec2"
+  },
+  {
+   "file": "level-03.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "5dd74c77bc506d57e1b16412092d7708335582e57fa657a98d5813124cfbc502",
+   "rgbSha256": "69b8b3c8a8f62f40e91009257080d35085018609314ad40ce04be4ece7e195fd"
+  },
+  {
+   "file": "level-04.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "09fc69db7402ac4986147766378a3fde98c1311496b514a93b941f5efc15e975",
+   "rgbSha256": "0fe61863b40be48cb9b9bcdd2f4f803be62af707b87092f0521f9fcf0a1c66e4"
+  },
+  {
+   "file": "level-05.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "cab3dad5d99bc698cc81f0b2286dedc6abacb2ba9a5979cf1c647c50a9a3f0c0",
+   "rgbSha256": "f2817bf73d234435e41bfc6e3c516f31c0bfea263adddc0c0b96d3a3420df342"
+  },
+  {
+   "file": "level-06.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "6bdd90d96aed6fad1605ae53708ef2a03de10678541c4f0283087028be8b7a84",
+   "rgbSha256": "71b799ab296547a9dfa427176bb7d6f07e8a3a756c6d590c9fa25c810305fac7"
+  },
+  {
+   "file": "level-07.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "bf6d8818d30a519035cf41712f2c8ec3293152173a800212d23bf715e34f5634",
+   "rgbSha256": "d4c028dfb149e7a71b5839682aa43a991b6d1f7811858a5f51ed8bb5239cf2d9"
+  },
+  {
+   "file": "level-08.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "4d44c94bb9b799c41953ff0a4277f6e75e8d23de01d50bdecbda6f139362c059",
+   "rgbSha256": "8a3297da156c26e36500f5ec30b86f6142328ca4786c71402f2b0c6d178a1cf5"
+  },
+  {
+   "file": "level-09.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "ee5102bb97d3b680d9213b7be9806bafac9116bf0568812f0d180228949b425e",
+   "rgbSha256": "e1875dc2b5cc785269bc36205109e14126a704486b381301e3b1e917e3218a79"
+  },
+  {
+   "file": "level-10.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "930c46bf35250670026d8e47f37455e2f27dd8d3770e3e5e47a6702cfa4c27ed",
+   "rgbSha256": "a5088ade9769d4b3b26cc00e83b81deb40bb8a1a0bb52b6bf1a3f8a1082dfabd"
+  },
+  {
+   "file": "level-11.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "21a95bb35fed260107c762b31a9c8e8dc3867ac8f627b22a86d454bcc7dcbac2",
+   "rgbSha256": "55b99aa523e2bbd400ae91ca7cb5b3e37fd39868874ba53976b339dff323d8c8"
+  },
+  {
+   "file": "level-12.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "e63c26e1c4d0d15c5582f1086725fb3022cc7dc068a2979efcde5ae1e3afdf46",
+   "rgbSha256": "a2be24300d08e3ec216237d6ff2d9d00f3536393d499cd09fa48999bb0302fb4"
+  },
+  {
+   "file": "level-13.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "0d322a2f70c35f68c3bda646b69e24454d22c5cc91de9e07c4471e14377732b0",
+   "rgbSha256": "9ea2d3fcee07905074d795e1217ef009deaaff9a168136cadd400699b4de4098"
+  },
+  {
+   "file": "level-14.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "7ec14cb6edf51d7d2bdb21bdd8d6fe439cae6cb7448a6aac6dc7df7b03c4dcc5",
+   "rgbSha256": "0ac63761de69bda5c259d89d15ebb63b86e6a21c9ac2a46af91a30da5bdd87d5"
+  },
+  {
+   "file": "level-15.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "b89a94629c94ff2a8f9e6940ceb2ddabb4da19291a98748829cf87874e121846",
+   "rgbSha256": "89e9a2b419f6892335f1b204c7d906c3c480d5ce17afe8c7f3c0a553c5b87628"
+  },
+  {
+   "file": "level-16.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "296b73aae76508229aeb7f53136f5e68421302ee43d805448a4c96f4cb8881e3",
+   "rgbSha256": "8e2655965852f2b161dc812f98368adaac7d29eb7fc6db021c6d08c380f03eea"
+  },
+  {
+   "file": "level-17.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "31a2cf3945aae41b13098bf6ee3ae9f7fbac5ac7e10c71b8d7680197b3ebb9fa",
+   "rgbSha256": "2146c63a6b1ffe2f22abdb840390c523e37cb5d7f270c6458b3f64e4b1d51cfc"
+  },
+  {
+   "file": "level-18.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "1060a37ecbe406c0d6a2de7381eb51e2869e7d488280203046a29b286cf50f4a",
+   "rgbSha256": "7c124dfc81e36a1adbc06556d3d6a0bc2ea8804a5d0d2d9d8e95d2bdefead433"
+  },
+  {
+   "file": "level-19.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "0ff663195efc529ad708982bc02e1eddf701f9171e9a9adf97b266a4cd36d0dd",
+   "rgbSha256": "bd12ef05158a8b59399e1ecbaac37fc89dd8bff7c528cdd436cbf82ffe92fa38"
+  },
+  {
+   "file": "level-20.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "264ff1b02ca3ef60f4b0150f51995f679a717b4b89ef3c1e6c916fe1ea38c363",
+   "rgbSha256": "f7ea65cd025dd83841486d312ec1271d18d300667b9bd71facbd0303d717ffbd"
+  },
+  {
+   "file": "level-21.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "935cc7ca2570dc284e35f0de670c95f1c50337367b09635ef388b3b0be3bbef6",
+   "rgbSha256": "d40f2a04f76c74265c3623b8cff00dfbd59b1ae553d060ffb7b979216d4fa997"
+  },
+  {
+   "file": "level-22.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "0ae1f93e6c02eb18ff930e3ea337aff897788edd2ace7fff76938aef1233f192",
+   "rgbSha256": "1fd794f594036f5f2babe39b1927d0cb329de7fce6463767320e7faefa9deb6b"
+  },
+  {
+   "file": "level-23.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "cd1b327e349b40b48b9e209d1f3e154f19fa7a08be0d1ce079fc97901abf2255",
+   "rgbSha256": "b72d3e217d478a0fbd4461c683ea5153429b8425e5262352775eecf7e822acdd"
+  },
+  {
+   "file": "level-24.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "7e94b0188ccaf81d3d87b8ac7701e3cbabdb923ee827e4ab73fe891af7333dc2",
+   "rgbSha256": "5af675b74ba1be018d04fd62e3f0ddac3c98b0f283a2bf3dfb97dfb6f0170cf3"
+  },
+  {
+   "file": "level-25.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "1753b6cffa9d31f0f1c553bc3617c23f9225f36e7c5768da2a387456624cb112",
+   "rgbSha256": "bef0aa92425f13ef0ebf0de600244c80eb2bfde9edb75b3b070934b747bc4fc2"
+  }
+ ]
+}

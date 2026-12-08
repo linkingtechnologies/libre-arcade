@@ -1,0 +1,4 @@
+# map-04-push: Historical level 4 (push.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1003
+load push.map
+step 1024

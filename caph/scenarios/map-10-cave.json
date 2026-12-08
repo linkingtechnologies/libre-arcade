@@ -1,0 +1,18 @@
+{
+ "name": "map-10-cave",
+ "covers": "Historical level 10 (cave.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1009
+  ],
+  [
+   "load",
+   "cave.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

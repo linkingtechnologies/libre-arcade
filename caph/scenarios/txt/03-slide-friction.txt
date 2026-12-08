@@ -1,0 +1,6 @@
+# 03-slide-friction: Sliding and friction: a box on a motionless slope (tangential friction term of phys_push_point_line).
+seed 1
+empty 1024 768
+insert 00000010 2 42700000 437a0000 44750000 44160000
+insert 00000000 5 43160000 435c0000 43520000 435c0000 43520000 43820000 43160000 43820000 43160000 435c8000
+step 900

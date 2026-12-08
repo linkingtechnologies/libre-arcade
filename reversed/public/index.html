@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Reversed</title>
+  <link rel="stylesheet" href="src/menu.css">
+</head>
+<body>
+  <!-- Toolbar shell added by Libre Arcade. The game itself runs untouched in
+       the frame below (original/index.html), which sizes itself to whatever
+       window it is given; see specs/design.md. -->
+  <header class="toolbar" role="banner" aria-label="Game controls" data-i18n-aria="gameControls">
+    <div class="brand">Reversed</div>
+    <details class="toolbarMenu">
+      <summary data-i18n="gameMenu">Game</summary>
+      <div class="menuPanel" role="group" aria-label="Game" data-i18n-aria="gameMenu">
+        <button id="newBtn" type="button" data-i18n="newGame">New game</button>
+        <button id="musicBtn" type="button" aria-pressed="true" data-i18n="music">Music</button>
+      </div>
+    </details>
+    <details class="toolbarMenu">
+      <summary data-i18n="helpMenu">Help</summary>
+      <div class="menuPanel" role="group" aria-label="Help" data-i18n-aria="helpMenu">
+        <button id="helpBtn" type="button" data-i18n="help">Instructions</button>
+        <button id="creditsBtn" type="button" data-i18n="credits">Credits</button>
+      </div>
+    </details>
+    <span class="spacer"></span>
+    <button id="langBtn" type="button" aria-label="Change language" data-i18n-aria="changeLanguage">IT</button>
+  </header>
+  <iframe id="game" src="original/index.html" title="Reversed"></iframe>
+  <dialog id="helpDialog"><button class="close" type="button" aria-label="Close" data-i18n-aria="closeLabel">×</button><h2 data-i18n="helpTitle">How to play</h2><p data-i18n="help1"></p><p data-i18n="help2"></p><p data-i18n="help3"></p><p data-i18n="help4"></p><p data-i18n="help5"></p></dialog>
+  <dialog id="creditsDialog"><button class="close" type="button" aria-label="Close" data-i18n-aria="closeLabel">×</button><h2 data-i18n="credits">Credits</h2><p data-i18n="originalCredit"></p><p><a href="https://github.com/mvasilkov/reversed-js13k" target="_blank" rel="noopener" data-i18n="sourceLink">Source repository</a></p><p data-i18n="soundCredit"></p><p data-i18n="additionsCredit"></p><p><span data-i18n="restorationCredit">HTML5 restoration and preservation by</span> <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener">Libre Arcade</a>.</p></dialog>
+  <script src="src/i18n.js"></script>
+  <script src="src/menu.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

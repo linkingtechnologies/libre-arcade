@@ -1,0 +1,180 @@
+{
+ "run": "levels",
+ "screenshots": [
+  {
+   "file": "level-01.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "e563eda1afaa8d8c8fc5ba6b3f02469a0e81178daf2ed2274c769f014ce3f2ca"
+  },
+  {
+   "file": "level-02.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "d48b97e2ece16782cb77bb83671df2438aa2341c74c5fa7362b83e0b296f656e"
+  },
+  {
+   "file": "level-03.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "9f3543da065c7fab1a22e784e3d2515148a014cd0d01491b3fcd5e875a45bc98"
+  },
+  {
+   "file": "level-04.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "1b1352cf1ca25f3ef0519fa1905edc0d0c1caa3514bb29779a276d1ba63adeda"
+  },
+  {
+   "file": "level-05.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "8c093c61a74654e7323197e7ae93df5ec434da9a7c0424184145ee31c22272a0"
+  },
+  {
+   "file": "level-06.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "7ad4aec597ce71ed979369048a7173aeff6b272049828d19b8015857f34f458f"
+  },
+  {
+   "file": "level-07.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "0eb7e35a7b3e6cd0f2cc04487a53579ed7a61eeb9f68ea6357b27704c301f78b"
+  },
+  {
+   "file": "level-08.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "5b5f12af446d19b10d6d5d04024c52368ac8ce8fbed091c628a4baca38b8b911"
+  },
+  {
+   "file": "level-09.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "71eeaa2b5accad6c69fba1bab72584b8038cb06d613adffe0263176ee154b08a"
+  },
+  {
+   "file": "level-10.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "cb7af70241d9947fe249ec534d99c09535c2fdfc9bf70b0de1469ac52f03ee9c"
+  },
+  {
+   "file": "level-11.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "8f0ad6a4bae17d2cdea8edf9cdb67596f496902c6c91fbe8f922b6a5a5659fda"
+  },
+  {
+   "file": "level-12.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "545eda3abeec7d76725f2c857fbc054f6c9a23483080de03620ea484cf2e5396"
+  },
+  {
+   "file": "level-13.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "9fbe3d26b3240fcaa483b68906cdcb95c70c29fa31cd0c280c8a75114293f6f3"
+  },
+  {
+   "file": "level-14.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "b351c462d41146eb6827f2b5624711a44065da5c35e6bec82d642af94756aa39"
+  },
+  {
+   "file": "level-15.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "3a3e253365a14086e87f7b6990aa48e9807cc29839943d4bc1534875cab3e081"
+  },
+  {
+   "file": "level-16.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "01c540e80e3a453379938b9d95d7ba26055d32062e1339b3cb2e049e36675b29"
+  },
+  {
+   "file": "level-17.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "693767518e1a6803a12f3050f5d1fd16eb7cbeb55f3231d344094b0b80e88ab4"
+  },
+  {
+   "file": "level-18.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "c775512b9cea9ba7fc30851ebae282ebbaebcf4fa6a000ada828290563bb3168"
+  },
+  {
+   "file": "level-19.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "181bcad3d7e16605cf6c815b67c0bda2afe9a727d2aca871ca5fce9a56139699"
+  },
+  {
+   "file": "level-20.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "cf46c2730c3b723e1653eef1a9b161e1871075e7aed72b337f95dc99d74c99f6"
+  },
+  {
+   "file": "level-21.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "8132ce08430ef62a04d294efa767adc496f1e29d7126452774fdc2963be0af2a"
+  },
+  {
+   "file": "level-22.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "97fc39f16b1a794f41a24901918fc8625a21f56c64a8ed5d43fa3564df9f3563"
+  },
+  {
+   "file": "level-23.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "e0e97660574add3164b27f6306a64c5def16db16abde072df677822c14c233fe"
+  },
+  {
+   "file": "level-24.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "1009eb1f93af2a24bee40181f26d70df6471fffd59886dcdbbd01020d51391d4"
+  },
+  {
+   "file": "level-25.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "2460ed9d2f16fb7c1e455595a7a145ada9ae71535c9c5d0b7203a5c433602caf"
+  }
+ ]
+}

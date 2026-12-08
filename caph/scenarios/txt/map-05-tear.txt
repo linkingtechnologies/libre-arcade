@@ -1,0 +1,4 @@
+# map-05-tear: Historical level 5 (tear.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1004
+load tear.map
+step 1024

@@ -1,0 +1,4 @@
+# map-07-jump: Historical level 7 (jump.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1006
+load jump.map
+step 1024

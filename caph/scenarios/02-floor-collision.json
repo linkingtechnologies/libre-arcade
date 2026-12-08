@@ -1,0 +1,67 @@
+{
+ "name": "02-floor-collision",
+ "covers": "Static floor collision: a solid box falls on a motionless (const) polyline and comes to rest.",
+ "commands": [
+  [
+   "seed",
+   1
+  ],
+  [
+   "empty",
+   1024,
+   768
+  ],
+  [
+   "insert",
+   "00000010",
+   [
+    [
+     -20,
+     700
+    ],
+    [
+     300,
+     702
+    ],
+    [
+     700,
+     698
+    ],
+    [
+     1044,
+     700
+    ]
+   ]
+  ],
+  [
+   "insert",
+   "00000000",
+   [
+    [
+     470,
+     500
+    ],
+    [
+     550,
+     500
+    ],
+    [
+     550,
+     550
+    ],
+    [
+     470,
+     550
+    ],
+    [
+     470,
+     500.5
+    ]
+   ]
+  ],
+  [
+   "step",
+   600
+  ]
+ ]
+}

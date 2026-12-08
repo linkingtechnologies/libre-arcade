@@ -1,0 +1,4 @@
+# map-06-up: Historical level 6 (up.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1005
+load up.map
+step 1024

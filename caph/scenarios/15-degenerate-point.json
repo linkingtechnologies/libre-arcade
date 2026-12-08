@@ -1,0 +1,63 @@
+{
+ "name": "15-degenerate-point",
+ "covers": "Degenerate input: a solid whose last point repeats its first exactly. The link of length zero divides 0 by 0 and the object becomes NaN in the original too; only the NaN bit patterns can differ.",
+ "commands": [
+  [
+   "seed",
+   1
+  ],
+  [
+   "empty",
+   1024,
+   768
+  ],
+  [
+   "insert",
+   "00000010",
+   [
+    [
+     -20,
+     700
+    ],
+    [
+     300,
+     702
+    ],
+    [
+     700,
+     698
+    ],
+    [
+     1044,
+     700
+    ]
+   ]
+  ],
+  [
+   "insert",
+   "00000000",
+   [
+    [
+     500,
+     300
+    ],
+    [
+     560,
+     300
+    ],
+    [
+     560,
+     360
+    ],
+    [
+     500,
+     300
+    ]
+   ]
+  ],
+  [
+   "step",
+   20
+  ]
+ ]
+}

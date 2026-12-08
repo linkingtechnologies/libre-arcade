@@ -1,0 +1,18 @@
+{
+ "name": "map-06-up",
+ "covers": "Historical level 6 (up.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1005
+  ],
+  [
+   "load",
+   "up.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

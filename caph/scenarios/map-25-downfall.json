@@ -1,0 +1,18 @@
+{
+ "name": "map-25-downfall",
+ "covers": "Historical level 25 (downfall.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1024
+  ],
+  [
+   "load",
+   "downfall.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

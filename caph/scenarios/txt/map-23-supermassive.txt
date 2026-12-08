@@ -1,0 +1,4 @@
+# map-23-supermassive: Historical level 23 (supermassive.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1022
+load supermassive.map
+step 1024

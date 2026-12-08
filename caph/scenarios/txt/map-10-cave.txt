@@ -1,0 +1,4 @@
+# map-10-cave: Historical level 10 (cave.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1009
+load cave.map
+step 1024

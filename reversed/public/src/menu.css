@@ -1,0 +1,104 @@
+/* Toolbar, menus and dialogs added around Reversed (not upstream). The game
+   runs unchanged in the frame below the toolbar and sizes itself to it. */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #101010;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#game {
+  position: fixed;
+  top: var(--bar, 3.1rem);
+  left: 0;
+  width: 100%;
+  height: calc(100% - var(--bar, 3.1rem));
+  border: 0;
+  display: block;
+  background: #101010;
+}
+
+.toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  gap: .48rem;
+  padding: .52rem .68rem;
+  background: #272b31;
+  border-bottom: 1px solid #3b4048;
+  white-space: nowrap;
+  color: #f3f3f3;
+}
+
+.brand { font-weight: 750; margin-right: .28rem; letter-spacing: .12em; text-transform: uppercase; font-size: .95rem; }
+.spacer { flex: 1; }
+
+.toolbar button,
+.toolbarMenu > summary {
+  font: inherit;
+  border: 1px solid #555d68;
+  border-radius: .55rem;
+  background: #333841;
+  color: #fff;
+  padding: .42rem .65rem;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.toolbar button:hover,
+.toolbarMenu > summary:hover { background: #3b414b; }
+.toolbar button:focus-visible,
+.toolbarMenu > summary:focus-visible { outline: 2px solid #b9dfff; outline-offset: 2px; }
+
+.toolbarMenu { position: relative; }
+.toolbarMenu > summary { list-style: none; user-select: none; }
+.toolbarMenu > summary::-webkit-details-marker { display: none; }
+.toolbarMenu > summary::after { content: "\25be"; display: inline-block; margin-left: .4rem; font-size: .72em; opacity: .8; }
+.toolbarMenu[open] > summary::after { transform: rotate(180deg); }
+
+.menuPanel {
+  position: absolute;
+  top: calc(100% + .42rem);
+  left: 0;
+  z-index: 30;
+  display: grid;
+  gap: .45rem;
+  min-width: 10.5rem;
+  padding: .55rem;
+  border: 1px solid #505762;
+  border-radius: .72rem;
+  background: #272c33;
+  box-shadow: 0 14px 40px #0009;
+}
+.menuPanel button { width: 100%; text-align: left; }
+#musicBtn::after { content: " \2713"; }
+#musicBtn[aria-pressed="false"]::after { content: ""; }
+#musicBtn[hidden] { display: none; }
+
+dialog {
+  width: min(92vw, 38rem);
+  max-height: 86vh;
+  overflow: auto;
+  border: 1px solid #555d68;
+  border-radius: 1rem;
+  background: #252930;
+  color: #f5f5f5;
+  padding: 1.25rem 1.35rem;
+  box-shadow: 0 20px 70px #000a;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+dialog::backdrop { background: #000a; }
+dialog h2 { margin: .2rem 2rem .3rem 0; }
+dialog a { color: #b9dfff; }
+.close { float: right; border: 0; background: transparent; color: inherit; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+
+@media (max-width: 640px) {
+  .toolbar { padding: .42rem; gap: .38rem; }
+  .toolbar button, .toolbarMenu > summary { padding: .38rem .52rem; }
+  .menuPanel { position: fixed; top: 3.35rem; left: .45rem; right: .45rem; width: auto; min-width: 0; }
+}
+@media (max-width: 430px) { .brand { display: none; } }

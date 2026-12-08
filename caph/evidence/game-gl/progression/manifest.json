@@ -1,0 +1,77 @@
+{
+ "run": "progression",
+ "screenshots": [
+  {
+   "file": "prog-01-drawing-in.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "0ef0014540a717baa1091aae22763cc5f577fbf3527715f0487a182844a5e53b",
+   "rgbSha256": "c146f1d81b39eff6799ea20da4160c963ee252cf258d17acd8fc4d0d96c1f328"
+  },
+  {
+   "file": "prog-02-start-level.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "c05539106b068368bfd7d89f143082e0d7daa3407642b3a56e97ef897823f21a",
+   "rgbSha256": "5ec42a2ec7f88b2423a6fec44db754dfe6b2a95aef96a2626bb0bc8d34d3c4d5"
+  },
+  {
+   "file": "prog-03-stroke.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "260a44fcd1f728d47066c217636dd7c3d22415a7f52ca38e5a7d81624290fb18",
+   "rgbSha256": "5bb689411490ecdf11b17fce2c54a8fa97f831e92d18a5c81ba1dfe48661aee9"
+  },
+  {
+   "file": "prog-04-object.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "7bee0ddaffddec9a4b34aa24a2d08b8336aef49c2c637e83476150a4616452ea",
+   "rgbSha256": "2a865882109f5d9a4facb27a09c3e62c41881d5dc9a58b41491f41cefbf58d27"
+  },
+  {
+   "file": "prog-05-falling.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "03a50ac15347925e320f2ef570fe1a3f53866261cb6417596e5b1c5753600ea6",
+   "rgbSha256": "7daf343548912f98ae8300438d3802838e7d699f489dcaf8b47600015e509263"
+  },
+  {
+   "file": "prog-06-contact.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "f5a7b489a37a1484583067143f1b2f8c9ce8ba4c6ae3f1c0640c1356831f32a4",
+   "rgbSha256": "7018f0061e1c8b0e28c565422b6a588f8cad1da7cb58a1db1cf70f2a17c2c0f9"
+  },
+  {
+   "file": "prog-07-fade.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "e6e418e18c75a94dc5a04e2f97a8297c8241b042ff7b83fe6cc93bbaafd1d681",
+   "rgbSha256": "84a8229ceb575abd4955aa959a1e7bf8c70eb6c6075db033fb2dea36f7528572"
+  },
+  {
+   "file": "prog-08-next-level.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "8674a99b58904bbdbcb91382ceba0c2f51b2606256d2d06895c2e5617a8e2e99",
+   "rgbSha256": "cd12bc76330db6e746596e2ea8d768f654e0b076d8ab08a174a2e88b6ec9015d"
+  },
+  {
+   "file": "prog-09-move-level.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "b658ae299e35af46bc03d3a5738deb7b6e5296082f1555a813a7c412fa334151",
+   "rgbSha256": "84bd782efc4b2a213fd8ffebcd7e2f74eff68cfa57a26408fef1952f92473616"
+  }
+ ]
+}

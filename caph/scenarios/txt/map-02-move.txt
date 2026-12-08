@@ -1,0 +1,4 @@
+# map-02-move: Historical level 2 (move.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1001
+load move.map
+step 1024

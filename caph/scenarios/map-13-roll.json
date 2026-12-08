@@ -1,0 +1,18 @@
+{
+ "name": "map-13-roll",
+ "covers": "Historical level 13 (roll.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1012
+  ],
+  [
+   "load",
+   "roll.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

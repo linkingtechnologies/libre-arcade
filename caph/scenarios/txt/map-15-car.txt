@@ -1,0 +1,4 @@
+# map-15-car: Historical level 15 (car.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1014
+load car.map
+step 1024

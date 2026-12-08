@@ -1,0 +1,47 @@
+{
+ "run": "objects",
+ "screenshots": [
+  {
+   "file": "obj-01-drawn.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "11a5f492ed42a47cf0b387785cf204b6b26a76221775f32decbcb6ce87594f87"
+  },
+  {
+   "file": "obj-02-falling.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "f986c1eb6958e90a49f91fe286bb76afb5278c3707a5e87ca695d25312c99b78"
+  },
+  {
+   "file": "obj-03-landed.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "3f909952b6b637115e4eec02f9612f2c9472b661e93e1ac3d37b86619f4d07ff"
+  },
+  {
+   "file": "obj-04-deleted-last.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "233e8637650170ec21bae743dbcf3a9b3572c11720e9c031270cc6320b93cb5b"
+  },
+  {
+   "file": "obj-05-time-stopped.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "8b49421294e7ce0ed4cfb8e6cbf9361ed882d96dd99160e651362366bcb10d25"
+  },
+  {
+   "file": "obj-06-reloaded.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "c21e5fc337d56bea9ea6da637b4253f3cc07f30ffeb03184840dae92b0c0f1a9"
+  }
+ ]
+}

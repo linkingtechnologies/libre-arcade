@@ -1,0 +1,4 @@
+# map-17-loop2: Historical level 17 (loop2.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1016
+load loop2.map
+step 1024

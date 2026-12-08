@@ -1,0 +1,1 @@
+caph.c:268 [ERROR] fopen("/tmp/tmp.2HQDxV491v/home/.caph.conf") failed: No such file or directory 

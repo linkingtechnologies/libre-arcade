@@ -1,0 +1,34 @@
+{
+  "name": "caph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Caph 1.1 (Roman Belov, 2010, C/SDL), ported to the browser: physics, game loop and OpenGL drawing translated from the original and checked against it frame by frame and pixel by pixel.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 8094",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs game 8094",
+    "test": "node --test test/*.test.mjs",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test",
+    "diagnostic": "node scripts/serve.mjs . 8093",
+    "oracle:native": "node tools/oracle.mjs native",
+    "oracle:js": "node tools/oracle.mjs js",
+    "oracle:compare": "node tools/oracle.mjs compare",
+    "oracle:fixtures": "node tools/oracle.mjs fixtures",
+    "inventory": "node tools/level-inventory.mjs",
+    "compare:pictures": "node tools/picture-compare.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "checksums": "node scripts/checksums.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "eslint": "9.39.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "GPL-3.0-or-later",
+  "licenseNotes": "The original's source files state GPL version 3 'or (at your option) any later version' (their header comments); the translation and the tools are GPL-3.0-or-later. public/src/render.mjs also transcribes rules of Mesa (MIT) and is GPL-3.0-or-later AND MIT. LICENSE is the release's own COPYING.",
+  "displayName": "Caph"
+}

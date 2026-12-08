@@ -1,0 +1,6 @@
+# 15-degenerate-point: Degenerate input: a solid whose last point repeats its first exactly. The link of length zero divides 0 by 0 and the object becomes NaN in the original too; only the NaN bit patterns can differ.
+seed 1
+empty 1024 768
+insert 00000010 4 c1a00000 442f0000 43960000 442f8000 442f0000 442e8000 44828000 442f0000
+insert 00000000 4 43fa0000 43960000 440c0000 43960000 440c0000 43b40000 43fa0000 43960000
+step 20

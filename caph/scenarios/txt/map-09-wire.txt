@@ -1,0 +1,4 @@
+# map-09-wire: Historical level 9 (wire.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1008
+load wire.map
+step 1024

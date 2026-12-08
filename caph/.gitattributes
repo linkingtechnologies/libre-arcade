@@ -1,0 +1,15 @@
+# The recovered original is kept byte for byte (SOURCE-MANIFEST.json and test/reference.test.mjs check its hashes), so
+# no line-ending conversion whatever core.autocrlf says.
+reference/** -text
+*.bz2 binary
+*.bundle binary
+
+# The maps are exact copies of the release's (LF line endings, hashed by the tests).
+public/maps/* -text
+docs/m1/*.csv -text
+
+# Evidence and fixtures.
+*.png binary
+*.gz binary
+evidence/game/*/stdout.txt -text
+evidence/game/*/stderr.txt -text

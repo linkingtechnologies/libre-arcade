@@ -1,0 +1,18 @@
+{
+ "name": "map-12-wind",
+ "covers": "Historical level 12 (wind.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1011
+  ],
+  [
+   "load",
+   "wind.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

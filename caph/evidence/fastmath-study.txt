@@ -1,0 +1,6 @@
+flags: assoc_only=[-fassociative-math -fno-signed-zeros -fno-trapping-math] finite_only=[-ffinite-math-only] fm=[-ffast-math] fm_noassoc=[-ffast-math -fno-associative-math] fm_norecip=[-ffast-math -fno-reciprocal-math] fm_norecip_noassoc=[-ffast-math -fno-reciprocal-math -fno-associative-math] fm_O2=[-O2 -ffast-math] recip_only=[-freciprocal-math] 
+04-solid-collision: assoc_only=other finite_only=STRICT fm=ORIG fm_noassoc=other fm_norecip=ORIG fm_norecip_noassoc=other fm_O2=other recip_only=STRICT
+05-rotation: assoc_only=other finite_only=STRICT fm=ORIG fm_noassoc=other fm_norecip=ORIG fm_norecip_noassoc=other fm_O2=other recip_only=STRICT
+07-rope-deformation: assoc_only=other finite_only=STRICT fm=ORIG fm_noassoc=other fm_norecip=other fm_norecip_noassoc=other fm_O2=other recip_only=STRICT
+map-13-roll: assoc_only=other finite_only=STRICT fm=ORIG fm_noassoc=other fm_norecip=ORIG fm_norecip_noassoc=other fm_O2=other recip_only=STRICT
+map-22-infinity: assoc_only=other finite_only=STRICT fm=ORIG fm_noassoc=other fm_norecip=other fm_norecip_noassoc=other fm_O2=other recip_only=STRICT

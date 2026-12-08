@@ -1,0 +1,15 @@
+Loaded from "maps/start.map"
+type:   	 color: ___ 	 flags: _____ 	 mode: _E 
+type: phantom  	 color: ___ 	 flags: _____ 	 mode: _E 
+type: phantom  	 color: r__ 	 flags: _____ 	 mode: _E 
+fps: 62 
+type: phantom  	 color: rg_ 	 flags: _____ 	 mode: _E 
+type: fly  	 color: rg_ 	 flags: _____ 	 mode: _E 
+type:   	 color: rg_ 	 flags: ___G_ 	 mode: _E 
+type: const  	 color: rg_ 	 flags: ___G_ 	 mode: _E 
+type: const  	 color: rg_ 	 flags: __LG_ 	 mode: _E 
+type: const  	 color: rg_ 	 flags: __LGH 	 mode: _E 
+type: const  	 color: rg_ 	 flags: P_LGH 	 mode: _E 
+type: const  	 color: rg_ 	 flags: PTLGH 	 mode: _E 
+Loaded from "maps/start.map"
+exit 0

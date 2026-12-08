@@ -1,0 +1,405 @@
+{
+  "description": "Caph 1.1 (Roman Belov, 2010): every recovered original, where it came from, and its hashes. Retrieved 2026-12-07 for Libre Arcade M1. Nothing listed here was modified.",
+  "retrieved": "2026-12-07",
+  "release": {
+    "name": "Caph 1.1",
+    "author": "Roman Belov (SourceForge user amaora)",
+    "project_page": "https://sourceforge.net/projects/caphgame/",
+    "files_page": "https://sourceforge.net/projects/caphgame/files/caph/caphgame-1.1/",
+    "release_commit": {
+      "repository": "https://git.code.sf.net/p/caphgame/code",
+      "commit": "ea84a0a3c339a7db681aaf7c54a82149c7eba9dd",
+      "date": "2010-10-16T14:54:38+04:00",
+      "subject": "Improved one of maps",
+      "evidence": "the extracted tarball and a checkout of this commit (git -c core.autocrlf=false) are identical apart from the two .gitignore files the tarball leaves out; the CHANGELOG's last entry (16 Oct 2010) is this commit's change. The repository has no tags."
+    }
+  },
+  "archives": [
+    {
+      "file": "caph-1.1.tar.bz2",
+      "role": "upstream source release (the reference for M1)",
+      "committed": "reference/caph-1.1.tar.bz2",
+      "url": "https://downloads.sourceforge.net/project/caphgame/caph/caphgame-1.1/caph-1.1.tar.bz2",
+      "served_by": "master.dl.sourceforge.net (redirect), HTTP 200",
+      "bytes": 685093,
+      "sha256": "6415970e7d32aefc6da2740f931052be8741d3f6663910a36962400b7b9a7ae8",
+      "sha512": "44c325b5684210e091e416f2914531e72ce66bfd81303bfc696e9e35fb0bf0c73042e9cc3141146ffbfa0de81b6347fcda8ca37cab5b97119bf4cdb99b55cea7",
+      "sha1": "ccfbcd3c49ba2f8ff4c3dc92af675757015541d9",
+      "md5": "dbc2cfbb5cd98a77c5b731515d3a77b9",
+      "member_mtimes": "2010-10-25 17:40-17:42 (tar headers, owner amaora/users)",
+      "independent_verification": [
+        {
+          "source": "FreeBSD ports, games/caph/distinfo",
+          "url": "https://raw.githubusercontent.com/freebsd/freebsd-ports/main/games/caph/distinfo",
+          "fetched": "2026-12-07",
+          "states": {
+            "sha256": "6415970e7d32aefc6da2740f931052be8741d3f6663910a36962400b7b9a7ae8",
+            "size": 685093
+          },
+          "agrees": true
+        },
+        {
+          "source": "Arch Linux, packaging/packages/caph PKGBUILD (pkgver 1.1, pkgrel 9)",
+          "url": "https://gitlab.archlinux.org/archlinux/packaging/packages/caph/-/raw/main/PKGBUILD",
+          "fetched": "2026-12-07",
+          "states": {
+            "sha512": "44c325b5684210e091e416f2914531e72ce66bfd81303bfc696e9e35fb0bf0c73042e9cc3141146ffbfa0de81b6347fcda8ca37cab5b97119bf4cdb99b55cea7"
+          },
+          "agrees": true
+        },
+        {
+          "source": "the M1 brief / M0 audit (from FreshPorts, https://dev.freshports.org/games/caph/)",
+          "states": {
+            "sha256": "6415970e7d32aefc6da2740f931052be8741d3f6663910a36962400b7b9a7ae8",
+            "md5": "dbc2cfbb5cd98a77c5b731515d3a77b9",
+            "size": 685093
+          },
+          "agrees": true
+        }
+      ]
+    },
+    {
+      "file": "caph-1.1-mingw32.zip",
+      "role": "upstream Windows release (mingw32 build, DLLs included)",
+      "local_only": "reference/local/caph-1.1-mingw32.zip",
+      "why_not_committed": "contains Windows executables and third-party DLLs; kept locally as evidence, never executed in this work",
+      "url": "https://downloads.sourceforge.net/project/caphgame/caph/caphgame-1.1/caph-1.1-mingw32.zip",
+      "bytes": 1002374,
+      "sha256": "b5ac9aaa17253097cb3627d43f9fe2d3f95a3b3b5b26fa772ebfb6fd180b8517",
+      "published_sha256": "b5ac9aaa17253097cb3627d43f9fe2d3f95a3b3b5b26fa772ebfb6fd180b8517",
+      "published_sha256_source": "SourceForge file listing, as recorded by the M0 audit",
+      "agrees": true,
+      "member_mtimes": "caph.exe 2010-10-25 10:31; doc/ and share/ files 2010-10-16 14:54 (zip headers)",
+      "contents": "bin/caph.exe (PE32 i386, mingw gcc 3.4.5 runtime strings), SDL.dll (1.2.14 era, 2009-10-17), libpng3.dll (1.2.37), zlib1.dll (1.2.3); doc/ and share/ byte-identical to the tarball's"
+    },
+    {
+      "file": "caphgame.lha",
+      "role": "third-party AmigaOS 4 port of Caph 1.0 (not 1.1)",
+      "local_only": "reference/local/caphgame.lha",
+      "why_not_committed": "a derivative of the earlier release with a PowerPC executable; comparison evidence only",
+      "url": "https://os4depot.net/share/game/puzzle/caphgame.lha",
+      "page": "https://os4depot.net/index.php?file=game/puzzle/caphgame.lha&function=showfile",
+      "bytes": 777189,
+      "sha256": "5dd48599df75e886dd6e2bdf4ef39f9dc30619546827fbd476bd8bbfdd802e34",
+      "findings": "sources identical to SourceForge commit 1ec9b33 (\"Released 1.0 version\", 2010-09-11) except SYS_DATA_DIR \"progdir:data\"; executable is a big-endian PowerPC ELF; maps equal to 1.1's except wall.map"
+    }
+  ],
+  "repositories": [
+    {
+      "name": "upstream SourceForge git",
+      "url": "https://git.code.sf.net/p/caphgame/code",
+      "committed": "reference/caphgame-code.bundle",
+      "bundle_sha256": "a5e91684e533e58e0d9d09d0fdff9b8614011868894e10c84a0ef85e107cbce9",
+      "bundle_bytes": 1034783,
+      "heads": {
+        "master": "2517103ce3b1e1d8c279dbd9f52291d579afa2dd",
+        "devel": "2716f7bdd3059948ba5f2777892bc359e62e65f6"
+      },
+      "release_1_1": "ea84a0a3c339a7db681aaf7c54a82149c7eba9dd",
+      "after_release": [
+        {
+          "commit": "1b5cf982d7e873aff3c3a073f19731640da80cb3",
+          "date": "2010-12-06",
+          "subject": "Fixed some installation issues"
+        },
+        {
+          "commit": "dc887d82bc8ba4ad1c56337b4c14f093fffda443",
+          "date": "2010-12-07",
+          "subject": "Fixed feedback info"
+        },
+        {
+          "commit": "2517103ce3b1e1d8c279dbd9f52291d579afa2dd",
+          "date": "2018-11-25",
+          "subject": "Added help (another contributor)"
+        }
+      ],
+      "note": "the bundle is a mirror clone (all refs); restore with: git clone reference/caphgame-code.bundle caph-src && git -C caph-src checkout ea84a0a"
+    },
+    {
+      "name": "OS/2 derivative (OS2World)",
+      "url": "https://github.com/OS2World/GAME-SDL-EDUCATIONAL-Caph",
+      "local_only": "reference/local/os2-caph.bundle",
+      "bundle_sha256": "81b86ea4bf19f2ddd5493a2e7d14766dafe33a2ee0371bbfcbcc536c252fd36d",
+      "bundle_bytes": 1324560,
+      "heads": {
+        "master": "99e42f7a75f672a57de827522d8b163bcee6b865"
+      },
+      "tags": {
+        "1.1": "c4b71c61131bedab39a452abbf73704278ea290c",
+        "1.1r3": "99e42f7a75f672a57de827522d8b163bcee6b865"
+      },
+      "findings": "import of 1.1 on 2019-03-24 (c4b71c6), rework 1.1r3 on 2026-08-18 (489ce19); phys.c and all 25 maps identical to upstream 1.1; ported to SDL2 and built with -O2"
+    }
+  ],
+  "build_dependencies": [
+    {
+      "name": "SDL 1.2.14",
+      "url": "https://www.libsdl.org/release/SDL-1.2.14.tar.gz",
+      "sha256": "5d927e287034cb6bb0ebccfa382cb1d185cb113c8ab5115a0759798642eed9b6",
+      "bytes": 4014154
+    },
+    {
+      "name": "zlib 1.2.5",
+      "url": "https://zlib.net/fossils/zlib-1.2.5.tar.gz",
+      "sha256": "6064e52e513facb0fbb7998c6413406cf253cfb986063d68f4771c2bf7a3f958",
+      "bytes": 544640
+    },
+    {
+      "name": "libpng 1.2.44",
+      "url": "https://download.sourceforge.net/libpng/libpng-1.2.44.tar.gz",
+      "sha256": "6d5be02a1d9040bf4e8205e06c9fb6a070c8fc00859d9e1729c4c40ff101f67d",
+      "bytes": 829035
+    }
+  ],
+  "committed_files": [
+    {
+      "path": "reference/caph-1.1.tar.bz2",
+      "bytes": 685093,
+      "sha256": "6415970e7d32aefc6da2740f931052be8741d3f6663910a36962400b7b9a7ae8"
+    },
+    {
+      "path": "reference/caphgame-code.bundle",
+      "bytes": 1034783,
+      "sha256": "a5e91684e533e58e0d9d09d0fdff9b8614011868894e10c84a0ef85e107cbce9"
+    }
+  ],
+  "local_only_files": [
+    {
+      "path": "reference/local/caph-1.1-mingw32.zip",
+      "bytes": 1002374,
+      "sha256": "b5ac9aaa17253097cb3627d43f9fe2d3f95a3b3b5b26fa772ebfb6fd180b8517"
+    },
+    {
+      "path": "reference/local/caphgame.lha",
+      "bytes": 777189,
+      "sha256": "5dd48599df75e886dd6e2bdf4ef39f9dc30619546827fbd476bd8bbfdd802e34"
+    },
+    {
+      "path": "reference/local/os2-caph.bundle",
+      "bytes": 1324560,
+      "sha256": "81b86ea4bf19f2ddd5493a2e7d14766dafe33a2ee0371bbfcbcc536c252fd36d"
+    }
+  ],
+  "extracted_tree": [
+    {
+      "path": "reference/caph-1.1/doc/caph/CHANGELOG",
+      "bytes": 997,
+      "sha256": "a09650594cad4b4ab7cd31d283d9ffff9ae7ed94dd128dda0bbaa09aeca1ff31"
+    },
+    {
+      "path": "reference/caph-1.1/doc/caph/COPYING",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "path": "reference/caph-1.1/doc/caph/README",
+      "bytes": 2852,
+      "sha256": "b07ed4c522f2e2efe1cc0fe153ecb377bba4547a3899f47aafc0580f677eb0df"
+    },
+    {
+      "path": "reference/caph-1.1/include/caph.h",
+      "bytes": 905,
+      "sha256": "5e5ee8cda3c8fb11e463a91877b8a6c2222dbbf1f9e7d53099c75e2c93f40321"
+    },
+    {
+      "path": "reference/caph-1.1/include/draw.h",
+      "bytes": 1301,
+      "sha256": "883a7fa7c33774d368a469cc0a96dca55343c2e3e491d8064d95266676facb25"
+    },
+    {
+      "path": "reference/caph-1.1/include/maps.h",
+      "bytes": 932,
+      "sha256": "af6b1bc85f982d7aaef60560ff83d7a1f882471078bf03e51cf0555776131f61"
+    },
+    {
+      "path": "reference/caph-1.1/include/phys.h",
+      "bytes": 2585,
+      "sha256": "2e3ca25807721f01cdffc4c4867e759d3138ed3175e38c01e70ebab5fa2b4224"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/brush.png",
+      "bytes": 262,
+      "sha256": "bb25d9a8bd6ffef26411e116f0f2c037c9062d330d451aca4dd2c8d7388e5f66"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/caph.conf",
+      "bytes": 11,
+      "sha256": "67da8b139cd0961e6e3964c507c102c4d661243034808193c96e974a8f5262f8"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/icon.png",
+      "bytes": 10218,
+      "sha256": "bc3d20d56ffad9e736bc4121a9803ae20597af66567985f362b369928307578b"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/bend.map",
+      "bytes": 48930,
+      "sha256": "0cb698d0082a1b7fd90bcc2217ac0e6bebe33d6da7ba326b6ebb254b56f0e351"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/car.map",
+      "bytes": 78635,
+      "sha256": "7f696a1b6b8060e64a8d809413c9267ef06dbab72bdd51e0f66125ca07f3b7f3"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/cave.map",
+      "bytes": 25475,
+      "sha256": "b2d1a39a9c4377c850935affb3e9025f97a18455f4c02648eb38204b133c63a8"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/cave2.map",
+      "bytes": 96428,
+      "sha256": "3496c4c961cdfb9010c8fa2d63ea040d414b10e2604d97b4eae918605fb3d282"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/door.map",
+      "bytes": 65773,
+      "sha256": "5494e4fa853868a378d0b362e85c09de63c5fcb0b269ee5208199e78cd2a72fe"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/downfall.map",
+      "bytes": 102093,
+      "sha256": "18d74950a260ccd4353e5be5350ea7cde4139cc00862da64107d391a03e137a8"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/fire.map",
+      "bytes": 107586,
+      "sha256": "6387476561657eb1177d8586d2d5b01cce8624f51f4694a04fb5a56c431bcd77"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/infinity.map",
+      "bytes": 47055,
+      "sha256": "8017e6b3633054cbadcd6e0c759ef766c6c999a4bf750dce78d6f5936d7563cb"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/jump.map",
+      "bytes": 44036,
+      "sha256": "b58e425c1fb1c52a6ff636306e12e9ceb37d306a929061a2296917d6c4eac2a3"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/loop.map",
+      "bytes": 11557,
+      "sha256": "0e1ee3f7432b43c3a15bd9600980ee07049a0d96d385c50a717de42bbcba0f5a"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/loop2.map",
+      "bytes": 76921,
+      "sha256": "2657e0bc1304d4b84fd23aecf3179b23480135cb1bd35b594909d79f8667fc6d"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/maps.list",
+      "bytes": 245,
+      "sha256": "f10d60ea96699e1aa60fa839dbab20c9d570874cfab6103c8e8c3492d58f61e5"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/move.map",
+      "bytes": 29424,
+      "sha256": "58df9cfd56ccdbd7dbf8b28cf360a29f68437f7deb510ba49ea4fc833f91f2b4"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/push.map",
+      "bytes": 48183,
+      "sha256": "51ed2404f228b6ef67f5814d43d8409338e3870731e3e1389b03a1d632f6b325"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/roll.map",
+      "bytes": 130778,
+      "sha256": "f545cbb297a2a0e8a3542c5c184cb33f80e3384aae4285b88664b71be230e69c"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/start.map",
+      "bytes": 23126,
+      "sha256": "e053d53356da37b8e17dcaac34b717cc7bcff51e3d16583e7fb87e3c30563558"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/supermassive.map",
+      "bytes": 67871,
+      "sha256": "5d9e457338df4fb3d5a054ba6a1d262ff2ce5d707f11b2378c6b664fa4e5e516"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/tear.map",
+      "bytes": 23259,
+      "sha256": "e805a543c12a4e7695e437ada0a56681b39936d23f67705b454cfcfa19147671"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/tech.map",
+      "bytes": 130532,
+      "sha256": "26167ef9b3793c032974ea0b1cf791f1c20ff6b119a7d483b695327d4dad6e20"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/temple.map",
+      "bytes": 215441,
+      "sha256": "4ad86d8562d2081bc1f419f2ce1b1fcb12ec01d1405cffa074a2ab4fdceff574"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/tube.map",
+      "bytes": 151626,
+      "sha256": "e53d152a5e0153b21e622679760d13fa2a83e6a7c1cea1eca948b9d89abd097a"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/up.map",
+      "bytes": 16756,
+      "sha256": "e38b6d89320c938ef210b2e5f9712a2c96f396e164193cb1cfe2c5f1b015b527"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/wall.map",
+      "bytes": 45890,
+      "sha256": "6801238b8701fce79f164477c1763e603d8b26d280611e6f00e97158ab245329"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/wind.map",
+      "bytes": 71442,
+      "sha256": "456e171393094d32c510a81e54be6f2848ce5995626201a1f5afe86c02f08130"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/winter.map",
+      "bytes": 90629,
+      "sha256": "870d5ae8a1e948c22664c684f7bcf4f4507027e4bba6360e4acccd94d619af4b"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/maps/wire.map",
+      "bytes": 32746,
+      "sha256": "51f95b41ef972fbb3d3914fe33123b732991ee9b5c34c2d22a90d326a2f72cb1"
+    },
+    {
+      "path": "reference/caph-1.1/share/caph/paper.png",
+      "bytes": 211112,
+      "sha256": "214a2107528a71ba89aa417df7ac86e5023f14b675102fcbaf322ebca369762a"
+    },
+    {
+      "path": "reference/caph-1.1/src/build",
+      "bytes": 92,
+      "sha256": "55f423929e6106e7a7cf520edd16b03a125ce98287d453166f2cfc3f210eb858"
+    },
+    {
+      "path": "reference/caph-1.1/src/caph.c",
+      "bytes": 13496,
+      "sha256": "e718305fc1690d177924862c21aeac06d21a871c6bec22781f443d98a17abb6c"
+    },
+    {
+      "path": "reference/caph-1.1/src/confg",
+      "bytes": 903,
+      "sha256": "dedfffef34d8c29b5d909a30817ebf3fa0f3a8437b22252039a55e3899ecdddc"
+    },
+    {
+      "path": "reference/caph-1.1/src/draw.c",
+      "bytes": 14209,
+      "sha256": "2c8622240f0a3d9333d14260c573d98dccc7f3a8abff4fcac4f3cfc3fb23d1e6"
+    },
+    {
+      "path": "reference/caph-1.1/src/maps.c",
+      "bytes": 6424,
+      "sha256": "2fa280922f4d16d5e3e0226e00673cde40d6ab1f45a4f9cb4e10d13c3b1c3821"
+    },
+    {
+      "path": "reference/caph-1.1/src/mkgen",
+      "bytes": 572,
+      "sha256": "c81c92f38da3172e2f6b574f078e585fb79754b8718fa86478fb4d7e2b470498"
+    },
+    {
+      "path": "reference/caph-1.1/src/phys.c",
+      "bytes": 30231,
+      "sha256": "c470f29df31801339fb49aba6791246c263f4952592f6b210940136a120263c6"
+    }
+  ]
+}

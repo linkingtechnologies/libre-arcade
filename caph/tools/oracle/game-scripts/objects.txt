@@ -1,0 +1,52 @@
+# Level 2 (move.map): a solid object (A), a rope (S) and a bendable object (B) drawn in the air; then D deletes the
+# last object, T stops time, R reloads the level.
+5 key 110
+6 up 512 384 1
+20 key 97
+21 move 200 200
+22 down 200 200 1
+23 move 220 200
+24 move 240 200
+25 move 240 220
+26 move 220 230
+27 move 200 220
+28 up 200 210 1
+40 key 115
+41 move 300 150
+42 down 300 150 1
+43 move 320 152
+44 move 340 155
+45 move 360 160
+46 move 380 166
+47 move 400 172
+48 move 420 180
+49 move 440 190
+50 up 440 192 1
+60 key 98
+61 move 500 120
+62 down 500 120 1
+63 move 520 125
+64 move 540 132
+65 move 560 140
+66 move 580 150
+67 move 600 162
+68 up 600 164 1
+70 dump
+70 shot obj-01-drawn.bmp
+110 shot obj-02-falling.bmp
+110 dump
+170 shot obj-03-landed.bmp
+170 dump
+171 key 100
+173 shot obj-04-deleted-last.bmp
+173 dump
+175 key 116
+200 shot obj-05-time-stopped.bmp
+200 dump
+260 dump
+261 key 116
+280 key 114
+281 up 512 384 1
+283 shot obj-06-reloaded.bmp
+283 dump
+290 quit

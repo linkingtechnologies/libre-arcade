@@ -1,0 +1,104 @@
+# Every level of the release in its original order: N (next level), then a left-button release (which calls
+# phys_draw_paint_flush(), so the level is drawn at once instead of stroke by stroke), then a screenshot.
+5 up 512 384 1
+8 shot level-01.bmp
+8 dump
+25 key 110
+26 up 512 384 1
+28 shot level-02.bmp
+28 dump
+45 key 110
+46 up 512 384 1
+48 shot level-03.bmp
+48 dump
+65 key 110
+66 up 512 384 1
+68 shot level-04.bmp
+68 dump
+85 key 110
+86 up 512 384 1
+88 shot level-05.bmp
+88 dump
+105 key 110
+106 up 512 384 1
+108 shot level-06.bmp
+108 dump
+125 key 110
+126 up 512 384 1
+128 shot level-07.bmp
+128 dump
+145 key 110
+146 up 512 384 1
+148 shot level-08.bmp
+148 dump
+165 key 110
+166 up 512 384 1
+168 shot level-09.bmp
+168 dump
+185 key 110
+186 up 512 384 1
+188 shot level-10.bmp
+188 dump
+205 key 110
+206 up 512 384 1
+208 shot level-11.bmp
+208 dump
+225 key 110
+226 up 512 384 1
+228 shot level-12.bmp
+228 dump
+245 key 110
+246 up 512 384 1
+248 shot level-13.bmp
+248 dump
+265 key 110
+266 up 512 384 1
+268 shot level-14.bmp
+268 dump
+285 key 110
+286 up 512 384 1
+288 shot level-15.bmp
+288 dump
+305 key 110
+306 up 512 384 1
+308 shot level-16.bmp
+308 dump
+325 key 110
+326 up 512 384 1
+328 shot level-17.bmp
+328 dump
+345 key 110
+346 up 512 384 1
+348 shot level-18.bmp
+348 dump
+365 key 110
+366 up 512 384 1
+368 shot level-19.bmp
+368 dump
+385 key 110
+386 up 512 384 1
+388 shot level-20.bmp
+388 dump
+405 key 110
+406 up 512 384 1
+408 shot level-21.bmp
+408 dump
+425 key 110
+426 up 512 384 1
+428 shot level-22.bmp
+428 dump
+445 key 110
+446 up 512 384 1
+448 shot level-23.bmp
+448 dump
+465 key 110
+466 up 512 384 1
+468 shot level-24.bmp
+468 dump
+485 key 110
+486 up 512 384 1
+488 shot level-25.bmp
+488 dump
+510 key 110
+513 dump
+515 quit

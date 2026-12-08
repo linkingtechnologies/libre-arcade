@@ -1,0 +1,5 @@
+# The upstream files in public/original/ are checked against SHA-256 hashes of
+# upstream's own LF blobs (specs/upstream.sha256): keep them byte for byte.
+public/original/** text eol=lf
+public/LICENSE text eol=lf
+public/LICENSE-jsfxr-Apache-2.0.txt text eol=lf

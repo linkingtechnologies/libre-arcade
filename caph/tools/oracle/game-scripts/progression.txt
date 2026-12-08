@@ -1,0 +1,26 @@
+# Level 1 (start.map) drawn stroke by stroke, a solid object drawn above the letter S, the object falls on the red-green
+# letters, the level is won, and after two seconds the game loads level 2 (move.map).
+120 shot prog-01-drawing-in.bmp
+300 shot prog-02-start-level.bmp
+300 dump
+310 move 255 430
+311 down 255 430 1
+312 move 275 430
+313 move 295 430
+314 move 305 445
+315 move 300 462
+316 move 280 470
+317 move 262 462
+318 move 255 445
+318 shot prog-03-stroke.bmp
+319 up 255 446 1
+320 dump
+321 shot prog-04-object.bmp
+335 shot prog-05-falling.bmp
+360 shot prog-06-contact.bmp
+360 dump
+420 shot prog-07-fade.bmp
+520 shot prog-08-next-level.bmp
+520 dump
+900 shot prog-09-move-level.bmp
+901 quit

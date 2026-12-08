@@ -1,0 +1,18 @@
+{
+ "name": "map-20-winter",
+ "covers": "Historical level 20 (winter.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1019
+  ],
+  [
+   "load",
+   "winter.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

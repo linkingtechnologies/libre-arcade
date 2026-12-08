@@ -1,0 +1,30 @@
+--- a/src/confg
++++ b/src/confg
+@@ -4,7 +4,7 @@
+ test "$CC"	|| CC='gcc'
+ 
+ CFLAGS+=' -I../include -std=c99 -D_XOPEN_SOURCE=600'
+-CFLAGS+=' -D_OPENGL'
++#CFLAGS+=' -D_OPENGL'
+ 
+ if which sdl-config > /dev/null; then
+ 	CFLAGS+=$(sdl-config --cflags | sed 's/^/\ /')
+@@ -24,12 +24,12 @@
+ 	LFLAGS+=$(echo '-lm' | sed 's/^/\ /')
+ fi
+ 
+-if which pkg-config > /dev/null && pkg-config --exists gl; then
+-	CFLAGS+=$(pkg-config --cflags gl | sed 's/^/\ /')
+-	LFLAGS+=$(pkg-config --libs gl | sed 's/^/\ /')
+-else
+-	LFLAGS+=$(echo '-lGL' | sed 's/^/\ /')
+-fi
++#if which pkg-config > /dev/null && pkg-config --exists gl; then
++#	CFLAGS+=$(pkg-config --cflags gl | sed 's/^/\ /')
++#	LFLAGS+=$(pkg-config --libs gl | sed 's/^/\ /')
++#else
++#	LFLAGS+=$(echo '-lGL' | sed 's/^/\ /')
++#fi
+ 
+ export CC CFLAGS LFLAGS
+ 

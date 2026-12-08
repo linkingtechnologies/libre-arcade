@@ -1,0 +1,53 @@
+{
+ "run": "objects",
+ "screenshots": [
+  {
+   "file": "obj-01-drawn.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "9730bed3e1c7091174981663eb829900dfc36187a1986a0c6f05c98161020df6",
+   "rgbSha256": "1dcdb72640bf5a025913833e27021f115aa4ea4e36de44869bd2f4818f5614f7"
+  },
+  {
+   "file": "obj-02-falling.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "203856194c50ee356225c34f5bf3a8c4dec8c0309c5444c57bfafffa54ddc02c",
+   "rgbSha256": "b0d0c8351982c6a455d1b0907c6a362d65f684805119ff8af3ca1425445f45d7"
+  },
+  {
+   "file": "obj-03-landed.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "e0e186c2f9992e6a8d854971f03169ce034d47594d4e13c44c061f79cbde55b7",
+   "rgbSha256": "44948c3abbfbbfd70cb85e815184830eaa503acb0db9f7eb5b6326b7afccc429"
+  },
+  {
+   "file": "obj-04-deleted-last.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "84114770fe6578f0273f7d8314a0d614df3306b1bb4a8550b278a177d1c5d0d8",
+   "rgbSha256": "f963fc12b27801b1c0216eb04934f2957ed7a982aaccd660f68e5e7739bdf88a"
+  },
+  {
+   "file": "obj-05-time-stopped.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "02887dd3e40785496651cff898457950f2d099d9afb177bb40e49b2445b796d0",
+   "rgbSha256": "d1357893f43546929c96b5ea63a24c1f98da3dd4a02ba3c5cf1a4d2f706d1c7d"
+  },
+  {
+   "file": "obj-06-reloaded.bmp",
+   "width": 1024,
+   "height": 768,
+   "bytes": 2359350,
+   "sha256": "84c239a8b0ee6f88b5d73f1d9a81940ef36944cb335887dee3fb9eca4bf0b5a7",
+   "rgbSha256": "0088a69235eaf1e773f7cd36aa050f558dfe71ab2b33757ab8bc5e8fa06200a9"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# map-19-door: Historical level 19 (door.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1018
+load door.map
+step 1024

@@ -1,0 +1,18 @@
+{
+ "name": "map-24-tech",
+ "covers": "Historical level 24 (tech.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1023
+  ],
+  [
+   "load",
+   "tech.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

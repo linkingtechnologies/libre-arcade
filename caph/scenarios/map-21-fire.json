@@ -1,0 +1,18 @@
+{
+ "name": "map-21-fire",
+ "covers": "Historical level 21 (fire.map) loaded and simulated for 1024 ticks (8 s) with no input.",
+ "commands": [
+  [
+   "seed",
+   1020
+  ],
+  [
+   "load",
+   "fire.map"
+  ],
+  [
+   "step",
+   1024
+  ]
+ ]
+}

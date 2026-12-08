@@ -1,0 +1,4 @@
+# map-01-start: Historical level 1 (start.map) loaded and simulated for 1024 ticks (8 s) with no input.
+seed 1000
+load start.map
+step 1024

@@ -1,0 +1,175 @@
+# Level 1 (start.map): the brush at the corners and edges of the screen (clipped, rotated by its lag), an object dragged
+# across the left edge in edit mode, every edit-mode pen and flag (each draws in its own colour and line style), the
+# right-button pen cycle, the brush lag switched off and on, and the level failed (every object deleted, then a stroke with
+# the player and target flags dropped off the map: red overlay, then the reload two seconds later).
+2 up 512 384 1
+5 move 2 5
+8 shot edge-01-corner.bmp
+10 move 1000 10
+12 shot edge-02-top.bmp
+20 move 1020 760
+22 shot edge-03-bottom-right.bmp
+30 move 5 400
+31 shot edge-04-left.bmp
+# a solid object at the top left; time stopped; edit mode; the object dragged across the left edge
+40 move 60 150
+41 down 60 150 1
+42 move 90 150
+43 move 110 170
+44 move 100 200
+45 move 70 200
+46 move 55 180
+47 up 55 170 1
+48 key 116
+50 key 112
+52 move 60 150
+53 down 60 150 3
+54 move 30 150
+55 move 5 140
+56 move 0 120
+57 shot edge-05-dragged.bmp
+58 up 0 120 3
+# edit-mode pens: phantom red, phantom red+green, fly, background, const, loop, no-cross, player, target
+60 key 120
+61 key 49
+62 move 400 100
+63 down 400 100 1
+64 move 450 100
+65 move 470 130
+66 up 470 140 1
+67 key 50
+68 move 500 100
+69 down 500 100 1
+70 move 550 100
+71 move 570 130
+72 up 570 140 1
+73 key 102
+74 move 600 100
+75 down 600 100 1
+76 move 650 100
+77 move 670 130
+78 up 670 140 1
+79 key 103
+80 move 700 100
+81 down 700 100 1
+82 move 750 100
+83 move 770 130
+84 up 770 140 1
+85 key 99
+86 key 108
+87 move 800 100
+88 down 800 100 1
+89 move 850 100
+90 move 870 130
+91 move 830 150
+92 up 800 140 1
+93 key 104
+94 key 52
+95 move 400 200
+96 down 400 200 1
+97 move 450 200
+98 move 470 230
+99 up 470 240 1
+100 key 53
+101 move 500 200
+102 down 500 200 1
+103 move 550 200
+104 move 570 230
+105 up 570 240 1
+106 shot edge-06-edit-pens.bmp
+107 dump
+# back to play mode, time running; the right button cycles soft, bend, solid; a rope and a bendable stroke
+110 key 112
+111 key 116
+112 key 97
+113 down 900 300 3
+114 move 880 260
+115 down 880 260 1
+116 move 900 270
+117 move 920 285
+118 move 940 300
+119 up 960 320 1
+120 down 880 260 3
+121 move 860 220
+122 down 860 220 1
+123 move 880 225
+124 move 900 235
+125 move 920 250
+126 up 930 260 1
+127 shot edge-07-rope-bend.bmp
+# brush lag off, then on again
+130 key 117
+131 move 300 600
+132 shot edge-08-no-lag.bmp
+133 key 117
+134 move 700 650
+137 shot edge-09-lag.bmp
+140 dump
+# delete objects until the level fails
+150 key 100
+151 key 100
+152 key 100
+153 key 100
+154 key 100
+155 key 100
+156 key 100
+157 key 100
+158 key 100
+159 key 100
+160 key 100
+161 key 100
+162 key 100
+163 key 100
+164 key 100
+165 key 100
+166 key 100
+167 key 100
+168 key 100
+169 key 100
+170 key 100
+171 key 100
+172 key 100
+173 key 100
+174 key 100
+175 key 100
+176 key 100
+177 key 100
+178 key 100
+179 key 100
+180 key 100
+181 key 100
+182 key 100
+183 key 100
+184 key 100
+185 key 100
+186 key 100
+187 key 100
+188 key 100
+189 key 100
+190 key 100
+191 key 100
+192 key 100
+193 key 100
+194 key 100
+195 key 100
+196 key 100
+197 key 100
+198 key 100
+199 key 100
+200 dump
+# the player and target flags are still on (keys 4 and 5 above): a stroke drawn in the now empty level falls off the
+# map, and losing it fails the level
+205 move 500 300
+206 down 500 300 1
+207 move 540 300
+208 move 560 330
+209 move 520 350
+210 up 500 340 1
+230 shot edge-10-falling.bmp
+230 dump
+320 shot edge-11-failing.bmp
+360 shot edge-12-failed.bmp
+360 dump
+480 shot edge-13-reloaded.bmp
+480 dump
+481 quit

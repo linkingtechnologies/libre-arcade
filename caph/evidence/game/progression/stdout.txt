@@ -1,0 +1,3 @@
+Loaded from "maps/start.map"
+Loaded from "maps/move.map"
+exit 0

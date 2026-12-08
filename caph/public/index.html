@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1b1b1b">
+  <meta name="description" content="Caph, a physics drawing game by Roman Belov (2010), ported to the browser by Libre Arcade.">
+  <title>Caph</title>
+  <link rel="icon" href="img/icon.png">
+  <style>
+    :root { color-scheme: dark; --bar: #262626; --fg: #e8e4dc; --dim: #a29d93; --accent: #e0c35a; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #1b1b1b; color: var(--fg);
+      font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { display: flex; flex-direction: column; overflow: hidden; }
+    .stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px; }
+    /* app.mjs sizes the canvas to the largest 4:3 box that fits the stage */
+    canvas { display: block; width: 100%; height: auto; background: #ddd; cursor: none; touch-action: none;
+      user-select: none; -webkit-user-select: none; }
+    .bar { background: var(--bar); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); display: flex;
+      flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: center; }
+    .group { display: flex; flex-wrap: wrap; gap: 4px; }
+    button { background: #3a3a3a; color: var(--fg); border: 1px solid #4d4d4d; border-radius: 6px; padding: 6px 10px;
+      font: inherit; cursor: pointer; min-height: 34px; touch-action: manipulation; }
+    button:hover { background: #474747; }
+    button[aria-pressed="true"] { background: var(--accent); color: #1b1b1b; border-color: var(--accent); }
+    kbd { font: 11px ui-monospace, monospace; color: var(--dim); margin-left: 4px; }
+    button[aria-pressed="true"] kbd { color: #3b3320; }
+    /* key letters help at a keyboard; on a touch screen they are only clutter */
+    @media (hover: none) and (pointer: coarse) { kbd { display: none; } }
+    #status { color: var(--dim); min-width: 14em; text-align: center; }
+    .edit { display: none; }
+    body.editing .edit { display: flex; }
+    #debug { position: fixed; top: 8px; left: 8px; max-width: min(560px, 90vw); background: rgba(0, 0, 0, 0.78);
+      border-radius: 6px; padding: 8px 10px; font: 12px/1.35 ui-monospace, monospace; white-space: pre-wrap;
+      pointer-events: none; }
+    dialog { max-width: 640px; background: #262626; color: var(--fg); border: 1px solid #4d4d4d; border-radius: 8px; }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+    dialog h2 { margin-top: 0; font-size: 18px; }
+    dialog table { border-collapse: collapse; width: 100%; }
+    dialog td { padding: 2px 8px 2px 0; vertical-align: top; }
+    dialog a { color: var(--accent); }
+    dialog td:first-child { white-space: nowrap; color: var(--accent); font-family: ui-monospace, monospace; }
+    .loading { position: fixed; inset: 0; display: grid; place-items: center; color: var(--dim); }
+    body.ready .loading { display: none; }
+  </style>
+</head>
+<body>
+  <main class="stage">
+    <canvas id="screen" width="1024" height="768" data-i18n-aria="canvasLabel"
+      aria-label="Caph: draw objects with the mouse or a finger"></canvas>
+  </main>
+  <div class="loading" data-i18n="loading">Loading…</div>
+
+  <nav class="bar" data-i18n-aria="controlsLabel" aria-label="Game controls">
+    <span id="status" role="status" aria-live="polite"></span>
+    <div class="group" data-i18n-aria="penLabel" aria-label="Pen">
+      <button type="button" data-key="a" data-i18n-title="solidTitle" title="Solid object (A)"><span data-i18n="solid">Solid</span><kbd>A</kbd></button>
+      <button type="button" data-key="s" data-i18n-title="ropeTitle" title="Rope (S)"><span data-i18n="rope">Rope</span><kbd>S</kbd></button>
+      <button type="button" data-key="b" data-i18n-title="bendTitle" title="Bendable wire (B)"><span data-i18n="bend">Bend</span><kbd>B</kbd></button>
+    </div>
+    <div class="group" data-i18n-aria="gameLabel" aria-label="Game">
+      <button type="button" data-key="d" data-i18n-title="undoTitle" title="Delete the last object (D or Esc)"><span data-i18n="undo">Undo</span><kbd>D</kbd></button>
+      <button type="button" data-key="t" data-i18n-title="timeTitle" title="Stop or restart time (T)"><span data-i18n="time">Time</span><kbd>T</kbd></button>
+      <button type="button" data-key="r" data-i18n-title="restartTitle" title="Reload the level (R)"><span data-i18n="restart">Restart</span><kbd>R</kbd></button>
+      <button type="button" data-key="m" data-i18n-title="prevTitle" title="Previous level (M)"><span data-i18n="prev">Prev</span><kbd>M</kbd></button>
+      <button type="button" data-key="n" data-i18n-title="nextTitle" title="Next level (N)"><span data-i18n="next">Next</span><kbd>N</kbd></button>
+      <button type="button" data-key="p" data-i18n-title="editTitle" title="Level editor on or off (P)"><span data-i18n="edit">Edit</span><kbd>P</kbd></button>
+      <button type="button" data-key="u" data-i18n-title="tiltTitle" title="The pencil tilts as it follows the pointer, on or off (U)"><span data-i18n="tilt">Tilt</span><kbd>U</kbd></button>
+      <button type="button" id="help-open" data-i18n="help">Help</button>
+      <button type="button" id="credits-open" data-i18n="credits">Credits</button>
+      <button type="button" id="lang-toggle" lang="it" title="Italiano">IT</button>
+    </div>
+    <div class="group edit" data-i18n-aria="editorLabel" aria-label="Editor">
+      <button type="button" id="right-mode" aria-pressed="false" data-i18n="move" data-i18n-title="moveTitle"
+        title="While on, presses pick objects up and move them (the right mouse button does the same)">Move</button>
+      <button type="button" data-key="c" data-i18n-title="fixedTitle" title="Motionless object (C)"><span data-i18n="fixed">Fixed</span><kbd>C</kbd></button>
+      <button type="button" data-key="x" data-i18n-title="phantomTitle" title="Phantom object (X), coloured with 1, 2, 3"><span data-i18n="phantom">Phantom</span><kbd>X</kbd></button>
+      <button type="button" data-key="f" data-i18n-title="flyTitle" title="Flying object (F)"><span data-i18n="fly">Fly</span><kbd>F</kbd></button>
+      <button type="button" data-key="1" data-i18n-title="redTitle" title="Phantom red (1)"><span data-i18n="red">Red</span><kbd>1</kbd></button>
+      <button type="button" data-key="2" data-i18n-title="greenTitle" title="Phantom green (2)"><span data-i18n="green">Green</span><kbd>2</kbd></button>
+      <button type="button" data-key="3" data-i18n-title="blueTitle" title="Phantom blue (3)"><span data-i18n="blue">Blue</span><kbd>3</kbd></button>
+      <button type="button" data-key="4" data-i18n-title="playerTitle" title="Player flag, red (4)"><span data-i18n="player">Player</span><kbd>4</kbd></button>
+      <button type="button" data-key="5" data-i18n-title="targetTitle" title="Target flag, green (5)"><span data-i18n="target">Target</span><kbd>5</kbd></button>
+      <button type="button" data-key="l" data-i18n-title="loopTitle" title="Loop flag, ropes only (L)"><span data-i18n="loop">Loop</span><kbd>L</kbd></button>
+      <button type="button" data-key="g" data-i18n-title="backTitle" title="Background object flag (G)"><span data-i18n="back">Back</span><kbd>G</kbd></button>
+      <button type="button" data-key="h" data-i18n-title="noLinkTitle" title="Do not link the object (H)"><span data-i18n="noLink">No link</span><kbd>H</kbd></button>
+      <button type="button" data-key="e" data-i18n-title="eraseTitle" title="Erase everything (E)"><span data-i18n="erase">Erase all</span><kbd>E</kbd></button>
+    </div>
+  </nav>
+
+  <div id="debug" hidden><span id="debug-text"></span></div>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <h2 id="help-title">Caph</h2>
+    <div data-lang="en" lang="en">
+      <p>A sandbox game based on physics, by Roman Belov (2010). The red object misses its green friend: draw solid
+        objects, ropes and bendable wires so that the two touch. Gravity will help you.</p>
+      <p>Draw with the left mouse button or a finger. The right mouse button changes the pen between solid, rope and
+        bendable. In edit mode it picks objects up and moves them; on a touch screen, turn on <em>Move</em> for that.</p>
+      <table>
+        <tr><td>A / S / B</td><td>Solid object, rope, bendable wire</td></tr>
+        <tr><td>D, Esc</td><td>Delete the last object</td></tr>
+        <tr><td>T</td><td>Stop or restart time</td></tr>
+        <tr><td>R / N / M</td><td>Reload the level, next level, previous level</td></tr>
+        <tr><td>U</td><td>Pencil tilt on or off</td></tr>
+        <tr><td>P</td><td>Level editor (edit mode) on or off</td></tr>
+        <tr><td>C / X / F</td><td>Edit mode: motionless, phantom, flying object</td></tr>
+        <tr><td>1 / 2 / 3</td><td>Edit mode: phantom colour red, green, blue</td></tr>
+        <tr><td>4 / 5</td><td>Edit mode: player (red) and target (green) flags</td></tr>
+        <tr><td>L / G / H</td><td>Edit mode: loop (ropes), background, do not link</td></tr>
+        <tr><td>E</td><td>Edit mode: erase everything</td></tr>
+      </table>
+    </div>
+    <div data-lang="it" lang="it" hidden>
+      <p>Un gioco sandbox basato sulla fisica, di Roman Belov (2010). L’oggetto rosso sente la mancanza del suo amico
+        verde: disegna oggetti solidi, corde e fili pieghevoli perché i due si tocchino. La gravità ti aiuterà.</p>
+      <p>Disegna con il tasto sinistro del mouse o con un dito. Il tasto destro cambia la penna tra solido, corda e
+        filo pieghevole. Nell’editor afferra gli oggetti e li sposta; su uno schermo touch, attiva <em>Sposta</em>.</p>
+      <table>
+        <tr><td>A / S / B</td><td>Oggetto solido, corda, filo pieghevole</td></tr>
+        <tr><td>D, Esc</td><td>Cancella l’ultimo oggetto</td></tr>
+        <tr><td>T</td><td>Ferma o riavvia il tempo</td></tr>
+        <tr><td>R / N / M</td><td>Ricarica il livello, livello successivo, livello precedente</td></tr>
+        <tr><td>U</td><td>Inclinazione della matita sì o no</td></tr>
+        <tr><td>P</td><td>Editor dei livelli sì o no</td></tr>
+        <tr><td>C / X / F</td><td>Editor: oggetto immobile, fantasma, volante</td></tr>
+        <tr><td>1 / 2 / 3</td><td>Editor: colore del fantasma rosso, verde, blu</td></tr>
+        <tr><td>4 / 5</td><td>Editor: bandiera del giocatore (rosso) e dell’obiettivo (verde)</td></tr>
+        <tr><td>L / G / H</td><td>Editor: anello (solo corde), sfondo, non legare</td></tr>
+        <tr><td>E</td><td>Editor: cancella tutto</td></tr>
+      </table>
+    </div>
+    <p><button type="button" id="help-close" data-i18n="close">Close</button></p>
+  </dialog>
+
+  <dialog id="credits" aria-labelledby="credits-title">
+    <h2 id="credits-title" data-i18n="credits">Credits</h2>
+    <div data-lang="en" lang="en">
+      <p><strong>Caph</strong> 1.1 by Roman Belov (2009&ndash;2010), written in C with SDL and OpenGL and released under
+        the GNU GPL, version 3 or later.
+        <a href="https://sourceforge.net/projects/caphgame/" target="_blank" rel="noopener noreferrer">Original project</a>.</p>
+      <p>The levels, the paper, the pencil and the icon are the original release’s own files, unchanged.</p>
+      <p>The drawing follows the rules of Mesa’s llvmpipe renderer (MIT licence), so that the pictures match the
+        original pixel for pixel.</p>
+      <p>JavaScript port and preservation by
+        <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>.
+        Source: <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener noreferrer">github.com/linkingtechnologies/libre-arcade</a>.</p>
+    </div>
+    <div data-lang="it" lang="it" hidden>
+      <p><strong>Caph</strong> 1.1 di Roman Belov (2009&ndash;2010), scritto in C con SDL e OpenGL e pubblicato sotto
+        la GNU GPL, versione 3 o successive.
+        <a href="https://sourceforge.net/projects/caphgame/" target="_blank" rel="noopener noreferrer">Progetto originale</a>.</p>
+      <p>I livelli, la carta, la matita e l’icona sono i file della versione originale, invariati.</p>
+      <p>Il disegno segue le regole del renderer llvmpipe di Mesa (licenza MIT), perché le immagini coincidano con
+        l’originale pixel per pixel.</p>
+      <p>Porting in JavaScript e conservazione a cura di
+        <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>.
+        Sorgenti: <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener noreferrer">github.com/linkingtechnologies/libre-arcade</a>.</p>
+    </div>
+    <p><button type="button" id="credits-close" data-i18n="close">Close</button></p>
+  </dialog>
+
+  <script type="module" src="src/app.mjs"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

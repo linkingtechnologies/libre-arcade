@@ -1,0 +1,5 @@
+# 01-free-fall: Free fall: Verlet integration and gravity of a solid triangle with no other object, 128 ticks (one second). The world is 1024 units tall so that the object stays inside it (0.1 * 128 * 129 / 2 = 825.6 units of fall).
+seed 1
+empty 1024 1024
+insert 00000000 3 43fa0000 41200000 44070000 41200000 44020000 42200000
+step 128
