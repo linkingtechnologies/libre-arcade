@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ONOFF</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/menu.css">
+</head>
+<body>
+  <!-- Toolbar shell added by Libre Arcade. The game itself runs unchanged in
+       the frame below (game.html loads original/ at a steady 60 Hz step,
+       with a gamepad stand-in and an audio unlock); touch buttons appear on
+       touch screens; the Level menu drives the editor and level files.
+       See specs/design.md. -->
+  <header class="toolbar" role="banner" aria-label="Game controls" data-i18n-aria="gameControls">
+    <div class="brand">ONOFF</div>
+    <details class="toolbarMenu">
+      <summary data-i18n="gameMenu">Game</summary>
+      <div class="menuPanel" role="group" aria-label="Game" data-i18n-aria="gameMenu">
+        <button id="newBtn" type="button" data-i18n="newGame">New game</button>
+      </div>
+    </details>
+    <details class="toolbarMenu" id="levelMenu">
+      <summary data-i18n="levelMenu">Level</summary>
+      <div class="menuPanel levelPanel" role="group" aria-label="Level" data-i18n-aria="levelMenu">
+        <button type="button" data-action="openEditor" data-i18n="openEditor">Open the editor</button>
+        <button type="button" data-action="addPlatform" data-i18n="addPlatform">Add platform</button>
+        <div class="spikeRow">
+          <button type="button" data-action="spike" data-dir="u" data-i18n="spikeUp">Spikes ▲</button>
+          <button type="button" data-action="spike" data-dir="d" data-i18n="spikeDown">Spikes ▼</button>
+          <button type="button" data-action="spike" data-dir="l" data-i18n="spikeLeft">Spikes ◀</button>
+          <button type="button" data-action="spike" data-dir="r" data-i18n="spikeRight">Spikes ▶</button>
+        </div>
+        <button type="button" data-action="remove" aria-pressed="false" data-i18n="removeItem">Remove (then tap an item)</button>
+        <button type="button" data-action="play" data-i18n="playLevel">Play this level</button>
+        <button type="button" data-action="back" data-i18n="backToTitle">Back to the title</button>
+        <button type="button" data-action="editorHelp" data-i18n="editorHelp">Editor commands</button>
+        <hr>
+        <button type="button" data-action="import" data-i18n="importLevel">Import from file…</button>
+        <button type="button" data-action="export" data-i18n="exportLevel">Export to file</button>
+        <button type="button" data-action="share" data-i18n="shareLevel">Share link…</button>
+        <p id="levelNote" class="note" hidden data-i18n="levelUnavailable"></p>
+      </div>
+    </details>
+    <details class="toolbarMenu">
+      <summary data-i18n="helpMenu">Help</summary>
+      <div class="menuPanel" role="group" aria-label="Help" data-i18n-aria="helpMenu">
+        <button id="helpBtn" type="button" data-i18n="help">Instructions</button>
+        <button type="button" data-action="editorHelp" data-i18n="editorHelp">Editor commands</button>
+        <button id="creditsBtn" type="button" data-i18n="credits">Credits</button>
+      </div>
+    </details>
+    <span class="spacer"></span>
+    <button id="langBtn" type="button" aria-label="Change language" data-i18n-aria="changeLanguage">IT</button>
+  </header>
+  <iframe id="game" src="game.html" title="ONOFF"></iframe>
+  <!-- Touch buttons (src/touch.js): hidden until a touch screen is seen. -->
+  <div id="touchControls" class="touchControls" hidden>
+    <div class="touchCluster touchLeft"><button type="button" tabindex="-1"></button><button type="button" tabindex="-1"></button></div>
+    <div class="touchCluster touchRight"><button type="button" tabindex="-1"></button><button type="button" tabindex="-1"></button></div>
+  </div>
+  <dialog id="helpDialog"><button class="close" type="button" aria-label="Close" data-i18n-aria="closeLabel">×</button><h2 data-i18n="helpTitle">How to play</h2><p data-i18n="help1"></p><p data-i18n="help2"></p><p data-i18n="help3"></p><p data-i18n="help4"></p><p data-i18n="help5"></p><p data-i18n="help6"></p><p data-i18n="help7"></p></dialog>
+  <dialog id="editorDialog"><button class="close" type="button" aria-label="Close" data-i18n-aria="closeLabel">×</button><h2 data-i18n="editorTitle">Level editor</h2>
+    <h3 data-i18n="editorMouseHead">Mouse</h3><ul><li data-i18n="editorMouse1"></li><li data-i18n="editorMouse2"></li><li data-i18n="editorMouse3"></li></ul>
+    <h3 data-i18n="editorKeysHead">Keys</h3><ul><li data-i18n="editorKey1"></li><li data-i18n="editorKey2"></li><li data-i18n="editorKey3"></li><li data-i18n="editorKey4"></li></ul>
+    <h3 data-i18n="editorTouchHead">Touch screen</h3><ul><li data-i18n="editorTouch1"></li><li data-i18n="editorTouch2"></li></ul>
+    <h3 data-i18n="editorFilesHead">Files and links</h3><ul><li data-i18n="editorFile1"></li><li data-i18n="editorFile2"></li><li data-i18n="editorFile3"></li></ul></dialog>
+  <dialog id="shareDialog"><button class="close" type="button" aria-label="Close" data-i18n-aria="closeLabel">×</button><h2 data-i18n="shareTitle">Share this level</h2><p data-i18n="shareText"></p>
+    <input id="shareLink" type="text" readonly aria-label="Link to the level" data-i18n-aria="linkLabel">
+    <p><button id="copyLinkBtn" type="button" data-i18n="copyLink">Copy link</button> <span id="copyStatus" role="status"></span></p></dialog>
+  <dialog id="importErrorDialog"><button class="close" type="button" aria-label="Close" data-i18n-aria="closeLabel">×</button><h2 data-i18n="importErrorTitle">The file was not imported</h2><p id="importErrorText"></p></dialog>
+  <input type="file" id="levelFile" accept=".json,application/json" hidden>
+  <dialog id="creditsDialog"><button class="close" type="button" aria-label="Close" data-i18n-aria="closeLabel">×</button><h2 data-i18n="credits">Credits</h2><p data-i18n="originalCredit"></p><p><a href="https://github.com/starzonmyarmz/js13k-2018" target="_blank" rel="noopener" data-i18n="sourceLink">Source repository</a></p><p data-i18n="musicCredit"></p><p data-i18n="additionsCredit"></p><p><span data-i18n="restorationCredit">HTML5 restoration and preservation by</span> <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener">Libre Arcade</a>.</p></dialog>
+  <script src="src/i18n.js"></script>
+  <script src="src/menu.js"></script>
+  <script src="src/touch.js"></script>
+  <script src="src/level-file.js"></script>
+  <script src="src/editor-touch.js"></script>
+  <script src="src/editor-tools.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

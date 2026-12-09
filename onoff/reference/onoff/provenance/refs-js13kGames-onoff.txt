@@ -1,0 +1,4 @@
+af08496166fd0cfd198630ba197a4008b6468834 refs/heads/gh-pages
+af08496166fd0cfd198630ba197a4008b6468834 refs/remotes/origin/HEAD
+af08496166fd0cfd198630ba197a4008b6468834 refs/remotes/origin/gh-pages
+9154e4dedad441d39eaf607e28d9405baabede6b refs/remotes/origin/jumpin

@@ -1,0 +1,5 @@
+# Images linked from the post-mortem (README.md), NOT vendored: hosted on imgur, outside the MIT-licensed repository.
+# Fetched 2026-12-08; sha256, bytes, URL.
+8bdc68b96dc544be576bcd128d1f3d0bde58ae69d42fceff5b2be662f676efb5  7552  https://i.imgur.com/cndNSyh.png
+bf529103eebc3be207bd9f08dbfbccaf6fc10062f57c0f0c40e7f982131b975b  15201  https://i.imgur.com/7dEDwT2.png
+a440459e4418188444c6d49bd2b1efca7bf838888e97542e8b8cacddd27fab31  6942  https://i.imgur.com/S2H19VS.png

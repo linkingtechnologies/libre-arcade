@@ -1,0 +1,8591 @@
+[
+ {
+  "id": "hamdemo",
+  "mode": "exact",
+  "patch": null,
+  "d2": "Asylum/HamDemo/Sources/D2",
+  "gamecode": "Asylum/HamDemo/!Asylum/Code/GAMECODE",
+  "gamecodeHammered": true,
+  "gamecodeBytes": 46288,
+  "modulesWithSwiTables": [
+   "Asylum/HamDemo/!Asylum/Modules/Blitz",
+   "Asylum/HamDemo/!Asylum/Modules/BodgeMusic",
+   "Asylum/HamDemo/!Asylum/Modules/FastSpr",
+   "Asylum/HamDemo/!Asylum/Modules/Stasis"
+  ],
+  "codeAddress": {
+   "value": "0x0003e948",
+   "evidence": "1 absolute-address word(s) agree"
+  },
+  "swisInferredFromGameCode": {
+   "Joystick_Read": "0x43f40",
+   "OS_Byte": "0x00006",
+   "OS_CLI": "0x00005",
+   "OS_CRC": "0x0005b",
+   "OS_ChangeEnvironment": "0x00040",
+   "OS_Claim": "0x0001f",
+   "OS_Exit": "0x00011",
+   "OS_File": "0x00008",
+   "OS_Find": "0x0000d",
+   "OS_GBPB": "0x0000c",
+   "OS_GenerateError": "0x0002b",
+   "OS_ReadEscapeState": "0x0002c",
+   "OS_ReadVarVal": "0x00023",
+   "OS_ReadVduVariables": "0x00031",
+   "OS_Release": "0x00020",
+   "OS_RemoveCursors": "0x00036",
+   "OS_WriteS": "0x00001",
+   "Sound_Configure": "0x40140",
+   "Sound_Control": "0x40189",
+   "Sound_Enable": "0x40141",
+   "Sound_QBeat": "0x401c6",
+   "Sound_QTempo": "0x401c5",
+   "Sound_Speaker": "0x40143",
+   "Sound_Stereo": "0x40142"
+  },
+  "swiConflicts": [],
+  "assembledBytes": 46288,
+  "lengthMatches": true,
+  "passes": 2,
+  "compared": 46288,
+  "identicalBytes": 45956,
+  "pad": {
+   "count": 254,
+   "nonZero": 2
+  },
+  "rnd": {
+   "differingBytes": 54,
+   "lines": [
+    60215,
+    60240
+   ],
+   "shipped": [
+    {
+     "offset": "0x0b140",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b141",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b142",
+     "line": 60215,
+     "byte": 22
+    },
+    {
+     "offset": "0x0b143",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b144",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b145",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b146",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b147",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b148",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b149",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b14a",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b14b",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b14c",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b14d",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b14e",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b14f",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b150",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b151",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b152",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b153",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b154",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b155",
+     "line": 60215,
+     "byte": 22
+    },
+    {
+     "offset": "0x0b156",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b157",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b158",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b159",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b15a",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b15b",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b15c",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b15d",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b15e",
+     "line": 60215,
+     "byte": 23
+    },
+    {
+     "offset": "0x0b15f",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b160",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b161",
+     "line": 60215,
+     "byte": 20
+    },
+    {
+     "offset": "0x0b162",
+     "line": 60215,
+     "byte": 21
+    },
+    {
+     "offset": "0x0b163",
+     "line": 60215,
+     "byte": 19
+    },
+    {
+     "offset": "0x0b164",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b165",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b166",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b167",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b168",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b169",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b16a",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b16b",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b16c",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b16d",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b16e",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b16f",
+     "line": 60240,
+     "byte": 2
+    },
+    {
+     "offset": "0x0b170",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b171",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b172",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b173",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b174",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b175",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b176",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b177",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b178",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b179",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b17a",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b17b",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b17c",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b17d",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b17e",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b17f",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b180",
+     "line": 60240,
+     "byte": 2
+    },
+    {
+     "offset": "0x0b181",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b182",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b183",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b184",
+     "line": 60240,
+     "byte": 1
+    },
+    {
+     "offset": "0x0b185",
+     "line": 60240,
+     "byte": 0
+    },
+    {
+     "offset": "0x0b186",
+     "line": 60240,
+     "byte": 3
+    },
+    {
+     "offset": "0x0b187",
+     "line": 60240,
+     "byte": 0
+    }
+   ]
+  },
+  "floatPrecision": [
+   {
+    "offset": "0x00b7c",
+    "line": 6155,
+    "d2": -512,
+    "gamecode": -511
+   },
+   {
+    "offset": "0x010d4",
+    "line": 8130,
+    "d2": -32,
+    "gamecode": -31
+   },
+   {
+    "offset": "0x0118c",
+    "line": 8410,
+    "d2": -512,
+    "gamecode": -511
+   },
+   {
+    "offset": "0x02df8",
+    "line": 18765,
+    "d2": 2560,
+    "gamecode": 2559
+   },
+   {
+    "offset": "0x02e14",
+    "line": 18760,
+    "d2": 2560,
+    "gamecode": 2559
+   },
+   {
+    "offset": "0x02e38",
+    "line": 18765,
+    "d2": -2560,
+    "gamecode": -2559
+   }
+  ],
+  "otherDifferences": 0,
+  "otherSample": [],
+  "result": "IDENTICAL apart from classified bytes"
+ },
+ {
+  "id": "final-src-patched-vs-hamasylum",
+  "mode": "exact",
+  "patch": "d2-shipped-patch.json",
+  "d2": "Asylum/Asylum/!Asylum/Sources/D2",
+  "gamecode": "Asylum/HamAsylum/!Asylum/Code/GAMECODE",
+  "gamecodeHammered": true,
+  "gamecodeBytes": 45756,
+  "modulesWithSwiTables": [
+   "Asylum/HamAsylum/!Asylum/Modules/Blitz",
+   "Asylum/HamAsylum/!Asylum/Modules/BodgeMusic",
+   "Asylum/HamAsylum/!Asylum/Modules/FastSpr",
+   "Asylum/HamAsylum/!Asylum/Modules/Stasis"
+  ],
+  "codeAddress": {
+   "value": "0x0003e21c",
+   "evidence": "1 absolute-address word(s) agree"
+  },
+  "swisInferredFromGameCode": {
+   "Joystick_Read": "0x43f40",
+   "OS_Byte": "0x00006",
+   "OS_CLI": "0x00005",
+   "OS_CRC": "0x0005b",
+   "OS_ChangeEnvironment": "0x00040",
+   "OS_Claim": "0x0001f",
+   "OS_Exit": "0x00011",
+   "OS_File": "0x00008",
+   "OS_Find": "0x0000d",
+   "OS_GBPB": "0x0000c",
+   "OS_GenerateError": "0x0002b",
+   "OS_ReadEscapeState": "0x0002c",
+   "OS_ReadVarVal": "0x00023",
+   "OS_ReadVduVariables": "0x00031",
+   "OS_Release": "0x00020",
+   "OS_RemoveCursors": "0x00036",
+   "OS_WriteS": "0x00001",
+   "Sound_Configure": "0x40140",
+   "Sound_Control": "0x40189",
+   "Sound_Enable": "0x40141",
+   "Sound_QBeat": "0x401c6",
+   "Sound_QTempo": "0x401c5",
+   "Sound_Speaker": "0x40143",
+   "Sound_Stereo": "0x40142"
+  },
+  "swiConflicts": [],
+  "assembledBytes": 45756,
+  "lengthMatches": true,
+  "passes": 2,
+  "compared": 45756,
+  "identicalBytes": 45435,
+  "pad": {
+   "count": 243,
+   "nonZero": 197
+  },
+  "rnd": {
+   "differingBytes": 54,
+   "lines": [
+    59730,
+    59755
+   ],
+   "shipped": [
+    {
+     "offset": "0x0af2c",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af2d",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af2e",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af2f",
+     "line": 59730,
+     "byte": 22
+    },
+    {
+     "offset": "0x0af30",
+     "line": 59730,
+     "byte": 22
+    },
+    {
+     "offset": "0x0af31",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af32",
+     "line": 59730,
+     "byte": 23
+    },
+    {
+     "offset": "0x0af33",
+     "line": 59730,
+     "byte": 23
+    },
+    {
+     "offset": "0x0af34",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af35",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af36",
+     "line": 59730,
+     "byte": 21
+    },
+    {
+     "offset": "0x0af37",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af38",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af39",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af3a",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af3b",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af3c",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af3d",
+     "line": 59730,
+     "byte": 21
+    },
+    {
+     "offset": "0x0af3e",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af3f",
+     "line": 59730,
+     "byte": 22
+    },
+    {
+     "offset": "0x0af40",
+     "line": 59730,
+     "byte": 22
+    },
+    {
+     "offset": "0x0af41",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af42",
+     "line": 59730,
+     "byte": 21
+    },
+    {
+     "offset": "0x0af43",
+     "line": 59730,
+     "byte": 21
+    },
+    {
+     "offset": "0x0af44",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af45",
+     "line": 59730,
+     "byte": 20
+    },
+    {
+     "offset": "0x0af46",
+     "line": 59730,
+     "byte": 21
+    },
+    {
+     "offset": "0x0af47",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af48",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af49",
+     "line": 59730,
+     "byte": 19
+    },
+    {
+     "offset": "0x0af4a",
+     "line": 59730,
+     "byte": 22
+    },
+    {
+     "offset": "0x0af4b",
+     "line": 59730,
+     "byte": 22
+    },
+    {
+     "offset": "0x0af4c",
+     "line": 59730,
+     "byte": 23
+    },
+    {
+     "offset": "0x0af4d",
+     "line": 59730,
+     "byte": 22
+    },
+    {
+     "offset": "0x0af4e",
+     "line": 59730,
+     "byte": 23
+    },
+    {
+     "offset": "0x0af4f",
+     "line": 59730,
+     "byte": 21
+    },
+    {
+     "offset": "0x0af50",
+     "line": 59755,
+     "byte": 0
+    },
+    {
+     "offset": "0x0af51",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af52",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af53",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af54",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af55",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af56",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af57",
+     "line": 59755,
+     "byte": 1
+    },
+    {
+     "offset": "0x0af58",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af59",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af5a",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af5b",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af5c",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af5d",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af5e",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af5f",
+     "line": 59755,
+     "byte": 1
+    },
+    {
+     "offset": "0x0af60",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af61",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af62",
+     "line": 59755,
+     "byte": 0
+    },
+    {
+     "offset": "0x0af63",
+     "line": 59755,
+     "byte": 1
+    },
+    {
+     "offset": "0x0af64",
+     "line": 59755,
+     "byte": 0
+    },
+    {
+     "offset": "0x0af65",
+     "line": 59755,
+     "byte": 1
+    },
+    {
+     "offset": "0x0af66",
+     "line": 59755,
+     "byte": 0
+    },
+    {
+     "offset": "0x0af67",
+     "line": 59755,
+     "byte": 0
+    },
+    {
+     "offset": "0x0af68",
+     "line": 59755,
+     "byte": 1
+    },
+    {
+     "offset": "0x0af69",
+     "line": 59755,
+     "byte": 0
+    },
+    {
+     "offset": "0x0af6a",
+     "line": 59755,
+     "byte": 1
+    },
+    {
+     "offset": "0x0af6b",
+     "line": 59755,
+     "byte": 1
+    },
+    {
+     "offset": "0x0af6c",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af6d",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af6e",
+     "line": 59755,
+     "byte": 3
+    },
+    {
+     "offset": "0x0af6f",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af70",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af71",
+     "line": 59755,
+     "byte": 0
+    },
+    {
+     "offset": "0x0af72",
+     "line": 59755,
+     "byte": 2
+    },
+    {
+     "offset": "0x0af73",
+     "line": 59755,
+     "byte": 0
+    }
+   ]
+  },
+  "floatPrecision": [
+   {
+    "offset": "0x00b6c",
+    "line": 6120,
+    "d2": -512,
+    "gamecode": -511
+   },
+   {
+    "offset": "0x010c4",
+    "line": 8095,
+    "d2": -32,
+    "gamecode": -31
+   },
+   {
+    "offset": "0x0117c",
+    "line": 8375,
+    "d2": -512,
+    "gamecode": -511
+   },
+   {
+    "offset": "0x02de8",
+    "line": 18730,
+    "d2": 2560,
+    "gamecode": 2559
+   },
+   {
+    "offset": "0x02e04",
+    "line": 18725,
+    "d2": 2560,
+    "gamecode": 2559
+   },
+   {
+    "offset": "0x02e28",
+    "line": 18730,
+    "d2": -2560,
+    "gamecode": -2559
+   }
+  ],
+  "otherDifferences": 0,
+  "otherSample": [],
+  "result": "IDENTICAL apart from classified bytes"
+ },
+ {
+  "id": "asylumii",
+  "mode": "exact",
+  "patch": null,
+  "d2": "AsylumII/AsylumII/!AsylumII/Sources/D2",
+  "gamecode": "AsylumII/AsylumII/!AsylumII/Code/GameCode",
+  "gamecodeHammered": false,
+  "gamecodeBytes": 45520,
+  "modulesWithSwiTables": [
+   "AsylumII/AsylumII/!AsylumII/Modules/BodgeMusic",
+   "AsylumII/AsylumII/!AsylumII/Modules/FastSpr",
+   "AsylumII/AsylumII/!AsylumII/Modules/FastSprO",
+   "AsylumII/AsylumII/!AsylumII/Modules/Stasis",
+   "AsylumII/AsylumII/!AsylumII/Modules/VsyncPat"
+  ],
+  "codeAddress": {
+   "value": "0x0003daf0",
+   "evidence": "1 absolute-address word(s) agree"
+  },
+  "swisInferredFromGameCode": {
+   "Joystick_Read": "0x43f40",
+   "OS_Byte": "0x00006",
+   "OS_CLI": "0x00005",
+   "OS_CRC": "0x0005b",
+   "OS_ChangeEnvironment": "0x00040",
+   "OS_Claim": "0x0001f",
+   "OS_Exit": "0x00011",
+   "OS_File": "0x00008",
+   "OS_Find": "0x0000d",
+   "OS_GBPB": "0x0000c",
+   "OS_GenerateError": "0x0002b",
+   "OS_ReadEscapeState": "0x0002c",
+   "OS_ReadVarVal": "0x00023",
+   "OS_ReadVduVariables": "0x00031",
+   "OS_Release": "0x00020",
+   "OS_RemoveCursors": "0x00036",
+   "OS_WriteS": "0x00001",
+   "Sound_Configure": "0x40140",
+   "Sound_Control": "0x40189",
+   "Sound_Enable": "0x40141",
+   "Sound_QBeat": "0x401c6",
+   "Sound_QTempo": "0x401c5",
+   "Sound_Speaker": "0x40143",
+   "Sound_Stereo": "0x40142"
+  },
+  "swiConflicts": [],
+  "assembledBytes": 45520,
+  "lengthMatches": true,
+  "passes": 2,
+  "compared": 45520,
+  "identicalBytes": 45197,
+  "pad": {
+   "count": 243,
+   "nonZero": 240
+  },
+  "rnd": {
+   "differingBytes": 56,
+   "lines": [
+    59365,
+    59390
+   ],
+   "shipped": [
+    {
+     "offset": "0x0ae40",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae41",
+     "line": 59365,
+     "byte": 19
+    },
+    {
+     "offset": "0x0ae42",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae43",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae44",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae45",
+     "line": 59365,
+     "byte": 21
+    },
+    {
+     "offset": "0x0ae46",
+     "line": 59365,
+     "byte": 20
+    },
+    {
+     "offset": "0x0ae47",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae48",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae49",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae4a",
+     "line": 59365,
+     "byte": 19
+    },
+    {
+     "offset": "0x0ae4b",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae4c",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae4d",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae4e",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae4f",
+     "line": 59365,
+     "byte": 20
+    },
+    {
+     "offset": "0x0ae50",
+     "line": 59365,
+     "byte": 20
+    },
+    {
+     "offset": "0x0ae51",
+     "line": 59365,
+     "byte": 21
+    },
+    {
+     "offset": "0x0ae52",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae53",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae54",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae55",
+     "line": 59365,
+     "byte": 21
+    },
+    {
+     "offset": "0x0ae56",
+     "line": 59365,
+     "byte": 19
+    },
+    {
+     "offset": "0x0ae57",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae58",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae59",
+     "line": 59365,
+     "byte": 19
+    },
+    {
+     "offset": "0x0ae5a",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae5b",
+     "line": 59365,
+     "byte": 19
+    },
+    {
+     "offset": "0x0ae5c",
+     "line": 59365,
+     "byte": 22
+    },
+    {
+     "offset": "0x0ae5d",
+     "line": 59365,
+     "byte": 20
+    },
+    {
+     "offset": "0x0ae5e",
+     "line": 59365,
+     "byte": 23
+    },
+    {
+     "offset": "0x0ae5f",
+     "line": 59365,
+     "byte": 20
+    },
+    {
+     "offset": "0x0ae60",
+     "line": 59365,
+     "byte": 19
+    },
+    {
+     "offset": "0x0ae61",
+     "line": 59365,
+     "byte": 21
+    },
+    {
+     "offset": "0x0ae62",
+     "line": 59365,
+     "byte": 20
+    },
+    {
+     "offset": "0x0ae63",
+     "line": 59365,
+     "byte": 19
+    },
+    {
+     "offset": "0x0ae64",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae65",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae66",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae67",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae68",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae69",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae6a",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae6b",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae6c",
+     "line": 59390,
+     "byte": 2
+    },
+    {
+     "offset": "0x0ae6d",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae6e",
+     "line": 59390,
+     "byte": 2
+    },
+    {
+     "offset": "0x0ae6f",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae70",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae71",
+     "line": 59390,
+     "byte": 2
+    },
+    {
+     "offset": "0x0ae72",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae73",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae74",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae75",
+     "line": 59390,
+     "byte": 2
+    },
+    {
+     "offset": "0x0ae76",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae77",
+     "line": 59390,
+     "byte": 2
+    },
+    {
+     "offset": "0x0ae78",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae79",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae7a",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae7b",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae7c",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae7d",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae7e",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae7f",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae80",
+     "line": 59390,
+     "byte": 1
+    },
+    {
+     "offset": "0x0ae81",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae82",
+     "line": 59390,
+     "byte": 2
+    },
+    {
+     "offset": "0x0ae83",
+     "line": 59390,
+     "byte": 2
+    },
+    {
+     "offset": "0x0ae84",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae85",
+     "line": 59390,
+     "byte": 0
+    },
+    {
+     "offset": "0x0ae86",
+     "line": 59390,
+     "byte": 3
+    },
+    {
+     "offset": "0x0ae87",
+     "line": 59390,
+     "byte": 1
+    }
+   ]
+  },
+  "floatPrecision": [
+   {
+    "offset": "0x00b44",
+    "line": 6035,
+    "d2": -512,
+    "gamecode": -511
+   },
+   {
+    "offset": "0x0109c",
+    "line": 8010,
+    "d2": -32,
+    "gamecode": -31
+   },
+   {
+    "offset": "0x01154",
+    "line": 8290,
+    "d2": -512,
+    "gamecode": -511
+   },
+   {
+    "offset": "0x02d88",
+    "line": 18585,
+    "d2": 2560,
+    "gamecode": 2559
+   },
+   {
+    "offset": "0x02da4",
+    "line": 18580,
+    "d2": 2560,
+    "gamecode": 2559
+   },
+   {
+    "offset": "0x02dc8",
+    "line": 18585,
+    "d2": -2560,
+    "gamecode": -2559
+   }
+  ],
+  "otherDifferences": 0,
+  "otherSample": [],
+  "result": "IDENTICAL apart from classified bytes"
+ },
+ {
+  "id": "hamdemo-src-vs-hamasylum",
+  "mode": "structural",
+  "d2": "Asylum/HamDemo/Sources/D2",
+  "gamecode": "Asylum/HamAsylum/!Asylum/Code/GAMECODE",
+  "gamecodeHammered": true,
+  "gamecodeBytes": 45756,
+  "assembledBytes": 46288,
+  "modulesWithSwiTables": [
+   "Asylum/HamAsylum/!Asylum/Modules/Blitz",
+   "Asylum/HamAsylum/!Asylum/Modules/BodgeMusic",
+   "Asylum/HamAsylum/!Asylum/Modules/FastSpr",
+   "Asylum/HamAsylum/!Asylum/Modules/Stasis"
+  ],
+  "editDistanceWords": 461,
+  "matchedWords": 11275,
+  "offsetsCheckedThroughAlignment": {
+   "ok": 1526,
+   "bad": 60,
+   "badSample": [
+    {
+     "a": "0x00328",
+     "line": 3210,
+     "source": "BL loadzone"
+    },
+    {
+     "a": "0x01df0",
+     "line": 13080,
+     "source": "EQUS \"IsOK\""
+    },
+    {
+     "a": "0x0204c",
+     "line": 13940,
+     "source": "ADR R9,aljumptab"
+    },
+    {
+     "a": "0x06b78",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06bdc",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06c84",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06db8",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06df4",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06e4c",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06e58",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x07e04",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x07e10",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x0836c",
+     "line": 48285,
+     "source": "LDRB R0,keydefs2"
+    },
+    {
+     "a": "0x0849c",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x084b8",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x084e0",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08544",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08638",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x0863c",
+     "line": 60900,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08694",
+     "line": 60900,
+     "source": "EQUB X"
+    }
+   ]
+  },
+  "matchedButDifferentPlainWords": {
+   "count": 0,
+   "sample": []
+  },
+  "hunkClasses": {
+   "code": 11,
+   "pad": 105,
+   "float": 6,
+   "absolute-address": 1,
+   "rnd": 1
+  },
+  "codeHunks": [
+   {
+    "class": "code",
+    "d2Words": 4,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0032c",
+    "gamecodeOffset": "0x0032c",
+    "d2Lines": [
+     3215,
+     3230
+    ],
+    "d2Source": [
+     "3215 LDR R0,[R12,#currentzone]",
+     "3220 CMP R0,#0",
+     "3225 LDMEQFD R13!,{R14}",
+     "3230 BEQ abort"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 6,
+    "d2Offset": "0x0852c",
+    "gamecodeOffset": "0x0851c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "231a0016"
+    ],
+    "gamecodeDecoded": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "231a0016"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x085a4",
+    "gamecodeOffset": "0x085a8",
+    "d2Lines": [
+     48855,
+     48855
+    ],
+    "d2Source": [
+     "48855 ADR R0,optionmes2"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 2,
+    "d2Offset": "0x085e0",
+    "gamecodeOffset": "0x085e0",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3500003",
+     "0a000038"
+    ],
+    "gamecodeDecoded": [
+     "e3500003",
+     "BEQ getzone"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 17,
+    "gamecodeWords": 5,
+    "d2Offset": "0x09a34",
+    "gamecodeOffset": "0x09a3c",
+    "d2Lines": [
+     53315,
+     53385
+    ],
+    "d2Source": [
+     "53315 EQUS \"PsychoPsyche$Path\"",
+     "53335 EQUS \"AsylumDemo$Path\"",
+     "53355 EQUS \"<AsylumDemo$Path>\"",
+     "53360 EQUS \"Music1\"",
+     "53380 EQUS \"<AsylumDemo$Path>\"",
+     "53385 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "e1b00068",
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "68006874"
+    ],
+    "gamecodeDecoded": [
+     "e1b00068",
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "68006874"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 12,
+    "d2Offset": "0x09a7c",
+    "gamecodeOffset": "0x09a54",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "e3003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "6a003263",
+     "7973503c"
+    ],
+    "gamecodeDecoded": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "e3003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "BVS GameCode+0x16410",
+     "7973503c"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 6,
+    "d2Offset": "0x09bfc",
+    "gamecodeOffset": "0x09c04",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3500002",
+     "024f9f79",
+     "e3500003",
+     "024f9f7f",
+     "e3500004",
+     "024f9f86"
+    ],
+    "gamecodeDecoded": [
+     "e3500002",
+     "024f9f79",
+     "e3500003",
+     "024f9f7f",
+     "e3500004",
+     "024f9f86"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 3,
+    "gamecodeWords": 3,
+    "d2Offset": "0x09e88",
+    "gamecodeOffset": "0x09ea8",
+    "d2Lines": [
+     54960,
+     54960
+    ],
+    "d2Source": [
+     "54960 EQUS \"<AylumDemo$Path>HighScores\""
+    ],
+    "gamecode": [
+     "7973503c",
+     "456f6863",
+     "50246f67"
+    ],
+    "gamecodeDecoded": [
+     "7973503c",
+     "456f6863",
+     "50246f67"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 83,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a880",
+    "gamecodeOffset": "0x0a8a0",
+    "d2Lines": [
+     60690,
+     60920
+    ],
+    "d2Source": [
+     "60690 EQUD time; time in frames",
+     "60695 EQUD x<<8",
+     "60700 EQUD y<<8",
+     "60705 EQUD xv*256; might be non-integers",
+     "60710 EQUD yv*256",
+     "60900 EQUB X",
+     "60920 EQUB 0"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 56,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a9d0",
+    "gamecodeOffset": "0x0a8a4",
+    "d2Lines": [
+     57325,
+     57685
+    ],
+    "d2Source": [
+     "57325 SWI \"XBodgeMusic_Stop\"",
+     "57330 MOV R0,#1",
+     "57335 MOV R1,#0",
+     "57345 STMFD R13!,{R0-R1}",
+     "57350 SWI \"XStasis_Volume\"",
+     "57355 LDMFD R13!,{R0-R1}",
+     "57360 ADD R0,R0,#1",
+     "57365 CMP R0,#9",
+     "57370 BLT loopdemo",
+     "57375 MOV R0,#1",
+     "57380 STRB R0,[R12,#frameinc]",
+     "57385 BL showgamescreen"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 2,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0ab00",
+    "gamecodeOffset": "0x0a8f4",
+    "d2Lines": [
+     57815,
+     57820
+    ],
+    "d2Source": [
+     "57815 LDMFD R13!,{R14}",
+     "57820 B demoend"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   }
+  ],
+  "hunks": [
+   {
+    "class": "code",
+    "d2Words": 4,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0032c",
+    "gamecodeOffset": "0x0032c",
+    "d2Lines": [
+     3215,
+     3230
+    ],
+    "d2Source": [
+     "3215 LDR R0,[R12,#currentzone]",
+     "3220 CMP R0,#0",
+     "3225 LDMEQFD R13!,{R14}",
+     "3230 BEQ abort"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x007b8",
+    "gamecodeOffset": "0x007a8",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "ffff002e"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x00b7c",
+    "gamecodeOffset": "0x00b6c",
+    "d2Lines": [
+     6155,
+     6155
+    ],
+    "d2Source": [
+     "6155 EQUD &200*COS(A)"
+    ],
+    "gamecode": [
+     "fffffe01"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x010d4",
+    "gamecodeOffset": "0x010c4",
+    "d2Lines": [
+     8130,
+     8130
+    ],
+    "d2Source": [
+     "8130 EQUD &40*(0.5-SIN(F/4*PI))"
+    ],
+    "gamecode": [
+     "ffffffe1"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0118c",
+    "gamecodeOffset": "0x0117c",
+    "d2Lines": [
+     8410,
+     8410
+    ],
+    "d2Source": [
+     "8410 EQUD &200*COS(A)"
+    ],
+    "gamecode": [
+     "fffffe01"
+    ]
+   },
+   {
+    "class": "absolute-address",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02058",
+    "gamecodeOffset": "0x02048",
+    "d2Lines": [
+     13965,
+     13965
+    ],
+    "d2Source": [
+     "13965 EQUD aljerr"
+    ],
+    "gamecode": [
+     "000402f8"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02df8",
+    "gamecodeOffset": "0x02de8",
+    "d2Lines": [
+     18765,
+     18765
+    ],
+    "d2Source": [
+     "18765 EQUD (10<<8)*COS(x)"
+    ],
+    "gamecode": [
+     "000009ff"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02e14",
+    "gamecodeOffset": "0x02e04",
+    "d2Lines": [
+     18760,
+     18760
+    ],
+    "d2Source": [
+     "18760 EQUD (10<<8)*SIN(x)"
+    ],
+    "gamecode": [
+     "000009ff"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02e38",
+    "gamecodeOffset": "0x02e28",
+    "d2Lines": [
+     18765,
+     18765
+    ],
+    "d2Source": [
+     "18765 EQUD (10<<8)*COS(x)"
+    ],
+    "gamecode": [
+     "fffff601"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x050a8",
+    "gamecodeOffset": "0x05098",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "eb00002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06b60",
+    "gamecodeOffset": "0x06b50",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "eb00001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06c04",
+    "gamecodeOffset": "0x06bf4",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e5c04000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06c2c",
+    "gamecodeOffset": "0x06c1c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "05820023"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06c60",
+    "gamecodeOffset": "0x06c50",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "eb002a25"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06c90",
+    "gamecodeOffset": "0x06c80",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3002e2e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06cec",
+    "gamecodeOffset": "0x06cdc",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e2812b00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06d1c",
+    "gamecodeOffset": "0x06d0c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3002e16"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06e18",
+    "gamecodeOffset": "0x06e08",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3a0002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06e5c",
+    "gamecodeOffset": "0x06e4c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e92d002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x074e0",
+    "gamecodeOffset": "0x074d0",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e285a000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e14",
+    "gamecodeOffset": "0x07e04",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e5810000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e40",
+    "gamecodeOffset": "0x07e30",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e1a0e000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e68",
+    "gamecodeOffset": "0x07e58",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e500161e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e94",
+    "gamecodeOffset": "0x07e84",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e4db0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07ec0",
+    "gamecodeOffset": "0x07eb0",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e1590016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07eec",
+    "gamecodeOffset": "0x07edc",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "eaffff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08120",
+    "gamecodeOffset": "0x08110",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "24001516"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x083a4",
+    "gamecodeOffset": "0x08394",
+    "d2Lines": [
+     48385,
+     48385
+    ],
+    "d2Source": [
+     "48385 EQUB 73 EOR &FF"
+    ],
+    "gamecode": [
+     "05cc00b6"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08478",
+    "gamecodeOffset": "0x08468",
+    "d2Lines": [
+     48655,
+     48655
+    ],
+    "d2Source": [
+     "48655 EQUS \"StasisTune &4000\""
+    ],
+    "gamecode": [
+     "0a000030"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x084c8",
+    "gamecodeOffset": "0x084b8",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "1a00241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x084f4",
+    "gamecodeOffset": "0x084e4",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "525b2c00"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 6,
+    "d2Offset": "0x0852c",
+    "gamecodeOffset": "0x0851c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "231a0016"
+    ],
+    "gamecodeDecoded": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "231a0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08554",
+    "gamecodeOffset": "0x08558",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e5cc0000"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x085a4",
+    "gamecodeOffset": "0x085a8",
+    "d2Lines": [
+     48855,
+     48855
+    ],
+    "d2Source": [
+     "48855 ADR R0,optionmes2"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 2,
+    "d2Offset": "0x085e0",
+    "gamecodeOffset": "0x085e0",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3500003",
+     "0a000038"
+    ],
+    "gamecodeDecoded": [
+     "e3500003",
+     "BEQ getzone"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08620",
+    "gamecodeOffset": "0x08628",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "00000100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0865c",
+    "gamecodeOffset": "0x08664",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "26002018"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08698",
+    "gamecodeOffset": "0x086a0",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "400d0015"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x086c0",
+    "gamecodeOffset": "0x086c8",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "5244001d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08740",
+    "gamecodeOffset": "0x08748",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "1600151a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0876c",
+    "gamecodeOffset": "0x08774",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "001e1600"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x087e8",
+    "gamecodeOffset": "0x087f0",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "0a000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x088ec",
+    "gamecodeOffset": "0x088f4",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "22ff1d00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08914",
+    "gamecodeOffset": "0x0891c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "12001f28"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0893c",
+    "gamecodeOffset": "0x08944",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "271a0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x089a8",
+    "gamecodeOffset": "0x089b0",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "eb000700"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a04",
+    "gamecodeOffset": "0x08a0c",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "0affff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a2c",
+    "gamecodeOffset": "0x08a34",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "03a01000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a54",
+    "gamecodeOffset": "0x08a5c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3002126"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a80",
+    "gamecodeOffset": "0x08a88",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e3500000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08aa8",
+    "gamecodeOffset": "0x08ab0",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e24f1f00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08ad0",
+    "gamecodeOffset": "0x08ad8",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "03a0002a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c2c",
+    "gamecodeOffset": "0x08c34",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "eb00151f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c50",
+    "gamecodeOffset": "0x08c58",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e3a01000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c74",
+    "gamecodeOffset": "0x08c7c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "eb00241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c98",
+    "gamecodeOffset": "0x08ca0",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e200241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08cb8",
+    "gamecodeOffset": "0x08cc0",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "6aff0014"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08cdc",
+    "gamecodeOffset": "0x08ce4",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e200241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d04",
+    "gamecodeOffset": "0x08d0c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "05002a25"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d2c",
+    "gamecodeOffset": "0x08d34",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e3a00000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d50",
+    "gamecodeOffset": "0x08d58",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3a00016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d70",
+    "gamecodeOffset": "0x08d78",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "ea00251a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08f54",
+    "gamecodeOffset": "0x08f5c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "ef020016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08f7c",
+    "gamecodeOffset": "0x08f84",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3a00024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08fa4",
+    "gamecodeOffset": "0x08fac",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3002425"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08ff0",
+    "gamecodeOffset": "0x08ff8",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "0a000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09014",
+    "gamecodeOffset": "0x0901c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e8001f20"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09034",
+    "gamecodeOffset": "0x0903c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e800251a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09284",
+    "gamecodeOffset": "0x0928c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e500251a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x094a4",
+    "gamecodeOffset": "0x094ac",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3500024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x094c4",
+    "gamecodeOffset": "0x094cc",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "ef020000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x094dc",
+    "gamecodeOffset": "0x094e4",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "ef020030"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0952c",
+    "gamecodeOffset": "0x09534",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "ef02001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09554",
+    "gamecodeOffset": "0x0955c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "5b400015"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09580",
+    "gamecodeOffset": "0x09588",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "6b630024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x095ac",
+    "gamecodeOffset": "0x095b4",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "73726100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x095cc",
+    "gamecodeOffset": "0x095d4",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "24000d1f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09610",
+    "gamecodeOffset": "0x09618",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "3452002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09638",
+    "gamecodeOffset": "0x09640",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "7900241f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09664",
+    "gamecodeOffset": "0x0966c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "4f000019"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09688",
+    "gamecodeOffset": "0x09690",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "506f6800"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x097e0",
+    "gamecodeOffset": "0x097e8",
+    "d2Lines": [
+     52530,
+     52530
+    ],
+    "d2Source": [
+     "52530 EQUS \"PsychoExtend$Path\""
+    ],
+    "gamecode": [
+     "e58c0068"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x098a0",
+    "gamecodeOffset": "0x098a8",
+    "d2Lines": [
+     52745,
+     52745
+    ],
+    "d2Source": [
+     "52745 EQUS \"You are now permitted to play the ID!!!\""
+    ],
+    "gamecode": [
+     "024f0d21"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0994c",
+    "gamecodeOffset": "0x09954",
+    "d2Lines": [
+     53005,
+     53005
+    ],
+    "d2Source": [
+     "53005 EQUS \"GameScreen\""
+    ],
+    "gamecode": [
+     "2a006e65"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09958",
+    "gamecodeOffset": "0x09960",
+    "d2Lines": [
+     53025,
+     53025
+    ],
+    "d2Source": [
+     "53025 EQUS \"ChatScreen\""
+    ],
+    "gamecode": [
+     "e8006e65"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09964",
+    "gamecodeOffset": "0x0996c",
+    "d2Lines": [
+     53050,
+     53050
+    ],
+    "d2Source": [
+     "53050 EQUB 0"
+    ],
+    "gamecode": [
+     "e8bd4000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0996c",
+    "gamecodeOffset": "0x09974",
+    "d2Lines": [
+     53065,
+     53065
+    ],
+    "d2Source": [
+     "53065 EQUS \"Brain\""
+    ],
+    "gamecode": [
+     "e1b0006e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09978",
+    "gamecodeOffset": "0x09980",
+    "d2Lines": [
+     53085,
+     53085
+    ],
+    "d2Source": [
+     "53085 EQUS \"FSPBlocks\""
+    ],
+    "gamecode": [
+     "e3a00073"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09984",
+    "gamecodeOffset": "0x0998c",
+    "d2Lines": [
+     53110,
+     53110
+    ],
+    "d2Source": [
+     "53110 EQUB 0"
+    ],
+    "gamecode": [
+     "6a000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09998",
+    "gamecodeOffset": "0x099a0",
+    "d2Lines": [
+     53130,
+     53130
+    ],
+    "d2Source": [
+     "53130 EQUB 0"
+    ],
+    "gamecode": [
+     "e1500000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099a8",
+    "gamecodeOffset": "0x099b0",
+    "d2Lines": [
+     53155,
+     53155
+    ],
+    "d2Source": [
+     "53155 EQUS \"1\""
+    ],
+    "gamecode": [
+     "e3a00031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099b4",
+    "gamecodeOffset": "0x099bc",
+    "d2Lines": [
+     53180,
+     53180
+    ],
+    "d2Source": [
+     "53180 EQUB 0"
+    ],
+    "gamecode": [
+     "e8bd0400"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099c0",
+    "gamecodeOffset": "0x099c8",
+    "d2Lines": [
+     53200,
+     53200
+    ],
+    "d2Source": [
+     "53200 EQUB 0"
+    ],
+    "gamecode": [
+     "e28aa000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099cc",
+    "gamecodeOffset": "0x099d4",
+    "d2Lines": [
+     53215,
+     53215
+    ],
+    "d2Source": [
+     "53215 EQUS \"FSPAliens\""
+    ],
+    "gamecode": [
+     "e3ce0073"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a10",
+    "gamecodeOffset": "0x09a18",
+    "d2Lines": [
+     53275,
+     53275
+    ],
+    "d2Source": [
+     "53275 EQUS \"Psychoextend$Path\""
+    ],
+    "gamecode": [
+     "e1a00068"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a20",
+    "gamecodeOffset": "0x09a28",
+    "d2Lines": [
+     53295,
+     53295
+    ],
+    "d2Source": [
+     "53295 EQUS \"PsychoId$Path\""
+    ],
+    "gamecode": [
+     "e08a0068"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 17,
+    "gamecodeWords": 5,
+    "d2Offset": "0x09a34",
+    "gamecodeOffset": "0x09a3c",
+    "d2Lines": [
+     53315,
+     53385
+    ],
+    "d2Source": [
+     "53315 EQUS \"PsychoPsyche$Path\"",
+     "53335 EQUS \"AsylumDemo$Path\"",
+     "53355 EQUS \"<AsylumDemo$Path>\"",
+     "53360 EQUS \"Music1\"",
+     "53380 EQUS \"<AsylumDemo$Path>\"",
+     "53385 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "e1b00068",
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "68006874"
+    ],
+    "gamecodeDecoded": [
+     "e1b00068",
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "68006874"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 12,
+    "d2Offset": "0x09a7c",
+    "gamecodeOffset": "0x09a54",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "e3003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "6a003263",
+     "7973503c"
+    ],
+    "gamecodeDecoded": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "e3003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "BVS GameCode+0x16410",
+     "7973503c"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a90",
+    "gamecodeOffset": "0x09a98",
+    "d2Lines": [
+     53410,
+     53410
+    ],
+    "d2Source": [
+     "53410 EQUS \"Music1\""
+    ],
+    "gamecode": [
+     "79730031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09aac",
+    "gamecodeOffset": "0x09ab4",
+    "d2Lines": [
+     53435,
+     53435
+    ],
+    "d2Source": [
+     "53435 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "63790032"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09ac4",
+    "gamecodeOffset": "0x09acc",
+    "d2Lines": [
+     53460,
+     53460
+    ],
+    "d2Source": [
+     "53460 EQUS \"Music1\""
+    ],
+    "gamecode": [
+     "73650031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09adc",
+    "gamecodeOffset": "0x09ae4",
+    "d2Lines": [
+     53485,
+     53485
+    ],
+    "d2Source": [
+     "53485 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "726f0032"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 6,
+    "d2Offset": "0x09bfc",
+    "gamecodeOffset": "0x09c04",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3500002",
+     "024f9f79",
+     "e3500003",
+     "024f9f7f",
+     "e3500004",
+     "024f9f86"
+    ],
+    "gamecodeDecoded": [
+     "e3500002",
+     "024f9f79",
+     "e3500003",
+     "024f9f7f",
+     "e3500004",
+     "024f9f86"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 3,
+    "gamecodeWords": 3,
+    "d2Offset": "0x09e88",
+    "gamecodeOffset": "0x09ea8",
+    "d2Lines": [
+     54960,
+     54960
+    ],
+    "d2Source": [
+     "54960 EQUS \"<AylumDemo$Path>HighScores\""
+    ],
+    "gamecode": [
+     "7973503c",
+     "456f6863",
+     "50246f67"
+    ],
+    "gamecodeDecoded": [
+     "7973503c",
+     "456f6863",
+     "50246f67"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09ef8",
+    "gamecodeOffset": "0x09f18",
+    "d2Lines": [
+     55005,
+     55005
+    ],
+    "d2Source": [
+     "55005 EQUS \"<PsychoExtended$Path>HighScores\""
+    ],
+    "gamecode": [
+     "eb007365"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09ff4",
+    "gamecodeOffset": "0x0a014",
+    "d2Lines": [
+     55365,
+     55365
+    ],
+    "d2Source": [
+     "55365 EQUS \"00000000 PSY\"+CHR$(10)"
+    ],
+    "gamecode": [
+     "e1b0f00a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a058",
+    "gamecodeOffset": "0x0a078",
+    "d2Lines": [
+     55415,
+     55415
+    ],
+    "d2Source": [
+     "55415 EQUS \"A file vital to the game cannot be loaded.  Please reset your machine and try   again\""
+    ],
+    "gamecode": [
+     "ebff006e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a0a0",
+    "gamecodeOffset": "0x0a0c0",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "ff002416"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a0e8",
+    "gamecodeOffset": "0x0a108",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3002c18"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a1d4",
+    "gamecodeOffset": "0x0a1f4",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "1a000025"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a1fc",
+    "gamecodeOffset": "0x0a21c",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e3001e12"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a220",
+    "gamecodeOffset": "0x0a240",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e2002c28"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a2a8",
+    "gamecodeOffset": "0x0a2c8",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "e3500000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a4b8",
+    "gamecodeOffset": "0x0a4d8",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "eb000100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a4dc",
+    "gamecodeOffset": "0x0a4fc",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "ebff001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a5ac",
+    "gamecodeOffset": "0x0a5cc",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e2001424"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a5d0",
+    "gamecodeOffset": "0x0a5f0",
+    "d2Lines": [
+     56535,
+     56535
+    ],
+    "d2Source": [
+     "56535 EQUB 0"
+    ],
+    "gamecode": [
+     "caffff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a684",
+    "gamecodeOffset": "0x0a6a4",
+    "d2Lines": [
+     56810,
+     56810
+    ],
+    "d2Source": [
+     "56810 EQUB 0"
+    ],
+    "gamecode": [
+     "eaffff00"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 83,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a880",
+    "gamecodeOffset": "0x0a8a0",
+    "d2Lines": [
+     60690,
+     60920
+    ],
+    "d2Source": [
+     "60690 EQUD time; time in frames",
+     "60695 EQUD x<<8",
+     "60700 EQUD y<<8",
+     "60705 EQUD xv*256; might be non-integers",
+     "60710 EQUD yv*256",
+     "60900 EQUB X",
+     "60920 EQUB 0"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 56,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a9d0",
+    "gamecodeOffset": "0x0a8a4",
+    "d2Lines": [
+     57325,
+     57685
+    ],
+    "d2Source": [
+     "57325 SWI \"XBodgeMusic_Stop\"",
+     "57330 MOV R0,#1",
+     "57335 MOV R1,#0",
+     "57345 STMFD R13!,{R0-R1}",
+     "57350 SWI \"XStasis_Volume\"",
+     "57355 LDMFD R13!,{R0-R1}",
+     "57360 ADD R0,R0,#1",
+     "57365 CMP R0,#9",
+     "57370 BLT loopdemo",
+     "57375 MOV R0,#1",
+     "57380 STRB R0,[R12,#frameinc]",
+     "57385 BL showgamescreen"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 2,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0ab00",
+    "gamecodeOffset": "0x0a8f4",
+    "d2Lines": [
+     57815,
+     57820
+    ],
+    "d2Source": [
+     "57815 LDMFD R13!,{R14}",
+     "57820 B demoend"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0ab54",
+    "gamecodeOffset": "0x0a940",
+    "d2Lines": [
+     60900,
+     60900
+    ],
+    "d2Source": [
+     "60900 EQUB X"
+    ],
+    "gamecode": [
+     "e5001623"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0ad44",
+    "gamecodeOffset": "0x0ab30",
+    "d2Lines": [
+     60920,
+     60920
+    ],
+    "d2Source": [
+     "60920 EQUB 0"
+    ],
+    "gamecode": [
+     "17141500"
+    ]
+   },
+   {
+    "class": "rnd",
+    "d2Words": 18,
+    "gamecodeWords": 18,
+    "d2Offset": "0x0b140",
+    "gamecodeOffset": "0x0af2c",
+    "d2Lines": [
+     60215,
+     60240
+    ],
+    "d2Source": [
+     "60215 EQUB &12+RND(5)",
+     "60240 EQUB RND(4)-1"
+    ],
+    "gamecode": [
+     "16131313",
+     "17171416",
+     "14151314",
+     "13141413",
+     "16141513",
+     "15151416",
+     "13151414",
+     "16161313",
+     "15171617",
+     "03030200",
+     "01030203",
+     "03020303"
+    ]
+   }
+  ],
+  "result": "11 code hunk(s) of 124: 297 D2 word(s) and 164 GameCode word(s) without a partner; 0 aligned word(s) differ"
+ },
+ {
+  "id": "final-src-vs-hamasylum",
+  "mode": "structural",
+  "d2": "Asylum/Asylum/!Asylum/Sources/D2",
+  "gamecode": "Asylum/HamAsylum/!Asylum/Code/GAMECODE",
+  "gamecodeHammered": true,
+  "gamecodeBytes": 45756,
+  "assembledBytes": 45752,
+  "modulesWithSwiTables": [
+   "Asylum/HamAsylum/!Asylum/Modules/Blitz",
+   "Asylum/HamAsylum/!Asylum/Modules/BodgeMusic",
+   "Asylum/HamAsylum/!Asylum/Modules/FastSpr",
+   "Asylum/HamAsylum/!Asylum/Modules/Stasis"
+  ],
+  "editDistanceWords": 279,
+  "matchedWords": 11299,
+  "offsetsCheckedThroughAlignment": {
+   "ok": 1549,
+   "bad": 42,
+   "badSample": [
+    {
+     "a": "0x01ddc",
+     "line": 13045,
+     "source": "EQUS \"IsOK\""
+    },
+    {
+     "a": "0x02038",
+     "line": 13905,
+     "source": "ADR R9,aljumptab"
+    },
+    {
+     "a": "0x06b64",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06bc8",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06c70",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06da4",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06de0",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06e38",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06e44",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x07df0",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x07dfc",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08358",
+     "line": 48250,
+     "source": "LDRB R0,keydefs2"
+    },
+    {
+     "a": "0x08488",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08640",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08698",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08824",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x088c4",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08a00",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08a20",
+     "line": 60395,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08a4c",
+     "line": 60395,
+     "source": "EQUB X"
+    }
+   ]
+  },
+  "matchedButDifferentPlainWords": {
+   "count": 0,
+   "sample": []
+  },
+  "hunkClasses": {
+   "code": 3,
+   "pad": 110,
+   "float": 6,
+   "absolute-address": 1,
+   "rnd": 1
+  },
+  "codeHunks": [
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 2,
+    "d2Offset": "0x000bc",
+    "gamecodeOffset": "0x000bc",
+    "d2Lines": [
+     2310,
+     2310
+    ],
+    "d2Source": [
+     "2310 BGE zonedone"
+    ],
+    "gamecode": [
+     "0a00000b",
+     "eb002a1f"
+    ],
+    "gamecodeDecoded": [
+     "BEQ zonedone",
+     "BL showhighscore"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 2,
+    "gamecodeWords": 2,
+    "d2Offset": "0x000f0",
+    "gamecodeOffset": "0x000f4",
+    "d2Lines": [
+     2391,
+     2400
+    ],
+    "d2Source": [
+     "2391 CMP R0,#1",
+     "2400 BLNE permitid"
+    ],
+    "gamecode": [
+     "e3500000",
+     "0b0025ce"
+    ],
+    "gamecodeDecoded": [
+     "e3500000",
+     "BLEQ permitid"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x098bc",
+    "gamecodeOffset": "0x098c0",
+    "d2Lines": [
+     52751,
+     52751
+    ],
+    "d2Source": [
+     "52751 BEQ findoutid"
+    ],
+    "gamecode": [
+     "08bd8000"
+    ],
+    "gamecodeDecoded": [
+     "08bd8000"
+    ]
+   }
+  ],
+  "hunks": [
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 2,
+    "d2Offset": "0x000bc",
+    "gamecodeOffset": "0x000bc",
+    "d2Lines": [
+     2310,
+     2310
+    ],
+    "d2Source": [
+     "2310 BGE zonedone"
+    ],
+    "gamecode": [
+     "0a00000b",
+     "eb002a1f"
+    ],
+    "gamecodeDecoded": [
+     "BEQ zonedone",
+     "BL showhighscore"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 2,
+    "gamecodeWords": 2,
+    "d2Offset": "0x000f0",
+    "gamecodeOffset": "0x000f4",
+    "d2Lines": [
+     2391,
+     2400
+    ],
+    "d2Source": [
+     "2391 CMP R0,#1",
+     "2400 BLNE permitid"
+    ],
+    "gamecode": [
+     "e3500000",
+     "0b0025ce"
+    ],
+    "gamecodeDecoded": [
+     "e3500000",
+     "BLEQ permitid"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x007a4",
+    "gamecodeOffset": "0x007a8",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "ffff002e"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x00b68",
+    "gamecodeOffset": "0x00b6c",
+    "d2Lines": [
+     6120,
+     6120
+    ],
+    "d2Source": [
+     "6120 EQUD &200*COS(A)"
+    ],
+    "gamecode": [
+     "fffffe01"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x010c0",
+    "gamecodeOffset": "0x010c4",
+    "d2Lines": [
+     8095,
+     8095
+    ],
+    "d2Source": [
+     "8095 EQUD &40*(0.5-SIN(F/4*PI))"
+    ],
+    "gamecode": [
+     "ffffffe1"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x01178",
+    "gamecodeOffset": "0x0117c",
+    "d2Lines": [
+     8375,
+     8375
+    ],
+    "d2Source": [
+     "8375 EQUD &200*COS(A)"
+    ],
+    "gamecode": [
+     "fffffe01"
+    ]
+   },
+   {
+    "class": "absolute-address",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02044",
+    "gamecodeOffset": "0x02048",
+    "d2Lines": [
+     13930,
+     13930
+    ],
+    "d2Source": [
+     "13930 EQUD aljerr"
+    ],
+    "gamecode": [
+     "000402f8"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02de4",
+    "gamecodeOffset": "0x02de8",
+    "d2Lines": [
+     18730,
+     18730
+    ],
+    "d2Source": [
+     "18730 EQUD (10<<8)*COS(x)"
+    ],
+    "gamecode": [
+     "000009ff"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02e00",
+    "gamecodeOffset": "0x02e04",
+    "d2Lines": [
+     18725,
+     18725
+    ],
+    "d2Source": [
+     "18725 EQUD (10<<8)*SIN(x)"
+    ],
+    "gamecode": [
+     "000009ff"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02e24",
+    "gamecodeOffset": "0x02e28",
+    "d2Lines": [
+     18730,
+     18730
+    ],
+    "d2Source": [
+     "18730 EQUD (10<<8)*COS(x)"
+    ],
+    "gamecode": [
+     "fffff601"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x05094",
+    "gamecodeOffset": "0x05098",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "eb00002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06b4c",
+    "gamecodeOffset": "0x06b50",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "eb00001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06bf0",
+    "gamecodeOffset": "0x06bf4",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e5c04000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06c18",
+    "gamecodeOffset": "0x06c1c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "05820023"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06c4c",
+    "gamecodeOffset": "0x06c50",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "eb002a25"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06c7c",
+    "gamecodeOffset": "0x06c80",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3002e2e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06cd8",
+    "gamecodeOffset": "0x06cdc",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e2812b00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06d08",
+    "gamecodeOffset": "0x06d0c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3002e16"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06e04",
+    "gamecodeOffset": "0x06e08",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3a0002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x06e48",
+    "gamecodeOffset": "0x06e4c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e92d002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x074cc",
+    "gamecodeOffset": "0x074d0",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e285a000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e00",
+    "gamecodeOffset": "0x07e04",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e5810000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e2c",
+    "gamecodeOffset": "0x07e30",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e1a0e000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e54",
+    "gamecodeOffset": "0x07e58",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e500161e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e80",
+    "gamecodeOffset": "0x07e84",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e4db0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07eac",
+    "gamecodeOffset": "0x07eb0",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e1590016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07ed8",
+    "gamecodeOffset": "0x07edc",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "eaffff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0810c",
+    "gamecodeOffset": "0x08110",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "24001516"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08390",
+    "gamecodeOffset": "0x08394",
+    "d2Lines": [
+     48350,
+     48350
+    ],
+    "d2Source": [
+     "48350 EQUB 73 EOR &FF"
+    ],
+    "gamecode": [
+     "05cc00b6"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08464",
+    "gamecodeOffset": "0x08468",
+    "d2Lines": [
+     48620,
+     48620
+    ],
+    "d2Source": [
+     "48620 EQUS \"StasisTune &4000\""
+    ],
+    "gamecode": [
+     "0a000030"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x084b4",
+    "gamecodeOffset": "0x084b8",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "1a00241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x084e0",
+    "gamecodeOffset": "0x084e4",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "525b2c00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0852c",
+    "gamecodeOffset": "0x08530",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "231a0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08554",
+    "gamecodeOffset": "0x08558",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e5cc0000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08624",
+    "gamecodeOffset": "0x08628",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "00000100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08660",
+    "gamecodeOffset": "0x08664",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "26002018"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0869c",
+    "gamecodeOffset": "0x086a0",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "400d0015"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x086c4",
+    "gamecodeOffset": "0x086c8",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "5244001d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08744",
+    "gamecodeOffset": "0x08748",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "1600151a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08770",
+    "gamecodeOffset": "0x08774",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "001e1600"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x087ec",
+    "gamecodeOffset": "0x087f0",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "0a000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x088f0",
+    "gamecodeOffset": "0x088f4",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "22ff1d00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08918",
+    "gamecodeOffset": "0x0891c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "12001f28"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08940",
+    "gamecodeOffset": "0x08944",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "271a0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x089ac",
+    "gamecodeOffset": "0x089b0",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "eb000700"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a08",
+    "gamecodeOffset": "0x08a0c",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "0affff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a30",
+    "gamecodeOffset": "0x08a34",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "03a01000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a58",
+    "gamecodeOffset": "0x08a5c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3002126"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a84",
+    "gamecodeOffset": "0x08a88",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e3500000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08aac",
+    "gamecodeOffset": "0x08ab0",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e24f1f00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08ad4",
+    "gamecodeOffset": "0x08ad8",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "03a0002a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c30",
+    "gamecodeOffset": "0x08c34",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "eb00151f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c54",
+    "gamecodeOffset": "0x08c58",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e3a01000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c78",
+    "gamecodeOffset": "0x08c7c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "eb00241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c9c",
+    "gamecodeOffset": "0x08ca0",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e200241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08cbc",
+    "gamecodeOffset": "0x08cc0",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "6aff0014"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08ce0",
+    "gamecodeOffset": "0x08ce4",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e200241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d08",
+    "gamecodeOffset": "0x08d0c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "05002a25"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d30",
+    "gamecodeOffset": "0x08d34",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e3a00000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d54",
+    "gamecodeOffset": "0x08d58",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3a00016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08d74",
+    "gamecodeOffset": "0x08d78",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "ea00251a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08f58",
+    "gamecodeOffset": "0x08f5c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "ef020016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08f80",
+    "gamecodeOffset": "0x08f84",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3a00024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08fa8",
+    "gamecodeOffset": "0x08fac",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3002425"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08ff4",
+    "gamecodeOffset": "0x08ff8",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "0a000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09018",
+    "gamecodeOffset": "0x0901c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e8001f20"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09038",
+    "gamecodeOffset": "0x0903c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e800251a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09288",
+    "gamecodeOffset": "0x0928c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e500251a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x094a8",
+    "gamecodeOffset": "0x094ac",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3500024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x094c8",
+    "gamecodeOffset": "0x094cc",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "ef020000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x094e0",
+    "gamecodeOffset": "0x094e4",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "ef020030"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09530",
+    "gamecodeOffset": "0x09534",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "ef02001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09558",
+    "gamecodeOffset": "0x0955c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "5b400015"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09584",
+    "gamecodeOffset": "0x09588",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "6b630024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x095b0",
+    "gamecodeOffset": "0x095b4",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "73726100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x095d0",
+    "gamecodeOffset": "0x095d4",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "24000d1f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09614",
+    "gamecodeOffset": "0x09618",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "3452002e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0963c",
+    "gamecodeOffset": "0x09640",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "7900241f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09668",
+    "gamecodeOffset": "0x0966c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "4f000019"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0968c",
+    "gamecodeOffset": "0x09690",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "506f6800"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x097e4",
+    "gamecodeOffset": "0x097e8",
+    "d2Lines": [
+     52485,
+     52485
+    ],
+    "d2Source": [
+     "52485 EQUS \"PsychoExtend$Path\""
+    ],
+    "gamecode": [
+     "e58c0068"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x098a4",
+    "gamecodeOffset": "0x098a8",
+    "d2Lines": [
+     52700,
+     52700
+    ],
+    "d2Source": [
+     "52700 EQUS \"You are now permitted to play the ID!!!\""
+    ],
+    "gamecode": [
+     "024f0d21"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x098bc",
+    "gamecodeOffset": "0x098c0",
+    "d2Lines": [
+     52751,
+     52751
+    ],
+    "d2Source": [
+     "52751 BEQ findoutid"
+    ],
+    "gamecode": [
+     "08bd8000"
+    ],
+    "gamecodeDecoded": [
+     "08bd8000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09950",
+    "gamecodeOffset": "0x09954",
+    "d2Lines": [
+     52960,
+     52960
+    ],
+    "d2Source": [
+     "52960 EQUS \"GameScreen\""
+    ],
+    "gamecode": [
+     "2a006e65"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0995c",
+    "gamecodeOffset": "0x09960",
+    "d2Lines": [
+     52980,
+     52980
+    ],
+    "d2Source": [
+     "52980 EQUS \"ChatScreen\""
+    ],
+    "gamecode": [
+     "e8006e65"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09968",
+    "gamecodeOffset": "0x0996c",
+    "d2Lines": [
+     53005,
+     53005
+    ],
+    "d2Source": [
+     "53005 EQUB 0"
+    ],
+    "gamecode": [
+     "e8bd4000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09970",
+    "gamecodeOffset": "0x09974",
+    "d2Lines": [
+     53020,
+     53020
+    ],
+    "d2Source": [
+     "53020 EQUS \"Brain\""
+    ],
+    "gamecode": [
+     "e1b0006e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0997c",
+    "gamecodeOffset": "0x09980",
+    "d2Lines": [
+     53040,
+     53040
+    ],
+    "d2Source": [
+     "53040 EQUS \"FSPBlocks\""
+    ],
+    "gamecode": [
+     "e3a00073"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09988",
+    "gamecodeOffset": "0x0998c",
+    "d2Lines": [
+     53065,
+     53065
+    ],
+    "d2Source": [
+     "53065 EQUB 0"
+    ],
+    "gamecode": [
+     "6a000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0999c",
+    "gamecodeOffset": "0x099a0",
+    "d2Lines": [
+     53085,
+     53085
+    ],
+    "d2Source": [
+     "53085 EQUB 0"
+    ],
+    "gamecode": [
+     "e1500000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099ac",
+    "gamecodeOffset": "0x099b0",
+    "d2Lines": [
+     53110,
+     53110
+    ],
+    "d2Source": [
+     "53110 EQUS \"1\""
+    ],
+    "gamecode": [
+     "e3a00031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099b8",
+    "gamecodeOffset": "0x099bc",
+    "d2Lines": [
+     53135,
+     53135
+    ],
+    "d2Source": [
+     "53135 EQUB 0"
+    ],
+    "gamecode": [
+     "e8bd0400"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099c4",
+    "gamecodeOffset": "0x099c8",
+    "d2Lines": [
+     53155,
+     53155
+    ],
+    "d2Source": [
+     "53155 EQUB 0"
+    ],
+    "gamecode": [
+     "e28aa000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099d0",
+    "gamecodeOffset": "0x099d4",
+    "d2Lines": [
+     53170,
+     53170
+    ],
+    "d2Source": [
+     "53170 EQUS \"FSPAliens\""
+    ],
+    "gamecode": [
+     "e3ce0073"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a14",
+    "gamecodeOffset": "0x09a18",
+    "d2Lines": [
+     53230,
+     53230
+    ],
+    "d2Source": [
+     "53230 EQUS \"Psychoextend$Path\""
+    ],
+    "gamecode": [
+     "e1a00068"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a24",
+    "gamecodeOffset": "0x09a28",
+    "d2Lines": [
+     53250,
+     53250
+    ],
+    "d2Source": [
+     "53250 EQUS \"PsychoId$Path\""
+    ],
+    "gamecode": [
+     "e08a0068"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a38",
+    "gamecodeOffset": "0x09a3c",
+    "d2Lines": [
+     53270,
+     53270
+    ],
+    "d2Source": [
+     "53270 EQUS \"PsychoPsyche$Path\""
+    ],
+    "gamecode": [
+     "e1b00068"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a48",
+    "gamecodeOffset": "0x09a4c",
+    "d2Lines": [
+     53290,
+     53290
+    ],
+    "d2Source": [
+     "53290 EQUS \"PsychoEgo$Path\""
+    ],
+    "gamecode": [
+     "68006874"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a60",
+    "gamecodeOffset": "0x09a64",
+    "d2Lines": [
+     53315,
+     53315
+    ],
+    "d2Source": [
+     "53315 EQUS \"Music1\""
+    ],
+    "gamecode": [
+     "e3003163"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a78",
+    "gamecodeOffset": "0x09a7c",
+    "d2Lines": [
+     53340,
+     53340
+    ],
+    "d2Source": [
+     "53340 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "6a003263"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a94",
+    "gamecodeOffset": "0x09a98",
+    "d2Lines": [
+     53365,
+     53365
+    ],
+    "d2Source": [
+     "53365 EQUS \"Music1\""
+    ],
+    "gamecode": [
+     "79730031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09ab0",
+    "gamecodeOffset": "0x09ab4",
+    "d2Lines": [
+     53390,
+     53390
+    ],
+    "d2Source": [
+     "53390 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "63790032"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09ac8",
+    "gamecodeOffset": "0x09acc",
+    "d2Lines": [
+     53415,
+     53415
+    ],
+    "d2Source": [
+     "53415 EQUS \"Music1\""
+    ],
+    "gamecode": [
+     "73650031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09ae0",
+    "gamecodeOffset": "0x09ae4",
+    "d2Lines": [
+     53440,
+     53440
+    ],
+    "d2Source": [
+     "53440 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "726f0032"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09f14",
+    "gamecodeOffset": "0x09f18",
+    "d2Lines": [
+     54960,
+     54960
+    ],
+    "d2Source": [
+     "54960 EQUS \"<PsychoExtended$Path>HighScores\""
+    ],
+    "gamecode": [
+     "eb007365"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a010",
+    "gamecodeOffset": "0x0a014",
+    "d2Lines": [
+     55320,
+     55320
+    ],
+    "d2Source": [
+     "55320 EQUS \"00000000 PSY\"+CHR$(10)"
+    ],
+    "gamecode": [
+     "e1b0f00a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a074",
+    "gamecodeOffset": "0x0a078",
+    "d2Lines": [
+     55370,
+     55370
+    ],
+    "d2Source": [
+     "55370 EQUS \"A file vital to the game cannot be loaded.  Please reset your machine and try   again\""
+    ],
+    "gamecode": [
+     "ebff006e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a0bc",
+    "gamecodeOffset": "0x0a0c0",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "ff002416"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a104",
+    "gamecodeOffset": "0x0a108",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3002c18"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a1f0",
+    "gamecodeOffset": "0x0a1f4",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "1a000025"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a218",
+    "gamecodeOffset": "0x0a21c",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e3001e12"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a23c",
+    "gamecodeOffset": "0x0a240",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e2002c28"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a2c4",
+    "gamecodeOffset": "0x0a2c8",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "e3500000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a4d4",
+    "gamecodeOffset": "0x0a4d8",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "eb000100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a4f8",
+    "gamecodeOffset": "0x0a4fc",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "ebff001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a5c8",
+    "gamecodeOffset": "0x0a5cc",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e2001424"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a5ec",
+    "gamecodeOffset": "0x0a5f0",
+    "d2Lines": [
+     56490,
+     56490
+    ],
+    "d2Source": [
+     "56490 EQUB 0"
+    ],
+    "gamecode": [
+     "caffff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a6a0",
+    "gamecodeOffset": "0x0a6a4",
+    "d2Lines": [
+     56765,
+     56765
+    ],
+    "d2Source": [
+     "56765 EQUB 0"
+    ],
+    "gamecode": [
+     "eaffff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a93c",
+    "gamecodeOffset": "0x0a940",
+    "d2Lines": [
+     60395,
+     60395
+    ],
+    "d2Source": [
+     "60395 EQUB X"
+    ],
+    "gamecode": [
+     "e5001623"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0ab2c",
+    "gamecodeOffset": "0x0ab30",
+    "d2Lines": [
+     60415,
+     60415
+    ],
+    "d2Source": [
+     "60415 EQUB 0"
+    ],
+    "gamecode": [
+     "17141500"
+    ]
+   },
+   {
+    "class": "rnd",
+    "d2Words": 18,
+    "gamecodeWords": 18,
+    "d2Offset": "0x0af28",
+    "gamecodeOffset": "0x0af2c",
+    "d2Lines": [
+     59730,
+     59755
+    ],
+    "d2Source": [
+     "59730 EQUB &12+RND(5)",
+     "59755 EQUB RND(4)-1"
+    ],
+    "gamecode": [
+     "16131313",
+     "17171416",
+     "14151314",
+     "13141413",
+     "16141513",
+     "15151416",
+     "13151414",
+     "16161313",
+     "15171617",
+     "03030200",
+     "01030203",
+     "03020303"
+    ]
+   }
+  ],
+  "result": "3 code hunk(s) of 121: 139 D2 word(s) and 140 GameCode word(s) without a partner; 0 aligned word(s) differ"
+ },
+ {
+  "id": "newdemo",
+  "mode": "structural",
+  "d2": "Asylum/NewDemo/Sources/D2",
+  "gamecode": "Asylum/NewDemo/!AsylumDem/Code/GameCode",
+  "gamecodeHammered": false,
+  "gamecodeBytes": 45608,
+  "assembledBytes": 46048,
+  "modulesWithSwiTables": [
+   "Asylum/NewDemo/!AsylumDem/Modules/BodgeMusic",
+   "Asylum/NewDemo/!AsylumDem/Modules/FastSpr",
+   "Asylum/NewDemo/!AsylumDem/Modules/Stasis",
+   "Asylum/NewDemo/!AsylumDem/Modules/VsyncPat"
+  ],
+  "editDistanceWords": 460,
+  "matchedWords": 11227,
+  "offsetsCheckedThroughAlignment": {
+   "ok": 1520,
+   "bad": 64,
+   "badSample": [
+    {
+     "a": "0x00304",
+     "line": 3150,
+     "source": "BL loadzone"
+    },
+    {
+     "a": "0x01d78",
+     "line": 12880,
+     "source": "EQUS \"IsOK\""
+    },
+    {
+     "a": "0x01fd4",
+     "line": 13740,
+     "source": "ADR R9,aljumptab"
+    },
+    {
+     "a": "0x06ae8",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06b4c",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06bf4",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06d28",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06d64",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06dbc",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x06dc8",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x07d74",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x07d80",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x083fc",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08418",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08440",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x084a4",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08598",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x0859c",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x085f4",
+     "line": 60485,
+     "source": "EQUB X"
+    },
+    {
+     "a": "0x08780",
+     "line": 60485,
+     "source": "EQUB X"
+    }
+   ]
+  },
+  "matchedButDifferentPlainWords": {
+   "count": 0,
+   "sample": []
+  },
+  "hunkClasses": {
+   "code": 19,
+   "pad": 67,
+   "float": 6,
+   "absolute-address": 1,
+   "rnd": 1
+  },
+  "codeHunks": [
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 1,
+    "d2Offset": "0x000bc",
+    "gamecodeOffset": "0x000bc",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "eb0029fd"
+    ],
+    "gamecodeDecoded": [
+     "BL showhighscore"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 4,
+    "gamecodeWords": 0,
+    "d2Offset": "0x00308",
+    "gamecodeOffset": "0x0030c",
+    "d2Lines": [
+     3155,
+     3158
+    ],
+    "d2Source": [
+     "3155 LDR R0,[R12,#currentzone]",
+     "3156 CMP R0,#0",
+     "3157 LDMEQFD R13!,{R14}",
+     "3158 BEQ abort"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 6,
+    "d2Offset": "0x04fdc",
+    "gamecodeOffset": "0x04fd0",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3e01014",
+     "ef020006",
+     "e35100ff",
+     "0b001780",
+     "e3a020ff",
+     "e3a00081"
+    ],
+    "gamecodeDecoded": [
+     "e3e01014",
+     "ef020006",
+     "e35100ff",
+     "BLEQ screensave",
+     "e3a020ff",
+     "e3a00081"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 6,
+    "d2Offset": "0x0848c",
+    "gamecodeOffset": "0x08498",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "ffff0016"
+    ],
+    "gamecodeDecoded": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "ffff0016"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x08504",
+    "gamecodeOffset": "0x08524",
+    "d2Lines": [
+     48595,
+     48595
+    ],
+    "d2Source": [
+     "48595 ADR R0,optionmes2"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 2,
+    "d2Offset": "0x08540",
+    "gamecodeOffset": "0x0855c",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3500003",
+     "0a000038"
+    ],
+    "gamecodeDecoded": [
+     "e3500003",
+     "BEQ getzone"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 16,
+    "gamecodeWords": 4,
+    "d2Offset": "0x09998",
+    "gamecodeOffset": "0x099bc",
+    "d2Lines": [
+     53075,
+     53125
+    ],
+    "d2Source": [
+     "53075 EQUS \"AsylumDemo$Path\"",
+     "53095 EQUS \"<AsylumDemo$Path>\"",
+     "53100 EQUS \"Music1\"",
+     "53120 EQUS \"<AsylumDemo$Path>\"",
+     "53125 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "00006874"
+    ],
+    "gamecodeDecoded": [
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "00006874"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 12,
+    "d2Offset": "0x099dc",
+    "gamecodeOffset": "0x099d0",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "4d003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "61003263",
+     "7973503c"
+    ],
+    "gamecodeDecoded": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "4d003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "61003263",
+     "7973503c"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 23,
+    "d2Offset": "0x09d48",
+    "gamecodeOffset": "0x09d6c",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3a00000",
+     "e1a02009",
+     "ef049645",
+     "6a0000ca",
+     "e3530000",
+     "08bd4000",
+     "0afffff7",
+     "e08a0004",
+     "e59c8174",
+     "e1500008",
+     "aa00016a",
+     "e3a00001"
+    ],
+    "gamecodeDecoded": [
+     "e3a00000",
+     "e1a02009",
+     "ef049645",
+     "BVS filenotthere",
+     "e3530000",
+     "08bd4000",
+     "BEQ loadfile",
+     "e08a0004",
+     "e59c8174",
+     "e1500008",
+     "BGE nomemory",
+     "e3a00001"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 7,
+    "gamecodeWords": 0,
+    "d2Offset": "0x09d9c",
+    "gamecodeOffset": "0x09e1c",
+    "d2Lines": [
+     54560,
+     54560
+    ],
+    "d2Source": [
+     "54560 EQUS \"<AsylumDemo$Path>HighScores\""
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 14,
+    "gamecodeWords": 0,
+    "d2Offset": "0x09dbc",
+    "gamecodeOffset": "0x09e20",
+    "d2Lines": [
+     54575,
+     54605
+    ],
+    "d2Source": [
+     "54575 EQUS \"<PsychoPsyche$Path>HighScores\"",
+     "54590 EQUS \"<PsychoId$Path>HighScores\"",
+     "54605 EQUS \"<PsychoExtended$Path>HighScores\""
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 6,
+    "gamecodeWords": 27,
+    "d2Offset": "0x09df8",
+    "gamecodeOffset": "0x09e24",
+    "d2Lines": [
+     54605,
+     54605
+    ],
+    "d2Source": [
+     "54605 EQUS \"<PsychoExtended$Path>HighScores\""
+    ],
+    "gamecode": [
+     "50246f67",
+     "3e687461",
+     "68676948",
+     "726f6353",
+     "3c007365",
+     "63797350",
+     "73506f68",
+     "65686379",
+     "74615024",
+     "69483e68",
+     "63536867",
+     "7365726f"
+    ],
+    "gamecodeDecoded": [
+     "50246f67",
+     "3e687461",
+     "68676948",
+     "726f6353",
+     "3c007365",
+     "63797350",
+     "73506f68",
+     "65686379",
+     "74615024",
+     "69483e68",
+     "63536867",
+     "7365726f"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 83,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a794",
+    "gamecodeOffset": "0x0a814",
+    "d2Lines": [
+     60285,
+     60505
+    ],
+    "d2Source": [
+     "60285 EQUD time; time in frames",
+     "60290 EQUD x<<8",
+     "60295 EQUD y<<8",
+     "60300 EQUD xv*256; might be non-integers",
+     "60305 EQUD yv*256",
+     "60485 EQUB X",
+     "60505 EQUB 0"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 56,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a8e4",
+    "gamecodeOffset": "0x0a818",
+    "d2Lines": [
+     56930,
+     57305
+    ],
+    "d2Source": [
+     "56930 SWI \"XBodgeMusic_Stop\"",
+     "56935 MOV R0,#1",
+     "56940 MOV R1,#0",
+     "56950 STMFD R13!,{R0-R1}",
+     "56955 SWI \"XStasis_Volume\"",
+     "56960 LDMFD R13!,{R0-R1}",
+     "56965 ADD R0,R0,#1",
+     "56970 CMP R0,#9",
+     "56975 BLT loopdemo",
+     "56980 MOV R0,#1",
+     "56985 STRB R0,[R12,#frameinc]",
+     "56990 BL showgamescreen"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a9d8",
+    "gamecodeOffset": "0x0a82c",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "eaffffff"
+    ],
+    "gamecodeDecoded": [
+     "B enterneuron"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 2,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0aa10",
+    "gamecodeOffset": "0x0a868",
+    "d2Lines": [
+     57425,
+     57430
+    ],
+    "d2Source": [
+     "57425 LDMFD R13!,{R14}",
+     "57430 B demoend"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0af98",
+    "gamecodeOffset": "0x0ade8",
+    "d2Lines": [
+     59515,
+     59515
+    ],
+    "d2Source": [
+     "59515 LDMFD R13!,{PC}"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0afa4",
+    "gamecodeOffset": "0x0adf0",
+    "d2Lines": [
+     59530,
+     59530
+    ],
+    "d2Source": [
+     "59530 SWI \"XOS_CLI\""
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0afac",
+    "gamecodeOffset": "0x0adf4",
+    "d2Lines": [
+     59540,
+     59540
+    ],
+    "d2Source": [
+     "59540 SWI \"XOS_CLI\""
+    ],
+    "gamecode": [
+     "ef000005"
+    ],
+    "gamecodeDecoded": [
+     "ef000005"
+    ]
+   }
+  ],
+  "hunks": [
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 1,
+    "d2Offset": "0x000bc",
+    "gamecodeOffset": "0x000bc",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "eb0029fd"
+    ],
+    "gamecodeDecoded": [
+     "BL showhighscore"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 4,
+    "gamecodeWords": 0,
+    "d2Offset": "0x00308",
+    "gamecodeOffset": "0x0030c",
+    "d2Lines": [
+     3155,
+     3158
+    ],
+    "d2Source": [
+     "3155 LDR R0,[R12,#currentzone]",
+     "3156 CMP R0,#0",
+     "3157 LDMEQFD R13!,{R14}",
+     "3158 BEQ abort"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x00778",
+    "gamecodeOffset": "0x0076c",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "3052002e"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x00b3c",
+    "gamecodeOffset": "0x00b30",
+    "d2Lines": [
+     6015,
+     6015
+    ],
+    "d2Source": [
+     "6015 EQUD &200*COS(A)"
+    ],
+    "gamecode": [
+     "fffffe01"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x01094",
+    "gamecodeOffset": "0x01088",
+    "d2Lines": [
+     7990,
+     7990
+    ],
+    "d2Source": [
+     "7990 EQUD &40*(0.5-SIN(F/4*PI))"
+    ],
+    "gamecode": [
+     "ffffffe1"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0114c",
+    "gamecodeOffset": "0x01140",
+    "d2Lines": [
+     8270,
+     8270
+    ],
+    "d2Source": [
+     "8270 EQUD &200*COS(A)"
+    ],
+    "gamecode": [
+     "fffffe01"
+    ]
+   },
+   {
+    "class": "absolute-address",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x01fe0",
+    "gamecodeOffset": "0x01fd4",
+    "d2Lines": [
+     13765,
+     13765
+    ],
+    "d2Source": [
+     "13765 EQUD aljerr"
+    ],
+    "gamecode": [
+     "0003ff08"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02d80",
+    "gamecodeOffset": "0x02d74",
+    "d2Lines": [
+     18565,
+     18565
+    ],
+    "d2Source": [
+     "18565 EQUD (10<<8)*COS(x)"
+    ],
+    "gamecode": [
+     "000009ff"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02d9c",
+    "gamecodeOffset": "0x02d90",
+    "d2Lines": [
+     18560,
+     18560
+    ],
+    "d2Source": [
+     "18560 EQUD (10<<8)*SIN(x)"
+    ],
+    "gamecode": [
+     "000009ff"
+    ]
+   },
+   {
+    "class": "float",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x02dc0",
+    "gamecodeOffset": "0x02db4",
+    "d2Lines": [
+     18565,
+     18565
+    ],
+    "d2Source": [
+     "18565 EQUD (10<<8)*COS(x)"
+    ],
+    "gamecode": [
+     "fffff601"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 6,
+    "d2Offset": "0x04fdc",
+    "gamecodeOffset": "0x04fd0",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3e01014",
+     "ef020006",
+     "e35100ff",
+     "0b001780",
+     "e3a020ff",
+     "e3a00081"
+    ],
+    "gamecodeDecoded": [
+     "e3e01014",
+     "ef020006",
+     "e35100ff",
+     "BLEQ screensave",
+     "e3a020ff",
+     "e3a00081"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07450",
+    "gamecodeOffset": "0x0745c",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "20373100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07d84",
+    "gamecodeOffset": "0x07d90",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "69643a00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07db0",
+    "gamecodeOffset": "0x07dbc",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "6e697400"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07dd8",
+    "gamecodeOffset": "0x07de4",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "6700161e"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e04",
+    "gamecodeOffset": "0x07e10",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "73200016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e30",
+    "gamecodeOffset": "0x07e3c",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "35000016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x07e5c",
+    "gamecodeOffset": "0x07e68",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "74207300"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0805c",
+    "gamecodeOffset": "0x08068",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "36002e16"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08084",
+    "gamecodeOffset": "0x08090",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "61001516"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x080a4",
+    "gamecodeOffset": "0x080b0",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "32002e16"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08454",
+    "gamecodeOffset": "0x08460",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "00000200"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 6,
+    "d2Offset": "0x0848c",
+    "gamecodeOffset": "0x08498",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "ffff0016"
+    ],
+    "gamecodeDecoded": [
+     "14ff2c04",
+     "24202019",
+     "161eff16",
+     "1d12251f",
+     "1f202bff",
+     "ffff0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x084b4",
+    "gamecodeOffset": "0x084d4",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "ffffff00"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x08504",
+    "gamecodeOffset": "0x08524",
+    "d2Lines": [
+     48595,
+     48595
+    ],
+    "d2Source": [
+     "48595 ADR R0,optionmes2"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 2,
+    "d2Offset": "0x08540",
+    "gamecodeOffset": "0x0855c",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3500003",
+     "0a000038"
+    ],
+    "gamecodeDecoded": [
+     "e3500003",
+     "BEQ getzone"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x085bc",
+    "gamecodeOffset": "0x085e0",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "ff002018"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x085dc",
+    "gamecodeOffset": "0x08600",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "ffff0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08620",
+    "gamecodeOffset": "0x08644",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "7f0d001d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x086a0",
+    "gamecodeOffset": "0x086c4",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "0d00151a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08748",
+    "gamecodeOffset": "0x0876c",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "72696400"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0889c",
+    "gamecodeOffset": "0x088c0",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "40000016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08908",
+    "gamecodeOffset": "0x0892c",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "00000100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08964",
+    "gamecodeOffset": "0x08988",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "07000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0898c",
+    "gamecodeOffset": "0x089b0",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "ffffff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x089e0",
+    "gamecodeOffset": "0x08a04",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "ffffff00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08a08",
+    "gamecodeOffset": "0x08a2c",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "0000b300"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08ab8",
+    "gamecodeOffset": "0x08adc",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "ffff0016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08bb0",
+    "gamecodeOffset": "0x08bd4",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "46454400"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08bd4",
+    "gamecodeOffset": "0x08bf8",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "2e00241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08c3c",
+    "gamecodeOffset": "0x08c60",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "f200241d"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08cb0",
+    "gamecodeOffset": "0x08cd4",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "fff10016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08eb4",
+    "gamecodeOffset": "0x08ed8",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "10000016"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08edc",
+    "gamecodeOffset": "0x08f00",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "2e6d0024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08f04",
+    "gamecodeOffset": "0x08f28",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "2e002425"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08f50",
+    "gamecodeOffset": "0x08f74",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "0000ad00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x08f94",
+    "gamecodeOffset": "0x08fb8",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "6f00251a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09404",
+    "gamecodeOffset": "0x09428",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "07000024"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09424",
+    "gamecodeOffset": "0x09448",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "0000b200"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0943c",
+    "gamecodeOffset": "0x09460",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "20670030"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0948c",
+    "gamecodeOffset": "0x094b0",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "2e73001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x094b4",
+    "gamecodeOffset": "0x094d8",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "74200015"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0950c",
+    "gamecodeOffset": "0x09530",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "00000d00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x098c4",
+    "gamecodeOffset": "0x098e8",
+    "d2Lines": [
+     52790,
+     52790
+    ],
+    "d2Source": [
+     "52790 EQUB 0"
+    ],
+    "gamecode": [
+     "00009b00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x098e4",
+    "gamecodeOffset": "0x09908",
+    "d2Lines": [
+     52850,
+     52850
+    ],
+    "d2Source": [
+     "52850 EQUB 0"
+    ],
+    "gamecode": [
+     "00009c00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x098f8",
+    "gamecodeOffset": "0x0991c",
+    "d2Lines": [
+     52870,
+     52870
+    ],
+    "d2Source": [
+     "52870 EQUB 0"
+    ],
+    "gamecode": [
+     "00009c00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09914",
+    "gamecodeOffset": "0x09938",
+    "d2Lines": [
+     52920,
+     52920
+    ],
+    "d2Source": [
+     "52920 EQUB 0"
+    ],
+    "gamecode": [
+     "00009d00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09920",
+    "gamecodeOffset": "0x09944",
+    "d2Lines": [
+     52940,
+     52940
+    ],
+    "d2Source": [
+     "52940 EQUB 0"
+    ],
+    "gamecode": [
+     "00009d00"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 16,
+    "gamecodeWords": 4,
+    "d2Offset": "0x09998",
+    "gamecodeOffset": "0x099bc",
+    "d2Lines": [
+     53075,
+     53125
+    ],
+    "d2Source": [
+     "53075 EQUS \"AsylumDemo$Path\"",
+     "53095 EQUS \"<AsylumDemo$Path>\"",
+     "53100 EQUS \"Music1\"",
+     "53120 EQUS \"<AsylumDemo$Path>\"",
+     "53125 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "00006874"
+    ],
+    "gamecodeDecoded": [
+     "63797350",
+     "67456f68",
+     "6150246f",
+     "00006874"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 12,
+    "d2Offset": "0x099dc",
+    "gamecodeOffset": "0x099d0",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "4d003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "61003263",
+     "7973503c"
+    ],
+    "gamecodeDecoded": [
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "4d003163",
+     "7973503c",
+     "456f6863",
+     "50246f67",
+     "3e687461",
+     "6973754d",
+     "61003263",
+     "7973503c"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x099f0",
+    "gamecodeOffset": "0x09a14",
+    "d2Lines": [
+     53150,
+     53150
+    ],
+    "d2Source": [
+     "53150 EQUS \"Music1\""
+    ],
+    "gamecode": [
+     "47650031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a0c",
+    "gamecodeOffset": "0x09a30",
+    "d2Lines": [
+     53175,
+     53175
+    ],
+    "d2Source": [
+     "53175 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "4d3a0032"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a24",
+    "gamecodeOffset": "0x09a48",
+    "d2Lines": [
+     53200,
+     53200
+    ],
+    "d2Source": [
+     "53200 EQUS \"Music1\""
+    ],
+    "gamecode": [
+     "73410031"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09a3c",
+    "gamecodeOffset": "0x09a60",
+    "d2Lines": [
+     53225,
+     53225
+    ],
+    "d2Source": [
+     "53225 EQUS \"Music2\""
+    ],
+    "gamecode": [
+     "65680032"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 23,
+    "d2Offset": "0x09d48",
+    "gamecodeOffset": "0x09d6c",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "e3a00000",
+     "e1a02009",
+     "ef049645",
+     "6a0000ca",
+     "e3530000",
+     "08bd4000",
+     "0afffff7",
+     "e08a0004",
+     "e59c8174",
+     "e1500008",
+     "aa00016a",
+     "e3a00001"
+    ],
+    "gamecodeDecoded": [
+     "e3a00000",
+     "e1a02009",
+     "ef049645",
+     "BVS filenotthere",
+     "e3530000",
+     "08bd4000",
+     "BEQ loadfile",
+     "e08a0004",
+     "e59c8174",
+     "e1500008",
+     "BGE nomemory",
+     "e3a00001"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 7,
+    "gamecodeWords": 0,
+    "d2Offset": "0x09d9c",
+    "gamecodeOffset": "0x09e1c",
+    "d2Lines": [
+     54560,
+     54560
+    ],
+    "d2Source": [
+     "54560 EQUS \"<AsylumDemo$Path>HighScores\""
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 14,
+    "gamecodeWords": 0,
+    "d2Offset": "0x09dbc",
+    "gamecodeOffset": "0x09e20",
+    "d2Lines": [
+     54575,
+     54605
+    ],
+    "d2Source": [
+     "54575 EQUS \"<PsychoPsyche$Path>HighScores\"",
+     "54590 EQUS \"<PsychoId$Path>HighScores\"",
+     "54605 EQUS \"<PsychoExtended$Path>HighScores\""
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 6,
+    "gamecodeWords": 27,
+    "d2Offset": "0x09df8",
+    "gamecodeOffset": "0x09e24",
+    "d2Lines": [
+     54605,
+     54605
+    ],
+    "d2Source": [
+     "54605 EQUS \"<PsychoExtended$Path>HighScores\""
+    ],
+    "gamecode": [
+     "50246f67",
+     "3e687461",
+     "68676948",
+     "726f6353",
+     "3c007365",
+     "63797350",
+     "73506f68",
+     "65686379",
+     "74615024",
+     "69483e68",
+     "63536867",
+     "7365726f"
+    ],
+    "gamecodeDecoded": [
+     "50246f67",
+     "3e687461",
+     "68676948",
+     "726f6353",
+     "3c007365",
+     "63797350",
+     "73506f68",
+     "65686379",
+     "74615024",
+     "69483e68",
+     "63536867",
+     "7365726f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09f08",
+    "gamecodeOffset": "0x09f88",
+    "d2Lines": [
+     54965,
+     54965
+    ],
+    "d2Source": [
+     "54965 EQUS \"00000000 PSY\"+CHR$(10)"
+    ],
+    "gamecode": [
+     "2e6e690a"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09fb4",
+    "gamecodeOffset": "0x0a034",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "2e002416"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x09ffc",
+    "gamecodeOffset": "0x0a07c",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "73002c18"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a098",
+    "gamecodeOffset": "0x0a118",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "63690014"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a0e8",
+    "gamecodeOffset": "0x0a168",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "61620025"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a110",
+    "gamecodeOffset": "0x0a190",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "75001e12"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a134",
+    "gamecodeOffset": "0x0a1b4",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "68002c28"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a1bc",
+    "gamecodeOffset": "0x0a23c",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "0000b100"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a1e4",
+    "gamecodeOffset": "0x0a264",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "41002424"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a2c0",
+    "gamecodeOffset": "0x0a340",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "756c7900"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a36c",
+    "gamecodeOffset": "0x0a3ec",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "432e001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a3cc",
+    "gamecodeOffset": "0x0a44c",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "4d3a3a00"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a3f0",
+    "gamecodeOffset": "0x0a470",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "7973001f"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a4c0",
+    "gamecodeOffset": "0x0a540",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "79001424"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a4e4",
+    "gamecodeOffset": "0x0a564",
+    "d2Lines": [
+     56135,
+     56135
+    ],
+    "d2Source": [
+     "56135 EQUB 0"
+    ],
+    "gamecode": [
+     "10000000"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a598",
+    "gamecodeOffset": "0x0a618",
+    "d2Lines": [
+     56410,
+     56410
+    ],
+    "d2Source": [
+     "56410 EQUB 0"
+    ],
+    "gamecode": [
+     "6d756c00"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 83,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a794",
+    "gamecodeOffset": "0x0a814",
+    "d2Lines": [
+     60285,
+     60505
+    ],
+    "d2Source": [
+     "60285 EQUD time; time in frames",
+     "60290 EQUD x<<8",
+     "60295 EQUD y<<8",
+     "60300 EQUD xv*256; might be non-integers",
+     "60305 EQUD yv*256",
+     "60485 EQUB X",
+     "60505 EQUB 0"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 56,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0a8e4",
+    "gamecodeOffset": "0x0a818",
+    "d2Lines": [
+     56930,
+     57305
+    ],
+    "d2Source": [
+     "56930 SWI \"XBodgeMusic_Stop\"",
+     "56935 MOV R0,#1",
+     "56940 MOV R1,#0",
+     "56950 STMFD R13!,{R0-R1}",
+     "56955 SWI \"XStasis_Volume\"",
+     "56960 LDMFD R13!,{R0-R1}",
+     "56965 ADD R0,R0,#1",
+     "56970 CMP R0,#9",
+     "56975 BLT loopdemo",
+     "56980 MOV R0,#1",
+     "56985 STRB R0,[R12,#frameinc]",
+     "56990 BL showgamescreen"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 0,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0a9d8",
+    "gamecodeOffset": "0x0a82c",
+    "d2Lines": [],
+    "d2Source": [],
+    "gamecode": [
+     "eaffffff"
+    ],
+    "gamecodeDecoded": [
+     "B enterneuron"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 2,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0aa10",
+    "gamecodeOffset": "0x0a868",
+    "d2Lines": [
+     57425,
+     57430
+    ],
+    "d2Source": [
+     "57425 LDMFD R13!,{R14}",
+     "57430 B demoend"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0aa64",
+    "gamecodeOffset": "0x0a8b4",
+    "d2Lines": [
+     60485,
+     60485
+    ],
+    "d2Source": [
+     "60485 EQUB X"
+    ],
+    "gamecode": [
+     "61001623"
+    ]
+   },
+   {
+    "class": "pad",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0ac54",
+    "gamecodeOffset": "0x0aaa4",
+    "d2Lines": [
+     60505,
+     60505
+    ],
+    "d2Source": [
+     "60505 EQUB 0"
+    ],
+    "gamecode": [
+     "79734100"
+    ]
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0af98",
+    "gamecodeOffset": "0x0ade8",
+    "d2Lines": [
+     59515,
+     59515
+    ],
+    "d2Source": [
+     "59515 LDMFD R13!,{PC}"
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 0,
+    "d2Offset": "0x0afa4",
+    "gamecodeOffset": "0x0adf0",
+    "d2Lines": [
+     59530,
+     59530
+    ],
+    "d2Source": [
+     "59530 SWI \"XOS_CLI\""
+    ],
+    "gamecode": [],
+    "gamecodeDecoded": []
+   },
+   {
+    "class": "code",
+    "d2Words": 1,
+    "gamecodeWords": 1,
+    "d2Offset": "0x0afac",
+    "gamecodeOffset": "0x0adf4",
+    "d2Lines": [
+     59540,
+     59540
+    ],
+    "d2Source": [
+     "59540 SWI \"XOS_CLI\""
+    ],
+    "gamecode": [
+     "ef000005"
+    ],
+    "gamecodeDecoded": [
+     "ef000005"
+    ]
+   },
+   {
+    "class": "rnd",
+    "d2Words": 18,
+    "gamecodeWords": 18,
+    "d2Offset": "0x0b050",
+    "gamecodeOffset": "0x0ae98",
+    "d2Lines": [
+     59810,
+     59835
+    ],
+    "d2Source": [
+     "59810 EQUB &12+RND(5)",
+     "59835 EQUB RND(4)-1"
+    ],
+    "gamecode": [
+     "16161317",
+     "13131317",
+     "17151514",
+     "15131317",
+     "17151516",
+     "14161713",
+     "16161614",
+     "17171315",
+     "16161514",
+     "01000303",
+     "01020102",
+     "01000300"
+    ]
+   }
+  ],
+  "result": "19 code hunk(s) of 94: 285 D2 word(s) and 175 GameCode word(s) without a partner; 0 aligned word(s) differ"
+ },
+ {
+  "id": "os-swi-agreement-between-exact-pairs",
+  "conflicts": []
+ }
+]

@@ -1,0 +1,26 @@
+level,guy_xy,goal_xy,bars_light,bars_dark,spikes_light,spikes_dark,spike_dirs,random,random_fields,data_sha256_16,source_sha256_16,cl_ly_comment
+1,24 239,724 244,2,0,0,0,-,no,-,3219dbc2b583c4b0,3219dbc2b583c4b0,https://cl.ly/0e72dd890b93
+2,371 51,724 404,2,2,0,0,-,no,-,d93fab8cf340ce67,d93fab8cf340ce67,https://cl.ly/80f69e0e3b74
+3,24 239,724 244,1,1,0,0,-,no,-,d0c9d44da0069b0e,d0c9d44da0069b0e,https://cl.ly/a751117681a8
+4,23 263,724 268,2,1,0,0,-,no,-,a10ff6ca7e5976db,a10ff6ca7e5976db,https://cl.ly/ffd71d417828
+5,116 96,628 412,1,2,0,0,-,no,-,49d029284d30e8c0,f25886189d411e17,https://cl.ly/7ce0a55e6c23
+6,24 399,604 152,5,2,0,0,-,no,-,25c1b405c0b5736a,25c1b405c0b5736a,https://cl.ly/e7a2d2ecc0e7
+7,16 275,566 248,9,0,0,0,-,no,-,14709aad7426ec05,14709aad7426ec05,https://cl.ly/c3c9ccaf76a3
+8,16 367,704 84,2,2,0,0,-,no,-,f263a5c488375f92,f263a5c488375f92,https://cl.ly/91292cb165a6
+9,104 175,176 32,6,5,0,0,-,no,-,94344c4d0a2e28cc,94344c4d0a2e28cc,https://cl.ly/dd353a0a4faf
+10,16 422,724 416,3,2,0,0,-,no,-,ddb67d9b661c6cde,ddb67d9b661c6cde,https://cl.ly/752bc2a6a72f
+11,16 239,724 244,2,0,0,0,-,no,-,0e89ed7d7725a5dd,0e89ed7d7725a5dd,https://cl.ly/13b3b6c2966d
+12,16 56,724 216,4,4,0,0,-,yes,bars,varies,e9c6cd729489c197,https://cl.ly/74d75c6b6df7
+13,48 383,696 384,6,5,0,0,-,no,-,dd916f108bf7a172,dd916f108bf7a172,https://cl.ly/129369ca9d9d
+14,24 8,724 224,13,11,0,0,-,yes,goal bars,varies,a00499f3e30b9be3,https://cl.ly/de15c9f04a7d
+15,372 391,372 20,2,2,2,2,down,no,-,7ea9cdc9d056f01a,7ea9cdc9d056f01a,https://cl.ly/aef7878e8263
+16,372 15,372 418,5,3,4,0,left right,no,-,6232f10d10455edf,6232f10d10455edf,https://cl.ly/bfc474be92d1
+17,24 64,724 294,1,0,8,8,up,yes,goal bars spikes,varies,99dac616ec0f9294,https://cl.ly/38831ab3bb46
+18,371 20,372 372,4,0,1,0,up,no,-,ca9220bc472877d4,409e639d4cd7b7f4,
+19,371 20,584 404,3,0,3,0,up,no,-,7dc5643118bb7e85,757f7e6537f49834,https://cl.ly/bb5826e004eb
+20,12 312,725 307,5,0,1,0,down,no,-,09965a9bfa435560,1bc7e5dedb388431,https://cl.ly/130ada902b79
+21,371 20,372 404,2,1,2,1,up,no,-,13a59172b99f86c9,b16c616825f1b03d,https://cl.ly/be19660c5789
+22,63 263,660 272,9,2,0,2,up,no,-,919d6103a271c587,919d6103a271c587,https://cl.ly/52c9d3f5f7e6
+23,148 254,600 266,12,0,0,0,-,no,-,64d37ce9f1127f60,69f843f42279f684,https://cl.ly/f83f4b0bb02d
+24,400 20,372 432,0,0,3,3,up down,no,-,0dd9e0f4a90b717b,2110235f4262b2aa,https://cl.ly/0d180032f589
+25,368 14,269 419,0,0,6,6,right left,no,-,c9bdec0b3c5f09cb,c9bdec0b3c5f09cb,https://cl.ly/d11a48fe9b24

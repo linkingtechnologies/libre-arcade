@@ -1,0 +1,21 @@
+# The recovered archives are kept byte for byte (SOURCE-MANIFEST.json records their hashes), so no line-ending
+# conversion whatever core.autocrlf says.
+reference/** -text
+*.zip binary
+*.gz binary
+*.png binary
+
+# Scripts run in WSL and scenario files read by the C harness: LF only.
+*.sh text eol=lf
+tools/m0/oracle/scenarios/* text eol=lf
+tools/m0/oracle/*.c text eol=lf
+tools/m1/oracle/*.c text eol=lf
+
+# Generated inventories and traces are hashed in SOURCE-MANIFEST.json: keep them as written.
+docs/m0/*.csv -text
+docs/m0/*.json -text
+evidence/m0/** -text
+evidence/m1/** -text
+evidence/m2b/** -text
+public/data/** -text
+evidence/m2/** -text

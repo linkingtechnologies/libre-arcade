@@ -1,0 +1,53 @@
+{
+  "about": "tools/m3/screenshots.mjs: headless Chrome (Windows) with device-size and touch emulation; not real phones.",
+  "shots": [
+    {
+      "name": "phone-portrait-390x844-title",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "buttons": "below"
+    },
+    {
+      "name": "phone-portrait-390x844-level-1",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "play": true,
+      "buttons": "below"
+    },
+    {
+      "name": "phone-landscape-844x390-level-1",
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "play": true,
+      "buttons": "beside"
+    },
+    {
+      "name": "phone-portrait-390x844-help-it",
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "italian": true,
+      "help": true,
+      "buttons": "below"
+    },
+    {
+      "name": "tablet-1280x800-touch-level-1",
+      "width": 1280,
+      "height": 800,
+      "touch": true,
+      "play": true,
+      "buttons": "over"
+    },
+    {
+      "name": "desktop-1280x800-level-1",
+      "width": 1280,
+      "height": 800,
+      "touch": false,
+      "play": true,
+      "buttons": "none"
+    }
+  ]
+}

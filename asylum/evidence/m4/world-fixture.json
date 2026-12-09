@@ -1,0 +1,67 @@
+{
+ "physics-ego": {
+  "id": "physics-ego",
+  "rowsOfPlay": 1549,
+  "compared": 1548,
+  "equalFrames": 1548,
+  "firstBad": null,
+  "stoppedAt": null,
+  "objectRows": 1549,
+  "maxLiveObjects": 1,
+  "objectKinds": [
+   "al:18"
+  ],
+  "boardWrites": 0
+ },
+ "tour-ego": {
+  "id": "tour-ego",
+  "rowsOfPlay": 1051,
+  "compared": 899,
+  "equalFrames": 899,
+  "firstBad": null,
+  "stoppedAt": {
+   "flip": 1060,
+   "framectr": 899
+  },
+  "objectRows": 900,
+  "maxLiveObjects": 1,
+  "objectKinds": [
+   "al:18"
+  ],
+  "boardWrites": 0
+ },
+ "psyche": {
+  "id": "psyche",
+  "rowsOfPlay": 549,
+  "compared": 548,
+  "equalFrames": 548,
+  "firstBad": null,
+  "stoppedAt": null,
+  "objectRows": 270,
+  "maxLiveObjects": 2,
+  "objectKinds": [
+   "al:20",
+   "bul:16",
+   "bul:21"
+  ],
+  "boardWrites": 1
+ },
+ "id": {
+  "id": "id",
+  "rowsOfPlay": 549,
+  "compared": 548,
+  "equalFrames": 548,
+  "firstBad": null,
+  "stoppedAt": null,
+  "objectRows": 3948,
+  "maxLiveObjects": 9,
+  "objectKinds": [
+   "al:1",
+   "al:12",
+   "al:18",
+   "al:19",
+   "proj:34"
+  ],
+  "boardWrites": 1
+ }
+}

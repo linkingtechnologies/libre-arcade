@@ -1,0 +1,285 @@
+{
+  "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/compare/gh-pages...MiguelRodriguezR:js13k-2018:gh-pages",
+  "html_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...MiguelRodriguezR:js13k-2018:gh-pages",
+  "permalink_url": "https://github.com/starzonmyarmz/js13k-2018/compare/starzonmyarmz:cb1e2e4...MiguelRodriguezR:828f567",
+  "diff_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...MiguelRodriguezR:js13k-2018:gh-pages.diff",
+  "patch_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...MiguelRodriguezR:js13k-2018:gh-pages.patch",
+  "base_commit": {
+    "sha": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "node_id": "C_kwDOCJ6aLtoAKGNiMWUyZTQ2MTVhZjYxOTVhZWIwZGFkZTA2YzA4NzM4NTExZGQzYjY",
+    "commit": {
+      "author": {
+        "name": "Daniel Marino",
+        "email": "starzonmyarmz@gmail.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "message": "Create LICENSE",
+      "tree": {
+        "sha": "cfcf4cc622af9d33891012ab5fc2a5e536a9696e",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/cfcf4cc622af9d33891012ab5fc2a5e536a9696e"
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJhYE3zCRBK7hj4Ov3rIwAAxuUIAAWq24xfpqYo/YgJ3jm+jVQV\nFVFfNblqTkWuq0E2qopVaC7p8lLjrvOFGKbr7mkty6j56cKqO2dWMo5AYbsA00Je\nbj1BQM2FJYqicm+cafIq4zTeEDI5U6GzzZjcrg4z9DLTKnT40yoxAY2yf/pOcL7+\nl2HF1jcyslIx3MgXeoFgb8vjLJUUFghCHXAnnMMp7xfKCDR8xKjIT0OKm09fJSPG\nY9bPtXC4g29X0qVNSEw8TiCSheKK7siRQU8qMHDFElJvLjHTVrJtFe12zl5t6vpa\nHCONUztyBYX882K5j6IrMQzyJRhFiDDZWjSDouCwpuIhTWHn5A282edy5irTgYc=\n=0oXr\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree cfcf4cc622af9d33891012ab5fc2a5e536a9696e\nparent 88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36\nauthor Daniel Marino <starzonmyarmz@gmail.com> 1633701363 -0400\ncommitter GitHub <noreply@github.com> 1633701363 -0400\n\nCreate LICENSE",
+        "verified_at": "2024-11-10T09:02:06Z"
+      }
+    },
+    "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6/comments",
+    "author": {
+      "login": "starzonmyarmz",
+      "id": 171375,
+      "node_id": "MDQ6VXNlcjE3MTM3NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/171375?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/starzonmyarmz",
+      "html_url": "https://github.com/starzonmyarmz",
+      "followers_url": "https://api.github.com/users/starzonmyarmz/followers",
+      "following_url": "https://api.github.com/users/starzonmyarmz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/starzonmyarmz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/starzonmyarmz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/starzonmyarmz/subscriptions",
+      "organizations_url": "https://api.github.com/users/starzonmyarmz/orgs",
+      "repos_url": "https://api.github.com/users/starzonmyarmz/repos",
+      "events_url": "https://api.github.com/users/starzonmyarmz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/starzonmyarmz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+    "node_id": "MDY6Q29tbWl0MTc4NjA2NjIzOjg4ZjI0ZTNjOWYwMWZiZmI0ZGI0ZDRhOTliODVhYWQxOWUyZDdiMzY=",
+    "commit": {
+      "author": {
+        "name": "Daniel Marino",
+        "email": "starzonmyarmz@gmail.com",
+        "date": "2018-10-25T21:59:59Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2018-10-25T21:59:59Z"
+      },
+      "message": "song",
+      "tree": {
+        "sha": "3db33bc7db91d5a5ad309c0499777caee65ce411",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/3db33bc7db91d5a5ad309c0499777caee65ce411"
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJb0jzfCRBK7hj4Ov3rIwAAdHIIAASrai1MAXMkoYutGk00uCsw\ntiL6v3aoVyKDfYgeG7oO6TC/koJSh7HtxKCiWG8F78ldB/1rsHS7lVywIDUvpjAh\nkR6Do5HhaGnv68TnWLqs0oQbpr9AKlY9qj0D8ArtaIRCjRUo5xDSRAZHrETAkHiM\nCSozcsEdM+yr+2VHANqEQi/GxWRGVVKSFZbZS8HwjkxHWukRyjXoc+pLWOXkd35C\n6Hn22Ut/ed1w22NgN+MNgzD3+WnpzLmd5g5FGc1aI5D6OjVKKccnm6Ea7fNBSKsV\nqJC0ZKKFhaOEPyqAp6Q7ljc4vMNQTqpJPwudm9/A4V+JKq1bPMsg3ysgMZlg0Wg=\n=BtGk\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 3db33bc7db91d5a5ad309c0499777caee65ce411\nparent 3a8c4fa863df360dccfe9adf7c1ae4b631702e97\nauthor Daniel Marino <starzonmyarmz@gmail.com> 1540504799 -0400\ncommitter GitHub <noreply@github.com> 1540504799 -0400\n\nsong",
+        "verified_at": "2024-01-16T19:59:59Z"
+      }
+    },
+    "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+    "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+    "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36/comments",
+    "author": {
+      "login": "starzonmyarmz",
+      "id": 171375,
+      "node_id": "MDQ6VXNlcjE3MTM3NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/171375?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/starzonmyarmz",
+      "html_url": "https://github.com/starzonmyarmz",
+      "followers_url": "https://api.github.com/users/starzonmyarmz/followers",
+      "following_url": "https://api.github.com/users/starzonmyarmz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/starzonmyarmz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/starzonmyarmz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/starzonmyarmz/subscriptions",
+      "organizations_url": "https://api.github.com/users/starzonmyarmz/orgs",
+      "repos_url": "https://api.github.com/users/starzonmyarmz/repos",
+      "events_url": "https://api.github.com/users/starzonmyarmz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/starzonmyarmz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3a8c4fa863df360dccfe9adf7c1ae4b631702e97",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/3a8c4fa863df360dccfe9adf7c1ae4b631702e97",
+        "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/3a8c4fa863df360dccfe9adf7c1ae4b631702e97"
+      }
+    ]
+  },
+  "status": "diverged",
+  "ahead_by": 1,
+  "behind_by": 1,
+  "total_commits": 1,
+  "commits": [
+    {
+      "sha": "828f5670e7c8def7957b4346deaee6d65844108d",
+      "node_id": "MDY6Q29tbWl0MTQ0NjExODg2OjgyOGY1NjcwZTdjOGRlZjc5NTdiNDM0NmRlYWVlNmQ2NTg0NDEwOGQ=",
+      "commit": {
+        "author": {
+          "name": "Miguel Rodriguez",
+          "email": "miguel.a.rodriguez.r@gmail.com",
+          "date": "2019-03-30T21:12:58Z"
+        },
+        "committer": {
+          "name": "Miguel Rodriguez",
+          "email": "miguel.a.rodriguez.r@gmail.com",
+          "date": "2019-03-30T21:12:58Z"
+        },
+        "message": "new haircut",
+        "tree": {
+          "sha": "2326ff1ef0161fff4a7a83826f85c7839ecfab99",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/2326ff1ef0161fff4a7a83826f85c7839ecfab99"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/828f5670e7c8def7957b4346deaee6d65844108d",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/828f5670e7c8def7957b4346deaee6d65844108d",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/828f5670e7c8def7957b4346deaee6d65844108d",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/828f5670e7c8def7957b4346deaee6d65844108d/comments",
+      "author": {
+        "login": "MiguelRodriguezR",
+        "id": 5733463,
+        "node_id": "MDQ6VXNlcjU3MzM0NjM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5733463?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/MiguelRodriguezR",
+        "html_url": "https://github.com/MiguelRodriguezR",
+        "followers_url": "https://api.github.com/users/MiguelRodriguezR/followers",
+        "following_url": "https://api.github.com/users/MiguelRodriguezR/following{/other_user}",
+        "gists_url": "https://api.github.com/users/MiguelRodriguezR/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/MiguelRodriguezR/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/MiguelRodriguezR/subscriptions",
+        "organizations_url": "https://api.github.com/users/MiguelRodriguezR/orgs",
+        "repos_url": "https://api.github.com/users/MiguelRodriguezR/repos",
+        "events_url": "https://api.github.com/users/MiguelRodriguezR/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/MiguelRodriguezR/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "MiguelRodriguezR",
+        "id": 5733463,
+        "node_id": "MDQ6VXNlcjU3MzM0NjM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/5733463?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/MiguelRodriguezR",
+        "html_url": "https://github.com/MiguelRodriguezR",
+        "followers_url": "https://api.github.com/users/MiguelRodriguezR/followers",
+        "following_url": "https://api.github.com/users/MiguelRodriguezR/following{/other_user}",
+        "gists_url": "https://api.github.com/users/MiguelRodriguezR/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/MiguelRodriguezR/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/MiguelRodriguezR/subscriptions",
+        "organizations_url": "https://api.github.com/users/MiguelRodriguezR/orgs",
+        "repos_url": "https://api.github.com/users/MiguelRodriguezR/repos",
+        "events_url": "https://api.github.com/users/MiguelRodriguezR/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/MiguelRodriguezR/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "5a80569291cd19906d00b197024a819739b77829",
+      "filename": "src/guy.js",
+      "status": "modified",
+      "additions": 6,
+      "deletions": 5,
+      "changes": 11,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/828f5670e7c8def7957b4346deaee6d65844108d/src%2Fguy.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/828f5670e7c8def7957b4346deaee6d65844108d/src%2Fguy.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fguy.js?ref=828f5670e7c8def7957b4346deaee6d65844108d",
+      "patch": "@@ -8,14 +8,15 @@ export default class Guy extends Body {\n     this.element.innerHTML = `\n     <svg id=\"guy\">\n       <g id=\"inner-guy\">\n-        <rect class=\"accent\" x=\"0\" y=\"17\" width=\"24\" height=\"21\"/>\n+        <rect class=\"accent\" x=\"0\" y=\"17\" width=\"26\" height=\"21\"/>\n         <rect id=\"left_foot\" class=\"accent\" x=\"4\" y=\"38\" width=\"6\" height=\"10\"/>\n         <rect id=\"right_foot\" class=\"accent\" x=\"14\" y=\"38\" width=\"6\" height=\"10\"/>\n         <g id=\"head\">\n-          <rect class=\"accent\" x=\"0\" y=\"0\" width=\"26\" height=\"19\"/>\n-          <rect id=\"face\" x=\"4\" y=\"3\" width=\"20\" height=\"14\"/>\n-          <rect class=\"accent\" x=\"9\" y=\"7\" width=\"4\" height=\"4\"/>\n-          <rect class=\"accent\" x=\"17\" y=\"7\" width=\"4\" height=\"4\"/>\n+          <polygon points=\"0 5 13 0 33 5\"/>\n+          <rect class=\"accent\" x=\"0\" y=\"5\" width=\"26\" height=\"29\"/>\n+          <rect id=\"face\" x=\"4\" y=\"5\" width=\"20\" height=\"14\"/>\n+          <rect class=\"accent\" x=\"9\" y=\"12\" width=\"4\" height=\"1\"/>\n+          <rect class=\"accent\" x=\"17\" y=\"12\" width=\"4\" height=\"1\"/>\n         </g>\n       </g>\n     </svg>`"
+    },
+    {
+      "sha": "30a4fecebabbc8f5f6eeef905b829e3969c57872",
+      "filename": "styles.css",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/828f5670e7c8def7957b4346deaee6d65844108d/styles.css",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/828f5670e7c8def7957b4346deaee6d65844108d/styles.css",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/styles.css?ref=828f5670e7c8def7957b4346deaee6d65844108d",
+      "patch": "@@ -1,5 +1,5 @@\n :root {\n-  --accent: #333;\n+  --accent: #BA8F95;\n   --secondary: #fff;\n }\n \n@@ -165,7 +165,7 @@ svg {\n \n @keyframes walk {\n   50% {\n-    transform: translateY(-2px);\n+    transform: translateY(-6px);\n   }\n }\n "
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Recovered originals are kept byte for byte (reference/onoff/SHA256SUMS), so no
+# line-ending conversion whatever core.autocrlf says.
+reference/** -text
+*.bundle binary
+*.zip binary
+*.png binary
+*.jpg binary
+# The vendored game in public/original/ is checked against upstream's LF blobs
+# (specs/upstream.sha256): keep it byte for byte.
+public/original/** text eol=lf
+public/LICENSE text eol=lf
+public/LICENSE-TinyMusic-MIT.txt text eol=lf
+specs/upstream.sha256 text eol=lf
+*.svg text eol=lf

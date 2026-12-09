@@ -1,0 +1,18 @@
+# Tour of the menus and Ego (the default zone). Keys: 32 space, 13 return (fire), 51 '3', 49 '1', 27 escape,
+# 114 'r', 120 x (right), 122 z (left), 59 ';' (up/jump). Times are virtual milliseconds (see shim.c).
+6000 32 down
+6100 32 up
+7000 51 down
+7100 51 up
+8000 49 down
+8100 49 up
+9000 13 down
+9100 13 up
+13000 120 down
+15000 120 up
+15500 59 down
+16500 59 up
+18000 27 down
+18100 27 up
+20000 114 down
+20100 114 up

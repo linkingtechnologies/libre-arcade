@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asylum (1994)</title>
+<style>
+  html, body { margin: 0; background: #000; color: #ccc; font: 14px/1.4 system-ui, sans-serif; }
+  main { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px; }
+  canvas { width: 960px; max-width: 100%; aspect-ratio: 320 / 256; image-rendering: pixelated; background: #000; outline: none; }
+  canvas:focus { outline: 1px solid #333; }
+  p { margin: 0; max-width: 960px; }
+  button { font: inherit; color: #ccc; background: #222; border: 1px solid #555; border-radius: 4px; padding: 2px 10px; cursor: pointer; }
+  .keys { color: #999; }
+  .small { color: #888; font-size: 12px; }
+  .credits { max-width: 960px; width: 100%; }
+  .credits summary { cursor: pointer; }
+  .credits p { margin: 6px 0; }
+  .credits a { color: #9ab; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="screen" width="320" height="256"></canvas>
+  <p id="status" role="status">Loading…</p>
+  <p class="keys" data-en="Z left · X right · ' up · / down · Return fire · digits choose in the menus · Esc quits" data-it="Z sinistra · X destra · ' su · / giù · Invio spara · le cifre scelgono nei menu · Esc esce">Z left · X right · ' up · / down · Return fire · digits choose in the menus · Esc quits</p>
+  <p data-en="Asylum (1994), by Andy Southgate. Three zones of a mind, full of aliens, bombs and weapons." data-it="Asylum (1994), di Andy Southgate. Tre zone di una mente, piene di alieni, bombe e armi.">Asylum (1994), by Andy Southgate. Three zones of a mind, full of aliens, bombs and weapons.</p>
+  <details class="small credits">
+    <summary data-lang="en">Credits</summary>
+    <summary data-lang="it" hidden>Crediti</summary>
+    <div data-lang="en">
+      <p><strong>Asylum</strong> by Andy Southgate (Acorn Archimedes, 1994; BBC BASIC V and ARM assembler). The game files are the author’s, unchanged, in the public domain by his 2002 statement.
+        <a href="http://asylum.acornarcade.com/" target="_blank" rel="noopener noreferrer">The fan site that keeps the source archive</a>.</p>
+      <p>The SDL port by Hugh Robinson (2006&ndash;2009) was consulted for the sound’s numbers.
+        <a href="http://sdl-asylum.sourceforge.net/" target="_blank" rel="noopener noreferrer">Project page</a>.</p>
+      <p>The sound is rebuilt for this version, not the original’s. The game’s own text is the author’s English, or an Italian translation made for this port.</p>
+      <p>JavaScript port and preservation by
+        <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>
+        (GPL-3.0-or-later). Source: <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener noreferrer">github.com/linkingtechnologies/libre-arcade</a>.</p>
+    </div>
+    <div data-lang="it" hidden>
+      <p><strong>Asylum</strong> di Andy Southgate (Acorn Archimedes, 1994; BBC BASIC V e assembler ARM). I file del gioco sono dell’autore, invariati, di pubblico dominio per sua dichiarazione del 2002.
+        <a href="http://asylum.acornarcade.com/" target="_blank" rel="noopener noreferrer">Il sito di appassionati che conserva l’archivio dei sorgenti</a>.</p>
+      <p>Il port SDL di Hugh Robinson (2006&ndash;2009) è stato consultato per i numeri del suono.
+        <a href="http://sdl-asylum.sourceforge.net/" target="_blank" rel="noopener noreferrer">Pagina del progetto</a>.</p>
+      <p>Il suono è ricostruito per questa versione, non è quello originale. I testi del gioco sono in inglese (dell’autore) o in una traduzione italiana fatta per questa versione; il font non ha le lettere accentate, quindi E’ e PIU’ si scrivono con l’apostrofo.</p>
+      <p>Port in JavaScript e conservazione a cura di
+        <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>
+        (GPL-3.0-or-later). Sorgenti: <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener noreferrer">github.com/linkingtechnologies/libre-arcade</a>.</p>
+    </div>
+  </details>
+  <p class="small"><span id="storage"></span> <button id="lang" type="button" title="The game starts again in the other language / Il gioco riparte nell’altra lingua">Italiano</button></p>
+</main>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

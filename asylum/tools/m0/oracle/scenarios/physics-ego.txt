@@ -1,0 +1,16 @@
+# Movement measurements in Ego. After the spawn: a short jump tap, a full held jump, a walk to the right,
+# a 3-frame right tap, and a walk left. Read the per-frame state in trace.tsv.
+6000 32 down
+6100 32 up
+9000 13 down
+9100 13 up
+12000 59 down
+12100 59 up
+16000 59 down
+17500 59 up
+20000 120 down
+21000 120 up
+23000 120 down
+23030 120 up
+25000 122 down
+26000 122 up

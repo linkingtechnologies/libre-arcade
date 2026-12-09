@@ -1,0 +1,159 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+   Toolbar, menus and dialogs added around ONOFF by Libre Arcade, not part
+   of the game; adapted from reversed/public/src/menu.css, the collection's
+   shared toolbar look. The game runs unchanged in the frame below the
+   toolbar and sizes itself to it. */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  /* No scrolling, pinch zoom or double-tap zoom on touch screens; the
+     dialogs scroll on their own (below). */
+  touch-action: none;
+  overscroll-behavior: none;
+  background: #e5e5e5;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#game {
+  position: fixed;
+  top: var(--bar, 3.1rem);
+  left: 0;
+  width: 100%;
+  height: calc(100% - var(--bar, 3.1rem));
+  border: 0;
+  display: block;
+  background: #e5e5e5;
+}
+
+.toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  gap: .48rem;
+  padding: .52rem .68rem;
+  background: #272b31;
+  border-bottom: 1px solid #3b4048;
+  white-space: nowrap;
+  color: #f3f3f3;
+}
+
+.brand { font-weight: 750; margin-right: .28rem; letter-spacing: .12em; text-transform: uppercase; font-size: .95rem; }
+.spacer { flex: 1; }
+
+.toolbar button,
+.toolbarMenu > summary {
+  font: inherit;
+  border: 1px solid #555d68;
+  border-radius: .55rem;
+  background: #333841;
+  color: #fff;
+  padding: .42rem .65rem;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.toolbar button:hover,
+.toolbarMenu > summary:hover { background: #3b414b; }
+.toolbar button:focus-visible,
+.toolbarMenu > summary:focus-visible { outline: 2px solid #b9dfff; outline-offset: 2px; }
+
+.toolbarMenu { position: relative; }
+.toolbarMenu > summary { list-style: none; user-select: none; }
+.toolbarMenu > summary::-webkit-details-marker { display: none; }
+.toolbarMenu > summary::after { content: "\25be"; display: inline-block; margin-left: .4rem; font-size: .72em; opacity: .8; }
+.toolbarMenu[open] > summary::after { transform: rotate(180deg); }
+
+.menuPanel {
+  position: absolute;
+  top: calc(100% + .42rem);
+  left: 0;
+  z-index: 30;
+  display: grid;
+  gap: .45rem;
+  min-width: 10.5rem;
+  padding: .55rem;
+  border: 1px solid #505762;
+  border-radius: .72rem;
+  background: #272c33;
+  box-shadow: 0 14px 40px #0009;
+}
+.menuPanel button { width: 100%; text-align: left; }
+
+dialog {
+  width: min(92vw, 38rem);
+  max-height: 86vh;
+  overflow: auto;
+  border: 1px solid #555d68;
+  border-radius: 1rem;
+  background: #252930;
+  color: #f5f5f5;
+  padding: 1.25rem 1.35rem;
+  box-shadow: 0 20px 70px #000a;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+dialog::backdrop { background: #000a; }
+dialog { touch-action: pan-y; overscroll-behavior: contain; }
+dialog h2 { margin: .2rem 2rem .3rem 0; }
+dialog a { color: #b9dfff; }
+.close { float: right; border: 0; background: transparent; color: inherit; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+
+/* Touch buttons (src/touch.js). body[data-touch] says where they go:
+   below the picture (the frame shrinks to it), beside it, or over it. */
+.touchControls[hidden] { display: none; }
+.touchCluster {
+  position: fixed;
+  z-index: 1000;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  gap: 12px;
+}
+.touchLeft { left: calc(12px + env(safe-area-inset-left, 0px)); }
+.touchRight { right: calc(12px + env(safe-area-inset-right, 0px)); }
+.touchCluster button {
+  width: var(--touch-size, 64px);
+  height: var(--touch-size, 64px);
+  border: 2px solid #333;
+  border-radius: 50%;
+  background: #f4f4f4;
+  color: #333;
+  font: 700 calc(var(--touch-size, 64px) * .34) system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1;
+  padding: 0;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.touchCluster button.pressed { background: #333; color: #f4f4f4; }
+body[data-touch="below"] #game { height: var(--frame-height); }
+body[data-touch="beside"] .touchLeft { left: calc((var(--touch-side) - 2 * var(--touch-size) - 12px) / 2); }
+body[data-touch="beside"] .touchRight { right: calc((var(--touch-side) - 2 * var(--touch-size) - 12px) / 2); }
+body[data-touch="over"] .touchCluster { opacity: .55; }
+
+@media (max-width: 640px) {
+  .toolbar { padding: .42rem; gap: .38rem; }
+  .toolbar button, .toolbarMenu > summary { padding: .38rem .52rem; }
+  .menuPanel { position: fixed; top: 3.35rem; left: .45rem; right: .45rem; width: auto; min-width: 0; }
+}
+@media (max-width: 430px) { .brand { display: none; } }
+
+/* Level menu, editor dialogs. */
+.levelPanel { min-width: 15rem; max-height: calc(100vh - 5rem); overflow: auto; }
+.levelPanel hr { border: 0; border-top: 1px solid #505762; margin: .1rem 0; width: 100%; }
+.levelPanel .note { margin: .2rem; font-size: .85rem; color: #d8c58a; max-width: 15rem; white-space: normal; }
+.spikeRow { display: grid; grid-template-columns: repeat(2, 1fr); gap: .45rem; }
+.menuPanel button:disabled { opacity: .45; cursor: default; }
+.menuPanel button[aria-pressed="true"] { background: #b9dfff; color: #1c2229; }
+dialog h3 { margin: 1rem 0 .2rem; font-size: 1rem; }
+dialog ul { margin: .2rem 0; padding-left: 1.2rem; }
+dialog li { margin: .35rem 0; line-height: 1.35; }
+#shareLink { width: 100%; box-sizing: border-box; font: inherit; padding: .5rem; border-radius: .5rem; border: 1px solid #555d68; background: #1c2026; color: #f5f5f5; }
+#shareDialog button { font: inherit; border: 1px solid #555d68; border-radius: .55rem; background: #333841; color: #fff; padding: .42rem .65rem; cursor: pointer; }
+#copyStatus { margin-left: .5rem; }
+/* The touch buttons are for playing: in the editor the Level menu is the tool bar. */
+.touchControls[data-screen="editor"] { display: none; }

@@ -1,0 +1,21 @@
+{
+  "name": "asylum",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Asylum (Andy Southgate, Acorn Archimedes, 1994), ported to the browser from its BBC BASIC V and ARM source and checked against the shipped program running on an ARM2 emulator.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 8098",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs game 8098",
+    "test": "node --test test/*.test.mjs tools/m2b/test/*.test.mjs",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "eslint": "9.39.4",
+    "globals": "14.0.0"
+  },
+  "license": "GPL-3.0-or-later"
+}

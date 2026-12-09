@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Generated build output (npm run build, from M2)
+/game/
+
+# Local Claude Code session/runtime metadata
+.claude/
+
+# Acorn distributions kept for comparison only, not redistributed: each holds files the 2002 public-domain
+# declaration does not cover (launch glue; in 2.02 also 2006 level cells of unknown authorship). Their hashes and full
+# listings are committed (docs/m0/SOURCE-MANIFEST.json, evidence/m0/archive-listings/).
+/reference/original-acorn-2.01/
+/reference/original-acorn-2.02/
+
+# Reserved for snapshots of later forks (GPL, consulted only, never vendored).
+/reference/later-ports/
+
+.DS_Store
+Thumbs.db

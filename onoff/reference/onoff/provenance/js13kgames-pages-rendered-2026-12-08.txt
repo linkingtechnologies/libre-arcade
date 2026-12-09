@@ -1,0 +1,524 @@
+===== https://js13kgames.com/2018/games/onoff
+(rendered text, headless Chrome, 2026-12-08T15:27:29.110Z)
+
+js13kGames
+2018
+2
+online
+CTRL+K
+GamesExpertsPartnersPrizesRules
+ LOG IN
+Games
+2018
+ONOFF
+PLAY
+AUTHORS
+Daniel Marino
+Brad Dunbar
+CATEGORIES
+Desktop
+GENRES
+Platformer, Puzzle
+CODE
+Source
+12.05KB
+READ
+Post-mortem
+213
+Star
+Share
+
+Navigate through 25 brain-teasing levels in this fast-paced, hand-crafted platformer. You’ll dodge spikes, jump over pits, and toggle between dimensions.
+
+Create and share your own levels Gamepad support (your mileage may vary)! Custom game engine and physics Custom design and music/sfx
+
+6.
+Overall rank
+6 / 150
+TECHNICAL
+171.
+Size
+12,340 bytes
+14.
+Efficiency
+3.1 / 3.72
+JavaScript
+66.7%
+HTML
+28.7%
+CSS
+4.0%
+Shell
+0.6%
+FEEDBACK
+OCTOBER 5, 2018
+
+What an amazing game!! Addictive fun, with simple elegance and a fantastic difficulty curve. The addition of a level editor gives me butterflies. I’m in love
+
+Jimmy Joe McGurlExpert
+OCTOBER 4, 2018
+
+so fun and fast and HARD in a good way! great work.
+
+Christer KaitilaExpert
+McFunkypants
+OCTOBER 3, 2018
+
+Wow! This was a hard game. I’m always drawn in to platformers in jams though, I love a good puzzle mechanic. This was fun! 133 deaths in all, had a few moments where I was definitely on the verge of quitting though! Haha. I’d love to see this expanded a bit - maybe a more forgiving control system for some of the jumping-then-switching levels, and possibly some extra mechanics - other objects that react to the switch, or a timer that auto-switches every few seconds!
+
+Mike CookExpert
+gamesbyangelina
+OCTOBER 3, 2018
+
+Very addictive & torturing game at the same time ;-)
+
+Abiyasa SuhardiExpert
+abiyasa
+SEPTEMBER 30, 2018
+
+Good game concept. Pretty hard to master, if you ask me. You could implement different levels of difficulty, that would map to different game speeds. Slower game is easier. Right now the default is kinda hard for the more advanced levels. Original concept, aligned with the contest theme. Good job!
+
+Pedro FortunaExpert
+pfortuna
+js13kGames
+Gamedev.js Weekly
+Curated newsletter about web game development
+SUBSCRIBE
+Competition
+Games
+Experts
+Partners
+Prizes
+Rules
+Community
+Resources
+Blog
+Shop
+Contact
+© 2018 js13kGames & authors
+Powered by Cloudflare Workers
+
+===== https://js13kgames.com/2018
+(rendered text, headless Chrome, 2026-12-08T15:27:33.490Z)
+
+js13kGames
+2018
+2
+online
+CTRL+K
+GamesExpertsPartnersPrizesRules
+ LOG IN
+Competition
+Js13kGames
+
+js13kGames is a web game development competition known for its 13KB size limit. We jam from 13 August, 13:00 CEST to 13 September, 13:00 CEST — each year since 2012. The theme was Offline.
+
+Winners can claim more than 30 000 USD in prizes, along with custom js13kGames t-shirts and swag. Each year, shipped worldwide, for free. Please help keep it all going via PayPal — thank you!
+
+We are celebrating
+CHECK OUT THE WINNERS
+Resources
+Blog
+Slack
+Discord
+DAILY GAME
+Key Battle
+Kushagra Gour
+CATEGORY
+WebXR
+CATEGORY
+Online
+OCTOBER 6, 2018
+On judging and the feedback issues
+SEPTEMBER 26, 2018
+Judging extended
+SEPTEMBER 21, 2018
+Community Awards are up!
+WINNERS
+overall
+UNDERRUN
+Dominic Szablewski
+Systems Offline
+Katherine Stark
+Raven
+Elliot Nelson
+konnekt
+monsterkodi
+The Chroma Incident
+Ryan Malm
+ONOFF
+Daniel Marino and Brad Dunbar
+Exo
+Jack Oatley and Anton K.
+Offline Paradise
+Pim Schreurs
+Off The Line
+Bryan Perfetto
+Re-Wire
+Jan Mankopf
+Enmeshed
+Mark Barr
+ISP
+Michael Wolken-Möhlmann
+LOGOUT
+Michał Budzyński and Stanisław Małolepszy
+Disconnected
+Nick Shillingford
+Everyone's Sky
+Rémi Vansteelandt
+Planetfall
+Ian Chiao
+Risky Nav
+Sebastian Dorn
+Submersible Warship 2063
+Jerome Lecomte
+How I Saved the Internet
+Gérôme Levoux and Josselin Tillay-Doledec
+Enjoy The Sunshine (Get Offline!)
+Eoin McGrath
+Offline Search - The Game!
+David Storey
+Predestine
+satanas
+Connection Defender
+Brian Douglas
+go OFFLINE
+Bartek Szopka
+Faraday cage Rampage
+Artur Augusto Martins
+__OFF_THE_LINE__
+Jesús Olmos
+Convo IRL
+Matt McKenna
+Planet Figadore has gone OFFLINE
+Jasper Renow-Clarke
+Offline puzzles
+Alexander Dunin
+Keep-Alive
+Surbhi Mahajan
+Service Provider
+Star-Crasher
+Envisionator
+Stay Off The Red Line
+Hold On
+lost packet
+System Crawler
+You were disconnected
+Off Line
+All Systems Offline
+welcome to the cyberspace
+The Matr13k
+Hans Fixes the Internet
+This game has a random title
+envelope
+[Hoverla]
+JS13K Battlegrounds
+Richy the squeaker boy
+Bulletcraft
+When my vpn goes offline...
+Earth that was
+America Offline
+Silent network
+Gunturion (Shoot the purple buildings)
+Bellwoods
+I Must Call My Grandmother
+Internet Quest
+Loadshedding
+Gib
+You have to get off line
+Space Force
+Disconnect Maze
+Audio Dash
+Disconnect
+SPACECRAFT
+Interplanetary Postal Service
+Storm Surge
+The Void is Online
+Angry Cleaning Robot
+Energy Drink
+charged
+Close To Me
+The Mail
+Sand
+Avoid Being Hit
+Super++ Section
+Mulligan's Island
+Key Sprinter 13k
+Offweb
+Geoquiz 2
+Can you hear me?
+Certified Professional
+SYSTEMS
+Key Battle
+Peaceful Forest Walk
+Connect
+Captain Katamov
+Misconnected
+Pipes Rush
+Zurbo
+Pronto
+Fiber Optic
+Cable Maze
+Ranger Down
+Cable in forest
+Wander
+Castle Escape
+Quest of Tod
+The Analyser
+Take the network offline!
+Network Offline
+Watashi no shashin
+Shutdown
+Maps Off!
+ArcherFire: Duet of Aces
+Dinoffline
+Rain Bow
+Offlab
+Bo the dog
+Chicken on a Line
+Offline Dinosaur Game
+data_center
+Singularity
+1024 Moves
+Ladies Man
+Balance
+Hotspot Lovers
+Labi
+B1ack0ut
+CD2 Offline
+Zero Distraction
+Stay Off the Line!
+Storm Of The Chaos Bane
+NetShark
+THE CORE
+Off The Lines
+ICE-X
+Welcome to Cyberspace
+Cloudapocalypsis now: the learning of machines
+Alone in darkness
+They Follow
+Astro Miners
+WIRED
+Starship Toggle
+Together Again
+Pipe Net
+Offline Mobile Gear
+Goblin Tower 13k
+Planet: Offline
+FKnight
+ProjectConnect
+Cat Out!
+DOWNLOAD!!!
+Packet Thief
+Robot Coder
+Blasting Shrapnel
+Escape! Room
+Emoji Swap
+DISCONN3!CTED
+Fluffline
+WINNERS
+mobile
+Planetfall
+Ian Chiao
+Enjoy The Sunshine (Get Offline!)
+Eoin McGrath
+go OFFLINE
+Bartek Szopka
+__OFF_THE_LINE__
+Jesús Olmos
+Convo IRL
+Matt McKenna
+envelope
+xem, nghia and O. Zattoni
+[Hoverla]
+Viktor Uhryn
+America Offline
+Jordan Watkins
+Bellwoods
+Matt DesLauriers
+I Must Call My Grandmother
+LuisQuin
+Loadshedding
+Logan Neyt
+You have to get off line
+Mark Vasilkov
+Space Force
+Keith Karnage
+Audio Dash
+Steven Lambert
+SPACECRAFT
+Csaba Csecskedi
+Avoid Being Hit
+Nandi
+Offweb
+Digital Resistance
+Geoquiz 2
+xem and nghia
+Peaceful Forest Walk
+4onen
+Pipes Rush
+Jorge Rubiano
+Ranger Down
+Nik Coughlin
+Quest of Tod
+Samir Hodzic
+Network Offline
+Luke Cann
+Pronto
+Markus Fisch
+Shutdown
+Simon Goldin
+Chicken on a Line
+Martin Hentschel
+Singularity
+Frank Mitchell
+Ladies Man
+Erdem Gönül
+Balance
+Kaisei Fukaya
+Zero Distraction
+Colin van Eenige
+Storm Of The Chaos Bane
+Off The Lines
+ICE-X
+Cloudapocalypsis now: the learning of machines
+Offline Mobile Gear
+Together Again
+FKnight
+Packet Thief
+Robot Coder
+Sushi Kitchen
+WINNERS
+community
+UNDERRUN
+Dominic Szablewski
+The Chroma Incident
+Ryan Malm
+Bellwoods
+Matt DesLauriers
+Everyone's Sky
+Rémi Vansteelandt
+ONOFF
+Daniel Marino and Brad Dunbar
+JS13K Battlegrounds
+Cody Ebberson
+Re-Wire
+Jan Mankopf
+Envisionator
+Donitz
+Exo
+Jack Oatley and Anton K.
+Hans Fixes the Internet
+madmarcel
+Hold On
+Andrew James Adams
+Systems Offline
+Katherine Stark
+konnekt
+monsterkodi
+[Hoverla]
+Viktor Uhryn
+1024 Moves
+Brégeau
+Geoquiz 2
+xem and nghia
+Quest of Tod
+Samir Hodzic
+Wander
+razh
+Bulletcraft
+Kamil Misiowiec
+go OFFLINE
+Bartek Szopka
+SPACECRAFT
+Csaba Csecskedi
+Off The Line
+Bryan Perfetto
+Robo Galactic Shooter
+Ashish Bardhan
+Gib
+Attila Horváth
+Offline Paradise
+Pim Schreurs
+Castle Escape
+Stuart Lee
+Planetfall
+Ian Chiao
+The Matr13k
+Giovanny Beltrán
+__OFF_THE_LINE__
+Jesús Olmos
+Stay Off The Red Line
+James
+Emoji Swap
+Enmeshed
+Interplanetary Postal Service
+They Follow
+Raven
+Zurbo
+Keep-Alive
+Anti_Virus
+Cat Out!
+Planet Figadore has gone OFFLINE
+Planet-X
+Ranger Down
+Submersible Warship 2063
+You Are Offline
+You have to get off line
+All Systems Offline
+Connection Defender
+ISP
+Man on Wire
+Offline Dinosaur Game
+Sum It Up
+Earth that was
+Pronto
+Convo IRL
+envelope
+Gunturion (Shoot the purple buildings)
+Key Battle
+Line of Fire
+I Must Call My Grandmother
+Twisty Polyhedra
+Robot Coder
+Storm Of The Chaos Bane
+Service Provider
+Audio Dash
+Offweb
+Enjoy The Sunshine (Get Offline!)
+Call Center Mess
+Dinoffline
+DISCONN3!CTED
+Keep them OFF the LINE
+Richy the squeaker boy
+Silent network
+SpaceDucts!
+This game has a random title
+When my vpn goes offline...
+You were disconnected
+Faraday cage Rampage
+ICE-X
+Sushi Kitchen
+Captain Katamov
+LOGOUT
+FRIENDS WE COUNT ON
+Partners
+PARTNERS
+SUPPORTERS
+js13kGames
+Gamedev.js Weekly
+Curated newsletter about web game development
+SUBSCRIBE
+Competition
+Games
+Experts
+Partners
+Prizes
+Rules
+Community
+Resources
+Blog
+Shop
+Contact
+© 2018 js13kGames & authors
+Powered by Cloudflare Workers

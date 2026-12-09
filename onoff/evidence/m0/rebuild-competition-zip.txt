@@ -1,0 +1,28 @@
+# Rebuild of the js13kGames 2018 competition zip from source (2026-12-08)
+source: starzonmyarmz/js13k-2018 @ 43db207f43576a1c4d7b8ef4976d3eb0326fbe6a
+node v24.20.0, npm 11.19.0, npm ci --ignore-scripts from the committed package-lock.json
+rollup 0.65.0
+uglify-es 3.3.9
+html-minifier 3.5.20
+cssnano 4.1.0
+postcss-cli 6.0.0
+
+commands: the steps of bin/build, minus zip/unzip:
+  postcss styles.css > out/styles.css
+  html-minifier --collapse-whitespace --remove-comments --remove-attribute-quotes --remove-optional-tags --remove-tag-whitespace index.html > out/index.html
+  rollup -f es index.js | uglifyjs -cm --toplevel > out/index.js
+
+sha256 of the rebuilt files:
+9e4f55b8a9f7afce9a492895e9b070d6bb78c97034941d888c65d025a6309122 *index.html
+5cee6d91099bf9b7ba1e603d6e98ea4a5f81ae9b0cd0e4be4bf76156958c8894 *index.js
+9563ac533c4924dcbbb01ed2528c58af6a947d0d48eb72fc6e9580ae21f93ce3 *styles.css
+
+sha256 of the files inside reference/onoff/competition-release/game.zip (onoff/...):
+9e4f55b8a9f7afce9a492895e9b070d6bb78c97034941d888c65d025a6309122 *index.html
+5cee6d91099bf9b7ba1e603d6e98ea4a5f81ae9b0cd0e4be4bf76156958c8894 *index.js
+9563ac533c4924dcbbb01ed2528c58af6a947d0d48eb72fc6e9580ae21f93ce3 *styles.css
+
+result: all three files byte-identical (cmp).
+
+game files differ between 43db207 and cb1e2e4 (HEAD)?
+(empty line above = no differences outside README.md, LICENSE, refs/)

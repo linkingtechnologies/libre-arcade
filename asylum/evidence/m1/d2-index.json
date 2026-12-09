@@ -1,0 +1,10643 @@
+{
+ "source": "Asylum/Asylum/!Asylum/Sources/D2 + tools/m1/d2-shipped-patch.json (assembles to the shipped GameCode)",
+ "labelCount": 738,
+ "routineCount": 263,
+ "lastAssembledLine": 60415,
+ "routines": [
+  {
+   "name": "init",
+   "line": 2050,
+   "endLine": 2549,
+   "offset": "0x00000",
+   "reachedBy": [
+    "entry"
+   ],
+   "calls": [
+    "gethandlers",
+    "vduread",
+    "switchbank",
+    "switchfspbank",
+    "checkifarm3",
+    "getfiles",
+    "setdefaults",
+    "loadconfig",
+    "prelude",
+    "scorezero",
+    "options",
+    "getlevelfiles",
+    "game",
+    "showhighscore",
+    "permitid",
+    "losehandlers"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [
+    "FastSpr_GetAddress",
+    "OS_RemoveCursors",
+    "OS_Byte",
+    "BodgeMusic_Stop",
+    "BodgeMusic_Start",
+    "Sound_QTempo",
+    "BodgeMusic_Volume"
+   ],
+   "random": [],
+   "labels": [
+    "playloop",
+    "zonedone",
+    "abort",
+    "varstr",
+    "restoreR12",
+    "notgotlevel",
+    "endmes"
+   ]
+  },
+  {
+   "name": "game",
+   "line": 2550,
+   "endLine": 3274,
+   "offset": "0x00154",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipetexttab",
+    "setup",
+    "switchcolch",
+    "startmessage",
+    "findplayer",
+    "getarms",
+    "zonecheatread",
+    "restartplayer",
+    "showgamescreen",
+    "plmove",
+    "bonuscheck",
+    "fuelairproc",
+    "moval",
+    "project",
+    "bullets",
+    "alfire",
+    "wakeupal",
+    "mazeplot",
+    "playerplot",
+    "bonusplot",
+    "scoreadd",
+    "showstrength",
+    "texthandler",
+    "seeifdead",
+    "makesounds",
+    "cheatread",
+    "scorewipe",
+    "showscore",
+    "switchbankins",
+    "switchfspbank",
+    "escapehandler",
+    "loadzone",
+    "prepstrength"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "BodgeMusic_Start",
+    "BodgeMusic_Volume",
+    "Blitz_Wait",
+    "Blitz_ScreenExpand",
+    "Blitz_SmallRetrieve",
+    "OS_ReadEscapeState",
+    "BodgeMusic_Stop"
+   ],
+   "random": [],
+   "labels": [
+    "zonerestart",
+    "mainrestart",
+    "mainloop",
+    "rate50link",
+    "rateskip",
+    "switchzone",
+    "playerdead"
+   ]
+  },
+  {
+   "name": "switchcolch",
+   "line": 3275,
+   "endLine": 3374,
+   "offset": "0x00358",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "switchbank",
+   "line": 3375,
+   "endLine": 3409,
+   "offset": "0x0039c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init",
+    "showtext",
+    "escapehandler",
+    "showlives",
+    "prelude",
+    "showhst"
+   ],
+   "swis": [
+    "Blitz_ScreenExpand"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "switchbankins",
+   "line": 3410,
+   "endLine": 3534,
+   "offset": "0x003b4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [
+    "OS_Byte",
+    "Blitz_ScreenRetrieve"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "switchfspbank",
+   "line": 3535,
+   "endLine": 3564,
+   "offset": "0x003f8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init",
+    "game",
+    "showtext",
+    "escapehandler",
+    "showlives",
+    "prelude",
+    "showhst"
+   ],
+   "swis": [
+    "FastSpr_ScreenBank"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "makesounds",
+   "line": 3565,
+   "endLine": 3919,
+   "offset": "0x00408",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [
+    "Stasis_Link",
+    "Sound_Control",
+    "Sound_Stereo",
+    "Stasis_VolSlide",
+    "Stasis_PitchSlide"
+   ],
+   "random": [],
+   "labels": [
+    "loop50",
+    "nosetvolslide",
+    "nosetpitchslide",
+    "soundmade",
+    "soundskip"
+   ]
+  },
+  {
+   "name": "bidforsoundforce",
+   "line": 3920,
+   "endLine": 3964,
+   "offset": "0x00508",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "bidforsound",
+   "line": 3965,
+   "endLine": 4354,
+   "offset": "0x0051c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "makebul",
+    "seestars",
+    "explocreate",
+    "atomexplogo",
+    "alspinfire",
+    "alspinpowerfire",
+    "alshoot",
+    "alshootfast",
+    "alshootnutterplus",
+    "alshootnuttermental",
+    "alshootmental",
+    "plmove",
+    "telep",
+    "playerfire",
+    "dofire",
+    "launchrocket",
+    "weaponcheck",
+    "procatom",
+    "bonusobjgot",
+    "bonuslim",
+    "bonusnumb"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "bidforexplo",
+    "soundclaim"
+   ]
+  },
+  {
+   "name": "showtext",
+   "line": 4355,
+   "endLine": 4389,
+   "offset": "0x00634",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "texthandler",
+    "switchbank",
+    "switchfspbank"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "escapehandler",
+    "options",
+    "soundfillin",
+    "selectkey",
+    "prelude",
+    "showloading",
+    "badlevelload",
+    "writediscname",
+    "showhighscore"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "texthandler",
+   "line": 4390,
+   "endLine": 4474,
+   "offset": "0x00648",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "textproc"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "showtext",
+    "escapehandler",
+    "prelude",
+    "showhst"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopa6"
+   ]
+  },
+  {
+   "name": "textproc",
+   "line": 4475,
+   "endLine": 4704,
+   "offset": "0x0067c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "texthandler"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopb1",
+    "loopa7",
+    "textdone",
+    "textdelete"
+   ]
+  },
+  {
+   "name": "message",
+   "line": 4705,
+   "endLine": 4859,
+   "offset": "0x00718",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "startmessage",
+    "deathmessage",
+    "cheatread",
+    "weaponcheck",
+    "sortbonus",
+    "bonus1",
+    "escapehandler",
+    "restartplayer",
+    "options",
+    "soundfillin",
+    "selectkey",
+    "prelude",
+    "showloading",
+    "badlevelload",
+    "showerror",
+    "showerrorok",
+    "writediscname",
+    "showhighscore",
+    "showhst"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopa8",
+    "messageproc",
+    "loopb0"
+   ]
+  },
+  {
+   "name": "startmessage",
+   "line": 4860,
+   "endLine": 4899,
+   "offset": "0x0077c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "startmess"
+   ]
+  },
+  {
+   "name": "deathmessage",
+   "line": 4900,
+   "endLine": 4959,
+   "offset": "0x007ac",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "seeifdead"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "deathmess"
+   ]
+  },
+  {
+   "name": "alfire",
+   "line": 4960,
+   "endLine": 5429,
+   "offset": "0x00810",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "makebul"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "nofoundtarget",
+    "foundtarget"
+   ]
+  },
+  {
+   "name": "bullets",
+   "line": 5430,
+   "endLine": 5509,
+   "offset": "0x0096c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "foundbul"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop71"
+   ]
+  },
+  {
+   "name": "foundbul",
+   "line": 5510,
+   "endLine": 6384,
+   "offset": "0x0099c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bullets"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "bulnoacc",
+    "bulnohome",
+    "bulhitins",
+    "bulhit",
+    "bulhitcont",
+    "nobultarget",
+    "bulnodestroy",
+    "buldestroy",
+    "splittab",
+    "bulsplit",
+    "loop75",
+    "bulletkill"
+   ]
+  },
+  {
+   "name": "makebul",
+   "line": 6385,
+   "endLine": 6874,
+   "offset": "0x00c20",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alfire",
+    "foundbul",
+    "alspinfire",
+    "alspinpowerfire",
+    "alshoot",
+    "alshootfast",
+    "alshootnutterplus",
+    "alshootnuttermental",
+    "alshootmental",
+    "platfire",
+    "platsurefire"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop72",
+    "loop69",
+    "foundmakebul",
+    "loop68",
+    "nozapsound"
+   ]
+  },
+  {
+   "name": "project",
+   "line": 6875,
+   "endLine": 6954,
+   "offset": "0x00d68",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "foundproj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop41"
+   ]
+  },
+  {
+   "name": "foundproj",
+   "line": 6955,
+   "endLine": 8744,
+   "offset": "0x00d98",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bulcolcheck",
+    "explogo",
+    "destroy",
+    "elecdestroy",
+    "makeobj",
+    "explogomaybe",
+    "explogonopyro",
+    "explogonopyroquiet",
+    "makeproj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "project"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "projnoacc",
+    "projhitins",
+    "projhit",
+    "projhitcont",
+    "nospcrumble",
+    "projdestroy",
+    "projoffscr",
+    "atomrocket",
+    "atomdest",
+    "noelecatom",
+    "elecatom",
+    "noelecatom2",
+    "notreasatom",
+    "projhital",
+    "causeexplo",
+    "causeexplonopyro",
+    "causeexplobullet",
+    "projsplittab",
+    "projsplit",
+    "loop76",
+    "rocketbursttab",
+    "rocketsplit",
+    "rocketburst",
+    "loop77",
+    "rocketpair"
+   ]
+  },
+  {
+   "name": "makeproj",
+   "line": 8745,
+   "endLine": 8984,
+   "offset": "0x01270",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj",
+    "playerfire",
+    "dofire",
+    "launchrocket"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop42",
+    "loop43",
+    "foundmakeproj",
+    "loop45"
+   ]
+  },
+  {
+   "name": "softmakeobj",
+   "line": 8985,
+   "endLine": 9139,
+   "offset": "0x01310",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "fuelairproc",
+    "embercreate"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "softloop"
+   ]
+  },
+  {
+   "name": "makeobj",
+   "line": 9140,
+   "endLine": 9359,
+   "offset": "0x01374",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj",
+    "seeifdead",
+    "dowakeup",
+    "plcolcheck",
+    "plmove",
+    "plattoobjins",
+    "weaponcheck",
+    "normalbomb",
+    "addbonus",
+    "bonusnumb",
+    "destroy",
+    "shoottarget",
+    "dodeletepoint"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop52",
+    "loop53",
+    "foundmakeal"
+   ]
+  },
+  {
+   "name": "seestars",
+   "line": 9360,
+   "endLine": 9774,
+   "offset": "0x0140c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "playerplot"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "elecsound"
+   ]
+  },
+  {
+   "name": "seeifdead",
+   "line": 9775,
+   "endLine": 9959,
+   "offset": "0x01530",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makeobj",
+    "deathmessage"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "wipearea",
+   "line": 9960,
+   "endLine": 10089,
+   "offset": "0x015b4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "scorewipe"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "wipetest"
+   ]
+  },
+  {
+   "name": "wipearearead",
+   "line": 10090,
+   "endLine": 10219,
+   "offset": "0x01610",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "scorewiperead"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "wipetest2"
+   ]
+  },
+  {
+   "name": "scorewipe",
+   "line": 10220,
+   "endLine": 10264,
+   "offset": "0x0166c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipearea"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "scorewiperead",
+   "line": 10265,
+   "endLine": 10309,
+   "offset": "0x01688",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipearearead"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showgamescreen"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "showscore",
+   "line": 10310,
+   "endLine": 10509,
+   "offset": "0x016a4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "releaseclip"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "screensave"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "score10mil",
+    "loop36",
+    "scoreskip"
+   ]
+  },
+  {
+   "name": "scoreadd",
+   "line": 10510,
+   "endLine": 10759,
+   "offset": "0x01728",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop37",
+    "scoreaddskip",
+    "loop38"
+   ]
+  },
+  {
+   "name": "showstrength",
+   "line": 10760,
+   "endLine": 11364,
+   "offset": "0x017d4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [
+    "lifeseed1",
+    "lifeseed2"
+   ],
+   "labels": [
+    "nolager",
+    "loop31",
+    "loop32",
+    "writeblue",
+    "loop35",
+    "loop34",
+    "writemaskedlife",
+    "loop33"
+   ]
+  },
+  {
+   "name": "fuelairproc",
+   "line": 11365,
+   "endLine": 11729,
+   "offset": "0x01974",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "softmakeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop22",
+    "skipfuelair",
+    "fuelprocdone",
+    "noobject"
+   ]
+  },
+  {
+   "name": "explogonopyro",
+   "line": 11730,
+   "endLine": 11754,
+   "offset": "0x01a68",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explocreate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj",
+    "normalbomb",
+    "bonus1"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "explogonopyroquiet",
+   "line": 11755,
+   "endLine": 11779,
+   "offset": "0x01a74",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explocreatequiet"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj",
+    "playerfire"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "explogoquiet",
+   "line": 11780,
+   "endLine": 11809,
+   "offset": "0x01a80",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explocreatequiet",
+    "embercreate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "atomexplogo",
+    "playerfire"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "explogomaybe",
+   "line": 11810,
+   "endLine": 11864,
+   "offset": "0x01a90",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explocreate",
+    "embercreate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "explogo",
+   "line": 11865,
+   "endLine": 11894,
+   "offset": "0x01ab4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explocreate",
+    "embercreate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj",
+    "hamsterspecial",
+    "blowup",
+    "limr2",
+    "normalbomb",
+    "shoottarget"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "explocreate",
+   "line": 11895,
+   "endLine": 12049,
+   "offset": "0x01ac4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "explogonopyro",
+    "explogomaybe",
+    "explogo"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noexplosound"
+   ]
+  },
+  {
+   "name": "explocreatequiet",
+   "line": 12050,
+   "endLine": 12124,
+   "offset": "0x01b30",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "explogonopyroquiet",
+    "explogoquiet"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noobjectins"
+   ]
+  },
+  {
+   "name": "embercreate",
+   "line": 12125,
+   "endLine": 12199,
+   "offset": "0x01b60",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "softmakeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "explogoquiet",
+    "explogomaybe",
+    "explogo"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "atomexplogo",
+   "line": 12200,
+   "endLine": 12469,
+   "offset": "0x01b8c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explogoquiet",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "atombomb"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noatomsound"
+   ]
+  },
+  {
+   "name": "screenwakeup",
+   "line": 12470,
+   "endLine": 12599,
+   "offset": "0x01c54",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "linecheck"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "dotelep",
+    "restartplayer"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopa4"
+   ]
+  },
+  {
+   "name": "linecheck",
+   "line": 12600,
+   "endLine": 12664,
+   "offset": "0x01cb0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "dowakeup"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "screenwakeup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopa3"
+   ]
+  },
+  {
+   "name": "wakeupal",
+   "line": 12665,
+   "endLine": 12809,
+   "offset": "0x01cd8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "boxcheck"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "boxcheck",
+   "line": 12810,
+   "endLine": 12914,
+   "offset": "0x01d44",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "dowakeup"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "wakeupal"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop80",
+    "wakeinsert",
+    "badalmarker"
+   ]
+  },
+  {
+   "name": "dowakeup",
+   "line": 12915,
+   "endLine": 13059,
+   "offset": "0x01d80",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "backtranslate",
+    "makeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "linecheck",
+    "boxcheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "savevalid"
+   ]
+  },
+  {
+   "name": "saveal",
+   "line": 13060,
+   "endLine": 13304,
+   "offset": "0x01de4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "procsaveal"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "sl8"
+   ]
+  },
+  {
+   "name": "procsaveal",
+   "line": 13305,
+   "endLine": 13389,
+   "offset": "0x01e94",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "saveal"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "restoreal",
+   "line": 13390,
+   "endLine": 13534,
+   "offset": "0x01ed0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipealtab"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "sl1",
+    "restored"
+   ]
+  },
+  {
+   "name": "moval",
+   "line": 13535,
+   "endLine": 13789,
+   "offset": "0x01f34",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "procal"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "l8"
+   ]
+  },
+  {
+   "name": "procal",
+   "line": 13790,
+   "endLine": 14119,
+   "offset": "0x01fe8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "moval"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noaloffscr",
+    "aljumptab",
+    "t"
+   ]
+  },
+  {
+   "name": "aljerr",
+   "line": 14120,
+   "endLine": 14179,
+   "offset": "0x020dc",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "aloffscr"
+   ]
+  },
+  {
+   "name": "alienwander",
+   "line": 14180,
+   "endLine": 14319,
+   "offset": "0x020f8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien2",
+    "alien3",
+    "alien5",
+    "alien6",
+    "alien7",
+    "alien8",
+    "alien9",
+    "alien10"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "almightjumpins"
+   ]
+  },
+  {
+   "name": "jumpyalwander",
+   "line": 14320,
+   "endLine": 14359,
+   "offset": "0x0215c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien4"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "alienwanderfly",
+   "line": 14360,
+   "endLine": 14444,
+   "offset": "0x02174",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien11",
+    "alien12",
+    "alien13"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alienwandernojump",
+   "line": 14445,
+   "endLine": 14974,
+   "offset": "0x021ac",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien1"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "alienstopped",
+    "alienstoppedfly",
+    "flyup",
+    "flyupdown",
+    "almightjump",
+    "alpossjump",
+    "almightwelljump"
+   ]
+  },
+  {
+   "name": "alientestplat",
+   "line": 14975,
+   "endLine": 15024,
+   "offset": "0x02300",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "plattoobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien2",
+    "alien3",
+    "alien4",
+    "alien5",
+    "alien6",
+    "alien7",
+    "alien8",
+    "alien9",
+    "alien10"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "decoration",
+   "line": 15025,
+   "endLine": 15269,
+   "offset": "0x02320",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "contracting"
+   ]
+  },
+  {
+   "name": "extender",
+   "line": 15270,
+   "endLine": 15649,
+   "offset": "0x023cc",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "plcolcheck"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "nostopextend"
+   ]
+  },
+  {
+   "name": "alien1",
+   "line": 15650,
+   "endLine": 16044,
+   "offset": "0x02518",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwandernojump",
+    "bulcolchaddshort",
+    "plcolcheck",
+    "alsleep"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "alien2",
+   "line": 16045,
+   "endLine": 16429,
+   "offset": "0x02638",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "alien3",
+   "line": 16430,
+   "endLine": 16834,
+   "offset": "0x0274c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alshoot"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alien4",
+   "line": 16835,
+   "endLine": 17454,
+   "offset": "0x02878",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "jumpyalwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alspinfire"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop81"
+   ]
+  },
+  {
+   "name": "alien5",
+   "line": 17455,
+   "endLine": 18074,
+   "offset": "0x02a44",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alspinpowerfire"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop83"
+   ]
+  },
+  {
+   "name": "alien6",
+   "line": 18075,
+   "endLine": 18749,
+   "offset": "0x02c14",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alspinpowerfire"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop85",
+    "alspintab"
+   ]
+  },
+  {
+   "name": "alspinfire",
+   "line": 18750,
+   "endLine": 19079,
+   "offset": "0x02e84",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien4"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "loop82",
+    "nospinzapsound"
+   ]
+  },
+  {
+   "name": "alspinpowerfire",
+   "line": 19080,
+   "endLine": 19384,
+   "offset": "0x02f6c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien5",
+    "alien6"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "loop84",
+    "nopowerzapsound"
+   ]
+  },
+  {
+   "name": "alien7",
+   "line": 19385,
+   "endLine": 19804,
+   "offset": "0x03048",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alshootfast"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alien8",
+   "line": 19805,
+   "endLine": 20224,
+   "offset": "0x03180",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alshootmental"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alien9",
+   "line": 20225,
+   "endLine": 20634,
+   "offset": "0x032b8",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alshootnutterplus"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alien10",
+   "line": 20635,
+   "endLine": 21044,
+   "offset": "0x033e4",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwander",
+    "alientestplat",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alshootnuttermental"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alien11",
+   "line": 21045,
+   "endLine": 21439,
+   "offset": "0x03510",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwanderfly",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alshootfast"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alien12",
+   "line": 21440,
+   "endLine": 21889,
+   "offset": "0x03630",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwanderfly",
+    "bulcolchadd",
+    "plcolcheck",
+    "alsleep",
+    "alshootnuttermental"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alien13",
+   "line": 21890,
+   "endLine": 22274,
+   "offset": "0x03778",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "alienwanderfly",
+    "bulcolchaddshort",
+    "plcolcheck",
+    "alsleep"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "alien14",
+   "line": 22275,
+   "endLine": 22649,
+   "offset": "0x03894",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "colcheck",
+    "albcheck",
+    "bulcolchadd",
+    "hamsterspecial",
+    "plcolcheck",
+    "alsleep"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "hamsterspecial",
+   "line": 22650,
+   "endLine": 22809,
+   "offset": "0x039a8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explogo"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien14"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "alkill"
+   ]
+  },
+  {
+   "name": "alshoot",
+   "line": 22810,
+   "endLine": 23024,
+   "offset": "0x03a04",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien3"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "noshootsound"
+   ]
+  },
+  {
+   "name": "alshootfast",
+   "line": 23025,
+   "endLine": 23404,
+   "offset": "0x03a98",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien7",
+    "alien11"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "alshootnutter"
+   ]
+  },
+  {
+   "name": "alshootnutterplus",
+   "line": 23405,
+   "endLine": 23574,
+   "offset": "0x03ba8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien9"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "alshootnuttermental",
+   "line": 23575,
+   "endLine": 23774,
+   "offset": "0x03c24",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien10",
+    "alien12"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alshootmental",
+   "line": 23775,
+   "endLine": 23974,
+   "offset": "0x03cb8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien8"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "alsleep",
+   "line": 23975,
+   "endLine": 24059,
+   "offset": "0x03d44",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien1",
+    "alien2",
+    "alien3",
+    "alien4",
+    "alien5",
+    "alien6",
+    "alien7",
+    "alien8",
+    "alien9",
+    "alien10",
+    "alien11",
+    "alien12",
+    "alien13",
+    "alien14"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "explo",
+   "line": 24060,
+   "endLine": 24309,
+   "offset": "0x03d7c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "plcolcheck"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "exploins"
+   ]
+  },
+  {
+   "name": "booby",
+   "line": 24310,
+   "endLine": 24619,
+   "offset": "0x03e38",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noboobybomb",
+    "noboobybooby"
+   ]
+  },
+  {
+   "name": "ember",
+   "line": 24620,
+   "endLine": 24944,
+   "offset": "0x03f5c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noemberbomb",
+    "noembergas"
+   ]
+  },
+  {
+   "name": "flyingbonus",
+   "line": 24945,
+   "endLine": 25639,
+   "offset": "0x04080",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "bonusdowngrade",
+    "bonusobjgot"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "flyingskip",
+    "flyingvertskip",
+    "flyingnoslow"
+   ]
+  },
+  {
+   "name": "bonusdowngrade",
+   "line": 25640,
+   "endLine": 25679,
+   "offset": "0x042fc",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "flyingbonus"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "dyingbonus",
+   "line": 25680,
+   "endLine": 26174,
+   "offset": "0x04314",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "writeclip"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "nodyingtop",
+    "nodyingbot"
+   ]
+  },
+  {
+   "name": "scoreobj",
+   "line": 26175,
+   "endLine": 26344,
+   "offset": "0x04480",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plat1",
+   "line": 26345,
+   "endLine": 26444,
+   "offset": "0x044f8",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "dvcheck",
+    "colchadd"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plat2",
+   "line": 26445,
+   "endLine": 26544,
+   "offset": "0x04534",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "dvcheck",
+    "colchadd"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plat3",
+   "line": 26545,
+   "endLine": 26634,
+   "offset": "0x04578",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "dvcheck",
+    "colchadd"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plat4",
+   "line": 26635,
+   "endLine": 26759,
+   "offset": "0x045b4",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "dvcheck",
+    "colchadd"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plat5",
+   "line": 26760,
+   "endLine": 27019,
+   "offset": "0x04600",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "dvcheck",
+    "colchadd"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "platlandins",
+    "platins",
+    "aldone"
+   ]
+  },
+  {
+   "name": "colchadd",
+   "line": 27020,
+   "endLine": 27119,
+   "offset": "0x046ac",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "plat1",
+    "plat2",
+    "plat3",
+    "plat4",
+    "plat5"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "bulcolchadd",
+   "line": 27120,
+   "endLine": 27214,
+   "offset": "0x046f4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien2",
+    "alien3",
+    "alien4",
+    "alien5",
+    "alien6",
+    "alien7",
+    "alien8",
+    "alien9",
+    "alien10",
+    "alien11",
+    "alien12",
+    "alien14"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "bulcolchaddshort",
+   "line": 27215,
+   "endLine": 27489,
+   "offset": "0x04738",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "blowup"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien1",
+    "alien13"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "platland",
+    "plattoexplo",
+    "deleteobj"
+   ]
+  },
+  {
+   "name": "blowup",
+   "line": 27490,
+   "endLine": 27779,
+   "offset": "0x047e4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "explogo",
+    "atombomb",
+    "destroy",
+    "backtranslate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bulcolchaddshort"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "emberbooby",
+    "emberbomb",
+    "normbomb",
+    "normbombsurvive",
+    "normbombins",
+    "fuelbomb"
+   ]
+  },
+  {
+   "name": "plcolcheck",
+   "line": 27780,
+   "endLine": 27964,
+   "offset": "0x04898",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "extender",
+    "alien1",
+    "alien2",
+    "alien3",
+    "alien4",
+    "alien5",
+    "alien6",
+    "alien7",
+    "alien8",
+    "alien9",
+    "alien10",
+    "alien11",
+    "alien12",
+    "alien13",
+    "alien14",
+    "explo"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "settestal"
+   ]
+  },
+  {
+   "name": "dvcheck",
+   "line": 27965,
+   "endLine": 28104,
+   "offset": "0x0490c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "noup",
+    "nodown"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plat1",
+    "plat2",
+    "plat3",
+    "plat4",
+    "plat5"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "dotelep",
+   "line": 28105,
+   "endLine": 28244,
+   "offset": "0x04968",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "screenwakeup"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "playerplot"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "snuffhandler"
+   ]
+  },
+  {
+   "name": "playerplot",
+   "line": 28245,
+   "endLine": 29584,
+   "offset": "0x049c4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "dotelep",
+    "seestars",
+    "writeclip"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "telepskip",
+    "nofunnyface",
+    "plotface",
+    "plotskelins",
+    "playerplotins",
+    "plotskel",
+    "plotarms",
+    "plotmpmg",
+    "plotmpmgblam",
+    "plotrocket",
+    "plotrocketblam"
+   ]
+  },
+  {
+   "name": "bonusplot",
+   "line": 29585,
+   "endLine": 29914,
+   "offset": "0x04d70",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bonusreset",
+    "nosecond"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [
+    "FastSpr_ClearWindow"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "nosecond",
+   "line": 29915,
+   "endLine": 29984,
+   "offset": "0x04e64",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "nothird"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bonusplot"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "nothird",
+   "line": 29985,
+   "endLine": 30204,
+   "offset": "0x04e98",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "writeclip",
+    "bonus1",
+    "backtranslate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "nosecond"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "bonusbonus",
+    "loop90",
+    "foundmarker"
+   ]
+  },
+  {
+   "name": "bonusreset",
+   "line": 30205,
+   "endLine": 30449,
+   "offset": "0x04f28",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bonus1",
+    "backtranslate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bonusplot"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop91",
+    "foundresetmarker",
+    "normreset"
+   ]
+  },
+  {
+   "name": "zonecheatread",
+   "line": 30450,
+   "endLine": 30524,
+   "offset": "0x04fd4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [
+    "OS_Byte"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "cheatread",
+   "line": 30525,
+   "endLine": 30739,
+   "offset": "0x05008",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "getmpmg",
+    "getrocket",
+    "screensave",
+    "prepstrength",
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [
+    "OS_Byte"
+   ],
+   "random": [],
+   "labels": [
+    "nostickmes",
+    "nostickerr"
+   ]
+  },
+  {
+   "name": "keyread",
+   "line": 30740,
+   "endLine": 31214,
+   "offset": "0x050b4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove",
+    "updatehst"
+   ],
+   "swis": [
+    "Joystick_Read",
+    "OS_Byte"
+   ],
+   "random": [],
+   "labels": [
+    "nojoystick"
+   ]
+  },
+  {
+   "name": "plmove",
+   "line": 31215,
+   "endLine": 33124,
+   "offset": "0x05210",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "deletepoint",
+    "keyread",
+    "windcheck",
+    "colcheck",
+    "bcheck",
+    "restartplayer",
+    "translate",
+    "bidforsound",
+    "crumblecheck",
+    "telep",
+    "bidforsoundforce",
+    "playerfire",
+    "backtranslate",
+    "makeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "cheatins",
+    "fakecolch",
+    "fakeins",
+    "jumpins",
+    "nofall",
+    "nofallins",
+    "fallins",
+    "noplatrebuild",
+    "nohidplat",
+    "fallinscont",
+    "notelep",
+    "notelepcont1",
+    "notelepcont2",
+    "shutloop",
+    "plattoins",
+    "doextendfromleft",
+    "doextendfromright"
+   ]
+  },
+  {
+   "name": "windcheck",
+   "line": 33125,
+   "endLine": 33229,
+   "offset": "0x0571c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "seeifwind"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "seeifwind",
+   "line": 33230,
+   "endLine": 33334,
+   "offset": "0x05768",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "windcheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plattoobj",
+   "line": 33335,
+   "endLine": 33344,
+   "offset": "0x057b0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "alientestplat"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plattoobjins",
+   "line": 33345,
+   "endLine": 33529,
+   "offset": "0x057b4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "backtranslate",
+    "makeobj",
+    "plattoobjins"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plattoobjins"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "plplattoobj"
+   ]
+  },
+  {
+   "name": "crumblecheck",
+   "line": 33530,
+   "endLine": 33619,
+   "offset": "0x0582c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "telep",
+   "line": 33620,
+   "endLine": 34129,
+   "offset": "0x0586c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bidforsound",
+    "backtranslate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "normtelep",
+    "loop62",
+    "telepfound",
+    "telepoffleft",
+    "telepoffright"
+   ]
+  },
+  {
+   "name": "playerfire",
+   "line": 34130,
+   "endLine": 34994,
+   "offset": "0x059dc",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "dofire",
+    "launchrocket",
+    "makeproj",
+    "explogonopyroquiet",
+    "bidforsound",
+    "explogoquiet"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "goblam",
+    "loopa0",
+    "rocketblam",
+    "loopa1"
+   ]
+  },
+  {
+   "name": "dofire",
+   "line": 34995,
+   "endLine": 35554,
+   "offset": "0x05c34",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makeproj",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "playerfire"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "firempmg",
+    "blamfire",
+    "firerocket"
+   ]
+  },
+  {
+   "name": "launchrocket",
+   "line": 35555,
+   "endLine": 35954,
+   "offset": "0x05dd0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makeproj",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "playerfire"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "getarms",
+   "line": 35955,
+   "endLine": 35979,
+   "offset": "0x05ef4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "loadzone"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "getrocket",
+   "line": 35980,
+   "endLine": 36044,
+   "offset": "0x05f04",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "cheatread"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "getmpmg",
+   "line": 36045,
+   "endLine": 36109,
+   "offset": "0x05f30",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "cheatread"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "bulcolcheck",
+   "line": 36110,
+   "endLine": 36229,
+   "offset": "0x05f5c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "bulcolchins",
+    "bl10",
+    "bullethit",
+    "bulcolched"
+   ]
+  },
+  {
+   "name": "colcheck",
+   "line": 36230,
+   "endLine": 36579,
+   "offset": "0x05fa0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "limr2"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien1",
+    "alien2",
+    "alien3",
+    "alien4",
+    "alien5",
+    "alien6",
+    "alien7",
+    "alien8",
+    "alien9",
+    "alien10",
+    "alien11",
+    "alien12",
+    "alien13",
+    "alien14",
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "l10",
+    "colchins",
+    "nolimr2"
+   ]
+  },
+  {
+   "name": "limr2",
+   "line": 36580,
+   "endLine": 37394,
+   "offset": "0x06084",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "platfire",
+    "alheadcheck",
+    "headonroof",
+    "explogo",
+    "platsurefire"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "colcheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "rise",
+    "platmaxspeedins",
+    "dontrise",
+    "platfall",
+    "platonhead",
+    "platdestroy",
+    "platsandwich",
+    "platmaxspeed",
+    "platstop",
+    "platexplo"
+   ]
+  },
+  {
+   "name": "platfire",
+   "line": 37395,
+   "endLine": 37499,
+   "offset": "0x06290",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "limr2"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "platfireskip"
+   ]
+  },
+  {
+   "name": "platsurefire",
+   "line": 37500,
+   "endLine": 37629,
+   "offset": "0x062d8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makebul"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "limr2"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "colchcon",
+    "colched"
+   ]
+  },
+  {
+   "name": "headonroof",
+   "line": 37630,
+   "endLine": 37819,
+   "offset": "0x06324",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "limr2"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "skipalrandload",
+    "skipalrand"
+   ]
+  },
+  {
+   "name": "alheadcheck",
+   "line": 37820,
+   "endLine": 37919,
+   "offset": "0x0639c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "limr2"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "albcheck",
+   "line": 37920,
+   "endLine": 38539,
+   "offset": "0x063d0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "noup",
+    "nodown",
+    "noleft",
+    "noright"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "alien1",
+    "alien2",
+    "alien3",
+    "alien4",
+    "alien5",
+    "alien6",
+    "alien7",
+    "alien8",
+    "alien9",
+    "alien10",
+    "alien11",
+    "alien12",
+    "alien13",
+    "alien14"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "alshort",
+    "albcheckins"
+   ]
+  },
+  {
+   "name": "bcheck",
+   "line": 38540,
+   "endLine": 38914,
+   "offset": "0x06560",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "noup",
+    "nodown",
+    "nodownifplat",
+    "fallinggap",
+    "noleft",
+    "noright"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "fallinggap",
+   "line": 38915,
+   "endLine": 39489,
+   "offset": "0x06658",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "nodown",
+    "noup",
+    "noleft",
+    "noright"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bcheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "stopfall",
+    "stopfalldown",
+    "stopfallup",
+    "short",
+    "bcheckins"
+   ]
+  },
+  {
+   "name": "noleft",
+   "line": 39490,
+   "endLine": 39524,
+   "offset": "0x067b8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "albcheck",
+    "bcheck",
+    "fallinggap"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "noright",
+   "line": 39525,
+   "endLine": 39564,
+   "offset": "0x067d0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "albcheck",
+    "bcheck",
+    "fallinggap"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "nodown",
+   "line": 39565,
+   "endLine": 39639,
+   "offset": "0x067e8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "dvcheck",
+    "albcheck",
+    "bcheck",
+    "fallinggap"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "nodownrel"
+   ]
+  },
+  {
+   "name": "nodownifplat",
+   "line": 39640,
+   "endLine": 39704,
+   "offset": "0x06810",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "bcheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "noup",
+   "line": 39705,
+   "endLine": 39759,
+   "offset": "0x0683c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "dvcheck",
+    "albcheck",
+    "bcheck",
+    "fallinggap"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "translate",
+   "line": 39760,
+   "endLine": 39814,
+   "offset": "0x06860",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "alfire",
+    "screenwakeup",
+    "wakeupal",
+    "alsleep",
+    "bulcolchaddshort",
+    "dvcheck",
+    "plmove",
+    "alheadcheck",
+    "albcheck",
+    "bcheck",
+    "fallinggap",
+    "dodeletepoint"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "backtranslate",
+   "line": 39815,
+   "endLine": 40019,
+   "offset": "0x06880",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "deadbonuslim"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "dowakeup",
+    "blowup",
+    "nothird",
+    "bonusreset",
+    "plmove",
+    "plattoobjins",
+    "telep",
+    "atombomb",
+    "normalbomb",
+    "addbonus",
+    "bonus1",
+    "destroy",
+    "shoottarget",
+    "findplayer"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "deadbonuscheck"
+   ]
+  },
+  {
+   "name": "bonuscheck",
+   "line": 40020,
+   "endLine": 40174,
+   "offset": "0x06908",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "plbombcheck",
+    "bonuslim",
+    "weaponcheck"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "weaponcheck",
+   "line": 40175,
+   "endLine": 40794,
+   "offset": "0x06978",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makeobj",
+    "bidforsound",
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bonuscheck"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "weapmestab",
+    "r"
+   ]
+  },
+  {
+   "name": "m1",
+   "line": 40795,
+   "endLine": 40804,
+   "offset": "0x06b2c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m2",
+   "line": 40805,
+   "endLine": 40814,
+   "offset": "0x06b54",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m3",
+   "line": 40815,
+   "endLine": 40824,
+   "offset": "0x06b7c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m4",
+   "line": 40825,
+   "endLine": 40834,
+   "offset": "0x06ba0",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m5",
+   "line": 40835,
+   "endLine": 40844,
+   "offset": "0x06bd4",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m6",
+   "line": 40845,
+   "endLine": 40854,
+   "offset": "0x06bf8",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m7",
+   "line": 40855,
+   "endLine": 40864,
+   "offset": "0x06c20",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m8",
+   "line": 40865,
+   "endLine": 40874,
+   "offset": "0x06c54",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m9",
+   "line": 40875,
+   "endLine": 40884,
+   "offset": "0x06c84",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m10",
+   "line": 40885,
+   "endLine": 40894,
+   "offset": "0x06cb4",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m11",
+   "line": 40895,
+   "endLine": 40904,
+   "offset": "0x06ce0",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m12",
+   "line": 40905,
+   "endLine": 40914,
+   "offset": "0x06d10",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m13",
+   "line": 40915,
+   "endLine": 40924,
+   "offset": "0x06d3c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m14",
+   "line": 40925,
+   "endLine": 40934,
+   "offset": "0x06d88",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m15",
+   "line": 40935,
+   "endLine": 40944,
+   "offset": "0x06dc8",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "m16",
+   "line": 40945,
+   "endLine": 40989,
+   "offset": "0x06e0c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "plbombcheck",
+   "line": 40990,
+   "endLine": 41064,
+   "offset": "0x06e50",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bombcheck",
+    "normalbomb"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bonuscheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "nopltarg"
+   ]
+  },
+  {
+   "name": "bombcheck",
+   "line": 41065,
+   "endLine": 41149,
+   "offset": "0x06e84",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [
+    "normalbomb"
+   ],
+   "calledBy": [
+    "plbombcheck",
+    "destroy"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "atombomb",
+   "line": 41150,
+   "endLine": 41439,
+   "offset": "0x06ec4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "procatom",
+    "backtranslate",
+    "atomexplogo"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "blowup",
+    "procatom"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "atomabandon"
+   ]
+  },
+  {
+   "name": "procatom",
+   "line": 41440,
+   "endLine": 41744,
+   "offset": "0x06f8c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "shoottarget",
+    "atombomb",
+    "deletetwin",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "atombomb"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noatomtarget",
+    "fuelairbomb"
+   ]
+  },
+  {
+   "name": "normalbomb",
+   "line": 41745,
+   "endLine": 42064,
+   "offset": "0x0705c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "elecdestroy",
+    "backtranslate",
+    "explogo",
+    "explogonopyro",
+    "makeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plbombcheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "boobyvectab",
+    "boobybomb"
+   ]
+  },
+  {
+   "name": "bonusobjgot",
+   "line": 42065,
+   "endLine": 42294,
+   "offset": "0x07128",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "sortbonus",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "flyingbonus"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "deadbonuslim",
+   "line": 42295,
+   "endLine": 42329,
+   "offset": "0x071d8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "backtranslate"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "bonuslim",
+   "line": 42330,
+   "endLine": 42609,
+   "offset": "0x071ec",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "sortbonus",
+    "addbonus",
+    "bidforsound"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bonuscheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noneuron",
+    "bonuslimcont",
+    "bonusgot"
+   ]
+  },
+  {
+   "name": "addbonus",
+   "line": 42610,
+   "endLine": 42799,
+   "offset": "0x072b0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "backtranslate",
+    "makeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bonuslim"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "reincarnatemes"
+   ]
+  },
+  {
+   "name": "sortbonus",
+   "line": 42800,
+   "endLine": 42979,
+   "offset": "0x07374",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bonusstrength",
+    "prepstrength",
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "bonusobjgot",
+    "bonuslim"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "advancebonus",
+    "sortreplot"
+   ]
+  },
+  {
+   "name": "bonusstrength",
+   "line": 42980,
+   "endLine": 43099,
+   "offset": "0x073ec",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "sortbonus"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "bonus1mes",
+    "bonus2mes",
+    "bonus3mes",
+    "bonus4mes",
+    "bonus5mes",
+    "bonus10mes"
+   ]
+  },
+  {
+   "name": "bonusnumb",
+   "line": 43100,
+   "endLine": 43469,
+   "offset": "0x074d4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "makeobj",
+    "bidforsound"
+   ],
+   "jumpsInto": [
+    "bonus1"
+   ],
+   "calledBy": [
+    "bonus1"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "loopc3",
+    "megabonus"
+   ]
+  },
+  {
+   "name": "bonus1",
+   "line": 43470,
+   "endLine": 44049,
+   "offset": "0x075dc",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bonusnumb",
+    "message",
+    "backtranslate",
+    "explogonopyro"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "nothird",
+    "bonusreset"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "bonus2",
+    "bonus3",
+    "bonus4",
+    "bonus5",
+    "bonus10",
+    "electrocute"
+   ]
+  },
+  {
+   "name": "destroy",
+   "line": 44050,
+   "endLine": 44269,
+   "offset": "0x07750",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "bombcheck",
+    "backtranslate",
+    "makeobj"
+   ],
+   "jumpsInto": [
+    "normalbomb"
+   ],
+   "calledBy": [
+    "foundproj",
+    "blowup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noshootbonus"
+   ]
+  },
+  {
+   "name": "shoottarget",
+   "line": 44270,
+   "endLine": 44589,
+   "offset": "0x077e8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "elecdestroy",
+    "backtranslate",
+    "explogo",
+    "makeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "procatom"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "shoottargetins",
+    "noshoottarget",
+    "crumble",
+    "nocrumble"
+   ]
+  },
+  {
+   "name": "elecdestroy",
+   "line": 44590,
+   "endLine": 44654,
+   "offset": "0x078b8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "eleccheck"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "foundproj",
+    "normalbomb",
+    "shoottarget"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "eleccheck",
+   "line": 44655,
+   "endLine": 44724,
+   "offset": "0x078e8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "elecdelete"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "elecdestroy"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "elecdelete",
+   "line": 44725,
+   "endLine": 44794,
+   "offset": "0x0791c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "eleccheck"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop78"
+   ]
+  },
+  {
+   "name": "deletetwin",
+   "line": 44795,
+   "endLine": 44839,
+   "offset": "0x07940",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "procatom"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "deletepoint",
+   "line": 44840,
+   "endLine": 44894,
+   "offset": "0x0795c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "dodeletepoint"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "delloop"
+   ]
+  },
+  {
+   "name": "dodeletepoint",
+   "line": 44895,
+   "endLine": 45179,
+   "offset": "0x0797c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "translate",
+    "makeobj"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "deletepoint"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": []
+  },
+  {
+   "name": "mazeplot",
+   "line": 45180,
+   "endLine": 45914,
+   "offset": "0x07a4c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "writeclip",
+    "backdrop"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [
+    "rnseed"
+   ],
+   "labels": [
+    "l2",
+    "l1",
+    "noanimate",
+    "skip1",
+    "ins1",
+    "ins2",
+    "skip2",
+    "backtab"
+   ]
+  },
+  {
+   "name": "backdrop",
+   "line": 45915,
+   "endLine": 46649,
+   "offset": "0x07c1c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "mazeplot"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "l7",
+    "l4",
+    "modpos",
+    "escapemes"
+   ]
+  },
+  {
+   "name": "escapehandler",
+   "line": 46650,
+   "endLine": 46964,
+   "offset": "0x07ee0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showchatscreen",
+    "wipetexttab",
+    "message",
+    "showtext",
+    "switchbank",
+    "switchfspbank",
+    "texthandler",
+    "loselife",
+    "adjustopt",
+    "rejoin"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [
+    "FastSpr_SetClipWindow",
+    "FastSpr_ClearWindow",
+    "OS_Byte",
+    "Blitz_Wait",
+    "OS_ReadEscapeState"
+   ],
+   "random": [],
+   "labels": [
+    "loopb8",
+    "esctextstop"
+   ]
+  },
+  {
+   "name": "loselife",
+   "line": 46965,
+   "endLine": 46989,
+   "offset": "0x07fcc",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "escapehandler"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "rejoin",
+   "line": 46990,
+   "endLine": 47024,
+   "offset": "0x07fd8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipetexttab",
+    "showgamescreen"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "escapehandler"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "adjustopt",
+   "line": 47025,
+   "endLine": 47049,
+   "offset": "0x07fec",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "options"
+   ],
+   "jumpsInto": [
+    "rejoin"
+   ],
+   "calledBy": [
+    "escapehandler"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "copyscreen",
+   "line": 47050,
+   "endLine": 47119,
+   "offset": "0x07ff8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "showgamescreen",
+    "showchatscreen"
+   ],
+   "swis": [
+    "Blitz_ScreenFlush"
+   ],
+   "random": [],
+   "labels": [
+    "loop30"
+   ]
+  },
+  {
+   "name": "setfullclip",
+   "line": 47120,
+   "endLine": 47159,
+   "offset": "0x08024",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "writeclip",
+   "line": 47160,
+   "endLine": 47199,
+   "offset": "0x0803c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "dyingbonus",
+    "playerplot",
+    "nothird",
+    "mazeplot",
+    "showlives"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "releaseclip",
+   "line": 47200,
+   "endLine": 47264,
+   "offset": "0x08054",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "showscore",
+    "showlives",
+    "showhighscore"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "cliptab"
+   ]
+  },
+  {
+   "name": "restartplayer",
+   "line": 47265,
+   "endLine": 47494,
+   "offset": "0x0807c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "screenwakeup",
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "plmove"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "completemes",
+    "completedgamemes",
+    "completedzone"
+   ]
+  },
+  {
+   "name": "findplayer",
+   "line": 47495,
+   "endLine": 47634,
+   "offset": "0x08184",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "backtranslate"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "loadzone"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop60"
+   ]
+  },
+  {
+   "name": "showgamescreen",
+   "line": 47635,
+   "endLine": 47684,
+   "offset": "0x081e8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "decomp",
+    "copyscreen",
+    "scorewiperead",
+    "showlives"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "rejoin",
+    "getlevelfiles"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "showlives",
+   "line": 47685,
+   "endLine": 47804,
+   "offset": "0x08204",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "releaseclip",
+    "switchbank",
+    "switchfspbank",
+    "writeclip"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showgamescreen"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "showchatscreen",
+   "line": 47805,
+   "endLine": 47839,
+   "offset": "0x08250",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "decomp",
+    "copyscreen"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "escapehandler",
+    "options",
+    "soundfillin",
+    "selectkey",
+    "prelude",
+    "showloading",
+    "showerror",
+    "showerrorok"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "showchatscores",
+   "line": 47840,
+   "endLine": 47874,
+   "offset": "0x08264",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "decomptonot"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showhst"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "decomptonot",
+   "line": 47875,
+   "endLine": 47899,
+   "offset": "0x08274",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "showchatscores"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "decomp",
+   "line": 47900,
+   "endLine": 48089,
+   "offset": "0x08280",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "showgamescreen",
+    "showchatscreen"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "decompins",
+    "loopb4",
+    "decompdone",
+    "pattern",
+    "loopb5",
+    "sequence",
+    "loopb6"
+   ]
+  },
+  {
+   "name": "clearkeybuf",
+   "line": 48090,
+   "endLine": 48174,
+   "offset": "0x082f0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "options",
+    "selectkey"
+   ],
+   "swis": [
+    "OS_Byte"
+   ],
+   "random": [],
+   "labels": [
+    "clearkbloop",
+    "clearkbloop2"
+   ]
+  },
+  {
+   "name": "setdefaults",
+   "line": 48175,
+   "endLine": 48364,
+   "offset": "0x08324",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "checkifarm3"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "keydefs",
+    "keydefs2"
+   ]
+  },
+  {
+   "name": "soundupdate",
+   "line": 48365,
+   "endLine": 48709,
+   "offset": "0x08398",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "options"
+   ],
+   "swis": [
+    "Sound_Enable",
+    "OS_Byte",
+    "Sound_Configure",
+    "OS_CLI",
+    "Sound_QBeat",
+    "Sound_QTempo",
+    "BodgeMusic_Volume",
+    "Stasis_Control"
+   ],
+   "random": [],
+   "labels": [
+    "sptunenorm",
+    "sptunehq",
+    "soundkill",
+    "optionsmes"
+   ]
+  },
+  {
+   "name": "options",
+   "line": 48710,
+   "endLine": 50354,
+   "offset": "0x0855c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "clearkeybuf",
+    "wipetexttab",
+    "showchatscreen",
+    "message",
+    "showtext",
+    "readopt",
+    "soundupdate",
+    "saveconfig",
+    "checkifextend",
+    "selectkey",
+    "soundfillin"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "init",
+    "adjustopt"
+   ],
+   "swis": [
+    "FastSpr_SetClipWindow",
+    "Stasis_Link",
+    "Sound_Control",
+    "Blitz_Wait",
+    "FastSpr_ClearWindow"
+   ],
+   "random": [],
+   "labels": [
+    "optionins",
+    "optionexit",
+    "dosaveconf",
+    "getzonemes",
+    "getzone",
+    "idnowaymes",
+    "testid",
+    "choosecontrolmes",
+    "choosecontrol",
+    "keyleftmes",
+    "keyrightmes",
+    "keyupmes",
+    "keydownmes",
+    "keyfiremes",
+    "choosekeys",
+    "choosestickmes",
+    "choosestickmes2",
+    "choosestick",
+    "tunegamemes",
+    "tunegame",
+    "tunesoundmes",
+    "tunesound",
+    "tunesoundloop",
+    "tunesoundins"
+   ]
+  },
+  {
+   "name": "soundfillin",
+   "line": 50355,
+   "endLine": 51404,
+   "offset": "0x08e90",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showchatscreen",
+    "wipetexttab",
+    "message",
+    "showtext",
+    "readopt"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "options"
+   ],
+   "swis": [
+    "BodgeMusic_Start",
+    "BodgeMusic_Volume",
+    "FastSpr_SetClipWindow",
+    "Sound_Speaker",
+    "Blitz_Wait",
+    "FastSpr_ClearWindow",
+    "Stasis_Link",
+    "Sound_Control"
+   ],
+   "random": [],
+   "labels": [
+    "tunevolumemes",
+    "tunevolume",
+    "tunevolumeloop",
+    "maketestsound",
+    "tunespeedmes",
+    "tunespeed",
+    "tunespeedloop"
+   ]
+  },
+  {
+   "name": "selectkey",
+   "line": 51405,
+   "endLine": 51589,
+   "offset": "0x09348",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipetexttab",
+    "showchatscreen",
+    "clearkeybuf",
+    "message",
+    "showtext"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "options"
+   ],
+   "swis": [
+    "OS_Byte"
+   ],
+   "random": [],
+   "labels": [
+    "choosekeyloop",
+    "chooseescape"
+   ]
+  },
+  {
+   "name": "readopt",
+   "line": 51590,
+   "endLine": 51999,
+   "offset": "0x093cc",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "options",
+    "soundfillin",
+    "showhighscore"
+   ],
+   "swis": [
+    "Joystick_Read",
+    "OS_Byte"
+   ],
+   "random": [],
+   "labels": [
+    "keyloop",
+    "nooptstick",
+    "optexit",
+    "optescape",
+    "optfire",
+    "preludemes",
+    "preludemes2"
+   ]
+  },
+  {
+   "name": "prelude",
+   "line": 52000,
+   "endLine": 52359,
+   "offset": "0x09694",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showchatscreen",
+    "wipetexttab",
+    "message",
+    "showtext",
+    "switchbank",
+    "switchfspbank",
+    "texthandler",
+    "gocheat"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "FastSpr_SetClipWindow",
+    "FastSpr_ClearWindow",
+    "Blitz_Wait",
+    "OS_Byte",
+    "OS_ReadEscapeState"
+   ],
+   "random": [],
+   "labels": [
+    "loope0",
+    "preludetextstop",
+    "endprelude"
+   ]
+  },
+  {
+   "name": "gocheat",
+   "line": 52360,
+   "endLine": 52499,
+   "offset": "0x09794",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "prelude"
+   ],
+   "swis": [
+    "OS_Byte"
+   ],
+   "random": [],
+   "labels": [
+    "extendstring",
+    "buf"
+   ]
+  },
+  {
+   "name": "checkifarm3",
+   "line": 52500,
+   "endLine": 52549,
+   "offset": "0x097ea",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init",
+    "setdefaults"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "checkifextend",
+   "line": 52550,
+   "endLine": 52614,
+   "offset": "0x0980c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "options"
+   ],
+   "swis": [
+    "OS_ReadVarVal"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "permitid",
+   "line": 52615,
+   "endLine": 52724,
+   "offset": "0x09838",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "OS_File"
+   ],
+   "random": [],
+   "labels": [
+    "idpermitpath",
+    "idpermitstring"
+   ]
+  },
+  {
+   "name": "loadconfig",
+   "line": 52725,
+   "endLine": 52849,
+   "offset": "0x098ac",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "OS_Find",
+    "OS_GBPB",
+    "OS_File"
+   ],
+   "random": [],
+   "labels": [
+    "findoutid"
+   ]
+  },
+  {
+   "name": "saveconfig",
+   "line": 52850,
+   "endLine": 53509,
+   "offset": "0x09908",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "options"
+   ],
+   "swis": [
+    "OS_Find",
+    "OS_GBPB"
+   ],
+   "random": [],
+   "labels": [
+    "gamescreenpath",
+    "chatscreenpath",
+    "blokepath",
+    "boardpath",
+    "blockpath",
+    "backpath",
+    "neuronbackpath",
+    "neuronpath",
+    "neuronnumber",
+    "explopath",
+    "charpath",
+    "alienpath",
+    "configname",
+    "resourcepath",
+    "extendpath",
+    "idpath",
+    "psychepath",
+    "egopath",
+    "egomusic1path",
+    "egomusic2path",
+    "psychemusic1path",
+    "psychemusic2path",
+    "idmusic1path",
+    "idmusic2path",
+    "mainmusicpath",
+    "deathmusicpath"
+   ]
+  },
+  {
+   "name": "getfiles",
+   "line": 53510,
+   "endLine": 53554,
+   "offset": "0x09b20",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "getvitalfiles",
+    "showloading",
+    "getmusicfiles",
+    "getgamefiles"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "getvitalfiles",
+   "line": 53555,
+   "endLine": 53649,
+   "offset": "0x09b38",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "loadvitalfile"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "getfiles"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "getmusicfiles",
+   "line": 53650,
+   "endLine": 53719,
+   "offset": "0x09b74",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "getfiles"
+   ],
+   "swis": [
+    "BodgeMusic_Load",
+    "BodgeMusic_Start"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "getgamefiles",
+   "line": 53720,
+   "endLine": 53854,
+   "offset": "0x09ba0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "loadhammered"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "getfiles"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "load1",
+    "load2",
+    "load3"
+   ]
+  },
+  {
+   "name": "getlevelfiles",
+   "line": 53855,
+   "endLine": 54199,
+   "offset": "0x09bec",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showgamescreen",
+    "loadhammered",
+    "badlevelload"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "BodgeMusic_Load"
+   ],
+   "random": [],
+   "labels": [
+    "load4",
+    "load5",
+    "load6",
+    "load7"
+   ]
+  },
+  {
+   "name": "retrievebackdrop",
+   "line": 54200,
+   "endLine": 54274,
+   "offset": "0x09cd0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "loadhammered",
+    "badlevelload"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "load10"
+   ]
+  },
+  {
+   "name": "getneuronfiles",
+   "line": 54275,
+   "endLine": 54469,
+   "offset": "0x09cfc",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "loadhammered",
+    "badlevelload",
+    "filelength",
+    "noneuronshere"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "load8",
+    "neuronloadloop",
+    "load9"
+   ]
+  },
+  {
+   "name": "noneuronshere",
+   "line": 54470,
+   "endLine": 54509,
+   "offset": "0x09d7c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "getneuronfiles"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "loadvitalfile",
+   "line": 54510,
+   "endLine": 54644,
+   "offset": "0x09d88",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "getvitalfiles"
+   ],
+   "swis": [
+    "OS_File"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "loadhammered",
+   "line": 54645,
+   "endLine": 54984,
+   "offset": "0x09dec",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "filelength"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "getgamefiles",
+    "getlevelfiles",
+    "retrievebackdrop",
+    "getneuronfiles"
+   ],
+   "swis": [
+    "Blitz_HammerOp",
+    "OS_File"
+   ],
+   "random": [],
+   "labels": [
+    "loadfile",
+    "egosave",
+    "psychesave",
+    "idsave",
+    "extendedsave"
+   ]
+  },
+  {
+   "name": "savescores",
+   "line": 54985,
+   "endLine": 55104,
+   "offset": "0x09f1c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "updatehst"
+   ],
+   "swis": [
+    "OS_CRC",
+    "OS_File"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "loadscores",
+   "line": 55105,
+   "endLine": 55414,
+   "offset": "0x09f74",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "showhighscore"
+   ],
+   "swis": [
+    "OS_File",
+    "OS_CRC",
+    "OS_GenerateError"
+   ],
+   "random": [],
+   "labels": [
+    "setdefaultscores",
+    "loopd4",
+    "loopd5",
+    "defscore",
+    "fatalfile",
+    "fatalmes",
+    "loadingmes"
+   ]
+  },
+  {
+   "name": "showloading",
+   "line": 55415,
+   "endLine": 55779,
+   "offset": "0x0a0c4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipetexttab",
+    "showchatscreen",
+    "message",
+    "showtext",
+    "showerror",
+    "errorwait",
+    "showerrorok"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "getfiles"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "filenotmes",
+    "filenotthere",
+    "filesysmes",
+    "filesyserror",
+    "badloadmes",
+    "badload",
+    "badlevelloadmes"
+   ]
+  },
+  {
+   "name": "badlevelload",
+   "line": 55780,
+   "endLine": 55974,
+   "offset": "0x0a31c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showerrorok",
+    "message",
+    "showtext",
+    "errorwait"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "getlevelfiles",
+    "retrievebackdrop",
+    "getneuronfiles"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "nomemorymes",
+    "nomemory"
+   ]
+  },
+  {
+   "name": "filelength",
+   "line": 55975,
+   "endLine": 56079,
+   "offset": "0x0a400",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "getneuronfiles",
+    "loadhammered"
+   ],
+   "swis": [
+    "OS_File"
+   ],
+   "random": [],
+   "labels": [
+    "fileerror",
+    "errortext"
+   ]
+  },
+  {
+   "name": "showerror",
+   "line": 56080,
+   "endLine": 56194,
+   "offset": "0x0a47c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showchatscreen",
+    "wipetexttab",
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showloading"
+   ],
+   "swis": [
+    "FastSpr_SetClipWindow",
+    "FastSpr_ClearWindow"
+   ],
+   "random": [],
+   "labels": [
+    "errortextok"
+   ]
+  },
+  {
+   "name": "showerrorok",
+   "line": 56195,
+   "endLine": 56289,
+   "offset": "0x0a500",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showchatscreen",
+    "wipetexttab",
+    "message"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showloading",
+    "badlevelload",
+    "writediscname"
+   ],
+   "swis": [
+    "FastSpr_SetClipWindow",
+    "FastSpr_ClearWindow"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "errorwait",
+   "line": 56290,
+   "endLine": 56414,
+   "offset": "0x0a540",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "waitover",
+    "wipetexttab"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showloading",
+    "badlevelload",
+    "writediscname"
+   ],
+   "swis": [
+    "OS_Byte",
+    "OS_ReadEscapeState"
+   ],
+   "random": [],
+   "labels": [
+    "loopb9"
+   ]
+  },
+  {
+   "name": "waitover",
+   "line": 56415,
+   "endLine": 56504,
+   "offset": "0x0a598",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipetexttab"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "errorwait"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "insertdiscmes",
+    "discnameadr"
+   ]
+  },
+  {
+   "name": "writediscname",
+   "line": 56505,
+   "endLine": 56719,
+   "offset": "0x0a5f4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "writediscname",
+    "showerrorok",
+    "message",
+    "showtext",
+    "errorwait"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "writediscname"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopc2",
+    "writediscskip",
+    "insertdisc",
+    "insertdiscagain",
+    "hta"
+   ]
+  },
+  {
+   "name": "errorhandler",
+   "line": 56720,
+   "endLine": 56794,
+   "offset": "0x0a67c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "losehandlers"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [
+    "OS_WriteS",
+    "OS_GenerateError"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "exithandler",
+   "line": 56795,
+   "endLine": 56814,
+   "offset": "0x0a6b4",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "losehandlers"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [
+    "OS_Exit"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "upcallhandler",
+   "line": 56815,
+   "endLine": 56879,
+   "offset": "0x0a6bc",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [
+    "losehandlers"
+   ],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "noexitupcall"
+   ]
+  },
+  {
+   "name": "gethandlers",
+   "line": 56880,
+   "endLine": 57004,
+   "offset": "0x0a6e4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "OS_ChangeEnvironment",
+    "OS_Claim"
+   ],
+   "random": [],
+   "labels": [
+    "loopc0"
+   ]
+  },
+  {
+   "name": "losehandlers",
+   "line": 57005,
+   "endLine": 57164,
+   "offset": "0x0a734",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init",
+    "errorhandler",
+    "exithandler",
+    "upcallhandler"
+   ],
+   "swis": [
+    "OS_Release",
+    "OS_ChangeEnvironment"
+   ],
+   "random": [],
+   "labels": [
+    "loopc1",
+    "handlertab"
+   ]
+  },
+  {
+   "name": "buffer",
+   "line": 57165,
+   "endLine": 57209,
+   "offset": "0x0a79c",
+   "reachedBy": [
+    "jump table"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "loadzone",
+   "line": 57210,
+   "endLine": 57419,
+   "offset": "0x0a8a0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "saveal",
+    "getneuronfiles",
+    "wipealtab",
+    "getarms",
+    "initweapon",
+    "initprojtab",
+    "initbultab",
+    "backprep",
+    "boardreg",
+    "prepfueltab",
+    "findplayer",
+    "restoreal",
+    "retrievebackdrop",
+    "wipesoundtab"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "enterneuron",
+    "exitneuron",
+    "highscorepress"
+   ]
+  },
+  {
+   "name": "showhighscore",
+   "line": 57420,
+   "endLine": 57509,
+   "offset": "0x0a944",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "loadscores",
+    "updatehst",
+    "showhst",
+    "wipetexttab",
+    "message",
+    "releaseclip",
+    "showtext",
+    "readopt"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "OS_ReadEscapeState"
+   ],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "updatehst",
+   "line": 57510,
+   "endLine": 57979,
+   "offset": "0x0a984",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "comparescore",
+    "keyread",
+    "showhst",
+    "savescores"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showhighscore"
+   ],
+   "swis": [
+    "Stasis_Link",
+    "Stasis_VolSlide",
+    "Sound_Control",
+    "Blitz_Wait"
+   ],
+   "random": [],
+   "labels": [
+    "loopd1",
+    "lessthan",
+    "loopd7",
+    "noshiftscore",
+    "loopda",
+    "scorekeyloop",
+    "scoreexit",
+    "notontable"
+   ]
+  },
+  {
+   "name": "comparescore",
+   "line": 57980,
+   "endLine": 58139,
+   "offset": "0x0aac0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "updatehst"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopd0",
+    "compnext",
+    "scoreless",
+    "scoregreater",
+    "hstmes"
+   ]
+  },
+  {
+   "name": "showhst",
+   "line": 58140,
+   "endLine": 58364,
+   "offset": "0x0ab34",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "switchbank",
+    "switchfspbank",
+    "showchatscores",
+    "wipetexttab",
+    "message",
+    "texthandler"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "showhighscore",
+    "updatehst"
+   ],
+   "swis": [
+    "Blitz_Wait"
+   ],
+   "random": [],
+   "labels": [
+    "showhstloop",
+    "showhstnewline"
+   ]
+  },
+  {
+   "name": "setup",
+   "line": 58365,
+   "endLine": 58479,
+   "offset": "0x0abd8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "wipesoundtab",
+    "initweapon",
+    "initprojtab",
+    "initbultab",
+    "setfullclip",
+    "initrockettab",
+    "addtabinit",
+    "getvars",
+    "prepstrength",
+    "scorezero",
+    "backprep",
+    "boardreg",
+    "wipealtab",
+    "prepfueltab"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "game"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "wipesoundtab",
+   "line": 58480,
+   "endLine": 58594,
+   "offset": "0x0ac28",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone",
+    "setup"
+   ],
+   "swis": [
+    "Stasis_VolSlide"
+   ],
+   "random": [],
+   "labels": [
+    "loop51",
+    "soundkillloop"
+   ]
+  },
+  {
+   "name": "wipetexttab",
+   "line": 58595,
+   "endLine": 58654,
+   "offset": "0x0ac74",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "escapehandler",
+    "rejoin",
+    "options",
+    "soundfillin",
+    "selectkey",
+    "prelude",
+    "showloading",
+    "showerror",
+    "showerrorok",
+    "errorwait",
+    "waitover",
+    "showhighscore",
+    "showhst"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loopa5"
+   ]
+  },
+  {
+   "name": "initprojtab",
+   "line": 58655,
+   "endLine": 58719,
+   "offset": "0x0ac90",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop44"
+   ]
+  },
+  {
+   "name": "initbultab",
+   "line": 58720,
+   "endLine": 58789,
+   "offset": "0x0acb8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "loop74"
+   ]
+  },
+  {
+   "name": "initweapon",
+   "line": 58790,
+   "endLine": 58874,
+   "offset": "0x0ace0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "prepfueltab",
+   "line": 58875,
+   "endLine": 58944,
+   "offset": "0x0ad14",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "scorezero",
+   "line": 58945,
+   "endLine": 59004,
+   "offset": "0x0ad44",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "wipealtab",
+   "line": 59005,
+   "endLine": 59069,
+   "offset": "0x0ad6c",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "restoreal",
+    "loadzone",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "l9"
+   ]
+  },
+  {
+   "name": "boardreg",
+   "line": 59070,
+   "endLine": 59159,
+   "offset": "0x0ad94",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "backprep",
+   "line": 59160,
+   "endLine": 59224,
+   "offset": "0x0add4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "backexec"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "loadzone",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "backexec",
+   "line": 59225,
+   "endLine": 59309,
+   "offset": "0x0ae00",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "backprep"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "l6",
+    "l5"
+   ]
+  },
+  {
+   "name": "shiftblock",
+   "line": 59310,
+   "endLine": 59364,
+   "offset": "0x0ae34",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "getvars"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "sbloop"
+   ]
+  },
+  {
+   "name": "prepstrength",
+   "line": 59365,
+   "endLine": 59409,
+   "offset": "0x0ae54",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "game",
+    "cheatread",
+    "sortbonus",
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": []
+  },
+  {
+   "name": "screensave",
+   "line": 59410,
+   "endLine": 59499,
+   "offset": "0x0ae70",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "showscore"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "cheatread"
+   ],
+   "swis": [
+    "OS_CLI"
+   ],
+   "random": [],
+   "labels": [
+    "savecommand",
+    "savecommand2"
+   ]
+  },
+  {
+   "name": "getvars",
+   "line": 59500,
+   "endLine": 59599,
+   "offset": "0x0aea4",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [
+    "getstrengthtab",
+    "shiftblock"
+   ],
+   "jumpsInto": [],
+   "calledBy": [
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "initvars"
+   ]
+  },
+  {
+   "name": "vduread",
+   "line": 59600,
+   "endLine": 59689,
+   "offset": "0x0aee8",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "init"
+   ],
+   "swis": [
+    "OS_Byte",
+    "OS_ReadVduVariables"
+   ],
+   "random": [],
+   "labels": [
+    "vdublock"
+   ]
+  },
+  {
+   "name": "getstrengthtab",
+   "line": 59690,
+   "endLine": 59779,
+   "offset": "0x0af20",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "getvars"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "strengthcol"
+   ]
+  },
+  {
+   "name": "addtabinit",
+   "line": 59780,
+   "endLine": 59844,
+   "offset": "0x0af74",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "addtab"
+   ]
+  },
+  {
+   "name": "initrockettab",
+   "line": 59845,
+   "endLine": 60415,
+   "offset": "0x0afa0",
+   "reachedBy": [
+    "BL"
+   ],
+   "calls": [],
+   "jumpsInto": [],
+   "calledBy": [
+    "setup"
+   ],
+   "swis": [],
+   "random": [],
+   "labels": [
+    "rockettab",
+    "madr"
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "name": "init",
+   "line": 2050,
+   "offset": "0x00000",
+   "routine": "init"
+  },
+  {
+   "name": "playloop",
+   "line": 2240,
+   "offset": "0x0008c",
+   "routine": "init"
+  },
+  {
+   "name": "zonedone",
+   "line": 2385,
+   "offset": "0x000f0",
+   "routine": "init"
+  },
+  {
+   "name": "abort",
+   "line": 2435,
+   "offset": "0x00110",
+   "routine": "init"
+  },
+  {
+   "name": "varstr",
+   "line": 2475,
+   "offset": "0x00128",
+   "routine": "init"
+  },
+  {
+   "name": "restoreR12",
+   "line": 2485,
+   "offset": "0x0012c",
+   "routine": "init"
+  },
+  {
+   "name": "notgotlevel",
+   "line": 2505,
+   "offset": "0x00134",
+   "routine": "init"
+  },
+  {
+   "name": "endmes",
+   "line": 2525,
+   "offset": "0x0013c",
+   "routine": "init"
+  },
+  {
+   "name": "game",
+   "line": 2550,
+   "offset": "0x00154",
+   "routine": "game"
+  },
+  {
+   "name": "zonerestart",
+   "line": 2605,
+   "offset": "0x0017c",
+   "routine": "game"
+  },
+  {
+   "name": "mainrestart",
+   "line": 2615,
+   "offset": "0x00180",
+   "routine": "game"
+  },
+  {
+   "name": "mainloop",
+   "line": 2695,
+   "offset": "0x001bc",
+   "routine": "game"
+  },
+  {
+   "name": "rate50link",
+   "line": 2800,
+   "offset": "0x00204",
+   "routine": "game"
+  },
+  {
+   "name": "rateskip",
+   "line": 3060,
+   "offset": "0x002d0",
+   "routine": "game"
+  },
+  {
+   "name": "switchzone",
+   "line": 3190,
+   "offset": "0x00328",
+   "routine": "game"
+  },
+  {
+   "name": "playerdead",
+   "line": 3210,
+   "offset": "0x00330",
+   "routine": "game"
+  },
+  {
+   "name": "switchcolch",
+   "line": 3275,
+   "offset": "0x00358",
+   "routine": "switchcolch"
+  },
+  {
+   "name": "switchbank",
+   "line": 3375,
+   "offset": "0x0039c",
+   "routine": "switchbank"
+  },
+  {
+   "name": "switchbankins",
+   "line": 3410,
+   "offset": "0x003b4",
+   "routine": "switchbankins"
+  },
+  {
+   "name": "switchfspbank",
+   "line": 3535,
+   "offset": "0x003f8",
+   "routine": "switchfspbank"
+  },
+  {
+   "name": "makesounds",
+   "line": 3565,
+   "offset": "0x00408",
+   "routine": "makesounds"
+  },
+  {
+   "name": "loop50",
+   "line": 3585,
+   "offset": "0x00414",
+   "routine": "makesounds"
+  },
+  {
+   "name": "nosetvolslide",
+   "line": 3775,
+   "offset": "0x004a8",
+   "routine": "makesounds"
+  },
+  {
+   "name": "nosetpitchslide",
+   "line": 3845,
+   "offset": "0x004dc",
+   "routine": "makesounds"
+  },
+  {
+   "name": "soundmade",
+   "line": 3860,
+   "offset": "0x004e4",
+   "routine": "makesounds"
+  },
+  {
+   "name": "soundskip",
+   "line": 3890,
+   "offset": "0x004f8",
+   "routine": "makesounds"
+  },
+  {
+   "name": "bidforsoundforce",
+   "line": 3920,
+   "offset": "0x00508",
+   "routine": "bidforsoundforce"
+  },
+  {
+   "name": "bidforsound",
+   "line": 3965,
+   "offset": "0x0051c",
+   "routine": "bidforsound"
+  },
+  {
+   "name": "bidforexplo",
+   "line": 4055,
+   "offset": "0x0055c",
+   "routine": "bidforsound"
+  },
+  {
+   "name": "soundclaim",
+   "line": 4250,
+   "offset": "0x005f0",
+   "routine": "bidforsound"
+  },
+  {
+   "name": "showtext",
+   "line": 4355,
+   "offset": "0x00634",
+   "routine": "showtext"
+  },
+  {
+   "name": "texthandler",
+   "line": 4390,
+   "offset": "0x00648",
+   "routine": "texthandler"
+  },
+  {
+   "name": "loopa6",
+   "line": 4430,
+   "offset": "0x00660",
+   "routine": "texthandler"
+  },
+  {
+   "name": "textproc",
+   "line": 4475,
+   "offset": "0x0067c",
+   "routine": "textproc"
+  },
+  {
+   "name": "loopb1",
+   "line": 4535,
+   "offset": "0x006a4",
+   "routine": "textproc"
+  },
+  {
+   "name": "loopa7",
+   "line": 4600,
+   "offset": "0x006d4",
+   "routine": "textproc"
+  },
+  {
+   "name": "textdone",
+   "line": 4670,
+   "offset": "0x00708",
+   "routine": "textproc"
+  },
+  {
+   "name": "textdelete",
+   "line": 4680,
+   "offset": "0x0070c",
+   "routine": "textproc"
+  },
+  {
+   "name": "message",
+   "line": 4705,
+   "offset": "0x00718",
+   "routine": "message"
+  },
+  {
+   "name": "loopa8",
+   "line": 4740,
+   "offset": "0x0072c",
+   "routine": "message"
+  },
+  {
+   "name": "messageproc",
+   "line": 4785,
+   "offset": "0x0074c",
+   "routine": "message"
+  },
+  {
+   "name": "loopb0",
+   "line": 4820,
+   "offset": "0x00764",
+   "routine": "message"
+  },
+  {
+   "name": "startmessage",
+   "line": 4860,
+   "offset": "0x0077c",
+   "routine": "startmessage"
+  },
+  {
+   "name": "startmess",
+   "line": 4885,
+   "offset": "0x0078c",
+   "routine": "startmessage"
+  },
+  {
+   "name": "deathmessage",
+   "line": 4900,
+   "offset": "0x007ac",
+   "routine": "deathmessage"
+  },
+  {
+   "name": "deathmess",
+   "line": 4940,
+   "offset": "0x007c8",
+   "routine": "deathmessage"
+  },
+  {
+   "name": "alfire",
+   "line": 4960,
+   "offset": "0x00810",
+   "routine": "alfire"
+  },
+  {
+   "name": "nofoundtarget",
+   "line": 5175,
+   "offset": "0x008b8",
+   "routine": "alfire"
+  },
+  {
+   "name": "foundtarget",
+   "line": 5220,
+   "offset": "0x008d4",
+   "routine": "alfire"
+  },
+  {
+   "name": "bullets",
+   "line": 5430,
+   "offset": "0x0096c",
+   "routine": "bullets"
+  },
+  {
+   "name": "loop71",
+   "line": 5475,
+   "offset": "0x00984",
+   "routine": "bullets"
+  },
+  {
+   "name": "foundbul",
+   "line": 5510,
+   "offset": "0x0099c",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulnoacc",
+   "line": 5615,
+   "offset": "0x009ec",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulnohome",
+   "line": 5705,
+   "offset": "0x00a30",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulhitins",
+   "line": 5830,
+   "offset": "0x00ab0",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulhit",
+   "line": 5960,
+   "offset": "0x00b04",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulhitcont",
+   "line": 5985,
+   "offset": "0x00b14",
+   "routine": "foundbul"
+  },
+  {
+   "name": "nobultarget",
+   "line": 6010,
+   "offset": "0x00b24",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulnodestroy",
+   "line": 6025,
+   "offset": "0x00b2c",
+   "routine": "foundbul"
+  },
+  {
+   "name": "buldestroy",
+   "line": 6050,
+   "offset": "0x00b38",
+   "routine": "foundbul"
+  },
+  {
+   "name": "splittab",
+   "line": 6090,
+   "offset": "0x00b50",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulsplit",
+   "line": 6145,
+   "offset": "0x00b88",
+   "routine": "foundbul"
+  },
+  {
+   "name": "loop75",
+   "line": 6275,
+   "offset": "0x00be8",
+   "routine": "foundbul"
+  },
+  {
+   "name": "bulletkill",
+   "line": 6360,
+   "offset": "0x00c14",
+   "routine": "foundbul"
+  },
+  {
+   "name": "makebul",
+   "line": 6385,
+   "offset": "0x00c20",
+   "routine": "makebul"
+  },
+  {
+   "name": "loop72",
+   "line": 6430,
+   "offset": "0x00c40",
+   "routine": "makebul"
+  },
+  {
+   "name": "loop69",
+   "line": 6480,
+   "offset": "0x00c64",
+   "routine": "makebul"
+  },
+  {
+   "name": "foundmakebul",
+   "line": 6530,
+   "offset": "0x00c88",
+   "routine": "makebul"
+  },
+  {
+   "name": "loop68",
+   "line": 6650,
+   "offset": "0x00cd8",
+   "routine": "makebul"
+  },
+  {
+   "name": "nozapsound",
+   "line": 6845,
+   "offset": "0x00d64",
+   "routine": "makebul"
+  },
+  {
+   "name": "project",
+   "line": 6875,
+   "offset": "0x00d68",
+   "routine": "project"
+  },
+  {
+   "name": "loop41",
+   "line": 6920,
+   "offset": "0x00d80",
+   "routine": "project"
+  },
+  {
+   "name": "foundproj",
+   "line": 6955,
+   "offset": "0x00d98",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projnoacc",
+   "line": 7045,
+   "offset": "0x00dd4",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projhitins",
+   "line": 7140,
+   "offset": "0x00e38",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projhit",
+   "line": 7225,
+   "offset": "0x00e78",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projhitcont",
+   "line": 7265,
+   "offset": "0x00e94",
+   "routine": "foundproj"
+  },
+  {
+   "name": "nospcrumble",
+   "line": 7355,
+   "offset": "0x00ed8",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projdestroy",
+   "line": 7425,
+   "offset": "0x00f0c",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projoffscr",
+   "line": 7445,
+   "offset": "0x00f18",
+   "routine": "foundproj"
+  },
+  {
+   "name": "atomrocket",
+   "line": 7470,
+   "offset": "0x00f24",
+   "routine": "foundproj"
+  },
+  {
+   "name": "atomdest",
+   "line": 7505,
+   "offset": "0x00f3c",
+   "routine": "foundproj"
+  },
+  {
+   "name": "noelecatom",
+   "line": 7530,
+   "offset": "0x00f4c",
+   "routine": "foundproj"
+  },
+  {
+   "name": "elecatom",
+   "line": 7555,
+   "offset": "0x00f5c",
+   "routine": "foundproj"
+  },
+  {
+   "name": "noelecatom2",
+   "line": 7580,
+   "offset": "0x00f6c",
+   "routine": "foundproj"
+  },
+  {
+   "name": "notreasatom",
+   "line": 7615,
+   "offset": "0x00f80",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projhital",
+   "line": 7645,
+   "offset": "0x00f8c",
+   "routine": "foundproj"
+  },
+  {
+   "name": "causeexplo",
+   "line": 7840,
+   "offset": "0x01018",
+   "routine": "foundproj"
+  },
+  {
+   "name": "causeexplonopyro",
+   "line": 7895,
+   "offset": "0x01040",
+   "routine": "foundproj"
+  },
+  {
+   "name": "causeexplobullet",
+   "line": 7960,
+   "offset": "0x01068",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projsplittab",
+   "line": 8070,
+   "offset": "0x010b4",
+   "routine": "foundproj"
+  },
+  {
+   "name": "projsplit",
+   "line": 8125,
+   "offset": "0x010dc",
+   "routine": "foundproj"
+  },
+  {
+   "name": "loop76",
+   "line": 8280,
+   "offset": "0x0113c",
+   "routine": "foundproj"
+  },
+  {
+   "name": "rocketbursttab",
+   "line": 8345,
+   "offset": "0x01168",
+   "routine": "foundproj"
+  },
+  {
+   "name": "rocketsplit",
+   "line": 8400,
+   "offset": "0x01190",
+   "routine": "foundproj"
+  },
+  {
+   "name": "rocketburst",
+   "line": 8415,
+   "offset": "0x01198",
+   "routine": "foundproj"
+  },
+  {
+   "name": "loop77",
+   "line": 8465,
+   "offset": "0x011b8",
+   "routine": "foundproj"
+  },
+  {
+   "name": "rocketpair",
+   "line": 8535,
+   "offset": "0x011e8",
+   "routine": "foundproj"
+  },
+  {
+   "name": "makeproj",
+   "line": 8745,
+   "offset": "0x01270",
+   "routine": "makeproj"
+  },
+  {
+   "name": "loop42",
+   "line": 8790,
+   "offset": "0x01290",
+   "routine": "makeproj"
+  },
+  {
+   "name": "loop43",
+   "line": 8840,
+   "offset": "0x012b4",
+   "routine": "makeproj"
+  },
+  {
+   "name": "foundmakeproj",
+   "line": 8890,
+   "offset": "0x012d8",
+   "routine": "makeproj"
+  },
+  {
+   "name": "loop45",
+   "line": 8945,
+   "offset": "0x012fc",
+   "routine": "makeproj"
+  },
+  {
+   "name": "softmakeobj",
+   "line": 8985,
+   "offset": "0x01310",
+   "routine": "softmakeobj"
+  },
+  {
+   "name": "softloop",
+   "line": 9065,
+   "offset": "0x0134c",
+   "routine": "softmakeobj"
+  },
+  {
+   "name": "makeobj",
+   "line": 9140,
+   "offset": "0x01374",
+   "routine": "makeobj"
+  },
+  {
+   "name": "loop52",
+   "line": 9195,
+   "offset": "0x0139c",
+   "routine": "makeobj"
+  },
+  {
+   "name": "loop53",
+   "line": 9245,
+   "offset": "0x013c0",
+   "routine": "makeobj"
+  },
+  {
+   "name": "foundmakeal",
+   "line": 9295,
+   "offset": "0x013e4",
+   "routine": "makeobj"
+  },
+  {
+   "name": "seestars",
+   "line": 9360,
+   "offset": "0x0140c",
+   "routine": "seestars"
+  },
+  {
+   "name": "elecsound",
+   "line": 9610,
+   "offset": "0x014c0",
+   "routine": "seestars"
+  },
+  {
+   "name": "seeifdead",
+   "line": 9775,
+   "offset": "0x01530",
+   "routine": "seeifdead"
+  },
+  {
+   "name": "wipearea",
+   "line": 9960,
+   "offset": "0x015b4",
+   "routine": "wipearea"
+  },
+  {
+   "name": "wipetest",
+   "line": 10020,
+   "offset": "0x015e0",
+   "routine": "wipearea"
+  },
+  {
+   "name": "wipearearead",
+   "line": 10090,
+   "offset": "0x01610",
+   "routine": "wipearearead"
+  },
+  {
+   "name": "wipetest2",
+   "line": 10150,
+   "offset": "0x0163c",
+   "routine": "wipearearead"
+  },
+  {
+   "name": "scorewipe",
+   "line": 10220,
+   "offset": "0x0166c",
+   "routine": "scorewipe"
+  },
+  {
+   "name": "scorewiperead",
+   "line": 10265,
+   "offset": "0x01688",
+   "routine": "scorewiperead"
+  },
+  {
+   "name": "showscore",
+   "line": 10310,
+   "offset": "0x016a4",
+   "routine": "showscore"
+  },
+  {
+   "name": "score10mil",
+   "line": 10420,
+   "offset": "0x016f4",
+   "routine": "showscore"
+  },
+  {
+   "name": "loop36",
+   "line": 10435,
+   "offset": "0x016f8",
+   "routine": "showscore"
+  },
+  {
+   "name": "scoreskip",
+   "line": 10480,
+   "offset": "0x01718",
+   "routine": "showscore"
+  },
+  {
+   "name": "scoreadd",
+   "line": 10510,
+   "offset": "0x01728",
+   "routine": "scoreadd"
+  },
+  {
+   "name": "loop37",
+   "line": 10555,
+   "offset": "0x01748",
+   "routine": "scoreadd"
+  },
+  {
+   "name": "scoreaddskip",
+   "line": 10660,
+   "offset": "0x01794",
+   "routine": "scoreadd"
+  },
+  {
+   "name": "loop38",
+   "line": 10690,
+   "offset": "0x017a8",
+   "routine": "scoreadd"
+  },
+  {
+   "name": "showstrength",
+   "line": 10760,
+   "offset": "0x017d4",
+   "routine": "showstrength"
+  },
+  {
+   "name": "nolager",
+   "line": 10855,
+   "offset": "0x0181c",
+   "routine": "showstrength"
+  },
+  {
+   "name": "loop31",
+   "line": 10955,
+   "offset": "0x01868",
+   "routine": "showstrength"
+  },
+  {
+   "name": "loop32",
+   "line": 10980,
+   "offset": "0x01878",
+   "routine": "showstrength"
+  },
+  {
+   "name": "writeblue",
+   "line": 11050,
+   "offset": "0x018a8",
+   "routine": "showstrength"
+  },
+  {
+   "name": "loop35",
+   "line": 11120,
+   "offset": "0x018d8",
+   "routine": "showstrength"
+  },
+  {
+   "name": "loop34",
+   "line": 11145,
+   "offset": "0x018e8",
+   "routine": "showstrength"
+  },
+  {
+   "name": "writemaskedlife",
+   "line": 11210,
+   "offset": "0x01914",
+   "routine": "showstrength"
+  },
+  {
+   "name": "loop33",
+   "line": 11280,
+   "offset": "0x01940",
+   "routine": "showstrength"
+  },
+  {
+   "name": "fuelairproc",
+   "line": 11365,
+   "offset": "0x01974",
+   "routine": "fuelairproc"
+  },
+  {
+   "name": "loop22",
+   "line": 11480,
+   "offset": "0x019c4",
+   "routine": "fuelairproc"
+  },
+  {
+   "name": "skipfuelair",
+   "line": 11625,
+   "offset": "0x01a30",
+   "routine": "fuelairproc"
+  },
+  {
+   "name": "fuelprocdone",
+   "line": 11645,
+   "offset": "0x01a38",
+   "routine": "fuelairproc"
+  },
+  {
+   "name": "noobject",
+   "line": 11670,
+   "offset": "0x01a44",
+   "routine": "fuelairproc"
+  },
+  {
+   "name": "explogonopyro",
+   "line": 11730,
+   "offset": "0x01a68",
+   "routine": "explogonopyro"
+  },
+  {
+   "name": "explogonopyroquiet",
+   "line": 11755,
+   "offset": "0x01a74",
+   "routine": "explogonopyroquiet"
+  },
+  {
+   "name": "explogoquiet",
+   "line": 11780,
+   "offset": "0x01a80",
+   "routine": "explogoquiet"
+  },
+  {
+   "name": "explogomaybe",
+   "line": 11810,
+   "offset": "0x01a90",
+   "routine": "explogomaybe"
+  },
+  {
+   "name": "explogo",
+   "line": 11865,
+   "offset": "0x01ab4",
+   "routine": "explogo"
+  },
+  {
+   "name": "explocreate",
+   "line": 11895,
+   "offset": "0x01ac4",
+   "routine": "explocreate"
+  },
+  {
+   "name": "noexplosound",
+   "line": 12040,
+   "offset": "0x01b2c",
+   "routine": "explocreate"
+  },
+  {
+   "name": "explocreatequiet",
+   "line": 12050,
+   "offset": "0x01b30",
+   "routine": "explocreatequiet"
+  },
+  {
+   "name": "noobjectins",
+   "line": 12115,
+   "offset": "0x01b5c",
+   "routine": "explocreatequiet"
+  },
+  {
+   "name": "embercreate",
+   "line": 12125,
+   "offset": "0x01b60",
+   "routine": "embercreate"
+  },
+  {
+   "name": "atomexplogo",
+   "line": 12200,
+   "offset": "0x01b8c",
+   "routine": "atomexplogo"
+  },
+  {
+   "name": "noatomsound",
+   "line": 12455,
+   "offset": "0x01c50",
+   "routine": "atomexplogo"
+  },
+  {
+   "name": "screenwakeup",
+   "line": 12470,
+   "offset": "0x01c54",
+   "routine": "screenwakeup"
+  },
+  {
+   "name": "loopa4",
+   "line": 12550,
+   "offset": "0x01c90",
+   "routine": "screenwakeup"
+  },
+  {
+   "name": "linecheck",
+   "line": 12600,
+   "offset": "0x01cb0",
+   "routine": "linecheck"
+  },
+  {
+   "name": "loopa3",
+   "line": 12615,
+   "offset": "0x01cb8",
+   "routine": "linecheck"
+  },
+  {
+   "name": "wakeupal",
+   "line": 12665,
+   "offset": "0x01cd8",
+   "routine": "wakeupal"
+  },
+  {
+   "name": "boxcheck",
+   "line": 12810,
+   "offset": "0x01d44",
+   "routine": "boxcheck"
+  },
+  {
+   "name": "loop80",
+   "line": 12820,
+   "offset": "0x01d48",
+   "routine": "boxcheck"
+  },
+  {
+   "name": "wakeinsert",
+   "line": 12850,
+   "offset": "0x01d5c",
+   "routine": "boxcheck"
+  },
+  {
+   "name": "badalmarker",
+   "line": 12870,
+   "offset": "0x01d68",
+   "routine": "boxcheck"
+  },
+  {
+   "name": "dowakeup",
+   "line": 12915,
+   "offset": "0x01d80",
+   "routine": "dowakeup"
+  },
+  {
+   "name": "savevalid",
+   "line": 13040,
+   "offset": "0x01de0",
+   "routine": "dowakeup"
+  },
+  {
+   "name": "saveal",
+   "line": 13060,
+   "offset": "0x01de4",
+   "routine": "saveal"
+  },
+  {
+   "name": "sl8",
+   "line": 13150,
+   "offset": "0x01e20",
+   "routine": "saveal"
+  },
+  {
+   "name": "procsaveal",
+   "line": 13305,
+   "offset": "0x01e94",
+   "routine": "procsaveal"
+  },
+  {
+   "name": "restoreal",
+   "line": 13390,
+   "offset": "0x01ed0",
+   "routine": "restoreal"
+  },
+  {
+   "name": "sl1",
+   "line": 13490,
+   "offset": "0x01f1c",
+   "routine": "restoreal"
+  },
+  {
+   "name": "restored",
+   "line": 13520,
+   "offset": "0x01f30",
+   "routine": "restoreal"
+  },
+  {
+   "name": "moval",
+   "line": 13535,
+   "offset": "0x01f34",
+   "routine": "moval"
+  },
+  {
+   "name": "l8",
+   "line": 13640,
+   "offset": "0x01f7c",
+   "routine": "moval"
+  },
+  {
+   "name": "procal",
+   "line": 13790,
+   "offset": "0x01fe8",
+   "routine": "procal"
+  },
+  {
+   "name": "noaloffscr",
+   "line": 13845,
+   "offset": "0x02010",
+   "routine": "procal"
+  },
+  {
+   "name": "aljumptab",
+   "line": 13925,
+   "offset": "0x02048",
+   "routine": "procal"
+  },
+  {
+   "name": "t",
+   "line": 13935,
+   "offset": "0x0204c",
+   "routine": "procal"
+  },
+  {
+   "name": "aljerr",
+   "line": 14120,
+   "offset": "0x020dc",
+   "routine": "aljerr"
+  },
+  {
+   "name": "aloffscr",
+   "line": 14140,
+   "offset": "0x020e0",
+   "routine": "aljerr"
+  },
+  {
+   "name": "alienwander",
+   "line": 14180,
+   "offset": "0x020f8",
+   "routine": "alienwander"
+  },
+  {
+   "name": "almightjumpins",
+   "line": 14255,
+   "offset": "0x02130",
+   "routine": "alienwander"
+  },
+  {
+   "name": "jumpyalwander",
+   "line": 14320,
+   "offset": "0x0215c",
+   "routine": "jumpyalwander"
+  },
+  {
+   "name": "alienwanderfly",
+   "line": 14360,
+   "offset": "0x02174",
+   "routine": "alienwanderfly"
+  },
+  {
+   "name": "alienwandernojump",
+   "line": 14445,
+   "offset": "0x021ac",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "alienstopped",
+   "line": 14510,
+   "offset": "0x021d8",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "alienstoppedfly",
+   "line": 14590,
+   "offset": "0x0220c",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "flyup",
+   "line": 14675,
+   "offset": "0x02244",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "flyupdown",
+   "line": 14720,
+   "offset": "0x02258",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "almightjump",
+   "line": 14760,
+   "offset": "0x02270",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "alpossjump",
+   "line": 14835,
+   "offset": "0x022a0",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "almightwelljump",
+   "line": 14905,
+   "offset": "0x022d0",
+   "routine": "alienwandernojump"
+  },
+  {
+   "name": "alientestplat",
+   "line": 14975,
+   "offset": "0x02300",
+   "routine": "alientestplat"
+  },
+  {
+   "name": "decoration",
+   "line": 15025,
+   "offset": "0x02320",
+   "routine": "decoration"
+  },
+  {
+   "name": "contracting",
+   "line": 15185,
+   "offset": "0x02390",
+   "routine": "decoration"
+  },
+  {
+   "name": "extender",
+   "line": 15270,
+   "offset": "0x023cc",
+   "routine": "extender"
+  },
+  {
+   "name": "nostopextend",
+   "line": 15445,
+   "offset": "0x02464",
+   "routine": "extender"
+  },
+  {
+   "name": "alien1",
+   "line": 15650,
+   "offset": "0x02518",
+   "routine": "alien1"
+  },
+  {
+   "name": "alien2",
+   "line": 16045,
+   "offset": "0x02638",
+   "routine": "alien2"
+  },
+  {
+   "name": "alien3",
+   "line": 16430,
+   "offset": "0x0274c",
+   "routine": "alien3"
+  },
+  {
+   "name": "alien4",
+   "line": 16835,
+   "offset": "0x02878",
+   "routine": "alien4"
+  },
+  {
+   "name": "loop81",
+   "line": 17365,
+   "offset": "0x02a08",
+   "routine": "alien4"
+  },
+  {
+   "name": "alien5",
+   "line": 17455,
+   "offset": "0x02a44",
+   "routine": "alien5"
+  },
+  {
+   "name": "loop83",
+   "line": 17985,
+   "offset": "0x02bd8",
+   "routine": "alien5"
+  },
+  {
+   "name": "alien6",
+   "line": 18075,
+   "offset": "0x02c14",
+   "routine": "alien6"
+  },
+  {
+   "name": "loop85",
+   "line": 18605,
+   "offset": "0x02da8",
+   "routine": "alien6"
+  },
+  {
+   "name": "alspintab",
+   "line": 18700,
+   "offset": "0x02de4",
+   "routine": "alien6"
+  },
+  {
+   "name": "alspinfire",
+   "line": 18750,
+   "offset": "0x02e84",
+   "routine": "alspinfire"
+  },
+  {
+   "name": "loop82",
+   "line": 18815,
+   "offset": "0x02eb4",
+   "routine": "alspinfire"
+  },
+  {
+   "name": "nospinzapsound",
+   "line": 19060,
+   "offset": "0x02f68",
+   "routine": "alspinfire"
+  },
+  {
+   "name": "alspinpowerfire",
+   "line": 19080,
+   "offset": "0x02f6c",
+   "routine": "alspinpowerfire"
+  },
+  {
+   "name": "loop84",
+   "line": 19145,
+   "offset": "0x02f9c",
+   "routine": "alspinpowerfire"
+  },
+  {
+   "name": "nopowerzapsound",
+   "line": 19365,
+   "offset": "0x03044",
+   "routine": "alspinpowerfire"
+  },
+  {
+   "name": "alien7",
+   "line": 19385,
+   "offset": "0x03048",
+   "routine": "alien7"
+  },
+  {
+   "name": "alien8",
+   "line": 19805,
+   "offset": "0x03180",
+   "routine": "alien8"
+  },
+  {
+   "name": "alien9",
+   "line": 20225,
+   "offset": "0x032b8",
+   "routine": "alien9"
+  },
+  {
+   "name": "alien10",
+   "line": 20635,
+   "offset": "0x033e4",
+   "routine": "alien10"
+  },
+  {
+   "name": "alien11",
+   "line": 21045,
+   "offset": "0x03510",
+   "routine": "alien11"
+  },
+  {
+   "name": "alien12",
+   "line": 21440,
+   "offset": "0x03630",
+   "routine": "alien12"
+  },
+  {
+   "name": "alien13",
+   "line": 21890,
+   "offset": "0x03778",
+   "routine": "alien13"
+  },
+  {
+   "name": "alien14",
+   "line": 22275,
+   "offset": "0x03894",
+   "routine": "alien14"
+  },
+  {
+   "name": "hamsterspecial",
+   "line": 22650,
+   "offset": "0x039a8",
+   "routine": "hamsterspecial"
+  },
+  {
+   "name": "alkill",
+   "line": 22710,
+   "offset": "0x039c8",
+   "routine": "hamsterspecial"
+  },
+  {
+   "name": "alshoot",
+   "line": 22810,
+   "offset": "0x03a04",
+   "routine": "alshoot"
+  },
+  {
+   "name": "noshootsound",
+   "line": 23010,
+   "offset": "0x03a94",
+   "routine": "alshoot"
+  },
+  {
+   "name": "alshootfast",
+   "line": 23025,
+   "offset": "0x03a98",
+   "routine": "alshootfast"
+  },
+  {
+   "name": "alshootnutter",
+   "line": 23235,
+   "offset": "0x03b2c",
+   "routine": "alshootfast"
+  },
+  {
+   "name": "alshootnutterplus",
+   "line": 23405,
+   "offset": "0x03ba8",
+   "routine": "alshootnutterplus"
+  },
+  {
+   "name": "alshootnuttermental",
+   "line": 23575,
+   "offset": "0x03c24",
+   "routine": "alshootnuttermental"
+  },
+  {
+   "name": "alshootmental",
+   "line": 23775,
+   "offset": "0x03cb8",
+   "routine": "alshootmental"
+  },
+  {
+   "name": "alsleep",
+   "line": 23975,
+   "offset": "0x03d44",
+   "routine": "alsleep"
+  },
+  {
+   "name": "explo",
+   "line": 24060,
+   "offset": "0x03d7c",
+   "routine": "explo"
+  },
+  {
+   "name": "exploins",
+   "line": 24135,
+   "offset": "0x03db4",
+   "routine": "explo"
+  },
+  {
+   "name": "booby",
+   "line": 24310,
+   "offset": "0x03e38",
+   "routine": "booby"
+  },
+  {
+   "name": "noboobybomb",
+   "line": 24350,
+   "offset": "0x03e74",
+   "routine": "booby"
+  },
+  {
+   "name": "noboobybooby",
+   "line": 24410,
+   "offset": "0x03ec0",
+   "routine": "booby"
+  },
+  {
+   "name": "ember",
+   "line": 24620,
+   "offset": "0x03f5c",
+   "routine": "ember"
+  },
+  {
+   "name": "noemberbomb",
+   "line": 24660,
+   "offset": "0x03f98",
+   "routine": "ember"
+  },
+  {
+   "name": "noembergas",
+   "line": 24720,
+   "offset": "0x03fe4",
+   "routine": "ember"
+  },
+  {
+   "name": "flyingbonus",
+   "line": 24945,
+   "offset": "0x04080",
+   "routine": "flyingbonus"
+  },
+  {
+   "name": "flyingskip",
+   "line": 25055,
+   "offset": "0x040f4",
+   "routine": "flyingbonus"
+  },
+  {
+   "name": "flyingvertskip",
+   "line": 25165,
+   "offset": "0x04164",
+   "routine": "flyingbonus"
+  },
+  {
+   "name": "flyingnoslow",
+   "line": 25415,
+   "offset": "0x04264",
+   "routine": "flyingbonus"
+  },
+  {
+   "name": "bonusdowngrade",
+   "line": 25640,
+   "offset": "0x042fc",
+   "routine": "bonusdowngrade"
+  },
+  {
+   "name": "dyingbonus",
+   "line": 25680,
+   "offset": "0x04314",
+   "routine": "dyingbonus"
+  },
+  {
+   "name": "nodyingtop",
+   "line": 25960,
+   "offset": "0x043f0",
+   "routine": "dyingbonus"
+  },
+  {
+   "name": "nodyingbot",
+   "line": 26135,
+   "offset": "0x04474",
+   "routine": "dyingbonus"
+  },
+  {
+   "name": "scoreobj",
+   "line": 26175,
+   "offset": "0x04480",
+   "routine": "scoreobj"
+  },
+  {
+   "name": "plat1",
+   "line": 26345,
+   "offset": "0x044f8",
+   "routine": "plat1"
+  },
+  {
+   "name": "plat2",
+   "line": 26445,
+   "offset": "0x04534",
+   "routine": "plat2"
+  },
+  {
+   "name": "plat3",
+   "line": 26545,
+   "offset": "0x04578",
+   "routine": "plat3"
+  },
+  {
+   "name": "plat4",
+   "line": 26635,
+   "offset": "0x045b4",
+   "routine": "plat4"
+  },
+  {
+   "name": "plat5",
+   "line": 26760,
+   "offset": "0x04600",
+   "routine": "plat5"
+  },
+  {
+   "name": "platlandins",
+   "line": 26855,
+   "offset": "0x0463c",
+   "routine": "plat5"
+  },
+  {
+   "name": "platins",
+   "line": 26865,
+   "offset": "0x04640",
+   "routine": "plat5"
+  },
+  {
+   "name": "aldone",
+   "line": 27005,
+   "offset": "0x046a8",
+   "routine": "plat5"
+  },
+  {
+   "name": "colchadd",
+   "line": 27020,
+   "offset": "0x046ac",
+   "routine": "colchadd"
+  },
+  {
+   "name": "bulcolchadd",
+   "line": 27120,
+   "offset": "0x046f4",
+   "routine": "bulcolchadd"
+  },
+  {
+   "name": "bulcolchaddshort",
+   "line": 27215,
+   "offset": "0x04738",
+   "routine": "bulcolchaddshort"
+  },
+  {
+   "name": "platland",
+   "line": 27315,
+   "offset": "0x04780",
+   "routine": "bulcolchaddshort"
+  },
+  {
+   "name": "plattoexplo",
+   "line": 27445,
+   "offset": "0x047d0",
+   "routine": "bulcolchaddshort"
+  },
+  {
+   "name": "deleteobj",
+   "line": 27465,
+   "offset": "0x047d8",
+   "routine": "bulcolchaddshort"
+  },
+  {
+   "name": "blowup",
+   "line": 27490,
+   "offset": "0x047e4",
+   "routine": "blowup"
+  },
+  {
+   "name": "emberbooby",
+   "line": 27535,
+   "offset": "0x047fc",
+   "routine": "blowup"
+  },
+  {
+   "name": "emberbomb",
+   "line": 27585,
+   "offset": "0x04818",
+   "routine": "blowup"
+  },
+  {
+   "name": "normbomb",
+   "line": 27625,
+   "offset": "0x04834",
+   "routine": "blowup"
+  },
+  {
+   "name": "normbombsurvive",
+   "line": 27640,
+   "offset": "0x0483c",
+   "routine": "blowup"
+  },
+  {
+   "name": "normbombins",
+   "line": 27660,
+   "offset": "0x04848",
+   "routine": "blowup"
+  },
+  {
+   "name": "fuelbomb",
+   "line": 27690,
+   "offset": "0x04858",
+   "routine": "blowup"
+  },
+  {
+   "name": "plcolcheck",
+   "line": 27780,
+   "offset": "0x04898",
+   "routine": "plcolcheck"
+  },
+  {
+   "name": "settestal",
+   "line": 27875,
+   "offset": "0x048d8",
+   "routine": "plcolcheck"
+  },
+  {
+   "name": "dvcheck",
+   "line": 27965,
+   "offset": "0x0490c",
+   "routine": "dvcheck"
+  },
+  {
+   "name": "dotelep",
+   "line": 28105,
+   "offset": "0x04968",
+   "routine": "dotelep"
+  },
+  {
+   "name": "snuffhandler",
+   "line": 28150,
+   "offset": "0x04984",
+   "routine": "dotelep"
+  },
+  {
+   "name": "playerplot",
+   "line": 28245,
+   "offset": "0x049c4",
+   "routine": "playerplot"
+  },
+  {
+   "name": "telepskip",
+   "line": 28365,
+   "offset": "0x04a1c",
+   "routine": "playerplot"
+  },
+  {
+   "name": "nofunnyface",
+   "line": 28605,
+   "offset": "0x04ac8",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotface",
+   "line": 28630,
+   "offset": "0x04ad8",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotskelins",
+   "line": 28715,
+   "offset": "0x04b10",
+   "routine": "playerplot"
+  },
+  {
+   "name": "playerplotins",
+   "line": 28720,
+   "offset": "0x04b10",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotskel",
+   "line": 28745,
+   "offset": "0x04b1c",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotarms",
+   "line": 28805,
+   "offset": "0x04b40",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotmpmg",
+   "line": 28865,
+   "offset": "0x04b68",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotmpmgblam",
+   "line": 28995,
+   "offset": "0x04bc8",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotrocket",
+   "line": 29210,
+   "offset": "0x04c60",
+   "routine": "playerplot"
+  },
+  {
+   "name": "plotrocketblam",
+   "line": 29405,
+   "offset": "0x04cec",
+   "routine": "playerplot"
+  },
+  {
+   "name": "bonusplot",
+   "line": 29585,
+   "offset": "0x04d70",
+   "routine": "bonusplot"
+  },
+  {
+   "name": "nosecond",
+   "line": 29915,
+   "offset": "0x04e64",
+   "routine": "nosecond"
+  },
+  {
+   "name": "nothird",
+   "line": 29985,
+   "offset": "0x04e98",
+   "routine": "nothird"
+  },
+  {
+   "name": "bonusbonus",
+   "line": 30015,
+   "offset": "0x04ea0",
+   "routine": "nothird"
+  },
+  {
+   "name": "loop90",
+   "line": 30075,
+   "offset": "0x04ecc",
+   "routine": "nothird"
+  },
+  {
+   "name": "foundmarker",
+   "line": 30115,
+   "offset": "0x04ee8",
+   "routine": "nothird"
+  },
+  {
+   "name": "bonusreset",
+   "line": 30205,
+   "offset": "0x04f28",
+   "routine": "bonusreset"
+  },
+  {
+   "name": "loop91",
+   "line": 30285,
+   "offset": "0x04f64",
+   "routine": "bonusreset"
+  },
+  {
+   "name": "foundresetmarker",
+   "line": 30325,
+   "offset": "0x04f80",
+   "routine": "bonusreset"
+  },
+  {
+   "name": "normreset",
+   "line": 30395,
+   "offset": "0x04fb0",
+   "routine": "bonusreset"
+  },
+  {
+   "name": "zonecheatread",
+   "line": 30450,
+   "offset": "0x04fd4",
+   "routine": "zonecheatread"
+  },
+  {
+   "name": "cheatread",
+   "line": 30525,
+   "offset": "0x05008",
+   "routine": "cheatread"
+  },
+  {
+   "name": "nostickmes",
+   "line": 30685,
+   "offset": "0x05070",
+   "routine": "cheatread"
+  },
+  {
+   "name": "nostickerr",
+   "line": 30695,
+   "offset": "0x0509c",
+   "routine": "cheatread"
+  },
+  {
+   "name": "keyread",
+   "line": 30740,
+   "offset": "0x050b4",
+   "routine": "keyread"
+  },
+  {
+   "name": "nojoystick",
+   "line": 30875,
+   "offset": "0x05114",
+   "routine": "keyread"
+  },
+  {
+   "name": "plmove",
+   "line": 31215,
+   "offset": "0x05210",
+   "routine": "plmove"
+  },
+  {
+   "name": "cheatins",
+   "line": 31470,
+   "offset": "0x052b4",
+   "routine": "plmove"
+  },
+  {
+   "name": "fakecolch",
+   "line": 31865,
+   "offset": "0x053d4",
+   "routine": "plmove"
+  },
+  {
+   "name": "fakeins",
+   "line": 31900,
+   "offset": "0x053ec",
+   "routine": "plmove"
+  },
+  {
+   "name": "jumpins",
+   "line": 32165,
+   "offset": "0x0548c",
+   "routine": "plmove"
+  },
+  {
+   "name": "nofall",
+   "line": 32345,
+   "offset": "0x05514",
+   "routine": "plmove"
+  },
+  {
+   "name": "nofallins",
+   "line": 32375,
+   "offset": "0x0551c",
+   "routine": "plmove"
+  },
+  {
+   "name": "fallins",
+   "line": 32385,
+   "offset": "0x0551c",
+   "routine": "plmove"
+  },
+  {
+   "name": "noplatrebuild",
+   "line": 32440,
+   "offset": "0x05544",
+   "routine": "plmove"
+  },
+  {
+   "name": "nohidplat",
+   "line": 32520,
+   "offset": "0x05580",
+   "routine": "plmove"
+  },
+  {
+   "name": "fallinscont",
+   "line": 32535,
+   "offset": "0x05588",
+   "routine": "plmove"
+  },
+  {
+   "name": "notelep",
+   "line": 32585,
+   "offset": "0x055a8",
+   "routine": "plmove"
+  },
+  {
+   "name": "notelepcont1",
+   "line": 32630,
+   "offset": "0x055c8",
+   "routine": "plmove"
+  },
+  {
+   "name": "notelepcont2",
+   "line": 32660,
+   "offset": "0x055dc",
+   "routine": "plmove"
+  },
+  {
+   "name": "shutloop",
+   "line": 32770,
+   "offset": "0x0562c",
+   "routine": "plmove"
+  },
+  {
+   "name": "plattoins",
+   "line": 32880,
+   "offset": "0x05674",
+   "routine": "plmove"
+  },
+  {
+   "name": "doextendfromleft",
+   "line": 32900,
+   "offset": "0x0567c",
+   "routine": "plmove"
+  },
+  {
+   "name": "doextendfromright",
+   "line": 33010,
+   "offset": "0x056cc",
+   "routine": "plmove"
+  },
+  {
+   "name": "windcheck",
+   "line": 33125,
+   "offset": "0x0571c",
+   "routine": "windcheck"
+  },
+  {
+   "name": "seeifwind",
+   "line": 33230,
+   "offset": "0x05768",
+   "routine": "seeifwind"
+  },
+  {
+   "name": "plattoobj",
+   "line": 33335,
+   "offset": "0x057b0",
+   "routine": "plattoobj"
+  },
+  {
+   "name": "plattoobjins",
+   "line": 33345,
+   "offset": "0x057b4",
+   "routine": "plattoobjins"
+  },
+  {
+   "name": "plplattoobj",
+   "line": 33490,
+   "offset": "0x05814",
+   "routine": "plattoobjins"
+  },
+  {
+   "name": "crumblecheck",
+   "line": 33530,
+   "offset": "0x0582c",
+   "routine": "crumblecheck"
+  },
+  {
+   "name": "telep",
+   "line": 33620,
+   "offset": "0x0586c",
+   "routine": "telep"
+  },
+  {
+   "name": "normtelep",
+   "line": 33880,
+   "offset": "0x05934",
+   "routine": "telep"
+  },
+  {
+   "name": "loop62",
+   "line": 33910,
+   "offset": "0x05944",
+   "routine": "telep"
+  },
+  {
+   "name": "telepfound",
+   "line": 33955,
+   "offset": "0x05964",
+   "routine": "telep"
+  },
+  {
+   "name": "telepoffleft",
+   "line": 34110,
+   "offset": "0x059d8",
+   "routine": "telep"
+  },
+  {
+   "name": "telepoffright",
+   "line": 34115,
+   "offset": "0x059d8",
+   "routine": "telep"
+  },
+  {
+   "name": "playerfire",
+   "line": 34130,
+   "offset": "0x059dc",
+   "routine": "playerfire"
+  },
+  {
+   "name": "goblam",
+   "line": 34240,
+   "offset": "0x05a2c",
+   "routine": "playerfire"
+  },
+  {
+   "name": "loopa0",
+   "line": 34265,
+   "offset": "0x05a3c",
+   "routine": "playerfire"
+  },
+  {
+   "name": "rocketblam",
+   "line": 34555,
+   "offset": "0x05afc",
+   "routine": "playerfire"
+  },
+  {
+   "name": "loopa1",
+   "line": 34565,
+   "offset": "0x05b00",
+   "routine": "playerfire"
+  },
+  {
+   "name": "dofire",
+   "line": 34995,
+   "offset": "0x05c34",
+   "routine": "dofire"
+  },
+  {
+   "name": "firempmg",
+   "line": 35015,
+   "offset": "0x05c40",
+   "routine": "dofire"
+  },
+  {
+   "name": "blamfire",
+   "line": 35335,
+   "offset": "0x05d30",
+   "routine": "dofire"
+  },
+  {
+   "name": "firerocket",
+   "line": 35440,
+   "offset": "0x05d7c",
+   "routine": "dofire"
+  },
+  {
+   "name": "launchrocket",
+   "line": 35555,
+   "offset": "0x05dd0",
+   "routine": "launchrocket"
+  },
+  {
+   "name": "getarms",
+   "line": 35955,
+   "offset": "0x05ef4",
+   "routine": "getarms"
+  },
+  {
+   "name": "getrocket",
+   "line": 35980,
+   "offset": "0x05f04",
+   "routine": "getrocket"
+  },
+  {
+   "name": "getmpmg",
+   "line": 36045,
+   "offset": "0x05f30",
+   "routine": "getmpmg"
+  },
+  {
+   "name": "bulcolcheck",
+   "line": 36110,
+   "offset": "0x05f5c",
+   "routine": "bulcolcheck"
+  },
+  {
+   "name": "bulcolchins",
+   "line": 36125,
+   "offset": "0x05f64",
+   "routine": "bulcolcheck"
+  },
+  {
+   "name": "bl10",
+   "line": 36135,
+   "offset": "0x05f68",
+   "routine": "bulcolcheck"
+  },
+  {
+   "name": "bullethit",
+   "line": 36180,
+   "offset": "0x05f88",
+   "routine": "bulcolcheck"
+  },
+  {
+   "name": "bulcolched",
+   "line": 36200,
+   "offset": "0x05f94",
+   "routine": "bulcolcheck"
+  },
+  {
+   "name": "colcheck",
+   "line": 36230,
+   "offset": "0x05fa0",
+   "routine": "colcheck"
+  },
+  {
+   "name": "l10",
+   "line": 36390,
+   "offset": "0x06008",
+   "routine": "colcheck"
+  },
+  {
+   "name": "colchins",
+   "line": 36395,
+   "offset": "0x06008",
+   "routine": "colcheck"
+  },
+  {
+   "name": "nolimr2",
+   "line": 36485,
+   "offset": "0x06048",
+   "routine": "colcheck"
+  },
+  {
+   "name": "limr2",
+   "line": 36580,
+   "offset": "0x06084",
+   "routine": "limr2"
+  },
+  {
+   "name": "rise",
+   "line": 36625,
+   "offset": "0x060a0",
+   "routine": "limr2"
+  },
+  {
+   "name": "platmaxspeedins",
+   "line": 36780,
+   "offset": "0x0610c",
+   "routine": "limr2"
+  },
+  {
+   "name": "dontrise",
+   "line": 36920,
+   "offset": "0x06160",
+   "routine": "limr2"
+  },
+  {
+   "name": "platfall",
+   "line": 36955,
+   "offset": "0x06174",
+   "routine": "limr2"
+  },
+  {
+   "name": "platonhead",
+   "line": 37085,
+   "offset": "0x061d0",
+   "routine": "limr2"
+  },
+  {
+   "name": "platdestroy",
+   "line": 37180,
+   "offset": "0x06214",
+   "routine": "limr2"
+  },
+  {
+   "name": "platsandwich",
+   "line": 37230,
+   "offset": "0x06230",
+   "routine": "limr2"
+  },
+  {
+   "name": "platmaxspeed",
+   "line": 37280,
+   "offset": "0x06250",
+   "routine": "limr2"
+  },
+  {
+   "name": "platstop",
+   "line": 37335,
+   "offset": "0x06274",
+   "routine": "limr2"
+  },
+  {
+   "name": "platexplo",
+   "line": 37365,
+   "offset": "0x06284",
+   "routine": "limr2"
+  },
+  {
+   "name": "platfire",
+   "line": 37395,
+   "offset": "0x06290",
+   "routine": "platfire"
+  },
+  {
+   "name": "platfireskip",
+   "line": 37485,
+   "offset": "0x062d4",
+   "routine": "platfire"
+  },
+  {
+   "name": "platsurefire",
+   "line": 37500,
+   "offset": "0x062d8",
+   "routine": "platsurefire"
+  },
+  {
+   "name": "colchcon",
+   "line": 37595,
+   "offset": "0x06318",
+   "routine": "platsurefire"
+  },
+  {
+   "name": "colched",
+   "line": 37615,
+   "offset": "0x06320",
+   "routine": "platsurefire"
+  },
+  {
+   "name": "headonroof",
+   "line": 37630,
+   "offset": "0x06324",
+   "routine": "headonroof"
+  },
+  {
+   "name": "skipalrandload",
+   "line": 37710,
+   "offset": "0x0635c",
+   "routine": "headonroof"
+  },
+  {
+   "name": "skipalrand",
+   "line": 37730,
+   "offset": "0x06364",
+   "routine": "headonroof"
+  },
+  {
+   "name": "alheadcheck",
+   "line": 37820,
+   "offset": "0x0639c",
+   "routine": "alheadcheck"
+  },
+  {
+   "name": "albcheck",
+   "line": 37920,
+   "offset": "0x063d0",
+   "routine": "albcheck"
+  },
+  {
+   "name": "alshort",
+   "line": 38265,
+   "offset": "0x064b4",
+   "routine": "albcheck"
+  },
+  {
+   "name": "albcheckins",
+   "line": 38355,
+   "offset": "0x064ec",
+   "routine": "albcheck"
+  },
+  {
+   "name": "bcheck",
+   "line": 38540,
+   "offset": "0x06560",
+   "routine": "bcheck"
+  },
+  {
+   "name": "fallinggap",
+   "line": 38915,
+   "offset": "0x06658",
+   "routine": "fallinggap"
+  },
+  {
+   "name": "stopfall",
+   "line": 39020,
+   "offset": "0x066a0",
+   "routine": "fallinggap"
+  },
+  {
+   "name": "stopfalldown",
+   "line": 39045,
+   "offset": "0x066b0",
+   "routine": "fallinggap"
+  },
+  {
+   "name": "stopfallup",
+   "line": 39130,
+   "offset": "0x066e8",
+   "routine": "fallinggap"
+  },
+  {
+   "name": "short",
+   "line": 39255,
+   "offset": "0x06730",
+   "routine": "fallinggap"
+  },
+  {
+   "name": "bcheckins",
+   "line": 39345,
+   "offset": "0x06768",
+   "routine": "fallinggap"
+  },
+  {
+   "name": "noleft",
+   "line": 39490,
+   "offset": "0x067b8",
+   "routine": "noleft"
+  },
+  {
+   "name": "noright",
+   "line": 39525,
+   "offset": "0x067d0",
+   "routine": "noright"
+  },
+  {
+   "name": "nodown",
+   "line": 39565,
+   "offset": "0x067e8",
+   "routine": "nodown"
+  },
+  {
+   "name": "nodownrel",
+   "line": 39615,
+   "offset": "0x06804",
+   "routine": "nodown"
+  },
+  {
+   "name": "nodownifplat",
+   "line": 39640,
+   "offset": "0x06810",
+   "routine": "nodownifplat"
+  },
+  {
+   "name": "noup",
+   "line": 39705,
+   "offset": "0x0683c",
+   "routine": "noup"
+  },
+  {
+   "name": "translate",
+   "line": 39760,
+   "offset": "0x06860",
+   "routine": "translate"
+  },
+  {
+   "name": "backtranslate",
+   "line": 39815,
+   "offset": "0x06880",
+   "routine": "backtranslate"
+  },
+  {
+   "name": "deadbonuscheck",
+   "line": 39920,
+   "offset": "0x068c4",
+   "routine": "backtranslate"
+  },
+  {
+   "name": "bonuscheck",
+   "line": 40020,
+   "offset": "0x06908",
+   "routine": "bonuscheck"
+  },
+  {
+   "name": "weaponcheck",
+   "line": 40175,
+   "offset": "0x06978",
+   "routine": "weaponcheck"
+  },
+  {
+   "name": "weapmestab",
+   "line": 40705,
+   "offset": "0x06aec",
+   "routine": "weaponcheck"
+  },
+  {
+   "name": "r",
+   "line": 40710,
+   "offset": "0x06aec",
+   "routine": "weaponcheck"
+  },
+  {
+   "name": "m1",
+   "line": 40795,
+   "offset": "0x06b2c",
+   "routine": "m1"
+  },
+  {
+   "name": "m2",
+   "line": 40805,
+   "offset": "0x06b54",
+   "routine": "m2"
+  },
+  {
+   "name": "m3",
+   "line": 40815,
+   "offset": "0x06b7c",
+   "routine": "m3"
+  },
+  {
+   "name": "m4",
+   "line": 40825,
+   "offset": "0x06ba0",
+   "routine": "m4"
+  },
+  {
+   "name": "m5",
+   "line": 40835,
+   "offset": "0x06bd4",
+   "routine": "m5"
+  },
+  {
+   "name": "m6",
+   "line": 40845,
+   "offset": "0x06bf8",
+   "routine": "m6"
+  },
+  {
+   "name": "m7",
+   "line": 40855,
+   "offset": "0x06c20",
+   "routine": "m7"
+  },
+  {
+   "name": "m8",
+   "line": 40865,
+   "offset": "0x06c54",
+   "routine": "m8"
+  },
+  {
+   "name": "m9",
+   "line": 40875,
+   "offset": "0x06c84",
+   "routine": "m9"
+  },
+  {
+   "name": "m10",
+   "line": 40885,
+   "offset": "0x06cb4",
+   "routine": "m10"
+  },
+  {
+   "name": "m11",
+   "line": 40895,
+   "offset": "0x06ce0",
+   "routine": "m11"
+  },
+  {
+   "name": "m12",
+   "line": 40905,
+   "offset": "0x06d10",
+   "routine": "m12"
+  },
+  {
+   "name": "m13",
+   "line": 40915,
+   "offset": "0x06d3c",
+   "routine": "m13"
+  },
+  {
+   "name": "m14",
+   "line": 40925,
+   "offset": "0x06d88",
+   "routine": "m14"
+  },
+  {
+   "name": "m15",
+   "line": 40935,
+   "offset": "0x06dc8",
+   "routine": "m15"
+  },
+  {
+   "name": "m16",
+   "line": 40945,
+   "offset": "0x06e0c",
+   "routine": "m16"
+  },
+  {
+   "name": "plbombcheck",
+   "line": 40990,
+   "offset": "0x06e50",
+   "routine": "plbombcheck"
+  },
+  {
+   "name": "nopltarg",
+   "line": 41040,
+   "offset": "0x06e74",
+   "routine": "plbombcheck"
+  },
+  {
+   "name": "bombcheck",
+   "line": 41065,
+   "offset": "0x06e84",
+   "routine": "bombcheck"
+  },
+  {
+   "name": "atombomb",
+   "line": 41150,
+   "offset": "0x06ec4",
+   "routine": "atombomb"
+  },
+  {
+   "name": "atomabandon",
+   "line": 41415,
+   "offset": "0x06f84",
+   "routine": "atombomb"
+  },
+  {
+   "name": "procatom",
+   "line": 41440,
+   "offset": "0x06f8c",
+   "routine": "procatom"
+  },
+  {
+   "name": "noatomtarget",
+   "line": 41485,
+   "offset": "0x06fac",
+   "routine": "procatom"
+  },
+  {
+   "name": "fuelairbomb",
+   "line": 41560,
+   "offset": "0x06fdc",
+   "routine": "procatom"
+  },
+  {
+   "name": "normalbomb",
+   "line": 41745,
+   "offset": "0x0705c",
+   "routine": "normalbomb"
+  },
+  {
+   "name": "boobyvectab",
+   "line": 41835,
+   "offset": "0x07098",
+   "routine": "normalbomb"
+  },
+  {
+   "name": "boobybomb",
+   "line": 41905,
+   "offset": "0x070b8",
+   "routine": "normalbomb"
+  },
+  {
+   "name": "bonusobjgot",
+   "line": 42065,
+   "offset": "0x07128",
+   "routine": "bonusobjgot"
+  },
+  {
+   "name": "deadbonuslim",
+   "line": 42295,
+   "offset": "0x071d8",
+   "routine": "deadbonuslim"
+  },
+  {
+   "name": "bonuslim",
+   "line": 42330,
+   "offset": "0x071ec",
+   "routine": "bonuslim"
+  },
+  {
+   "name": "noneuron",
+   "line": 42410,
+   "offset": "0x07224",
+   "routine": "bonuslim"
+  },
+  {
+   "name": "bonuslimcont",
+   "line": 42435,
+   "offset": "0x07234",
+   "routine": "bonuslim"
+  },
+  {
+   "name": "bonusgot",
+   "line": 42475,
+   "offset": "0x0724c",
+   "routine": "bonuslim"
+  },
+  {
+   "name": "addbonus",
+   "line": 42610,
+   "offset": "0x072b0",
+   "routine": "addbonus"
+  },
+  {
+   "name": "reincarnatemes",
+   "line": 42780,
+   "offset": "0x07324",
+   "routine": "addbonus"
+  },
+  {
+   "name": "sortbonus",
+   "line": 42800,
+   "offset": "0x07374",
+   "routine": "sortbonus"
+  },
+  {
+   "name": "advancebonus",
+   "line": 42940,
+   "offset": "0x073d8",
+   "routine": "sortbonus"
+  },
+  {
+   "name": "sortreplot",
+   "line": 42950,
+   "offset": "0x073dc",
+   "routine": "sortbonus"
+  },
+  {
+   "name": "bonusstrength",
+   "line": 42980,
+   "offset": "0x073ec",
+   "routine": "bonusstrength"
+  },
+  {
+   "name": "bonus1mes",
+   "line": 43035,
+   "offset": "0x07410",
+   "routine": "bonusstrength"
+  },
+  {
+   "name": "bonus2mes",
+   "line": 43045,
+   "offset": "0x07430",
+   "routine": "bonusstrength"
+  },
+  {
+   "name": "bonus3mes",
+   "line": 43055,
+   "offset": "0x07450",
+   "routine": "bonusstrength"
+  },
+  {
+   "name": "bonus4mes",
+   "line": 43065,
+   "offset": "0x07470",
+   "routine": "bonusstrength"
+  },
+  {
+   "name": "bonus5mes",
+   "line": 43075,
+   "offset": "0x07490",
+   "routine": "bonusstrength"
+  },
+  {
+   "name": "bonus10mes",
+   "line": 43085,
+   "offset": "0x074b0",
+   "routine": "bonusstrength"
+  },
+  {
+   "name": "bonusnumb",
+   "line": 43100,
+   "offset": "0x074d4",
+   "routine": "bonusnumb"
+  },
+  {
+   "name": "loopc3",
+   "line": 43115,
+   "offset": "0x074dc",
+   "routine": "bonusnumb"
+  },
+  {
+   "name": "megabonus",
+   "line": 43300,
+   "offset": "0x0755c",
+   "routine": "bonusnumb"
+  },
+  {
+   "name": "bonus1",
+   "line": 43470,
+   "offset": "0x075dc",
+   "routine": "bonus1"
+  },
+  {
+   "name": "bonus2",
+   "line": 43540,
+   "offset": "0x0760c",
+   "routine": "bonus1"
+  },
+  {
+   "name": "bonus3",
+   "line": 43610,
+   "offset": "0x0763c",
+   "routine": "bonus1"
+  },
+  {
+   "name": "bonus4",
+   "line": 43680,
+   "offset": "0x0766c",
+   "routine": "bonus1"
+  },
+  {
+   "name": "bonus5",
+   "line": 43750,
+   "offset": "0x0769c",
+   "routine": "bonus1"
+  },
+  {
+   "name": "bonus10",
+   "line": 43820,
+   "offset": "0x076cc",
+   "routine": "bonus1"
+  },
+  {
+   "name": "electrocute",
+   "line": 43930,
+   "offset": "0x076fc",
+   "routine": "bonus1"
+  },
+  {
+   "name": "destroy",
+   "line": 44050,
+   "offset": "0x07750",
+   "routine": "destroy"
+  },
+  {
+   "name": "noshootbonus",
+   "line": 44235,
+   "offset": "0x077d4",
+   "routine": "destroy"
+  },
+  {
+   "name": "shoottarget",
+   "line": 44270,
+   "offset": "0x077e8",
+   "routine": "shoottarget"
+  },
+  {
+   "name": "shoottargetins",
+   "line": 44285,
+   "offset": "0x077f0",
+   "routine": "shoottarget"
+  },
+  {
+   "name": "noshoottarget",
+   "line": 44510,
+   "offset": "0x07890",
+   "routine": "shoottarget"
+  },
+  {
+   "name": "crumble",
+   "line": 44535,
+   "offset": "0x078a0",
+   "routine": "shoottarget"
+  },
+  {
+   "name": "nocrumble",
+   "line": 44560,
+   "offset": "0x078b0",
+   "routine": "shoottarget"
+  },
+  {
+   "name": "elecdestroy",
+   "line": 44590,
+   "offset": "0x078b8",
+   "routine": "elecdestroy"
+  },
+  {
+   "name": "eleccheck",
+   "line": 44655,
+   "offset": "0x078e8",
+   "routine": "eleccheck"
+  },
+  {
+   "name": "elecdelete",
+   "line": 44725,
+   "offset": "0x0791c",
+   "routine": "elecdelete"
+  },
+  {
+   "name": "loop78",
+   "line": 44740,
+   "offset": "0x07924",
+   "routine": "elecdelete"
+  },
+  {
+   "name": "deletetwin",
+   "line": 44795,
+   "offset": "0x07940",
+   "routine": "deletetwin"
+  },
+  {
+   "name": "deletepoint",
+   "line": 44840,
+   "offset": "0x0795c",
+   "routine": "deletepoint"
+  },
+  {
+   "name": "delloop",
+   "line": 44855,
+   "offset": "0x07964",
+   "routine": "deletepoint"
+  },
+  {
+   "name": "dodeletepoint",
+   "line": 44895,
+   "offset": "0x0797c",
+   "routine": "dodeletepoint"
+  },
+  {
+   "name": "mazeplot",
+   "line": 45180,
+   "offset": "0x07a4c",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "l2",
+   "line": 45350,
+   "offset": "0x07aac",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "l1",
+   "line": 45410,
+   "offset": "0x07ad0",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "noanimate",
+   "line": 45570,
+   "offset": "0x07b48",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "skip1",
+   "line": 45660,
+   "offset": "0x07b84",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "ins1",
+   "line": 45675,
+   "offset": "0x07b8c",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "ins2",
+   "line": 45720,
+   "offset": "0x07ba4",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "skip2",
+   "line": 45745,
+   "offset": "0x07bb4",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "backtab",
+   "line": 45770,
+   "offset": "0x07bb8",
+   "routine": "mazeplot"
+  },
+  {
+   "name": "backdrop",
+   "line": 45915,
+   "offset": "0x07c1c",
+   "routine": "backdrop"
+  },
+  {
+   "name": "l7",
+   "line": 46015,
+   "offset": "0x07c60",
+   "routine": "backdrop"
+  },
+  {
+   "name": "l4",
+   "line": 46255,
+   "offset": "0x07ce8",
+   "routine": "backdrop"
+  },
+  {
+   "name": "modpos",
+   "line": 46315,
+   "offset": "0x07d08",
+   "routine": "backdrop"
+  },
+  {
+   "name": "escapemes",
+   "line": 46605,
+   "offset": "0x07ddc",
+   "routine": "backdrop"
+  },
+  {
+   "name": "escapehandler",
+   "line": 46650,
+   "offset": "0x07ee0",
+   "routine": "escapehandler"
+  },
+  {
+   "name": "loopb8",
+   "line": 46770,
+   "offset": "0x07f3c",
+   "routine": "escapehandler"
+  },
+  {
+   "name": "esctextstop",
+   "line": 46830,
+   "offset": "0x07f68",
+   "routine": "escapehandler"
+  },
+  {
+   "name": "loselife",
+   "line": 46965,
+   "offset": "0x07fcc",
+   "routine": "loselife"
+  },
+  {
+   "name": "rejoin",
+   "line": 46990,
+   "offset": "0x07fd8",
+   "routine": "rejoin"
+  },
+  {
+   "name": "adjustopt",
+   "line": 47025,
+   "offset": "0x07fec",
+   "routine": "adjustopt"
+  },
+  {
+   "name": "copyscreen",
+   "line": 47050,
+   "offset": "0x07ff8",
+   "routine": "copyscreen"
+  },
+  {
+   "name": "loop30",
+   "line": 47085,
+   "offset": "0x0800c",
+   "routine": "copyscreen"
+  },
+  {
+   "name": "setfullclip",
+   "line": 47120,
+   "offset": "0x08024",
+   "routine": "setfullclip"
+  },
+  {
+   "name": "writeclip",
+   "line": 47160,
+   "offset": "0x0803c",
+   "routine": "writeclip"
+  },
+  {
+   "name": "releaseclip",
+   "line": 47200,
+   "offset": "0x08054",
+   "routine": "releaseclip"
+  },
+  {
+   "name": "cliptab",
+   "line": 47235,
+   "offset": "0x0806c",
+   "routine": "releaseclip"
+  },
+  {
+   "name": "restartplayer",
+   "line": 47265,
+   "offset": "0x0807c",
+   "routine": "restartplayer"
+  },
+  {
+   "name": "completemes",
+   "line": 47385,
+   "offset": "0x080cc",
+   "routine": "restartplayer"
+  },
+  {
+   "name": "completedgamemes",
+   "line": 47405,
+   "offset": "0x08134",
+   "routine": "restartplayer"
+  },
+  {
+   "name": "completedzone",
+   "line": 47425,
+   "offset": "0x08154",
+   "routine": "restartplayer"
+  },
+  {
+   "name": "findplayer",
+   "line": 47495,
+   "offset": "0x08184",
+   "routine": "findplayer"
+  },
+  {
+   "name": "loop60",
+   "line": 47550,
+   "offset": "0x081ac",
+   "routine": "findplayer"
+  },
+  {
+   "name": "showgamescreen",
+   "line": 47635,
+   "offset": "0x081e8",
+   "routine": "showgamescreen"
+  },
+  {
+   "name": "showlives",
+   "line": 47685,
+   "offset": "0x08204",
+   "routine": "showlives"
+  },
+  {
+   "name": "showchatscreen",
+   "line": 47805,
+   "offset": "0x08250",
+   "routine": "showchatscreen"
+  },
+  {
+   "name": "showchatscores",
+   "line": 47840,
+   "offset": "0x08264",
+   "routine": "showchatscores"
+  },
+  {
+   "name": "decomptonot",
+   "line": 47875,
+   "offset": "0x08274",
+   "routine": "decomptonot"
+  },
+  {
+   "name": "decomp",
+   "line": 47900,
+   "offset": "0x08280",
+   "routine": "decomp"
+  },
+  {
+   "name": "decompins",
+   "line": 47915,
+   "offset": "0x08288",
+   "routine": "decomp"
+  },
+  {
+   "name": "loopb4",
+   "line": 47940,
+   "offset": "0x08294",
+   "routine": "decomp"
+  },
+  {
+   "name": "decompdone",
+   "line": 47965,
+   "offset": "0x082a4",
+   "routine": "decomp"
+  },
+  {
+   "name": "pattern",
+   "line": 47985,
+   "offset": "0x082b0",
+   "routine": "decomp"
+  },
+  {
+   "name": "loopb5",
+   "line": 48000,
+   "offset": "0x082b8",
+   "routine": "decomp"
+  },
+  {
+   "name": "sequence",
+   "line": 48035,
+   "offset": "0x082d0",
+   "routine": "decomp"
+  },
+  {
+   "name": "loopb6",
+   "line": 48055,
+   "offset": "0x082dc",
+   "routine": "decomp"
+  },
+  {
+   "name": "clearkeybuf",
+   "line": 48090,
+   "offset": "0x082f0",
+   "routine": "clearkeybuf"
+  },
+  {
+   "name": "clearkbloop",
+   "line": 48100,
+   "offset": "0x082f4",
+   "routine": "clearkeybuf"
+  },
+  {
+   "name": "clearkbloop2",
+   "line": 48130,
+   "offset": "0x08308",
+   "routine": "clearkeybuf"
+  },
+  {
+   "name": "setdefaults",
+   "line": 48175,
+   "offset": "0x08324",
+   "routine": "setdefaults"
+  },
+  {
+   "name": "keydefs",
+   "line": 48320,
+   "offset": "0x08390",
+   "routine": "setdefaults"
+  },
+  {
+   "name": "keydefs2",
+   "line": 48345,
+   "offset": "0x08394",
+   "routine": "setdefaults"
+  },
+  {
+   "name": "soundupdate",
+   "line": 48365,
+   "offset": "0x08398",
+   "routine": "soundupdate"
+  },
+  {
+   "name": "sptunenorm",
+   "line": 48600,
+   "offset": "0x08448",
+   "routine": "soundupdate"
+  },
+  {
+   "name": "sptunehq",
+   "line": 48615,
+   "offset": "0x08459",
+   "routine": "soundupdate"
+  },
+  {
+   "name": "soundkill",
+   "line": 48635,
+   "offset": "0x0846c",
+   "routine": "soundupdate"
+  },
+  {
+   "name": "optionsmes",
+   "line": 48670,
+   "offset": "0x08478",
+   "routine": "soundupdate"
+  },
+  {
+   "name": "options",
+   "line": 48710,
+   "offset": "0x0855c",
+   "routine": "options"
+  },
+  {
+   "name": "optionins",
+   "line": 48735,
+   "offset": "0x0856c",
+   "routine": "options"
+  },
+  {
+   "name": "optionexit",
+   "line": 48910,
+   "offset": "0x085f4",
+   "routine": "options"
+  },
+  {
+   "name": "dosaveconf",
+   "line": 48925,
+   "offset": "0x085f8",
+   "routine": "options"
+  },
+  {
+   "name": "getzonemes",
+   "line": 48955,
+   "offset": "0x08608",
+   "routine": "options"
+  },
+  {
+   "name": "getzone",
+   "line": 48995,
+   "offset": "0x086cc",
+   "routine": "options"
+  },
+  {
+   "name": "idnowaymes",
+   "line": 49120,
+   "offset": "0x08728",
+   "routine": "options"
+  },
+  {
+   "name": "testid",
+   "line": 49150,
+   "offset": "0x0879c",
+   "routine": "options"
+  },
+  {
+   "name": "choosecontrolmes",
+   "line": 49235,
+   "offset": "0x087d4",
+   "routine": "options"
+  },
+  {
+   "name": "choosecontrol",
+   "line": 49260,
+   "offset": "0x08834",
+   "routine": "options"
+  },
+  {
+   "name": "keyleftmes",
+   "line": 49365,
+   "offset": "0x08880",
+   "routine": "options"
+  },
+  {
+   "name": "keyrightmes",
+   "line": 49375,
+   "offset": "0x088a8",
+   "routine": "options"
+  },
+  {
+   "name": "keyupmes",
+   "line": 49385,
+   "offset": "0x088d0",
+   "routine": "options"
+  },
+  {
+   "name": "keydownmes",
+   "line": 49395,
+   "offset": "0x088f8",
+   "routine": "options"
+  },
+  {
+   "name": "keyfiremes",
+   "line": 49405,
+   "offset": "0x08920",
+   "routine": "options"
+  },
+  {
+   "name": "choosekeys",
+   "line": 49425,
+   "offset": "0x08948",
+   "routine": "options"
+  },
+  {
+   "name": "choosestickmes",
+   "line": 49535,
+   "offset": "0x08994",
+   "routine": "options"
+  },
+  {
+   "name": "choosestickmes2",
+   "line": 49555,
+   "offset": "0x089f0",
+   "routine": "options"
+  },
+  {
+   "name": "choosestick",
+   "line": 49605,
+   "offset": "0x08adc",
+   "routine": "options"
+  },
+  {
+   "name": "tunegamemes",
+   "line": 49755,
+   "offset": "0x08b44",
+   "routine": "options"
+  },
+  {
+   "name": "tunegame",
+   "line": 49790,
+   "offset": "0x08bd0",
+   "routine": "options"
+  },
+  {
+   "name": "tunesoundmes",
+   "line": 49890,
+   "offset": "0x08c18",
+   "routine": "options"
+  },
+  {
+   "name": "tunesound",
+   "line": 49985,
+   "offset": "0x08d7c",
+   "routine": "options"
+  },
+  {
+   "name": "tunesoundloop",
+   "line": 50030,
+   "offset": "0x08d9c",
+   "routine": "options"
+  },
+  {
+   "name": "tunesoundins",
+   "line": 50080,
+   "offset": "0x08dc0",
+   "routine": "options"
+  },
+  {
+   "name": "soundfillin",
+   "line": 50355,
+   "offset": "0x08e90",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "tunevolumemes",
+   "line": 50580,
+   "offset": "0x08f3c",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "tunevolume",
+   "line": 50630,
+   "offset": "0x09040",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "tunevolumeloop",
+   "line": 50750,
+   "offset": "0x0909c",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "maketestsound",
+   "line": 51000,
+   "offset": "0x09158",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "tunespeedmes",
+   "line": 51085,
+   "offset": "0x0918c",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "tunespeed",
+   "line": 51150,
+   "offset": "0x09290",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "tunespeedloop",
+   "line": 51190,
+   "offset": "0x092ac",
+   "routine": "soundfillin"
+  },
+  {
+   "name": "selectkey",
+   "line": 51405,
+   "offset": "0x09348",
+   "routine": "selectkey"
+  },
+  {
+   "name": "choosekeyloop",
+   "line": 51445,
+   "offset": "0x09364",
+   "routine": "selectkey"
+  },
+  {
+   "name": "chooseescape",
+   "line": 51560,
+   "offset": "0x093bc",
+   "routine": "selectkey"
+  },
+  {
+   "name": "readopt",
+   "line": 51590,
+   "offset": "0x093cc",
+   "routine": "readopt"
+  },
+  {
+   "name": "keyloop",
+   "line": 51605,
+   "offset": "0x093d4",
+   "routine": "readopt"
+  },
+  {
+   "name": "nooptstick",
+   "line": 51650,
+   "offset": "0x093f4",
+   "routine": "readopt"
+  },
+  {
+   "name": "optexit",
+   "line": 51780,
+   "offset": "0x09454",
+   "routine": "readopt"
+  },
+  {
+   "name": "optescape",
+   "line": 51800,
+   "offset": "0x09460",
+   "routine": "readopt"
+  },
+  {
+   "name": "optfire",
+   "line": 51840,
+   "offset": "0x0947c",
+   "routine": "readopt"
+  },
+  {
+   "name": "preludemes",
+   "line": 51885,
+   "offset": "0x09488",
+   "routine": "readopt"
+  },
+  {
+   "name": "preludemes2",
+   "line": 51910,
+   "offset": "0x094e8",
+   "routine": "readopt"
+  },
+  {
+   "name": "prelude",
+   "line": 52000,
+   "offset": "0x09694",
+   "routine": "prelude"
+  },
+  {
+   "name": "loope0",
+   "line": 52175,
+   "offset": "0x09714",
+   "routine": "prelude"
+  },
+  {
+   "name": "preludetextstop",
+   "line": 52235,
+   "offset": "0x09740",
+   "routine": "prelude"
+  },
+  {
+   "name": "endprelude",
+   "line": 52335,
+   "offset": "0x09788",
+   "routine": "prelude"
+  },
+  {
+   "name": "gocheat",
+   "line": 52360,
+   "offset": "0x09794",
+   "routine": "gocheat"
+  },
+  {
+   "name": "extendstring",
+   "line": 52480,
+   "offset": "0x097d8",
+   "routine": "gocheat"
+  },
+  {
+   "name": "buf",
+   "line": 52495,
+   "offset": "0x097ea",
+   "routine": "gocheat"
+  },
+  {
+   "name": "checkifarm3",
+   "line": 52500,
+   "offset": "0x097ea",
+   "routine": "checkifarm3"
+  },
+  {
+   "name": "checkifextend",
+   "line": 52550,
+   "offset": "0x0980c",
+   "routine": "checkifextend"
+  },
+  {
+   "name": "permitid",
+   "line": 52615,
+   "offset": "0x09838",
+   "routine": "permitid"
+  },
+  {
+   "name": "idpermitpath",
+   "line": 52680,
+   "offset": "0x09864",
+   "routine": "permitid"
+  },
+  {
+   "name": "idpermitstring",
+   "line": 52695,
+   "offset": "0x09882",
+   "routine": "permitid"
+  },
+  {
+   "name": "loadconfig",
+   "line": 52725,
+   "offset": "0x098ac",
+   "routine": "loadconfig"
+  },
+  {
+   "name": "findoutid",
+   "line": 52806,
+   "offset": "0x098ec",
+   "routine": "loadconfig"
+  },
+  {
+   "name": "saveconfig",
+   "line": 52850,
+   "offset": "0x09908",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "gamescreenpath",
+   "line": 52955,
+   "offset": "0x0994c",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "chatscreenpath",
+   "line": 52975,
+   "offset": "0x09958",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "blokepath",
+   "line": 52995,
+   "offset": "0x09964",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "boardpath",
+   "line": 53015,
+   "offset": "0x09970",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "blockpath",
+   "line": 53035,
+   "offset": "0x09978",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "backpath",
+   "line": 53055,
+   "offset": "0x09984",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "neuronbackpath",
+   "line": 53075,
+   "offset": "0x09990",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "neuronpath",
+   "line": 53095,
+   "offset": "0x099a4",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "neuronnumber",
+   "line": 53105,
+   "offset": "0x099b0",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "explopath",
+   "line": 53125,
+   "offset": "0x099b4",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "charpath",
+   "line": 53145,
+   "offset": "0x099c0",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "alienpath",
+   "line": 53165,
+   "offset": "0x099cc",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "configname",
+   "line": 53185,
+   "offset": "0x099d8",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "resourcepath",
+   "line": 53205,
+   "offset": "0x099f4",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "extendpath",
+   "line": 53225,
+   "offset": "0x09a08",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "idpath",
+   "line": 53245,
+   "offset": "0x09a1c",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "psychepath",
+   "line": 53265,
+   "offset": "0x09a2c",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "egopath",
+   "line": 53285,
+   "offset": "0x09a40",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "egomusic1path",
+   "line": 53305,
+   "offset": "0x09a50",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "egomusic2path",
+   "line": 53330,
+   "offset": "0x09a68",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "psychemusic1path",
+   "line": 53355,
+   "offset": "0x09a80",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "psychemusic2path",
+   "line": 53380,
+   "offset": "0x09a9c",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "idmusic1path",
+   "line": 53405,
+   "offset": "0x09ab8",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "idmusic2path",
+   "line": 53430,
+   "offset": "0x09ad0",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "mainmusicpath",
+   "line": 53455,
+   "offset": "0x09ae8",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "deathmusicpath",
+   "line": 53475,
+   "offset": "0x09b04",
+   "routine": "saveconfig"
+  },
+  {
+   "name": "getfiles",
+   "line": 53510,
+   "offset": "0x09b20",
+   "routine": "getfiles"
+  },
+  {
+   "name": "getvitalfiles",
+   "line": 53555,
+   "offset": "0x09b38",
+   "routine": "getvitalfiles"
+  },
+  {
+   "name": "getmusicfiles",
+   "line": 53650,
+   "offset": "0x09b74",
+   "routine": "getmusicfiles"
+  },
+  {
+   "name": "getgamefiles",
+   "line": 53720,
+   "offset": "0x09ba0",
+   "routine": "getgamefiles"
+  },
+  {
+   "name": "load1",
+   "line": 53740,
+   "offset": "0x09bac",
+   "routine": "getgamefiles"
+  },
+  {
+   "name": "load2",
+   "line": 53775,
+   "offset": "0x09bc0",
+   "routine": "getgamefiles"
+  },
+  {
+   "name": "load3",
+   "line": 53810,
+   "offset": "0x09bd4",
+   "routine": "getgamefiles"
+  },
+  {
+   "name": "getlevelfiles",
+   "line": 53855,
+   "offset": "0x09bec",
+   "routine": "getlevelfiles"
+  },
+  {
+   "name": "load4",
+   "line": 53940,
+   "offset": "0x09c24",
+   "routine": "getlevelfiles"
+  },
+  {
+   "name": "load5",
+   "line": 53980,
+   "offset": "0x09c3c",
+   "routine": "getlevelfiles"
+  },
+  {
+   "name": "load6",
+   "line": 54025,
+   "offset": "0x09c58",
+   "routine": "getlevelfiles"
+  },
+  {
+   "name": "load7",
+   "line": 54065,
+   "offset": "0x09c70",
+   "routine": "getlevelfiles"
+  },
+  {
+   "name": "retrievebackdrop",
+   "line": 54200,
+   "offset": "0x09cd0",
+   "routine": "retrievebackdrop"
+  },
+  {
+   "name": "load10",
+   "line": 54220,
+   "offset": "0x09cdc",
+   "routine": "retrievebackdrop"
+  },
+  {
+   "name": "getneuronfiles",
+   "line": 54275,
+   "offset": "0x09cfc",
+   "routine": "getneuronfiles"
+  },
+  {
+   "name": "load8",
+   "line": 54305,
+   "offset": "0x09d08",
+   "routine": "getneuronfiles"
+  },
+  {
+   "name": "neuronloadloop",
+   "line": 54350,
+   "offset": "0x09d28",
+   "routine": "getneuronfiles"
+  },
+  {
+   "name": "load9",
+   "line": 54420,
+   "offset": "0x09d5c",
+   "routine": "getneuronfiles"
+  },
+  {
+   "name": "noneuronshere",
+   "line": 54470,
+   "offset": "0x09d7c",
+   "routine": "noneuronshere"
+  },
+  {
+   "name": "loadvitalfile",
+   "line": 54510,
+   "offset": "0x09d88",
+   "routine": "loadvitalfile"
+  },
+  {
+   "name": "loadhammered",
+   "line": 54645,
+   "offset": "0x09dec",
+   "routine": "loadhammered"
+  },
+  {
+   "name": "loadfile",
+   "line": 54790,
+   "offset": "0x09e50",
+   "routine": "loadhammered"
+  },
+  {
+   "name": "egosave",
+   "line": 54910,
+   "offset": "0x09ea8",
+   "routine": "loadhammered"
+  },
+  {
+   "name": "psychesave",
+   "line": 54925,
+   "offset": "0x09ec3",
+   "routine": "loadhammered"
+  },
+  {
+   "name": "idsave",
+   "line": 54940,
+   "offset": "0x09ee1",
+   "routine": "loadhammered"
+  },
+  {
+   "name": "extendedsave",
+   "line": 54955,
+   "offset": "0x09efb",
+   "routine": "loadhammered"
+  },
+  {
+   "name": "savescores",
+   "line": 54985,
+   "offset": "0x09f1c",
+   "routine": "savescores"
+  },
+  {
+   "name": "loadscores",
+   "line": 55105,
+   "offset": "0x09f74",
+   "routine": "loadscores"
+  },
+  {
+   "name": "setdefaultscores",
+   "line": 55245,
+   "offset": "0x09fdc",
+   "routine": "loadscores"
+  },
+  {
+   "name": "loopd4",
+   "line": 55260,
+   "offset": "0x09fe4",
+   "routine": "loadscores"
+  },
+  {
+   "name": "loopd5",
+   "line": 55275,
+   "offset": "0x09fec",
+   "routine": "loadscores"
+  },
+  {
+   "name": "defscore",
+   "line": 55315,
+   "offset": "0x0a008",
+   "routine": "loadscores"
+  },
+  {
+   "name": "fatalfile",
+   "line": 55345,
+   "offset": "0x0a018",
+   "routine": "loadscores"
+  },
+  {
+   "name": "fatalmes",
+   "line": 55360,
+   "offset": "0x0a020",
+   "routine": "loadscores"
+  },
+  {
+   "name": "loadingmes",
+   "line": 55390,
+   "offset": "0x0a07c",
+   "routine": "loadscores"
+  },
+  {
+   "name": "showloading",
+   "line": 55415,
+   "offset": "0x0a0c4",
+   "routine": "showloading"
+  },
+  {
+   "name": "filenotmes",
+   "line": 55470,
+   "offset": "0x0a0e4",
+   "routine": "showloading"
+  },
+  {
+   "name": "filenotthere",
+   "line": 55495,
+   "offset": "0x0a134",
+   "routine": "showloading"
+  },
+  {
+   "name": "filesysmes",
+   "line": 55560,
+   "offset": "0x0a158",
+   "routine": "showloading"
+  },
+  {
+   "name": "filesyserror",
+   "line": 55585,
+   "offset": "0x0a1a8",
+   "routine": "showloading"
+  },
+  {
+   "name": "badloadmes",
+   "line": 55640,
+   "offset": "0x0a1cc",
+   "routine": "showloading"
+  },
+  {
+   "name": "badload",
+   "line": 55670,
+   "offset": "0x0a244",
+   "routine": "showloading"
+  },
+  {
+   "name": "badlevelloadmes",
+   "line": 55745,
+   "offset": "0x0a278",
+   "routine": "showloading"
+  },
+  {
+   "name": "badlevelload",
+   "line": 55780,
+   "offset": "0x0a31c",
+   "routine": "badlevelload"
+  },
+  {
+   "name": "nomemorymes",
+   "line": 55865,
+   "offset": "0x0a354",
+   "routine": "badlevelload"
+  },
+  {
+   "name": "nomemory",
+   "line": 55895,
+   "offset": "0x0a3d0",
+   "routine": "badlevelload"
+  },
+  {
+   "name": "filelength",
+   "line": 55975,
+   "offset": "0x0a400",
+   "routine": "filelength"
+  },
+  {
+   "name": "fileerror",
+   "line": 56030,
+   "offset": "0x0a428",
+   "routine": "filelength"
+  },
+  {
+   "name": "errortext",
+   "line": 56055,
+   "offset": "0x0a434",
+   "routine": "filelength"
+  },
+  {
+   "name": "showerror",
+   "line": 56080,
+   "offset": "0x0a47c",
+   "routine": "showerror"
+  },
+  {
+   "name": "errortextok",
+   "line": 56170,
+   "offset": "0x0a4bc",
+   "routine": "showerror"
+  },
+  {
+   "name": "showerrorok",
+   "line": 56195,
+   "offset": "0x0a500",
+   "routine": "showerrorok"
+  },
+  {
+   "name": "errorwait",
+   "line": 56290,
+   "offset": "0x0a540",
+   "routine": "errorwait"
+  },
+  {
+   "name": "loopb9",
+   "line": 56300,
+   "offset": "0x0a544",
+   "routine": "errorwait"
+  },
+  {
+   "name": "waitover",
+   "line": 56415,
+   "offset": "0x0a598",
+   "routine": "waitover"
+  },
+  {
+   "name": "insertdiscmes",
+   "line": 56445,
+   "offset": "0x0a5a8",
+   "routine": "waitover"
+  },
+  {
+   "name": "discnameadr",
+   "line": 56480,
+   "offset": "0x0a5e4",
+   "routine": "waitover"
+  },
+  {
+   "name": "writediscname",
+   "line": 56505,
+   "offset": "0x0a5f4",
+   "routine": "writediscname"
+  },
+  {
+   "name": "loopc2",
+   "line": 56525,
+   "offset": "0x0a600",
+   "routine": "writediscname"
+  },
+  {
+   "name": "writediscskip",
+   "line": 56575,
+   "offset": "0x0a620",
+   "routine": "writediscname"
+  },
+  {
+   "name": "insertdisc",
+   "line": 56615,
+   "offset": "0x0a638",
+   "routine": "writediscname"
+  },
+  {
+   "name": "insertdiscagain",
+   "line": 56620,
+   "offset": "0x0a638",
+   "routine": "writediscname"
+  },
+  {
+   "name": "hta",
+   "line": 56715,
+   "offset": "0x0a67c",
+   "routine": "writediscname"
+  },
+  {
+   "name": "errorhandler",
+   "line": 56720,
+   "offset": "0x0a67c",
+   "routine": "errorhandler"
+  },
+  {
+   "name": "exithandler",
+   "line": 56795,
+   "offset": "0x0a6b4",
+   "routine": "exithandler"
+  },
+  {
+   "name": "upcallhandler",
+   "line": 56815,
+   "offset": "0x0a6bc",
+   "routine": "upcallhandler"
+  },
+  {
+   "name": "noexitupcall",
+   "line": 56845,
+   "offset": "0x0a6d0",
+   "routine": "upcallhandler"
+  },
+  {
+   "name": "gethandlers",
+   "line": 56880,
+   "offset": "0x0a6e4",
+   "routine": "gethandlers"
+  },
+  {
+   "name": "loopc0",
+   "line": 56905,
+   "offset": "0x0a6f0",
+   "routine": "gethandlers"
+  },
+  {
+   "name": "losehandlers",
+   "line": 57005,
+   "offset": "0x0a734",
+   "routine": "losehandlers"
+  },
+  {
+   "name": "loopc1",
+   "line": 57045,
+   "offset": "0x0a750",
+   "routine": "losehandlers"
+  },
+  {
+   "name": "handlertab",
+   "line": 57095,
+   "offset": "0x0a76c",
+   "routine": "losehandlers"
+  },
+  {
+   "name": "buffer",
+   "line": 57165,
+   "offset": "0x0a79c",
+   "routine": "buffer"
+  },
+  {
+   "name": "loadzone",
+   "line": 57210,
+   "offset": "0x0a8a0",
+   "routine": "loadzone"
+  },
+  {
+   "name": "enterneuron",
+   "line": 57260,
+   "offset": "0x0a8bc",
+   "routine": "loadzone"
+  },
+  {
+   "name": "exitneuron",
+   "line": 57340,
+   "offset": "0x0a8f4",
+   "routine": "loadzone"
+  },
+  {
+   "name": "highscorepress",
+   "line": 57405,
+   "offset": "0x0a924",
+   "routine": "loadzone"
+  },
+  {
+   "name": "showhighscore",
+   "line": 57420,
+   "offset": "0x0a944",
+   "routine": "showhighscore"
+  },
+  {
+   "name": "updatehst",
+   "line": 57510,
+   "offset": "0x0a984",
+   "routine": "updatehst"
+  },
+  {
+   "name": "loopd1",
+   "line": 57535,
+   "offset": "0x0a994",
+   "routine": "updatehst"
+  },
+  {
+   "name": "lessthan",
+   "line": 57565,
+   "offset": "0x0a9a8",
+   "routine": "updatehst"
+  },
+  {
+   "name": "loopd7",
+   "line": 57625,
+   "offset": "0x0a9d4",
+   "routine": "updatehst"
+  },
+  {
+   "name": "noshiftscore",
+   "line": 57655,
+   "offset": "0x0a9e8",
+   "routine": "updatehst"
+  },
+  {
+   "name": "loopda",
+   "line": 57685,
+   "offset": "0x0a9f0",
+   "routine": "updatehst"
+  },
+  {
+   "name": "scorekeyloop",
+   "line": 57735,
+   "offset": "0x0aa10",
+   "routine": "updatehst"
+  },
+  {
+   "name": "scoreexit",
+   "line": 57950,
+   "offset": "0x0aab8",
+   "routine": "updatehst"
+  },
+  {
+   "name": "notontable",
+   "line": 57960,
+   "offset": "0x0aabc",
+   "routine": "updatehst"
+  },
+  {
+   "name": "comparescore",
+   "line": 57980,
+   "offset": "0x0aac0",
+   "routine": "comparescore"
+  },
+  {
+   "name": "loopd0",
+   "line": 58000,
+   "offset": "0x0aacc",
+   "routine": "comparescore"
+  },
+  {
+   "name": "compnext",
+   "line": 58040,
+   "offset": "0x0aae8",
+   "routine": "comparescore"
+  },
+  {
+   "name": "scoreless",
+   "line": 58065,
+   "offset": "0x0aaf4",
+   "routine": "comparescore"
+  },
+  {
+   "name": "scoregreater",
+   "line": 58090,
+   "offset": "0x0ab00",
+   "routine": "comparescore"
+  },
+  {
+   "name": "hstmes",
+   "line": 58120,
+   "offset": "0x0ab0c",
+   "routine": "comparescore"
+  },
+  {
+   "name": "showhst",
+   "line": 58140,
+   "offset": "0x0ab34",
+   "routine": "showhst"
+  },
+  {
+   "name": "showhstloop",
+   "line": 58230,
+   "offset": "0x0ab78",
+   "routine": "showhst"
+  },
+  {
+   "name": "showhstnewline",
+   "line": 58285,
+   "offset": "0x0aba0",
+   "routine": "showhst"
+  },
+  {
+   "name": "setup",
+   "line": 58365,
+   "offset": "0x0abd8",
+   "routine": "setup"
+  },
+  {
+   "name": "wipesoundtab",
+   "line": 58480,
+   "offset": "0x0ac28",
+   "routine": "wipesoundtab"
+  },
+  {
+   "name": "loop51",
+   "line": 58520,
+   "offset": "0x0ac44",
+   "routine": "wipesoundtab"
+  },
+  {
+   "name": "soundkillloop",
+   "line": 58555,
+   "offset": "0x0ac5c",
+   "routine": "wipesoundtab"
+  },
+  {
+   "name": "wipetexttab",
+   "line": 58595,
+   "offset": "0x0ac74",
+   "routine": "wipetexttab"
+  },
+  {
+   "name": "loopa5",
+   "line": 58615,
+   "offset": "0x0ac80",
+   "routine": "wipetexttab"
+  },
+  {
+   "name": "initprojtab",
+   "line": 58655,
+   "offset": "0x0ac90",
+   "routine": "initprojtab"
+  },
+  {
+   "name": "loop44",
+   "line": 58690,
+   "offset": "0x0aca8",
+   "routine": "initprojtab"
+  },
+  {
+   "name": "initbultab",
+   "line": 58720,
+   "offset": "0x0acb8",
+   "routine": "initbultab"
+  },
+  {
+   "name": "loop74",
+   "line": 58755,
+   "offset": "0x0acd0",
+   "routine": "initbultab"
+  },
+  {
+   "name": "initweapon",
+   "line": 58790,
+   "offset": "0x0ace0",
+   "routine": "initweapon"
+  },
+  {
+   "name": "prepfueltab",
+   "line": 58875,
+   "offset": "0x0ad14",
+   "routine": "prepfueltab"
+  },
+  {
+   "name": "scorezero",
+   "line": 58945,
+   "offset": "0x0ad44",
+   "routine": "scorezero"
+  },
+  {
+   "name": "wipealtab",
+   "line": 59005,
+   "offset": "0x0ad6c",
+   "routine": "wipealtab"
+  },
+  {
+   "name": "l9",
+   "line": 59045,
+   "offset": "0x0ad88",
+   "routine": "wipealtab"
+  },
+  {
+   "name": "boardreg",
+   "line": 59070,
+   "offset": "0x0ad94",
+   "routine": "boardreg"
+  },
+  {
+   "name": "backprep",
+   "line": 59160,
+   "offset": "0x0add4",
+   "routine": "backprep"
+  },
+  {
+   "name": "backexec",
+   "line": 59225,
+   "offset": "0x0ae00",
+   "routine": "backexec"
+  },
+  {
+   "name": "l6",
+   "line": 59240,
+   "offset": "0x0ae08",
+   "routine": "backexec"
+  },
+  {
+   "name": "l5",
+   "line": 59255,
+   "offset": "0x0ae10",
+   "routine": "backexec"
+  },
+  {
+   "name": "shiftblock",
+   "line": 59310,
+   "offset": "0x0ae34",
+   "routine": "shiftblock"
+  },
+  {
+   "name": "sbloop",
+   "line": 59325,
+   "offset": "0x0ae3c",
+   "routine": "shiftblock"
+  },
+  {
+   "name": "prepstrength",
+   "line": 59365,
+   "offset": "0x0ae54",
+   "routine": "prepstrength"
+  },
+  {
+   "name": "screensave",
+   "line": 59410,
+   "offset": "0x0ae70",
+   "routine": "screensave"
+  },
+  {
+   "name": "savecommand",
+   "line": 59455,
+   "offset": "0x0ae88",
+   "routine": "screensave"
+  },
+  {
+   "name": "savecommand2",
+   "line": 59470,
+   "offset": "0x0ae8e",
+   "routine": "screensave"
+  },
+  {
+   "name": "getvars",
+   "line": 59500,
+   "offset": "0x0aea4",
+   "routine": "getvars"
+  },
+  {
+   "name": "initvars",
+   "line": 59550,
+   "offset": "0x0aec8",
+   "routine": "getvars"
+  },
+  {
+   "name": "vduread",
+   "line": 59600,
+   "offset": "0x0aee8",
+   "routine": "vduread"
+  },
+  {
+   "name": "vdublock",
+   "line": 59665,
+   "offset": "0x0af10",
+   "routine": "vduread"
+  },
+  {
+   "name": "getstrengthtab",
+   "line": 59690,
+   "offset": "0x0af20",
+   "routine": "getstrengthtab"
+  },
+  {
+   "name": "strengthcol",
+   "line": 59710,
+   "offset": "0x0af2c",
+   "routine": "getstrengthtab"
+  },
+  {
+   "name": "addtabinit",
+   "line": 59780,
+   "offset": "0x0af74",
+   "routine": "addtabinit"
+  },
+  {
+   "name": "addtab",
+   "line": 59800,
+   "offset": "0x0af80",
+   "routine": "addtabinit"
+  },
+  {
+   "name": "initrockettab",
+   "line": 59845,
+   "offset": "0x0afa0",
+   "routine": "initrockettab"
+  },
+  {
+   "name": "rockettab",
+   "line": 59885,
+   "offset": "0x0afb8",
+   "routine": "initrockettab"
+  },
+  {
+   "name": "madr",
+   "line": 60230,
+   "offset": "0x0ab20",
+   "routine": "initrockettab"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+status: time limit
+vsyncs: 1500 (30000 virtual ms), safety vsyncs: 2, poll vsyncs: 10, instructions: 65164832
+layout: code &9500 vars &14904 storearea &22208
+frames traced: 1210
+OS_CLI: StasisTune &4000
+
+[v0] module FastSpr at &1800000 (8232 bytes)
+[v0] OS_Claim vector &10 -> &1802390
+[v0] module Blitz at &18021b0 (2628 bytes)
+[v0] OS_Find &4c Asylum:Code.Gamecode -> 64
+[v0] OS_Find &4c Asylum:Code.Gamecode -> 65
+[v0] GameCode: 45756 bytes decompressed by Blitz_HammerOp at &9500
+[v0] OS_ChangeEnvironment 16
+[v0] OS_ChangeEnvironment 11
+[v0] OS_ChangeEnvironment 6
+[v0] OS_Claim vector &1d -> &13bbc
+[v0] OS_File 15 Asylum:Resources.ChatScreen: 19657 bytes
+[v0] OS_File 14 Asylum:Resources.ChatScreen -> &22208 (19657 bytes)
+[v0] OS_File 15 Asylum:Resources.FSPChars: 28496 bytes
+[v0] OS_File 14 Asylum:Resources.FSPChars -> &26ed4 (28496 bytes)
+[v0] BodgeMusic_Load 1 <PsychoResource$Path>Music1
+[v0] BodgeMusic_Load 2 <PsychoResource$Path>Music2
+[v0] OS_Find &4e Asylum:Resources.GameScreen -> 66
+[v0] OS_File 15 Asylum:Resources.GameScreen: 18196 bytes
+[v0] OS_File 14 Asylum:Resources.GameScreen -> &2de24 (18196 bytes)
+[v0] OS_Find &4e Asylum:Resources.FSPBloke -> 67
+[v0] OS_Find &4e Asylum:Resources.FSPBloke -> 68
+[v0] OS_Find &4e Asylum:Resources.FSPExplo -> 69
+[v0] OS_Find &4e Asylum:Resources.FSPExplo -> 70
+[v0] OS_Find <PsychoResource$Path>Config: not found
+[v1] safety vsync at &117b0
+[v300] key 98 down
+[v305] key 98 up
+[v350] key 17 down
+[v350] OS_ReadVarVal PsychoExtend$Path -> (none)
+[v355] key 17 up
+[v400] key 48 down
+[v405] key 48 up
+[v450] key 73 down
+[v450] OS_CLI StasisTune &4000
+[v450] OS_Find &4e Asylum:!Ego.FSPBlocks -> 71
+[v450] OS_Find &4e Asylum:!Ego.FSPBlocks -> 72
+[v450] OS_Find &4e Asylum:!Ego.FSPAliens -> 73
+[v450] OS_Find &4e Asylum:!Ego.FSPAliens -> 74
+[v450] OS_Find &4e Asylum:!Ego.Brain -> 75
+[v450] OS_Find &4e Asylum:!Ego.Brain -> 76
+[v450] OS_Find &4e Asylum:!Ego.Backfile -> 77
+[v450] OS_Find &4e Asylum:!Ego.Backfile -> 78
+[v450] BodgeMusic_Load 0 <PsychoEgo$Path>Music1
+[v450] BodgeMusic_Load 1 <PsychoEgo$Path>Music2
+[v451] safety vsync at &14318
+[v461] key 73 up
+[v851] key 66 down
+[v905] key 112 up
+[v1000] key 51 down
+[v1051] key 66 up
+[v1101] key 79 down
+[v1201] key 79 up
+[v1351] key 112 down
+[v1363] key 51 up

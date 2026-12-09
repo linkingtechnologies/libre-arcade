@@ -1,0 +1,1097 @@
+{
+  "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/compare/gh-pages...devsnes:nooff:gh-pages",
+  "html_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...devsnes:nooff:gh-pages",
+  "permalink_url": "https://github.com/starzonmyarmz/js13k-2018/compare/starzonmyarmz:cb1e2e4...devsnes:86e4ada",
+  "diff_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...devsnes:nooff:gh-pages.diff",
+  "patch_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...devsnes:nooff:gh-pages.patch",
+  "base_commit": {
+    "sha": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "node_id": "C_kwDOCJ6aLtoAKGNiMWUyZTQ2MTVhZjYxOTVhZWIwZGFkZTA2YzA4NzM4NTExZGQzYjY",
+    "commit": {
+      "author": {
+        "name": "Daniel Marino",
+        "email": "starzonmyarmz@gmail.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "message": "Create LICENSE",
+      "tree": {
+        "sha": "cfcf4cc622af9d33891012ab5fc2a5e536a9696e",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/cfcf4cc622af9d33891012ab5fc2a5e536a9696e"
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJhYE3zCRBK7hj4Ov3rIwAAxuUIAAWq24xfpqYo/YgJ3jm+jVQV\nFVFfNblqTkWuq0E2qopVaC7p8lLjrvOFGKbr7mkty6j56cKqO2dWMo5AYbsA00Je\nbj1BQM2FJYqicm+cafIq4zTeEDI5U6GzzZjcrg4z9DLTKnT40yoxAY2yf/pOcL7+\nl2HF1jcyslIx3MgXeoFgb8vjLJUUFghCHXAnnMMp7xfKCDR8xKjIT0OKm09fJSPG\nY9bPtXC4g29X0qVNSEw8TiCSheKK7siRQU8qMHDFElJvLjHTVrJtFe12zl5t6vpa\nHCONUztyBYX882K5j6IrMQzyJRhFiDDZWjSDouCwpuIhTWHn5A282edy5irTgYc=\n=0oXr\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree cfcf4cc622af9d33891012ab5fc2a5e536a9696e\nparent 88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36\nauthor Daniel Marino <starzonmyarmz@gmail.com> 1633701363 -0400\ncommitter GitHub <noreply@github.com> 1633701363 -0400\n\nCreate LICENSE",
+        "verified_at": "2024-11-10T09:02:06Z"
+      }
+    },
+    "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6/comments",
+    "author": {
+      "login": "starzonmyarmz",
+      "id": 171375,
+      "node_id": "MDQ6VXNlcjE3MTM3NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/171375?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/starzonmyarmz",
+      "html_url": "https://github.com/starzonmyarmz",
+      "followers_url": "https://api.github.com/users/starzonmyarmz/followers",
+      "following_url": "https://api.github.com/users/starzonmyarmz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/starzonmyarmz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/starzonmyarmz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/starzonmyarmz/subscriptions",
+      "organizations_url": "https://api.github.com/users/starzonmyarmz/orgs",
+      "repos_url": "https://api.github.com/users/starzonmyarmz/repos",
+      "events_url": "https://api.github.com/users/starzonmyarmz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/starzonmyarmz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "node_id": "C_kwDOJG0KbtoAKGNiMWUyZTQ2MTVhZjYxOTVhZWIwZGFkZTA2YzA4NzM4NTExZGQzYjY",
+    "commit": {
+      "author": {
+        "name": "Daniel Marino",
+        "email": "starzonmyarmz@gmail.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "message": "Create LICENSE",
+      "tree": {
+        "sha": "cfcf4cc622af9d33891012ab5fc2a5e536a9696e",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/cfcf4cc622af9d33891012ab5fc2a5e536a9696e"
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJhYE3zCRBK7hj4Ov3rIwAAxuUIAAWq24xfpqYo/YgJ3jm+jVQV\nFVFfNblqTkWuq0E2qopVaC7p8lLjrvOFGKbr7mkty6j56cKqO2dWMo5AYbsA00Je\nbj1BQM2FJYqicm+cafIq4zTeEDI5U6GzzZjcrg4z9DLTKnT40yoxAY2yf/pOcL7+\nl2HF1jcyslIx3MgXeoFgb8vjLJUUFghCHXAnnMMp7xfKCDR8xKjIT0OKm09fJSPG\nY9bPtXC4g29X0qVNSEw8TiCSheKK7siRQU8qMHDFElJvLjHTVrJtFe12zl5t6vpa\nHCONUztyBYX882K5j6IrMQzyJRhFiDDZWjSDouCwpuIhTWHn5A282edy5irTgYc=\n=0oXr\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree cfcf4cc622af9d33891012ab5fc2a5e536a9696e\nparent 88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36\nauthor Daniel Marino <starzonmyarmz@gmail.com> 1633701363 -0400\ncommitter GitHub <noreply@github.com> 1633701363 -0400\n\nCreate LICENSE",
+        "verified_at": "2024-11-10T09:02:06Z"
+      }
+    },
+    "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6/comments",
+    "author": {
+      "login": "starzonmyarmz",
+      "id": 171375,
+      "node_id": "MDQ6VXNlcjE3MTM3NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/171375?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/starzonmyarmz",
+      "html_url": "https://github.com/starzonmyarmz",
+      "followers_url": "https://api.github.com/users/starzonmyarmz/followers",
+      "following_url": "https://api.github.com/users/starzonmyarmz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/starzonmyarmz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/starzonmyarmz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/starzonmyarmz/subscriptions",
+      "organizations_url": "https://api.github.com/users/starzonmyarmz/orgs",
+      "repos_url": "https://api.github.com/users/starzonmyarmz/repos",
+      "events_url": "https://api.github.com/users/starzonmyarmz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/starzonmyarmz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36"
+      }
+    ]
+  },
+  "status": "ahead",
+  "ahead_by": 9,
+  "behind_by": 0,
+  "total_commits": 9,
+  "commits": [
+    {
+      "sha": "40ad523c61780664c6174403ddb50269dd12f502",
+      "node_id": "C_kwDOCJ6aLtoAKDQwYWQ1MjNjNjE3ODA2NjRjNjE3NDQwM2RkYjUwMjY5ZGQxMmY1MDI",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T07:32:30Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T07:32:30Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "9827374196e7e4b42945a354d0eb2d4c8df2f682",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/9827374196e7e4b42945a354d0eb2d4c8df2f682"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/40ad523c61780664c6174403ddb50269dd12f502",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/40ad523c61780664c6174403ddb50269dd12f502",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/40ad523c61780664c6174403ddb50269dd12f502",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/40ad523c61780664c6174403ddb50269dd12f502/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/cb1e2e4615af6195aeb0dade06c08738511dd3b6"
+        }
+      ]
+    },
+    {
+      "sha": "4978b325fbc82ba80934f48a4465c66e066014f8",
+      "node_id": "C_kwDOCJ6aLtoAKDQ5NzhiMzI1ZmJjODJiYTgwOTM0ZjQ4YTQ0NjVjNjZlMDY2MDE0Zjg",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T08:48:35Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T08:48:35Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "fbf3cb36d7865010fd9849c389d9725a8a825460",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/fbf3cb36d7865010fd9849c389d9725a8a825460"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/4978b325fbc82ba80934f48a4465c66e066014f8",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/4978b325fbc82ba80934f48a4465c66e066014f8",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/4978b325fbc82ba80934f48a4465c66e066014f8",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/4978b325fbc82ba80934f48a4465c66e066014f8/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "40ad523c61780664c6174403ddb50269dd12f502",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/40ad523c61780664c6174403ddb50269dd12f502",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/40ad523c61780664c6174403ddb50269dd12f502"
+        }
+      ]
+    },
+    {
+      "sha": "b275794a57dce2fe61e65c09a73bbc2e4489a53c",
+      "node_id": "C_kwDOCJ6aLtoAKGIyNzU3OTRhNTdkY2UyZmU2MWU2NWMwOWE3M2JiYzJlNDQ4OWE1M2M",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T08:57:05Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T08:57:05Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "4a203d8631b580138d4072667f11a92d1b6b5061",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/4a203d8631b580138d4072667f11a92d1b6b5061"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/b275794a57dce2fe61e65c09a73bbc2e4489a53c",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/b275794a57dce2fe61e65c09a73bbc2e4489a53c",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/b275794a57dce2fe61e65c09a73bbc2e4489a53c",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/b275794a57dce2fe61e65c09a73bbc2e4489a53c/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4978b325fbc82ba80934f48a4465c66e066014f8",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/4978b325fbc82ba80934f48a4465c66e066014f8",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/4978b325fbc82ba80934f48a4465c66e066014f8"
+        }
+      ]
+    },
+    {
+      "sha": "e76c7594b1f46cd0594eaaf4903159ebf01d4676",
+      "node_id": "C_kwDOCJ6aLtoAKGU3NmM3NTk0YjFmNDZjZDA1OTRlYWFmNDkwMzE1OWViZjAxZDQ2NzY",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T08:59:48Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T08:59:48Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "5240a63077a460c06a37d9d269e6d322eec54dc6",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/5240a63077a460c06a37d9d269e6d322eec54dc6"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/e76c7594b1f46cd0594eaaf4903159ebf01d4676",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/e76c7594b1f46cd0594eaaf4903159ebf01d4676",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/e76c7594b1f46cd0594eaaf4903159ebf01d4676",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/e76c7594b1f46cd0594eaaf4903159ebf01d4676/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b275794a57dce2fe61e65c09a73bbc2e4489a53c",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/b275794a57dce2fe61e65c09a73bbc2e4489a53c",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/b275794a57dce2fe61e65c09a73bbc2e4489a53c"
+        }
+      ]
+    },
+    {
+      "sha": "622d8006739700dd7d6fe0decca67921ec4c8535",
+      "node_id": "C_kwDOCJ6aLtoAKDYyMmQ4MDA2NzM5NzAwZGQ3ZDZmZTBkZWNjYTY3OTIxZWM0Yzg1MzU",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T09:10:33Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-10T09:10:33Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "a5225a3e4a8b343c8ce86c2ff58a15452203c281",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/a5225a3e4a8b343c8ce86c2ff58a15452203c281"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/622d8006739700dd7d6fe0decca67921ec4c8535",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/622d8006739700dd7d6fe0decca67921ec4c8535",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/622d8006739700dd7d6fe0decca67921ec4c8535",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/622d8006739700dd7d6fe0decca67921ec4c8535/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e76c7594b1f46cd0594eaaf4903159ebf01d4676",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/e76c7594b1f46cd0594eaaf4903159ebf01d4676",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/e76c7594b1f46cd0594eaaf4903159ebf01d4676"
+        }
+      ]
+    },
+    {
+      "sha": "29317b8fd60d39bd73d0486f59825a8d8d257679",
+      "node_id": "C_kwDOCJ6aLtoAKDI5MzE3YjhmZDYwZDM5YmQ3M2QwNDg2ZjU5ODI1YThkOGQyNTc2Nzk",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-12T08:21:07Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-12T08:21:07Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "3a18bbd42417f7e3e244ba2578a91619f7818262",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/3a18bbd42417f7e3e244ba2578a91619f7818262"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/29317b8fd60d39bd73d0486f59825a8d8d257679",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/29317b8fd60d39bd73d0486f59825a8d8d257679",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/29317b8fd60d39bd73d0486f59825a8d8d257679",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/29317b8fd60d39bd73d0486f59825a8d8d257679/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "622d8006739700dd7d6fe0decca67921ec4c8535",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/622d8006739700dd7d6fe0decca67921ec4c8535",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/622d8006739700dd7d6fe0decca67921ec4c8535"
+        }
+      ]
+    },
+    {
+      "sha": "be10480cf517376afb720c712f9fb465f00ae528",
+      "node_id": "C_kwDOCJ6aLtoAKGJlMTA0ODBjZjUxNzM3NmFmYjcyMGM3MTJmOWZiNDY1ZjAwYWU1Mjg",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-12T08:22:14Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-12T08:22:14Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "bba4a46fddff7de6624d132e1fd68bfc17798dda",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/bba4a46fddff7de6624d132e1fd68bfc17798dda"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/be10480cf517376afb720c712f9fb465f00ae528",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/be10480cf517376afb720c712f9fb465f00ae528",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/be10480cf517376afb720c712f9fb465f00ae528",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/be10480cf517376afb720c712f9fb465f00ae528/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "29317b8fd60d39bd73d0486f59825a8d8d257679",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/29317b8fd60d39bd73d0486f59825a8d8d257679",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/29317b8fd60d39bd73d0486f59825a8d8d257679"
+        }
+      ]
+    },
+    {
+      "sha": "b6eae65b408710b579d1b3201d9d617fa8c0b728",
+      "node_id": "C_kwDOCJ6aLtoAKGI2ZWFlNjViNDA4NzEwYjU3OWQxYjMyMDFkOWQ2MTdmYThjMGI3Mjg",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-12T08:23:48Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-12T08:23:48Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "65b51c981987ee438f6c8e688016c391becef047",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/65b51c981987ee438f6c8e688016c391becef047"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/b6eae65b408710b579d1b3201d9d617fa8c0b728",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/b6eae65b408710b579d1b3201d9d617fa8c0b728",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/b6eae65b408710b579d1b3201d9d617fa8c0b728",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/b6eae65b408710b579d1b3201d9d617fa8c0b728/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "be10480cf517376afb720c712f9fb465f00ae528",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/be10480cf517376afb720c712f9fb465f00ae528",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/be10480cf517376afb720c712f9fb465f00ae528"
+        }
+      ]
+    },
+    {
+      "sha": "86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "node_id": "C_kwDOCJ6aLtoAKDg2ZTRhZGE0OTY2Y2EyZTE3ODI1NzExZjZkNjczYWZkYzEyYWFlODE",
+      "commit": {
+        "author": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-14T02:24:03Z"
+        },
+        "committer": {
+          "name": "hauhv_zyyx",
+          "email": "hauhv@zyyx.jp",
+          "date": "2023-03-14T02:24:03Z"
+        },
+        "message": "update",
+        "tree": {
+          "sha": "5cb53218272942bf8258d6b104a428c1c697e70f",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/5cb53218272942bf8258d6b104a428c1c697e70f"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/86e4ada4966ca2e17825711f6d673afdc12aae81",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/86e4ada4966ca2e17825711f6d673afdc12aae81/comments",
+      "author": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "hauhv-stack",
+        "id": 275635013,
+        "node_id": "U_kgDOEG3bRQ",
+        "avatar_url": "https://avatars.githubusercontent.com/u/275635013?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/hauhv-stack",
+        "html_url": "https://github.com/hauhv-stack",
+        "followers_url": "https://api.github.com/users/hauhv-stack/followers",
+        "following_url": "https://api.github.com/users/hauhv-stack/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hauhv-stack/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/hauhv-stack/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hauhv-stack/subscriptions",
+        "organizations_url": "https://api.github.com/users/hauhv-stack/orgs",
+        "repos_url": "https://api.github.com/users/hauhv-stack/repos",
+        "events_url": "https://api.github.com/users/hauhv-stack/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/hauhv-stack/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "b6eae65b408710b579d1b3201d9d617fa8c0b728",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/b6eae65b408710b579d1b3201d9d617fa8c0b728",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/b6eae65b408710b579d1b3201d9d617fa8c0b728"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "f287203b2c2286590ad036291367e85356ff685f",
+      "filename": "index.html",
+      "status": "modified",
+      "additions": 244,
+      "deletions": 191,
+      "changes": 435,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/index.html",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/index.html",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/index.html?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -1,201 +1,254 @@\n <!doctype html>\n+\n <head>\n-  <meta charset=\"utf-8\">\n-  <link rel=\"stylesheet\" href=\"styles.css\">\n-  <script src=\"index.js\" type=\"module\" defer></script>\n+    <meta charset=\"utf-8\">\n+    <link rel=\"stylesheet\" href=\"styles.css\">\n+    <script src=\"index.js\" type=\"module\" defer></script>\n </head>\n+\n <body class=\"on\">\n-  <svg id=\"title\" viewBox=\"0 0 768 480\">\n-    <path class=\"light\" d=\"M188 192h40v-64h-40v64zm0 16h-16v-96h72v96h-56zm128-80h-40v80h-16v-96h72v96h-16v-80z\"/>\n-    <path class=\"dark\" d=\"M540 128v24h40v16h-40v40h-16v-96h72v16h-56zm-88 24h40v16h-40v40h-16v-96h72v16h-56v24zm-48-24h-40v64h40v-64zm16 0v80h-72v-96h72v16z\"/>\n-    <g class=\"menu\">\n-      <g class=\"item\">\n-        <path class=\"text\" d=\"M355 306v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm56 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm-44 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm36 2h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-16-7h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-82 7v9h-10v-2h8v-5h-8v-9h10v2h-6v5h6zm5-5h-3v-2h10v2h-3v14h-4v-14zm36 0h-3v-2h10v2h-3v14h-4v-14z\"/>\n-        <path class=\"stars\" d=\"M457 308.4l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5zm-146 0l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5z\"/>\n-      </g>\n-      <g class=\"item\">\n-        <path class=\"text\" d=\"M389 338v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm-28-7h10v16h-2v-14h-4v14h-4v-16zm70 7v9h-10v-2h8v-5h-8v-9h10v2h-6v5h6zm-55-5h-3v-2h10v2h-3v14h-4v-14zm-35 0v12h6v2h-10v-16h10v2h-6zm12 0v12h4v-12h-4zm-4-2h10v16h-10v-16zm52 2v12h4v-12h-4zm-4-2h10v16h-10v-16zm16 14h6v2h-10v-16h4v14z\"/>\n-        <path class=\"stars\" d=\"M447 341.4l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5zm-126 0l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5z\"/>\n-      </g>\n-      <g class=\"item\">\n-        <path class=\"text\" d=\"M413 373v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm-60 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm23 7v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm12-12h-3v-2h10v2h-3v14h-4v-14zm13 0v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-36 2v12h4v-12h-4zm0-2h6v16h-10v-16h4z\" opacity=\".2\"/>\n-        <path class=\"stars\" d=\"M435 376.4l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5zm-102 0l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5z\"/>\n-      </g>\n-    </g>\n-    <path class=\"dark\" d=\"M175 443h-6v-2h6v-5h-8v-2h10v16h-10v-2h8v-5zm122 5h6v-5h-6v5zm-2 0v-14h10v16h-10v-2zm2-7h6v-5h-6v5zm-30-5h-8v-2h10v9h-8v5h8v2h-10v-9h8v-5zm-108 12v-12h-4v-2h6v14h4v2h-10v-2h4zm128 0v-12h-4v-2h6v14h4v2h-10v-2h4zm-8-14h2v16h-10v-16h8zm0 2h-6v12h6v-12zm-72 7v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm154 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm80 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm62 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm80 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm-234 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm104 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm142 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm-412 0h4v2h-4v7h-4v-16h4v7zm16 2h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm308 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-134 7h4v-14h2v16h-10v-16h4v14zm12-14h6v16h-2v-14h-4v14h-4v-16h4zm98 0h6v16h-2v-14h-4v14h-4v-16h4zm104 0h6v16h-2v-14h-4v14h-4v-16h4zm-400 0h6v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16h4zm352 0h6v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16h4zm-418 14v2h-10v-2h8v-5h-8v-9h10v2h-6v5h6v7zm96 0v2h-10v-2h8v-5h-8v-9h10v2h-6v5h6v7zm-112 0v-12h-6v-2h10v16h-10v-9h2v7h4zm389 0v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm80 0v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm-269-12v12h4v-12h-4zm0-2h6v16h-10v-16h4zm92 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm202 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-140 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-98 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-20 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm178 14h6v2h-10v-16h4v14zm-364-14h2v7h-2v-7zm0 9h2v7h-2v-7zm246-2v2h-4v-2h4zm-92 0v2h-4v-2h4zm-66-1h2v4h-2v-4zm194-2h8v8h-8v-8zm-154 0h8v8h-8v-8z\"/>\n-  </svg>\n-\n-  <svg id=\"controls\" viewBox=\"0 0 768 480\" hidden>\n-    <g id=\"gamepad-controls\">\n-      <g id=\"button-toggle\" class=\"dark\">\n-        <path d=\"M500 137v-12h-24v24h24v-8h4v12h-32v-32h32v16h43v2h-59v-2z\"/>\n-        <path d=\"M601 139h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm-12 0h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-12 7h6v2h-10v-16h4v14zm-30 2h-10v-16h10v16zm-2-2v-12h-4v12h4zm-17-12h-3v-2h10v2h-3v14h-4v-14z\"/>\n-      </g>\n-      <g id=\"button-jump\" class=\"dark\">\n-        <path d=\"M450 125h-12v24h24v-24h-8v-4h12v32h-32v-32h16v-20h97v2h-95v36h-2z\"/>\n-        <path d=\"M597 103v7h-4V94h10v9h-6zm0-2h4v-5h-4v5zm-24 7h4V94h2v16h-10V94h4v14zm8-14h10v16h-2V96h-1v14h-2V96h-1v14h-4V94zm-18 14V96h-6v-2h10v16h-10v-9h2v7h4z\"/>\n-      </g>\n-\n-      <path id=\"button-left\" class=\"dark\" d=\"M193 122v7h-4v-16h10v2h-6v5h4v2h-4zm-12-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm23-5h-3v-2h10v2h-3v14h-4v-14zm-35 12h6v2h-10v-16h4v14zm99 4h18v4h-22v-11h4v7zm-4-11v-13h22v4h-18v9h10v2h-59v-2h45z\"/>\n-      <path id=\"button-right\" class=\"dark\" d=\"M158 78v7h-4V69h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm36 0h4v-7h2v16h-2v-7h-4v7h-4V69h4v7zm-8 2h-2v-2h4v9h-10V69h10v2h-6v12h4v-5zm-17 5V71h-3v-2h10v2h-3v12h3v2h-10v-2h3zm36-12h-3v-2h10v2h-3v14h-4V71zm117 40h-8v-4h8V76H219v-2h105v48h-2v-11zm10 20v-20h-6v-4h10v28h-22v-4h18z\"/>\n-      <path class=\"dark\" d=\"M379 135h-20v4h20v-4zm2-2v8h-24v-8h24z\"/>\n-      <path class=\"dark\" d=\"M409 135h-20v4h20v-4zm2-2v8h-24v-8h24z\"/>\n-      <path class=\"dark\" d=\"M314 131v26h-28v-26h4v22h20v-22h4zm0-46v26h-4V89h-20v22h-4V85h28z\"/>\n-      <path class=\"dark\" d=\"M246 175h276v-34h8v42H238v-59h8v51zM528 51h2v50h-8V67H246v7h-8V51h143V0h6v51h141zM238 78h8v42h-8V78zm284 27h8v32h-8v-32z\"/>\n-    </g>\n-\n-    <g id=\"keyboard-controls\">\n-      <g id=\"key-w\" class=\"dark\">\n-        <path d=\"M268 276h-24v24h24v-24zm4-4v32h-32v-32h32z\"/>\n-        <path d=\"M273 255v7h-4v-16h10v9h-6zm0-2h4v-5h-4v5zm-24 7h4v-14h2v16h-10v-16h4v14zm8-14h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-18 14v-12h-6v-2h10v16h-10v-9h2v7h4z\"/>\n-        <path d=\"M255 294h1v-14h2v14h1v-14h2v16h-10v-16h4v14z\"/>\n-      </g>\n-      <g id=\"key-a\" class=\"dark\">\n-        <path d=\"M174 325v7h-4v-16h10v2h-6v5h4v2h-4zm-12-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm23-5h-3v-2h10v2h-3v14h-4v-14zm-35 12h6v2h-10v-16h4v14z\"/>\n-        <path d=\"M232 312h-24v24h24v-24zm4-4v32h-32v-32h32z\"/>\n-        <path d=\"M219 325v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5z\"/>\n-      </g>\n-      <g id=\"key-d\" class=\"dark\">\n-        <path d=\"M304 312h-24v24h24v-24zm4-4v32h-32v-32h32z\"/>\n-        <path d=\"M291 318v12h4v-12h-4zm-4-2h10v16h-10v-16z\"/>\n-        <path d=\"M324 325v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm36 0h4v-7h2v16h-2v-7h-4v7h-4v-16h4v7zm-8 2h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm-17 5v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm36-12h-3v-2h10v2h-3v14h-4v-14z\"/>\n-      </g>\n-      <path class=\"dark\" d=\"M268 312h-24v24h24v-24zm4-4v32h-32v-32h32z\"/>\n-      <g id=\"key-space\" class=\"dark\">\n-        <path d=\"M560 312H440v24h120v-24zm4-4v32H436v-32h128z\"/>\n-        <path d=\"M499 325v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm-12 2v7h-4v-16h10v9h-6zm0-2h4v-5h-4v5zm36 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-42 0v9h-10v-2h8v-5h-8v-9h10v2h-6v5h6zm30-5v12h6v2h-10v-16h10v2h-6z\"/>\n-        <path d=\"M509 361h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm-12 0h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-12 7h6v2h-10v-16h4v14zm-32 0v-12h-4v12h4zm2 2h-10v-16h10v16zm-19-14h-3v-2h10v2h-3v14h-4v-14z\"/>\n-      </g>\n-    </g>\n-\n-    <g class=\"menu\">\n-      <g class=\"item\">\n-        <path class=\"text\" d=\"M333 441v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm24 0h4v2h-4v7h-4v-16h4v7zm64 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm24 7h4v-14h2v16h-10v-16h4v14zm-16-14h10v16h-2v-14h-4v14h-4v-16zm-24 0h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-29 2h-3v-2h10v2h-3v14h-4v-14zm-31 0v12h6v2h-10v-16h10v2h-6zm-24 0v12h4v-12h-4zm-4-2h10v16h-10v-16zm72 2v12h4v-12h-4zm-4-2h10v16h-10v-16zm-24 0h2v7h-2v-7zm0 9h2v7h-2v-7zm-36-2v2h-4v-2h4z\"/>\n-        <path class=\"stars\" d=\"M467 443.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1zM301 443.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1z\"/>\n-      </g>\n-    </g>\n-  </svg>\n-\n-  <svg id=\"game\" viewBox=\"0 0 768 480\" hidden>\n-    <defs>\n-      <pattern id=\"spike-up\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"8 0 16 8 0 8\"/>\n-      </pattern>\n-      <pattern id=\"spike-down\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"0 0 16 0 8 8\"/>\n-      </pattern>\n-      <pattern id=\"spike-left\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"8 0 8 16 0 8\"/>\n-      </pattern>\n-      <pattern id=\"spike-right\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"0 0 8 8 0 16\"/>\n-      </pattern>\n-    </defs>\n-\n-    <svg id=\"congrats\" hidden>\n-      <path class=\"light\" d=\"M300 158h-30v60h-12v-72h54v72h-12v-60zm54 24h24v36h-54v-72h54v12h-42v48h30v-12h-12v-12zm114 12v24h-12v-72h54v72h-12v-24h-30zm-35 0v24h-12v-24h-19v24h-12v-72h54v48h-11zm197 0h-42v-48h54v12h-42v24h42v36h-54v-12h42v-12zm-75-36v60h-12v-60h-21v-12h54v12h-21zm-87 24h30v-24h-30v24zm-66 0h30v-24h-30v24zm-156 36h-54v-72h54v72zm-66-60h-42v48h42v12h-54v-72h54v12zm24 48h30v-48h-30v48z\"/>\n-      <path class=\"light\" d=\"M333 353v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm24 0h4v2h-4v7h-4v-16h4v7zm64 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm24 7h4v-14h2v16h-10v-16h4v14zm-16-14h10v16h-2v-14h-4v14h-4v-16zm-24 0h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-29 2h-3v-2h10v2h-3v14h-4v-14zm-31 0v12h6v2h-10v-16h10v2h-6zm-24 0v12h4v-12h-4zm-4-2h10v16h-10v-16zm72 2v12h4v-12h-4zm-4-2h10v16h-10v-16zm-24 0h2v7h-2v-7zm0 9h2v7h-2v-7zm-36-2v2h-4v-2h4z\"/>\n-\n-      <g class=\"menu\">\n-        <g class=\"item selected\">\n-          <path class=\"stars\" d=\"M467 355.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1zM301 355.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1z\"/>\n+    <svg id=\"title\" viewBox=\"0 0 768 480\">\n+        <path class=\"light\" d=\"M188 192h40v-64h-40v64zm0 16h-16v-96h72v96h-56zm128-80h-40v80h-16v-96h72v96h-16v-80z\" />\n+        <path class=\"dark\"\n+            d=\"M540 128v24h40v16h-40v40h-16v-96h72v16h-56zm-88 24h40v16h-40v40h-16v-96h72v16h-56v24zm-48-24h-40v64h40v-64zm16 0v80h-72v-96h72v16z\" />\n+        <g class=\"menu\">\n+            <g class=\"item\">\n+                <path class=\"text\"\n+                    d=\"M355 306v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm56 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm-44 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm36 2h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-16-7h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-82 7v9h-10v-2h8v-5h-8v-9h10v2h-6v5h6zm5-5h-3v-2h10v2h-3v14h-4v-14zm36 0h-3v-2h10v2h-3v14h-4v-14z\" />\n+                <path class=\"stars\"\n+                    d=\"M457 308.4l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5zm-146 0l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5z\" />\n+            </g>\n+            <g class=\"item\">\n+                <path class=\"text\"\n+                    d=\"M389 338v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm-28-7h10v16h-2v-14h-4v14h-4v-16zm70 7v9h-10v-2h8v-5h-8v-9h10v2h-6v5h6zm-55-5h-3v-2h10v2h-3v14h-4v-14zm-35 0v12h6v2h-10v-16h10v2h-6zm12 0v12h4v-12h-4zm-4-2h10v16h-10v-16zm52 2v12h4v-12h-4zm-4-2h10v16h-10v-16zm16 14h6v2h-10v-16h4v14z\" />\n+                <path class=\"stars\"\n+                    d=\"M447 341.4l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5zm-126 0l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5z\" />\n+            </g>\n+            <g class=\"item\">\n+                <path class=\"text\"\n+                    d=\"M413 373v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm-60 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm23 7v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm12-12h-3v-2h10v2h-3v14h-4v-14zm13 0v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-36 2v12h4v-12h-4zm0-2h6v16h-10v-16h4z\"\n+                    opacity=\".2\" />\n+                <path class=\"stars\"\n+                    d=\"M435 376.4l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5zm-102 0l-3.1 1.5h-.6a.5.5 0 0 1-.2-.5l.6-3.3-2.5-2.4a.5.5 0 0 1-.2-.5c0-.2.3-.4.5-.4l3.4-.5 1.6-3a.6.6 0 0 1 1 0l1.6 3 3.4.5c.2 0 .4.2.5.4 0 .2 0 .4-.2.5l-2.5 2.4.6 3.3c0 .2 0 .4-.2.5h-.6l-3.1-1.5z\" />\n+            </g>\n         </g>\n-      </g>\n+        <path class=\"dark\"\n+            d=\"M175 443h-6v-2h6v-5h-8v-2h10v16h-10v-2h8v-5zm122 5h6v-5h-6v5zm-2 0v-14h10v16h-10v-2zm2-7h6v-5h-6v5zm-30-5h-8v-2h10v9h-8v5h8v2h-10v-9h8v-5zm-108 12v-12h-4v-2h6v14h4v2h-10v-2h4zm128 0v-12h-4v-2h6v14h4v2h-10v-2h4zm-8-14h2v16h-10v-16h8zm0 2h-6v12h6v-12zm-72 7v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm154 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm80 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm62 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm80 2v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm-234 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm104 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm142 2v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm-412 0h4v2h-4v7h-4v-16h4v7zm16 2h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm308 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-134 7h4v-14h2v16h-10v-16h4v14zm12-14h6v16h-2v-14h-4v14h-4v-16h4zm98 0h6v16h-2v-14h-4v14h-4v-16h4zm104 0h6v16h-2v-14h-4v14h-4v-16h4zm-400 0h6v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16h4zm352 0h6v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16h4zm-418 14v2h-10v-2h8v-5h-8v-9h10v2h-6v5h6v7zm96 0v2h-10v-2h8v-5h-8v-9h10v2h-6v5h6v7zm-112 0v-12h-6v-2h10v16h-10v-9h2v7h4zm389 0v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm80 0v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm-269-12v12h4v-12h-4zm0-2h6v16h-10v-16h4zm92 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm202 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-140 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-98 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm-20 2v12h4v-12h-4zm0-2h6v16h-10v-16h4zm178 14h6v2h-10v-16h4v14zm-364-14h2v7h-2v-7zm0 9h2v7h-2v-7zm246-2v2h-4v-2h4zm-92 0v2h-4v-2h4zm-66-1h2v4h-2v-4zm194-2h8v8h-8v-8zm-154 0h8v8h-8v-8z\" />\n     </svg>\n \n-    <svg id=\"hud\" y=\"24\">\n-      <defs>\n-        <pattern id=\"n0\" width=\"10\" height=\"16\"><path d=\"M2 2v12h6V2H2zM0 0h10v16H0V0zm4 6h2v4H4V6z\"/></pattern>\n-        <pattern id=\"n1\" width=\"10\" height=\"16\"><path d=\"M4 14V2H0V0h6v14h4v2H0v-2h4z\"/></pattern>\n-        <pattern id=\"n2\" width=\"10\" height=\"16\"><path d=\"M8 2H0V0h10v9H2v5h8v2H0V7h8z\"/></pattern>\n-        <pattern id=\"n3\" width=\"10\" height=\"16\"><path d=\"M8 9H2V7h6V2H0V0h10v16H0v-2h8z\"/></pattern>\n-        <pattern id=\"n4\" width=\"10\" height=\"16\"><path d=\"M8 9H0V0h2v7h6V0h2v16H8z\"/></pattern>\n-        <pattern id=\"n5\" width=\"10\" height=\"16\"><path d=\"M10 7v9H0v-2h8V9H0V0h10v2H2v5z\"/></pattern>\n-        <pattern id=\"n6\" width=\"10\" height=\"16\"><path d=\"M2 14h6V9H2v5zm-2 2V0h10v2H2v5h8v9H0z\"/></pattern>\n-        <pattern id=\"n7\" width=\"10\" height=\"16\"><path d=\"M8 2H0V0h10v16H8z\"/></pattern>\n-        <pattern id=\"n8\" width=\"10\" height=\"16\"><path d=\"M2 14h6V9H2v5zm-2 2V0h10v16H0zm2-9h6V2H2v5z\"/></pattern>\n-        <pattern id=\"n9\" width=\"10\" height=\"16\"><path d=\"M0 0h10v16H8V9H0V0zm8 2H2v5h6V2z\"/></pattern>\n-      </defs>\n-\n-      <svg id=\"level\" x=\"24\">\n-        <path d=\"M8.7 13.6L4.2 16c-.3.2-.6.1-.9 0A.8.8 0 0 1 3 15l.9-4.8L.3 6.9a.8.8 0 0 1-.3-.8c.1-.3.4-.5.7-.6l5-.7L8 .4a.8.8 0 0 1 1.4 0l2.3 4.4 5 .7c.4 0 .6.3.7.6.1.3 0 .6-.2.8l-3.6 3.4.8 4.8c0 .3 0 .6-.3.7-.2.2-.6.3-.8.1l-4.6-2.3z\" shape-rendering=\"auto\"/>\n-        <svg x=\"20\"><g id=\"level-counter\"></g></svg>\n-      </svg>\n-\n-      <svg id=\"deaths\" x=\"84\">\n-        <path d=\"M13 10v6h-2v-1H9v1H7v-1H5v1H3v-6H0V0h16v10h-3zM9 3v4h4V3H9zM3 3v4h4V3H3z\"/>\n-        <svg x=\"20\"><g id=\"death-counter\"></g></svg>\n-      </svg>\n-\n-      <svg id=\"esc\" x=\"434\" hidden>\n-        <path d=\"M152 9h-2V7h4v9h-10V0h10v2h-6v12h4V9zM72 7h4v2h-4v5h6v2H68V0h10v2h-6v5zm18 0v9H80v-2h8V9h-8V0h10v2h-6v5h6zm6-5v12h6v2H92V0h10v2h-6zm64 0v12h4V2h-4zm-4-2h10v16h-10V0zm36 9v7h-4V0h10v16h-2V9h-4zm0-2h4V2h-4v5zm24 0h4v2h-4v7h-4V0h4v7zm64 0h4v2h-4v5h6v2h-10V0h10v2h-6v5zm24 7h4V0h2v16h-10V0h4v14zM288 0h10v16h-2V2h-4v14h-4V0zm-24 0h10v16h-2V2h-1v14h-2V2h-1v14h-4V0zm-29 2h-3V0h10v2h-3v14h-4V2zm-31 0v12h6v2h-10V0h10v2h-6zm-24 0v12h4V2h-4zm-4-2h10v16h-10V0zm72 2v12h4V2h-4zm-4-2h10v16h-10V0zM16 9v7h-4V0h10v9h-2v7h-2V9h-2zm0-2h4V2h-4v5zM4 9v7H0V0h10v9H4zm0-2h4V2H4v5zm24 0h4v2h-4v5h6v2H24V0h10v2h-6v5zm30 0v9H48v-2h8V9h-8V0h10v2h-6v5h6zM46 7v9H36v-2h8V9h-8V0h10v2h-6v5h6zm69-5h-3V0h10v2h-3v14h-4V2zm13 0v12h4V2h-4zm-4-2h10v16h-10V0zm96 0h2v7h-2V0zm0 9h2v7h-2V9zm-36-2v2h-4V7h4z\"/>\n-      </svg>\n+    <svg id=\"controls\" viewBox=\"0 0 768 480\" hidden>\n+        <g id=\"gamepad-controls\">\n+            <g id=\"button-toggle\" class=\"dark\">\n+                <path d=\"M500 137v-12h-24v24h24v-8h4v12h-32v-32h32v16h43v2h-59v-2z\" />\n+                <path\n+                    d=\"M601 139h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm-12 0h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-12 7h6v2h-10v-16h4v14zm-30 2h-10v-16h10v16zm-2-2v-12h-4v12h4zm-17-12h-3v-2h10v2h-3v14h-4v-14z\" />\n+            </g>\n+            <g id=\"button-jump\" class=\"dark\">\n+                <path d=\"M450 125h-12v24h24v-24h-8v-4h12v32h-32v-32h16v-20h97v2h-95v36h-2z\" />\n+                <path\n+                    d=\"M597 103v7h-4V94h10v9h-6zm0-2h4v-5h-4v5zm-24 7h4V94h2v16h-10V94h4v14zm8-14h10v16h-2V96h-1v14h-2V96h-1v14h-4V94zm-18 14V96h-6v-2h10v16h-10v-9h2v7h4z\" />\n+            </g>\n+\n+            <path id=\"button-left\" class=\"dark\"\n+                d=\"M193 122v7h-4v-16h10v2h-6v5h4v2h-4zm-12-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm23-5h-3v-2h10v2h-3v14h-4v-14zm-35 12h6v2h-10v-16h4v14zm99 4h18v4h-22v-11h4v7zm-4-11v-13h22v4h-18v9h10v2h-59v-2h45z\" />\n+            <path id=\"button-right\" class=\"dark\"\n+                d=\"M158 78v7h-4V69h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm36 0h4v-7h2v16h-2v-7h-4v7h-4V69h4v7zm-8 2h-2v-2h4v9h-10V69h10v2h-6v12h4v-5zm-17 5V71h-3v-2h10v2h-3v12h3v2h-10v-2h3zm36-12h-3v-2h10v2h-3v14h-4V71zm117 40h-8v-4h8V76H219v-2h105v48h-2v-11zm10 20v-20h-6v-4h10v28h-22v-4h18z\" />\n+            <path class=\"dark\" d=\"M379 135h-20v4h20v-4zm2-2v8h-24v-8h24z\" />\n+            <path class=\"dark\" d=\"M409 135h-20v4h20v-4zm2-2v8h-24v-8h24z\" />\n+            <path class=\"dark\" d=\"M314 131v26h-28v-26h4v22h20v-22h4zm0-46v26h-4V89h-20v22h-4V85h28z\" />\n+            <path class=\"dark\"\n+                d=\"M246 175h276v-34h8v42H238v-59h8v51zM528 51h2v50h-8V67H246v7h-8V51h143V0h6v51h141zM238 78h8v42h-8V78zm284 27h8v32h-8v-32z\" />\n+        </g>\n+\n+        <g id=\"keyboard-controls\">\n+            <g id=\"key-w\" class=\"dark\">\n+                <path d=\"M268 276h-24v24h24v-24zm4-4v32h-32v-32h32z\" />\n+                <path\n+                    d=\"M273 255v7h-4v-16h10v9h-6zm0-2h4v-5h-4v5zm-24 7h4v-14h2v16h-10v-16h4v14zm8-14h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-18 14v-12h-6v-2h10v16h-10v-9h2v7h4z\" />\n+                <path d=\"M255 294h1v-14h2v14h1v-14h2v16h-10v-16h4v14z\" />\n+            </g>\n+            <g id=\"key-a\" class=\"dark\">\n+                <path\n+                    d=\"M174 325v7h-4v-16h10v2h-6v5h4v2h-4zm-12-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm23-5h-3v-2h10v2h-3v14h-4v-14zm-35 12h6v2h-10v-16h4v14z\" />\n+                <path d=\"M232 312h-24v24h24v-24zm4-4v32h-32v-32h32z\" />\n+                <path d=\"M219 325v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5z\" />\n+            </g>\n+            <g id=\"key-d\" class=\"dark\">\n+                <path d=\"M304 312h-24v24h24v-24zm4-4v32h-32v-32h32z\" />\n+                <path d=\"M291 318v12h4v-12h-4zm-4-2h10v16h-10v-16z\" />\n+                <path\n+                    d=\"M324 325v7h-4v-16h10v9h-2v7h-2v-7h-2zm0-2h4v-5h-4v5zm36 0h4v-7h2v16h-2v-7h-4v7h-4v-16h4v7zm-8 2h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm-17 5v-12h-3v-2h10v2h-3v12h3v2h-10v-2h3zm36-12h-3v-2h10v2h-3v14h-4v-14z\" />\n+            </g>\n+            <path class=\"dark\" d=\"M268 312h-24v24h24v-24zm4-4v32h-32v-32h32z\" />\n+            <g id=\"key-space\" class=\"dark\">\n+                <path d=\"M560 312H440v24h120v-24zm4-4v32H436v-32h128z\" />\n+                <path\n+                    d=\"M499 325v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm-12 2v7h-4v-16h10v9h-6zm0-2h4v-5h-4v5zm36 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-42 0v9h-10v-2h8v-5h-8v-9h10v2h-6v5h6zm30-5v12h6v2h-10v-16h10v2h-6z\" />\n+                <path\n+                    d=\"M509 361h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm-12 0h-2v-2h4v9h-10v-16h10v2h-6v12h4v-5zm32-2h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm-12 7h6v2h-10v-16h4v14zm-32 0v-12h-4v12h4zm2 2h-10v-16h10v16zm-19-14h-3v-2h10v2h-3v14h-4v-14z\" />\n+            </g>\n+        </g>\n+\n+        <g class=\"menu\">\n+            <g class=\"item\">\n+                <path class=\"text\"\n+                    d=\"M333 441v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm24 0h4v2h-4v7h-4v-16h4v7zm64 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm24 7h4v-14h2v16h-10v-16h4v14zm-16-14h10v16h-2v-14h-4v14h-4v-16zm-24 0h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-29 2h-3v-2h10v2h-3v14h-4v-14zm-31 0v12h6v2h-10v-16h10v2h-6zm-24 0v12h4v-12h-4zm-4-2h10v16h-10v-16zm72 2v12h4v-12h-4zm-4-2h10v16h-10v-16zm-24 0h2v7h-2v-7zm0 9h2v7h-2v-7zm-36-2v2h-4v-2h4z\" />\n+                <path class=\"stars\"\n+                    d=\"M467 443.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1zM301 443.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1z\" />\n+            </g>\n+        </g>\n     </svg>\n \n-    <svg id=\"death\">\n-      <rect x=\"27\" y=\"27\" width=\"10\" height=\"12\" style=\"transform-origin: 32px 32px\"/>\n-      <rect x=\"20\" y=\"4\" width=\"2\" height=\"2\" style=\"transform-origin: -10px 30px\"/>\n-      <rect x=\"0\" y=\"28\" width=\"2\" height=\"2\" style=\"transform-origin: 7px 70px\"/>\n-      <rect x=\"37\" y=\"12\" width=\"2\" height=\"2\" style=\"transform-origin: 15px 15px\"/>\n-      <rect x=\"5\" y=\"42\" width=\"2\" height=\"2\" style=\"transform-origin: 30px 70px\"/>\n-      <rect x=\"48\" y=\"53\" width=\"2\" height=\"2\" style=\"transform-origin: 60px 30px\"/>\n-      <rect x=\"55\" y=\"26\" width=\"2\" height=\"2\" style=\"transform-origin: 37px 5px\"/>\n-      <rect x=\"10\" y=\"15\" width=\"2\" height=\"2\" style=\"transform-origin: -2px 55px\"/>\n-      <rect x=\"24\" y=\"11\" width=\"6\" height=\"6\" style=\"transform-origin: 5px 32px\"/>\n-      <rect x=\"20\" y=\"43\" width=\"6\" height=\"6\" style=\"transform-origin: 46px 51px\"/>\n-      <rect x=\"32\" y=\"46\" width=\"6\" height=\"6\" style=\"transform-origin: 54px 37px\"/>\n-      <rect x=\"37\" y=\"59\" width=\"2\" height=\"2\" style=\"transform-origin: 65px 41px\"/>\n-      <rect x=\"23\" y=\"55\" width=\"2\" height=\"2\" style=\"transform-origin: 45px 51px\"/>\n-      <rect x=\"62\" y=\"41\" width=\"2\" height=\"2\" style=\"transform-origin: 56px 6px\"/>\n-      <rect x=\"52\" y=\"2\" width=\"2\" height=\"2\" style=\"transform-origin: 14px -13px\"/>\n-      <rect x=\"41\" y=\"21\" width=\"8\" height=\"8\" style=\"transform-origin: 28px 15px\"/>\n-      <rect x=\"48\" y=\"11\" width=\"4\" height=\"4\" style=\"transform-origin: 10px -4px\"/>\n-      <rect x=\"42\" y=\"36\" width=\"8\" height=\"8\" style=\"transform-origin: 47px 19px\"/>\n-      <rect x=\"53\" y=\"44\" width=\"3\" height=\"3\" style=\"transform-origin: 57px 16px\"/>\n-      <rect x=\"10\" y=\"52\" width=\"2\" height=\"2\" style=\"transform-origin: 47px 66px\"/>\n-      <rect x=\"15\" y=\"22\" width=\"8\" height=\"8\" style=\"transform-origin: 14px 44px\"/>\n-      <rect x=\"7\" y=\"29\" width=\"4\" height=\"4\" style=\"transform-origin: 19px 56px\"/>\n-      <rect x=\"14\" y=\"36\" width=\"4\" height=\"4\" style=\"transform-origin: 30px 55px\"/>\n+    <svg id=\"game\" viewBox=\"0 0 768 480\" hidden>\n+        <defs>\n+            <pattern id=\"spike-up\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"8 0 16 8 0 8\" />\n+            </pattern>\n+            <pattern id=\"spike-down\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"0 0 16 0 8 8\" />\n+            </pattern>\n+            <pattern id=\"spike-left\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"8 0 8 16 0 8\" />\n+            </pattern>\n+            <pattern id=\"spike-right\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"0 0 8 8 0 16\" />\n+            </pattern>\n+        </defs>\n+\n+        <svg id=\"congrats\" hidden>\n+            <path class=\"light\"\n+                d=\"M300 158h-30v60h-12v-72h54v72h-12v-60zm54 24h24v36h-54v-72h54v12h-42v48h30v-12h-12v-12zm114 12v24h-12v-72h54v72h-12v-24h-30zm-35 0v24h-12v-24h-19v24h-12v-72h54v48h-11zm197 0h-42v-48h54v12h-42v24h42v36h-54v-12h42v-12zm-75-36v60h-12v-60h-21v-12h54v12h-21zm-87 24h30v-24h-30v24zm-66 0h30v-24h-30v24zm-156 36h-54v-72h54v72zm-66-60h-42v48h42v12h-54v-72h54v12zm24 48h30v-48h-30v48z\" />\n+            <path class=\"light\"\n+                d=\"M333 353v7h-4v-16h10v16h-2v-7h-4zm0-2h4v-5h-4v5zm24 0h4v2h-4v7h-4v-16h4v7zm64 0h4v2h-4v5h6v2h-10v-16h10v2h-6v5zm24 7h4v-14h2v16h-10v-16h4v14zm-16-14h10v16h-2v-14h-4v14h-4v-16zm-24 0h10v16h-2v-14h-1v14h-2v-14h-1v14h-4v-16zm-29 2h-3v-2h10v2h-3v14h-4v-14zm-31 0v12h6v2h-10v-16h10v2h-6zm-24 0v12h4v-12h-4zm-4-2h10v16h-10v-16zm72 2v12h4v-12h-4zm-4-2h10v16h-10v-16zm-24 0h2v7h-2v-7zm0 9h2v7h-2v-7zm-36-2v2h-4v-2h4z\" />\n+\n+            <g class=\"menu\">\n+                <g class=\"item selected\">\n+                    <path class=\"stars\"\n+                        d=\"M467 355.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1zM301 355.5l-3.7 1.9.7-4.1-3-2.9 4.1-.6 1.9-3.8 1.9 3.8 4.1.6-3 2.9.7 4.1z\" />\n+                </g>\n+            </g>\n+        </svg>\n+\n+        <svg id=\"hud\" y=\"24\">\n+            <defs>\n+                <pattern id=\"n0\" width=\"10\" height=\"16\">\n+                    <path d=\"M2 2v12h6V2H2zM0 0h10v16H0V0zm4 6h2v4H4V6z\" />\n+                </pattern>\n+                <pattern id=\"n1\" width=\"10\" height=\"16\">\n+                    <path d=\"M4 14V2H0V0h6v14h4v2H0v-2h4z\" />\n+                </pattern>\n+                <pattern id=\"n2\" width=\"10\" height=\"16\">\n+                    <path d=\"M8 2H0V0h10v9H2v5h8v2H0V7h8z\" />\n+                </pattern>\n+                <pattern id=\"n3\" width=\"10\" height=\"16\">\n+                    <path d=\"M8 9H2V7h6V2H0V0h10v16H0v-2h8z\" />\n+                </pattern>\n+                <pattern id=\"n4\" width=\"10\" height=\"16\">\n+                    <path d=\"M8 9H0V0h2v7h6V0h2v16H8z\" />\n+                </pattern>\n+                <pattern id=\"n5\" width=\"10\" height=\"16\">\n+                    <path d=\"M10 7v9H0v-2h8V9H0V0h10v2H2v5z\" />\n+                </pattern>\n+                <pattern id=\"n6\" width=\"10\" height=\"16\">\n+                    <path d=\"M2 14h6V9H2v5zm-2 2V0h10v2H2v5h8v9H0z\" />\n+                </pattern>\n+                <pattern id=\"n7\" width=\"10\" height=\"16\">\n+                    <path d=\"M8 2H0V0h10v16H8z\" />\n+                </pattern>\n+                <pattern id=\"n8\" width=\"10\" height=\"16\">\n+                    <path d=\"M2 14h6V9H2v5zm-2 2V0h10v16H0zm2-9h6V2H2v5z\" />\n+                </pattern>\n+                <pattern id=\"n9\" width=\"10\" height=\"16\">\n+                    <path d=\"M0 0h10v16H8V9H0V0zm8 2H2v5h6V2z\" />\n+                </pattern>\n+            </defs>\n+\n+            <svg id=\"level\" x=\"24\">\n+                <path\n+                    d=\"M8.7 13.6L4.2 16c-.3.2-.6.1-.9 0A.8.8 0 0 1 3 15l.9-4.8L.3 6.9a.8.8 0 0 1-.3-.8c.1-.3.4-.5.7-.6l5-.7L8 .4a.8.8 0 0 1 1.4 0l2.3 4.4 5 .7c.4 0 .6.3.7.6.1.3 0 .6-.2.8l-3.6 3.4.8 4.8c0 .3 0 .6-.3.7-.2.2-.6.3-.8.1l-4.6-2.3z\"\n+                    shape-rendering=\"auto\" />\n+                <svg x=\"20\">\n+                    <g id=\"level-counter\"></g>\n+                </svg>\n+            </svg>\n+\n+            <svg id=\"deaths\" x=\"84\">\n+                <path d=\"M13 10v6h-2v-1H9v1H7v-1H5v1H3v-6H0V0h16v10h-3zM9 3v4h4V3H9zM3 3v4h4V3H3z\" />\n+                <svg x=\"20\">\n+                    <g id=\"death-counter\"></g>\n+                </svg>\n+            </svg>\n+\n+            <svg id=\"esc\" x=\"434\" hidden>\n+                <path\n+                    d=\"M152 9h-2V7h4v9h-10V0h10v2h-6v12h4V9zM72 7h4v2h-4v5h6v2H68V0h10v2h-6v5zm18 0v9H80v-2h8V9h-8V0h10v2h-6v5h6zm6-5v12h6v2H92V0h10v2h-6zm64 0v12h4V2h-4zm-4-2h10v16h-10V0zm36 9v7h-4V0h10v16h-2V9h-4zm0-2h4V2h-4v5zm24 0h4v2h-4v7h-4V0h4v7zm64 0h4v2h-4v5h6v2h-10V0h10v2h-6v5zm24 7h4V0h2v16h-10V0h4v14zM288 0h10v16h-2V2h-4v14h-4V0zm-24 0h10v16h-2V2h-1v14h-2V2h-1v14h-4V0zm-29 2h-3V0h10v2h-3v14h-4V2zm-31 0v12h6v2h-10V0h10v2h-6zm-24 0v12h4V2h-4zm-4-2h10v16h-10V0zm72 2v12h4V2h-4zm-4-2h10v16h-10V0zM16 9v7h-4V0h10v9h-2v7h-2V9h-2zm0-2h4V2h-4v5zM4 9v7H0V0h10v9H4zm0-2h4V2H4v5zm24 0h4v2h-4v5h6v2H24V0h10v2h-6v5zm30 0v9H48v-2h8V9h-8V0h10v2h-6v5h6zM46 7v9H36v-2h8V9h-8V0h10v2h-6v5h6zm69-5h-3V0h10v2h-3v14h-4V2zm13 0v12h4V2h-4zm-4-2h10v16h-10V0zm96 0h2v7h-2V0zm0 9h2v7h-2V9zm-36-2v2h-4V7h4z\" />\n+            </svg>\n+        </svg>\n+\n+        <svg id=\"death\">\n+            <rect x=\"27\" y=\"27\" width=\"10\" height=\"12\" style=\"transform-origin: 32px 32px\" />\n+            <rect x=\"20\" y=\"4\" width=\"2\" height=\"2\" style=\"transform-origin: -10px 30px\" />\n+            <rect x=\"0\" y=\"28\" width=\"2\" height=\"2\" style=\"transform-origin: 7px 70px\" />\n+            <rect x=\"37\" y=\"12\" width=\"2\" height=\"2\" style=\"transform-origin: 15px 15px\" />\n+            <rect x=\"5\" y=\"42\" width=\"2\" height=\"2\" style=\"transform-origin: 30px 70px\" />\n+            <rect x=\"48\" y=\"53\" width=\"2\" height=\"2\" style=\"transform-origin: 60px 30px\" />\n+            <rect x=\"55\" y=\"26\" width=\"2\" height=\"2\" style=\"transform-origin: 37px 5px\" />\n+            <rect x=\"10\" y=\"15\" width=\"2\" height=\"2\" style=\"transform-origin: -2px 55px\" />\n+            <rect x=\"24\" y=\"11\" width=\"6\" height=\"6\" style=\"transform-origin: 5px 32px\" />\n+            <rect x=\"20\" y=\"43\" width=\"6\" height=\"6\" style=\"transform-origin: 46px 51px\" />\n+            <rect x=\"32\" y=\"46\" width=\"6\" height=\"6\" style=\"transform-origin: 54px 37px\" />\n+            <rect x=\"37\" y=\"59\" width=\"2\" height=\"2\" style=\"transform-origin: 65px 41px\" />\n+            <rect x=\"23\" y=\"55\" width=\"2\" height=\"2\" style=\"transform-origin: 45px 51px\" />\n+            <rect x=\"62\" y=\"41\" width=\"2\" height=\"2\" style=\"transform-origin: 56px 6px\" />\n+            <rect x=\"52\" y=\"2\" width=\"2\" height=\"2\" style=\"transform-origin: 14px -13px\" />\n+            <rect x=\"41\" y=\"21\" width=\"8\" height=\"8\" style=\"transform-origin: 28px 15px\" />\n+            <rect x=\"48\" y=\"11\" width=\"4\" height=\"4\" style=\"transform-origin: 10px -4px\" />\n+            <rect x=\"42\" y=\"36\" width=\"8\" height=\"8\" style=\"transform-origin: 47px 19px\" />\n+            <rect x=\"53\" y=\"44\" width=\"3\" height=\"3\" style=\"transform-origin: 57px 16px\" />\n+            <rect x=\"10\" y=\"52\" width=\"2\" height=\"2\" style=\"transform-origin: 47px 66px\" />\n+            <rect x=\"15\" y=\"22\" width=\"8\" height=\"8\" style=\"transform-origin: 14px 44px\" />\n+            <rect x=\"7\" y=\"29\" width=\"4\" height=\"4\" style=\"transform-origin: 19px 56px\" />\n+            <rect x=\"14\" y=\"36\" width=\"4\" height=\"4\" style=\"transform-origin: 30px 55px\" />\n+        </svg>\n     </svg>\n-  </svg>\n-\n-  <svg id=\"editor\" viewBox=\"0 0 768 480\" hidden>\n-    <defs>\n-      <pattern id=\"edit-spike-up\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"8 0 16 8 0 8\"/>\n-      </pattern>\n-      <pattern id=\"edit-spike-down\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"0 0 16 0 8 8\"/>\n-      </pattern>\n-      <pattern id=\"edit-spike-left\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"8 0 8 16 0 8\"/>\n-      </pattern>\n-      <pattern id=\"edit-spike-right\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n-        <polygon points=\"0 0 8 8 0 16\"/>\n-      </pattern>\n-      <pattern id=\"grid\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\">\n-        <rect width=\"1\" height=\"7\" x=\"7\" fill=\"red\"/>\n-        <rect width=\"8\" height=\"1\" y=\"7\" fill=\"red\"/>\n-      </pattern>\n-    </defs>\n-    <rect class=\"grid\" x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"url(#grid)\" opacity=\"0.1\"/>\n-  </svg>\n-\n-  <div id=\"dialog\" hidden>\n-    <h3>Instructions</h3>\n-    <ul>\n-      <li><kbd>H</kbd> <span>Show these instructions</span></li>\n-      <li><kbd>P</kbd> <span>Create new platform</span></li>\n-      <li><kbd>S</kbd> + <kbd>U</kbd> <span>Create new up spike</span></li>\n-      <li><kbd>S</kbd> + <kbd>D</kbd> <span>Create new down spike</span></li>\n-      <li><kbd>S</kbd> + <kbd>L</kbd> <span>Create new left spike</span></li>\n-      <li><kbd>S</kbd> + <kbd>R</kbd> <span>Create new right spike</span></li>\n-      <li><kbd>SHIFT</kbd> + <code>Click</code> <span>Remove platform/spike</span></li>\n-      <li><kbd>G</kbd><span>Play this level</span></li>\n-      <li><kbd>ESC</kbd><span>Back to menu</span></li>\n-      <li><code>Double Click</code> <span>Toggle platform layer</span></li>\n-    </ul>\n-\n-    <button type=\"button\" id=\"close-dialog\">Close instructions</button>\n-  </div>\n-</body>\n+\n+    <svg id=\"editor\" viewBox=\"0 0 768 480\" hidden>\n+        <defs>\n+            <pattern id=\"edit-spike-up\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"8 0 16 8 0 8\" />\n+            </pattern>\n+            <pattern id=\"edit-spike-down\" width=\"16\" height=\"10\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"0 0 16 0 8 8\" />\n+            </pattern>\n+            <pattern id=\"edit-spike-left\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"8 0 8 16 0 8\" />\n+            </pattern>\n+            <pattern id=\"edit-spike-right\" width=\"10\" height=\"16\" patternUnits=\"userSpaceOnUse\">\n+                <polygon points=\"0 0 8 8 0 16\" />\n+            </pattern>\n+            <pattern id=\"grid\" width=\"8\" height=\"8\" patternUnits=\"userSpaceOnUse\">\n+                <rect width=\"1\" height=\"7\" x=\"7\" fill=\"red\" />\n+                <rect width=\"8\" height=\"1\" y=\"7\" fill=\"red\" />\n+            </pattern>\n+        </defs>\n+        <rect class=\"grid\" x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"url(#grid)\" opacity=\"0.1\" />\n+    </svg>\n+\n+    <div id=\"dialog\" hidden>\n+        <h3>Instructions</h3>\n+        <ul>\n+            <li><kbd>H</kbd> <span>Show these instructions</span></li>\n+            <li><kbd>P</kbd> <span>Create new platform</span></li>\n+            <li><kbd>S</kbd> + <kbd>U</kbd> <span>Create new up spike</span></li>\n+            <li><kbd>S</kbd> + <kbd>D</kbd> <span>Create new down spike</span></li>\n+            <li><kbd>S</kbd> + <kbd>L</kbd> <span>Create new left spike</span></li>\n+            <li><kbd>S</kbd> + <kbd>R</kbd> <span>Create new right spike</span></li>\n+            <li><kbd>SHIFT</kbd> + <code>Click</code> <span>Remove platform/spike</span></li>\n+            <li><kbd>G</kbd><span>Play this level</span></li>\n+            <li><kbd>ESC</kbd><span>Back to menu</span></li>\n+            <li><code>Double Click</code> <span>Toggle platform layer</span></li>\n+        </ul>\n+\n+        <button type=\"button\" id=\"close-dialog\">Close instructions</button>\n+    </div>\n+</body>\n\\ No newline at end of file"
+    },
+    {
+      "sha": "0967c8faa5ac5a04f31ccb19d1fe55980fd51b51",
+      "filename": "index.js",
+      "status": "modified",
+      "additions": 243,
+      "deletions": 243,
+      "changes": 486,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/index.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/index.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/index.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -1,290 +1,290 @@\n-import {onPress, upKey} from './src/keys.js'\n+import { onPress, upKey } from './src/keys.js'\n import levels from './src/levels.js'\n import sleep from './src/sleep.js'\n import Body from './src/body.js'\n import Goal from './src/goal.js'\n import Guy from './src/guy.js'\n import Bar from './src/bar.js'\n import Title from './src/title.js'\n-import {GOAL_FX, JUMP_FX, DEATH_FX, ON_FX, OFF_FX, playWin, playMusic} from './src/sound.js'\n+import { GOAL_FX, JUMP_FX, DEATH_FX, ON_FX, OFF_FX, playWin, playMusic } from './src/sound.js'\n import create from './src/create.js'\n-import {WIDTH, HEIGHT} from './src/dimensions.js'\n+import { WIDTH, HEIGHT } from './src/dimensions.js'\n import Counter from './src/counter.js'\n import Spikes from './src/spikes.js'\n import Controls from './src/controls.js'\n import Editor from './src/editor.js'\n \n class Scene extends Body {\n-  constructor (game, levels) {\n-    super(document.getElementById('game'))\n-    this.deaths = new Counter(document.getElementById('death-counter'))\n-    this.stars = new Counter(document.getElementById('level-counter'))\n-    this.congrats = new Body(document.getElementById('congrats'))\n-    this.esc = new Body(document.getElementById('esc'))\n-    this.game = game\n-    this.levels = levels\n-    this.bars = []\n-    this.spikes = []\n-    this.paused = false\n-    this.guy = new Guy\n-    this.append(this.guy)\n-    this.goal = new Goal\n-    this.append(this.goal)\n-    this.index = 0\n-  }\n-\n-  get fromURL () {\n-    return !!this._fromURL\n-  }\n-\n-  set fromURL (value) {\n-    this._fromURL = !!value\n-    this.esc.hidden = !this.fromURL\n-  }\n-\n-  keydown ({key}) {\n-    switch (key) {\n-      case 'Enter':\n-        if (this.finished) {\n-          this.fromURL = false\n-          this.levels = levels\n-          this.game.state = 'title'\n-          playMusic()\n-        }\n-        break\n-      case 'Escape':\n-        if (this.fromURL) {\n-          this.fromURL = false\n-          this.levels = levels\n-          this.game.state = 'title'\n-          playMusic()\n-        }\n-        break\n+    constructor(game, levels) {\n+        super(document.getElementById('game'))\n+        this.deaths = new Counter(document.getElementById('death-counter'))\n+        this.stars = new Counter(document.getElementById('level-counter'))\n+        this.congrats = new Body(document.getElementById('congrats'))\n+        this.esc = new Body(document.getElementById('esc'))\n+        this.game = game\n+        this.levels = levels\n+        this.bars = []\n+        this.spikes = []\n+        this.paused = false\n+        this.guy = new Guy\n+        this.append(this.guy)\n+        this.goal = new Goal\n+        this.append(this.goal)\n+        this.index = 0\n+    }\n+\n+    get fromURL() {\n+        return !!this._fromURL\n+    }\n+\n+    set fromURL(value) {\n+        this._fromURL = !!value\n+        this.esc.hidden = !this.fromURL\n     }\n-  }\n-\n-  get on () {\n-    return this._on\n-  }\n-\n-  set on (value) {\n-    this._on = value\n-    document.body.classList.toggle('on', value)\n-    document.body.classList.toggle('off', !value)\n-  }\n-\n-  get index () {\n-    return this._index\n-  }\n-\n-  set index (value) {\n-    this._index = Math.min(this.levels.length, Math.max(value || 0))\n-\n-    this.on = true\n-    this.stars.value = this.index\n-    while (this.bars.length) this.bars.pop().remove()\n-    while (this.spikes.length) this.spikes.pop().remove()\n-\n-    if (this.finished) {\n-      this.guy.hidden = true\n-      this.congrats.hidden = false\n-      playWin()\n-      return\n+\n+    keydown({ key }) {\n+        switch (key) {\n+            case 'Enter':\n+                if (this.finished) {\n+                    this.fromURL = false\n+                    this.levels = levels\n+                    this.game.state = 'title'\n+                    playMusic()\n+                }\n+                break\n+            case 'Escape':\n+                if (this.fromURL) {\n+                    this.fromURL = false\n+                    this.levels = levels\n+                    this.game.state = 'title'\n+                    playMusic()\n+                }\n+                break\n+        }\n     }\n \n-    const [guy, goal, bars, spikes] = this.level\n-    this.guy.load(...guy)\n-    this.guy.hidden = false\n-    this.goal.load(...goal)\n-    this.goal.hidden = false\n-    this.congrats.hidden = true\n-\n-    for (const values of bars) {\n-      const bar = new Bar(...values)\n-      this.append(bar)\n-      this.bars.push(bar)\n+    get on() {\n+        return this._on\n     }\n \n-    for (const values of spikes) {\n-      const spike = new Spikes(...values)\n-      this.append(spike)\n-      this.spikes.push(spike)\n+    set on(value) {\n+        this._on = value\n+        document.body.classList.toggle('on', value)\n+        document.body.classList.toggle('off', !value)\n     }\n-  }\n-\n-  get level () {\n-    return this.levels[this.index]\n-  }\n-\n-  get finished () {\n-    return this.index >= this.levels.length\n-  }\n-\n-  async advance () {\n-    GOAL_FX.play()\n-    this.paused = true\n-    document.body.classList.add('finish')\n-    await sleep(1000)\n-    this.index += 1\n-    document.body.classList.remove('finish')\n-    await sleep(1000)\n-    if (this.finished) {\n-      this.goal.hidden = true\n-    } else {\n-      this.paused = false\n+\n+    get index() {\n+        return this._index\n     }\n-  }\n-\n-  async death () {\n-    DEATH_FX.play()\n-    this.deaths.value += 1\n-    this.paused = true\n-    const death = document.getElementById('death')\n-    death.setAttribute('x', this.guy.x - 32 + this.guy.width / 2)\n-    death.setAttribute('y', this.guy.y - 32 + this.guy.height / 2)\n-    this.guy.element.setAttribute('hidden', true)\n-    document.body.classList.add('dying')\n-    await sleep(700)\n-    document.body.classList.remove('dying')\n-    this.reset()\n-    this.guy.element.removeAttribute('hidden')\n-    this.paused = false\n-  }\n-\n-  reset () {\n-    this.guy.load(...this.level[0])\n-  }\n-\n-  lost () {\n-    return this.guy.bottom > HEIGHT || this.bars.some((bar) =>\n-      bar.on === this.on && bar.overlaps(this.guy)\n-    ) || this.spikes.some((spike) =>\n-      spike.on === this.on && spike.overlaps(this.guy)\n-    )\n-  }\n-\n-  setBounds (body) {\n-    const {bounds} = body\n-\n-    bounds.left = -body.left\n-    bounds.right = WIDTH - body.right\n-    bounds.top = -body.top\n-    bounds.bottom = HEIGHT - body.bottom + 1\n-\n-    for (const bar of this.bars) {\n-      if (bar.on !== this.on) continue\n-\n-      if (bar.top < body.bottom && bar.bottom > body.top) {\n-        if (bar.isRightOf(body)) {\n-          bounds.right = Math.min(bounds.right, bar.left - body.right)\n-        } else if (bar.isLeftOf(body)) {\n-          bounds.left = Math.max(bounds.left, bar.right - body.left)\n+\n+    set index(value) {\n+        this._index = Math.min(this.levels.length, Math.max(value || 0))\n+\n+        this.on = true\n+        this.stars.value = this.index\n+        while (this.bars.length) this.bars.pop().remove()\n+        while (this.spikes.length) this.spikes.pop().remove()\n+\n+        if (this.finished) {\n+            this.guy.hidden = true\n+            this.congrats.hidden = false\n+            playWin()\n+            return\n+        }\n+\n+        const [guy, goal, bars, spikes] = this.level\n+        this.guy.load(...guy)\n+        this.guy.hidden = false\n+        this.goal.load(...goal)\n+        this.goal.hidden = false\n+        this.congrats.hidden = true\n+\n+        for (const values of bars) {\n+            const bar = new Bar(...values)\n+            this.append(bar)\n+            this.bars.push(bar)\n         }\n-      }\n \n-      if (bar.left < body.right && bar.right > body.left) {\n-        if (bar.isBelow(body)) {\n-          bounds.bottom = Math.min(bounds.bottom, bar.top - body.bottom)\n-        } else if (bar.isAbove(body)) {\n-          bounds.top = Math.max(bounds.top, bar.bottom - body.top)\n+        for (const values of spikes) {\n+            const spike = new Spikes(...values)\n+            this.append(spike)\n+            this.spikes.push(spike)\n         }\n-      }\n     }\n \n-    return bounds\n-  }\n+    get level() {\n+        return this.levels[this.index]\n+    }\n+\n+    get finished() {\n+        return this.index >= this.levels.length\n+    }\n+\n+    async advance() {\n+        GOAL_FX.play()\n+        this.paused = true\n+        document.body.classList.add('finish')\n+        await sleep(1000)\n+        this.index += 1\n+        document.body.classList.remove('finish')\n+        await sleep(1000)\n+        if (this.finished) {\n+            this.goal.hidden = true\n+        } else {\n+            this.paused = false\n+        }\n+    }\n \n-  tick (scale) {\n-    if (this.paused || this.hidden) return\n+    async death() {\n+        DEATH_FX.play()\n+        this.deaths.value += 1\n+        this.paused = true\n+        const death = document.getElementById('death')\n+        death.setAttribute('x', this.guy.x - 32 + this.guy.width / 2)\n+        death.setAttribute('y', this.guy.y - 32 + this.guy.height / 2)\n+        this.guy.element.setAttribute('hidden', true)\n+        document.body.classList.add('dying')\n+        await sleep(700)\n+        document.body.classList.remove('dying')\n+        this.reset()\n+        this.guy.element.removeAttribute('hidden')\n+        this.paused = false\n+    }\n \n-    this.guy.tick(scale)\n+    reset() {\n+        this.guy.load(...this.level[0])\n+    }\n \n-    const {left, right} = this.setBounds(this.guy)\n-    this.guy.x += Math.min(right, Math.max(left, this.guy.vx))\n+    lost() {\n+        return this.guy.bottom > HEIGHT || this.bars.some((bar) =>\n+            bar.on === this.on && bar.overlaps(this.guy)\n+        ) || this.spikes.some((spike) =>\n+            spike.on === this.on && spike.overlaps(this.guy)\n+        )\n+    }\n \n-    const {top, bottom} = this.setBounds(this.guy)\n-    this.guy.y += Math.min(bottom, Math.max(top, this.guy.vy))\n+    setBounds(body) {\n+        const { bounds } = body\n+\n+        bounds.left = -body.left\n+        bounds.right = WIDTH - body.right\n+        bounds.top = -body.top\n+        bounds.bottom = HEIGHT - body.bottom + 1\n+\n+        for (const bar of this.bars) {\n+            if (bar.on !== this.on) continue\n+\n+            if (bar.top < body.bottom && bar.bottom > body.top) {\n+                if (bar.isRightOf(body)) {\n+                    bounds.right = Math.min(bounds.right, bar.left - body.right)\n+                } else if (bar.isLeftOf(body)) {\n+                    bounds.left = Math.max(bounds.left, bar.right - body.left)\n+                }\n+            }\n+\n+            if (bar.left < body.right && bar.right > body.left) {\n+                if (bar.isBelow(body)) {\n+                    bounds.bottom = Math.min(bounds.bottom, bar.top - body.bottom)\n+                } else if (bar.isAbove(body)) {\n+                    bounds.top = Math.max(bounds.top, bar.bottom - body.top)\n+                }\n+            }\n+        }\n \n-    if (bottom === 0) {\n-      this.guy.vy = upKey() ? -scale(1200) : 0\n-      if (upKey()) JUMP_FX.play()\n-    } else {\n-      this.guy.vy = Math.min(scale(600), this.guy.vy + scale(120))\n+        return bounds\n     }\n \n-    if (this.lost()) {\n-      this.death()\n-    } else if (this.guy.overlaps(this.goal)) {\n-      this.advance()\n+    tick(scale) {\n+        if (this.paused || this.hidden) return\n+\n+        this.guy.tick(scale)\n+\n+        const { left, right } = this.setBounds(this.guy)\n+        this.guy.x += Math.min(right, Math.max(left, this.guy.vx))\n+\n+        const { top, bottom } = this.setBounds(this.guy)\n+        this.guy.y += Math.min(bottom, Math.max(top, this.guy.vy))\n+\n+        if (bottom === 0) {\n+            this.guy.vy = upKey() ? -scale(1200) : 0\n+            if (upKey()) JUMP_FX.play()\n+        } else {\n+            this.guy.vy = Math.min(scale(600), this.guy.vy + scale(120))\n+        }\n+\n+        if (this.lost()) {\n+            this.death()\n+        } else if (this.guy.overlaps(this.goal)) {\n+            this.advance()\n+        }\n     }\n-  }\n }\n \n class Game {\n-  constructor () {\n-    this.title = new Title(this)\n-    this.controls = new Controls(this)\n-    this.scene = new Scene(this, levels)\n-    this.editor = new Editor(\n-      [[[100, 300], [500, 300], [[84,361,362,48,1]], [[446,401,176,8,1,\"up\"]]]],\n-      this\n-    )\n-    this.dialog = document.getElementById('dialog')\n-    onPress(1, this.toggle.bind(this))\n-    document.addEventListener('keydown', this.keydown.bind(this))\n-  }\n-\n-  toggle () {\n-    this.scene.on = !this.scene.on\n-    if (this.scene.on) OFF_FX.play()\n-    else ON_FX.play()\n-  }\n-\n-  keydown (event) {\n-    if (event.key === ' ') this.toggle()\n-    if (!this.scene.hidden) this.scene.keydown(event)\n-    else if (!this.controls.hidden) this.controls.keydown(event)\n-    else if (!this.title.hidden) this.title.keydown(event)\n-  }\n-\n-  get state () {\n-    return this._state\n-  }\n-\n-  set state (value) {\n-    this._state = value\n-\n-    this.scene.hidden = this.state !== 'play'\n-    this.title.hidden = this.state !== 'title'\n-    this.controls.hidden = this.state !== 'controls'\n-    this.editor.hidden = this.state !== 'edit'\n-    this.dialog.hidden = this.state !== 'edit'\n-  }\n-\n-  tick (scale) {\n-    this.scene.tick(scale)\n-    this.controls.tick(scale)\n-  }\n+    constructor() {\n+        this.title = new Title(this)\n+        this.controls = new Controls(this)\n+        this.scene = new Scene(this, levels)\n+        this.editor = new Editor(\n+            [[[100, 300], [500, 300], [[84, 361, 362, 48, 1]], [[446, 401, 176, 8, 1, \"up\"]]]],\n+            this\n+        )\n+        this.dialog = document.getElementById('dialog')\n+        onPress(1, this.toggle.bind(this))\n+        document.addEventListener('keydown', this.keydown.bind(this))\n+    }\n+\n+    toggle() {\n+        this.scene.on = !this.scene.on\n+        if (this.scene.on) OFF_FX.play()\n+        else ON_FX.play()\n+    }\n+\n+    keydown(event) {\n+        if (event.key === ' ') this.toggle()\n+        if (!this.scene.hidden) this.scene.keydown(event)\n+        else if (!this.controls.hidden) this.controls.keydown(event)\n+        else if (!this.title.hidden) this.title.keydown(event)\n+    }\n+\n+    get state() {\n+        return this._state\n+    }\n+\n+    set state(value) {\n+        this._state = value\n+\n+        this.scene.hidden = this.state !== 'play'\n+        this.title.hidden = this.state !== 'title'\n+        this.controls.hidden = this.state !== 'controls'\n+        this.editor.hidden = this.state !== 'edit'\n+        this.dialog.hidden = this.state !== 'edit'\n+    }\n+\n+    tick(scale) {\n+        this.scene.tick(scale)\n+        this.controls.tick(scale)\n+    }\n }\n \n const game = new Game\n \n const level = new URL(window.location).searchParams.get('level')\n if (level) {\n-  try {\n-    game.scene.levels = [JSON.parse(level)]\n-    game.scene.fromURL = true\n-    game.scene.index = 0\n-    game.state = 'play'\n-  } catch (error) {}\n+    try {\n+        game.scene.levels = [JSON.parse(level)]\n+        game.scene.fromURL = true\n+        game.scene.index = 0\n+        game.state = 'play'\n+    } catch (error) { }\n }\n \n let previous = 0\n-requestAnimationFrame(function tick (time) {\n-  // To deal with different frame rates, we define per-second speeds and adjust\n-  // them according to the time since the last frame was rendered.\n-  const duration = time - previous\n-  game.tick((value) => Math.round(value * duration / 1000))\n-  previous = time\n-  requestAnimationFrame(tick)\n+requestAnimationFrame(function tick(time) {\n+    // To deal with different frame rates, we define per-second speeds and adjust\n+    // them according to the time since the last frame was rendered.\n+    const duration = time - previous\n+    game.tick((value) => Math.round(value * duration / 1000))\n+    previous = time\n+    requestAnimationFrame(tick)\n })"
+    },
+    {
+      "sha": "2a0456bf7b5fe919858ab91106791735f862555c",
+      "filename": "main.css",
+      "status": "added",
+      "additions": 222,
+      "deletions": 0,
+      "changes": 222,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/main.css",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/main.css",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/main.css?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -0,0 +1,222 @@\n+:root {\n+    --accent: #333;\n+    --secondary: #fff;\n+}\n+\n+.body {\n+    height: 100%;\n+}\n+\n+.body {\n+    background: #e5e5e5;\n+    align-items: center;\n+    display: flex;\n+    line-height: 1.4;\n+    margin: 0;\n+}\n+\n+svg {\n+    max-height: 100vh;\n+    width: 100%;\n+    overflow: visible;\n+    shape-rendering: crispEdges;\n+    vertical-align: middle;\n+}\n+\n+\n+.menu .text {\n+    opacity: 0.1;\n+}\n+\n+.menu .selected .text {\n+    opacity: 1;\n+}\n+\n+.menu .stars {\n+    display: none;\n+    shape-rendering: auto;\n+}\n+\n+.menu .selected .stars {\n+    display: block;\n+}\n+\n+\n+/*  HUD  */\n+\n+#hud {\n+    opacity: 0.1;\n+}\n+\n+\n+/*  Guy  */\n+\n+#inner-guy {\n+    transform-origin: 13px;\n+}\n+\n+.left #inner-guy {\n+    transform: scaleX(-1);\n+}\n+\n+.walk #left_foot,\n+.walk #right_foot {\n+    animation: walk 0.2s infinite;\n+}\n+\n+.walk #right_foot {\n+    animation-delay: 0.1s;\n+}\n+\n+.walk #head {\n+    animation: walk 0.4s infinite;\n+    position: relative;\n+    z-index: 5;\n+}\n+\n+.on #guy .accent,\n+.off #face {\n+    fill: var(--accent);\n+}\n+\n+.on #face,\n+.off #guy .accent {\n+    fill: var(--secondary);\n+}\n+\n+\n+\n+/*  Death Animation  */\n+\n+#death rect {\n+    display: none;\n+}\n+\n+.dying #death rect {\n+    animation: death 0.8s infinite;\n+    display: initial;\n+    opacity: 0;\n+}\n+\n+@keyframes death {\n+    0% {\n+        opacity: 1;\n+        transform: rotate(45deg);\n+    }\n+\n+    50% {\n+        opacity: 0;\n+        transform: rotate(0);\n+    }\n+}\n+\n+\n+\n+/*  Goal  */\n+\n+#inner-goal {\n+    animation: pulse 2s infinite;\n+    shape-rendering: auto;\n+    transform-origin: 12px 12px;\n+}\n+\n+.finish #inner-goal {\n+    animation: none;\n+}\n+\n+#inner-goal-finish {\n+    transition: transform 0.5s;\n+    transform-origin: 12px 12px;\n+}\n+\n+.finish #inner-goal-finish {\n+    transform: scale(150);\n+}\n+\n+\n+\n+/*  Swap Foreground/Background  */\n+\n+.on>svg {\n+    background: var(--secondary);\n+    color: var(--accent);\n+    fill: var(--accent);\n+}\n+\n+.off>svg {\n+    background: var(--accent);\n+    color: var(--secondary);\n+    fill: var(--secondary);\n+}\n+\n+.on .dark,\n+.off .light {\n+    opacity: 0.1;\n+}\n+\n+\n+\n+/*  Animations  */\n+\n+@keyframes walk {\n+    50% {\n+        transform: translateY(-2px);\n+    }\n+}\n+\n+@keyframes pulse {\n+    50% {\n+        transform: scale(0.7);\n+    }\n+}\n+\n+\n+\n+/*  Misc  */\n+\n+[hidden] {\n+    display: none !important;\n+}\n+\n+\n+\n+/* Editor */\n+\n+#dialog {\n+    background: #fff;\n+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);\n+    font-family: 'helvetica neue', helvetica, arial, sans-serif;\n+    font-size: 16px;\n+    right: 10px;\n+    padding: 25px;\n+    position: fixed;\n+    top: 10px;\n+    width: 400px;\n+}\n+\n+h3 {\n+    margin: 0 0 15px;\n+}\n+\n+ul {\n+    list-style: none;\n+    margin: 0 0 20px;\n+    padding: 0;\n+}\n+\n+li {\n+    margin-bottom: 10px;\n+}\n+\n+kbd {\n+    border: 2px solid #444;\n+    border-radius: 2px;\n+    display: inline-block;\n+    font-weight: bold;\n+    line-height: 1;\n+    padding: 4px 6px;\n+}\n+\n+span {\n+    margin-left: 10px;\n+}\n\\ No newline at end of file"
+    },
+    {
+      "sha": "5b6609d1a2ead5b4a110ac1f7fefaa59defe90ad",
+      "filename": "main.js",
+      "status": "added",
+      "additions": 276,
+      "deletions": 0,
+      "changes": 276,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/main.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/main.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/main.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -0,0 +1,276 @@\n+import { onPress, upKey } from './src/keys.js'\n+import levels from './src/levels.js'\n+import sleep from './src/sleep.js'\n+import Body from './src/body.js'\n+import Goal from './src/goal.js'\n+import Guy from './src/guy.js'\n+import Bar from './src/bar.js'\n+import Title from './src/title.js'\n+import { WIDTH, HEIGHT } from './src/dimensions.js'\n+import Counter from './src/counter.js'\n+import Spikes from './src/spikes.js'\n+import Controls from './src/controls.js'\n+import Editor from './src/editor.js'\n+\n+class Scene extends Body {\n+    constructor(game, levels) {\n+        super(document.getElementById('game'))\n+        this.deaths = new Counter(document.getElementById('death-counter'))\n+        this.stars = new Counter(document.getElementById('level-counter'))\n+        this.congrats = new Body(document.getElementById('congrats'))\n+        this.esc = new Body(document.getElementById('esc'))\n+        this.game = game\n+        this.levels = levels\n+        this.bars = []\n+        this.spikes = []\n+        this.paused = false\n+        this.guy = new Guy\n+        this.append(this.guy)\n+        this.goal = new Goal\n+        this.append(this.goal)\n+        this.index = 0\n+    }\n+\n+    get fromURL() {\n+        return !!this._fromURL\n+    }\n+\n+    set fromURL(value) {\n+        this._fromURL = !!value\n+        this.esc.hidden = !this.fromURL\n+    }\n+\n+    keydown({ key }) {\n+        switch (key) {\n+            case 'Enter':\n+                if (this.finished) {\n+                    this.fromURL = false\n+                    this.levels = levels\n+                    this.game.state = 'title'\n+                }\n+                break\n+            case 'Escape':\n+                if (this.fromURL) {\n+                    this.fromURL = false\n+                    this.levels = levels\n+                    this.game.state = 'title'\n+                }\n+                break\n+        }\n+    }\n+\n+    get on() {\n+        return this._on\n+    }\n+\n+    set on(value) {\n+        this._on = value\n+        document.getElementById(\"nooff_game_box\").classList.toggle('on', value)\n+        document.getElementById(\"nooff_game_box\").classList.toggle('off', !value)\n+    }\n+\n+    get index() {\n+        return this._index\n+    }\n+\n+    set index(value) {\n+        this._index = Math.min(this.levels.length, Math.max(value || 0))\n+\n+        this.on = true\n+        this.stars.value = this.index\n+        while (this.bars.length) this.bars.pop().remove()\n+        while (this.spikes.length) this.spikes.pop().remove()\n+\n+        if (this.finished) {\n+            this.guy.hidden = true\n+            this.congrats.hidden = false\n+            return\n+        }\n+\n+        const [guy, goal, bars, spikes] = this.level\n+        this.guy.load(...guy)\n+        this.guy.hidden = false\n+        this.goal.load(...goal)\n+        this.goal.hidden = false\n+        this.congrats.hidden = true\n+\n+        for (const values of bars) {\n+            const bar = new Bar(...values)\n+            this.append(bar)\n+            this.bars.push(bar)\n+        }\n+\n+        for (const values of spikes) {\n+            const spike = new Spikes(...values)\n+            this.append(spike)\n+            this.spikes.push(spike)\n+        }\n+    }\n+\n+    get level() {\n+        return this.levels[this.index]\n+    }\n+\n+    get finished() {\n+        return this.index >= this.levels.length\n+    }\n+\n+    async advance() {\n+        this.paused = true\n+        document.getElementById(\"nooff_game_box\").classList.add('finish')\n+        await sleep(1000)\n+        this.index += 1\n+        document.getElementById(\"nooff_game_box\").classList.remove('finish')\n+        await sleep(1000)\n+        if (this.finished) {\n+            this.goal.hidden = true\n+        } else {\n+            this.paused = false\n+        }\n+    }\n+\n+    async death() {\n+        this.deaths.value += 1\n+        this.paused = true\n+        const death = document.getElementById('death')\n+        death.setAttribute('x', this.guy.x - 32 + this.guy.width / 2)\n+        death.setAttribute('y', this.guy.y - 32 + this.guy.height / 2)\n+        this.guy.element.setAttribute('hidden', true)\n+        document.getElementById(\"nooff_game_box\").classList.add('dying')\n+        await sleep(700)\n+        document.getElementById(\"nooff_game_box\").classList.remove('dying')\n+        this.reset()\n+        this.guy.element.removeAttribute('hidden')\n+        this.paused = false\n+    }\n+\n+    reset() {\n+        this.guy.load(...this.level[0])\n+    }\n+\n+    lost() {\n+        return this.guy.bottom > HEIGHT || this.bars.some((bar) =>\n+            bar.on === this.on && bar.overlaps(this.guy)\n+        ) || this.spikes.some((spike) =>\n+            spike.on === this.on && spike.overlaps(this.guy)\n+        )\n+    }\n+\n+    setBounds(body) {\n+        const { bounds } = body\n+\n+        bounds.left = -body.left\n+        bounds.right = WIDTH - body.right\n+        bounds.top = -body.top\n+        bounds.bottom = HEIGHT - body.bottom + 1\n+\n+        for (const bar of this.bars) {\n+            if (bar.on !== this.on) continue\n+\n+            if (bar.top < body.bottom && bar.bottom > body.top) {\n+                if (bar.isRightOf(body)) {\n+                    bounds.right = Math.min(bounds.right, bar.left - body.right)\n+                } else if (bar.isLeftOf(body)) {\n+                    bounds.left = Math.max(bounds.left, bar.right - body.left)\n+                }\n+            }\n+\n+            if (bar.left < body.right && bar.right > body.left) {\n+                if (bar.isBelow(body)) {\n+                    bounds.bottom = Math.min(bounds.bottom, bar.top - body.bottom)\n+                } else if (bar.isAbove(body)) {\n+                    bounds.top = Math.max(bounds.top, bar.bottom - body.top)\n+                }\n+            }\n+        }\n+\n+        return bounds\n+    }\n+\n+    tick(scale) {\n+        if (this.paused || this.hidden) return\n+\n+        this.guy.tick(scale)\n+        const { left, right } = this.setBounds(this.guy)\n+        this.guy.x += Math.min(right, Math.max(left, this.guy.vx))\n+\n+        const { top, bottom } = this.setBounds(this.guy)\n+        this.guy.y += Math.min(bottom, Math.max(top, this.guy.vy))\n+\n+        if (bottom === 0) {\n+            this.guy.vy = upKey() ? -scale(1200) : 0\n+        } else {\n+            this.guy.vy = Math.min(scale(600), this.guy.vy + scale(120))\n+        }\n+\n+        if (this.lost()) {\n+            this.death()\n+        } else if (this.guy.overlaps(this.goal)) {\n+            this.advance()\n+        }\n+    }\n+}\n+\n+class Game {\n+    constructor() {\n+        this.title = new Title(this)\n+        this.controls = new Controls(this)\n+        this.scene = new Scene(this, levels)\n+        this.editor = new Editor(\n+            [[[100, 300], [500, 300], [[84, 361, 362, 48, 1]], [[446, 401, 176, 8, 1, \"up\"]]]],\n+            this\n+        )\n+        this.dialog = document.getElementById('dialog')\n+        onPress(1, this.toggle.bind(this))\n+        // document.addEventListener('keydown', this.keydown.bind(this))\n+    }\n+\n+    toggle() {\n+        this.scene.on = !this.scene.on\n+    }\n+\n+    keydown(event) {\n+        if (event.key === ' ') this.toggle()\n+        if (!this.scene.hidden) this.scene.keydown(event)\n+        else if (!this.controls.hidden) this.controls.keydown(event)\n+        else if (!this.title.hidden) this.title.keydown(event)\n+    }\n+\n+    get state() {\n+        return this._state\n+    }\n+\n+    set state(value) {\n+        this._state = value\n+        this.scene.hidden = this.state !== 'play'\n+        this.title.hidden = this.state !== 'title'\n+        this.controls.hidden = this.state !== 'controls'\n+        this.editor.hidden = this.state !== 'edit'\n+        this.dialog.hidden = this.state !== 'edit'\n+    }\n+\n+    tick(scale) {\n+        this.scene.tick(scale)\n+        this.controls.tick(scale)\n+    }\n+}\n+\n+const game = new Game\n+\n+const level = new URL(window.location).searchParams.get('level')\n+if (level) {\n+    try {\n+        game.scene.levels = [JSON.parse(level)]\n+        game.scene.fromURL = true\n+        game.scene.index = 0\n+        game.state = 'play'\n+    } catch (error) { }\n+}\n+\n+let previous = 0\n+requestAnimationFrame(function tick(time) {\n+    const duration = time - previous\n+    game.tick((value) => Math.round(value * duration / 1000))\n+    previous = time\n+    requestAnimationFrame(tick)\n+})"
+    },
+    {
+      "sha": "9644a6b4e3f2ed90c3b38fd787abb71868740ca6",
+      "filename": "src/bar.js",
+      "status": "modified",
+      "additions": 25,
+      "deletions": 25,
+      "changes": 50,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fbar.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fbar.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fbar.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -2,32 +2,32 @@ import Body from './body.js'\n import create from './create.js'\n \n export default class Bar extends Body {\n-  constructor (x, y, width, height, on) {\n-    super(create('rect'))\n-    this.width = width\n-    this.height = height\n-    this.x = x\n-    this.y = y\n-    this.on = on\n-  }\n+    constructor(x, y, width, height, on) {\n+        super(create('rect'))\n+        this.width = width\n+        this.height = height\n+        this.x = x\n+        this.y = y\n+        this.on = on\n+    }\n \n-  get on () {\n-    return !!this._on\n-  }\n+    get on() {\n+        return !!this._on\n+    }\n \n-  set on (value) {\n-    this._on = !!value\n-    this.element.classList.toggle('light', this.on)\n-    this.element.classList.toggle('dark', !this.on)\n-  }\n+    set on(value) {\n+        this._on = !!value\n+        this.element.classList.toggle('light', this.on)\n+        this.element.classList.toggle('dark', !this.on)\n+    }\n \n-  toJSON () {\n-    return [\n-      Math.round(this.x),\n-      Math.round(this.y),\n-      Math.round(this.width),\n-      Math.round(this.height),\n-      Number(this.on)\n-    ]\n-  }\n+    toJSON() {\n+        return [\n+            Math.round(this.x),\n+            Math.round(this.y),\n+            Math.round(this.width),\n+            Math.round(this.height),\n+            Number(this.on)\n+        ]\n+    }\n }"
+    },
+    {
+      "sha": "8a7d4b6d57e251672a223b1c0d073d84fb9eed49",
+      "filename": "src/body.js",
+      "status": "modified",
+      "additions": 111,
+      "deletions": 111,
+      "changes": 222,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fbody.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fbody.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fbody.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -1,113 +1,113 @@\n export default class Body {\n-  constructor (element) {\n-    this.element = element\n-    this.bounds = {}\n-  }\n-\n-  get hidden () {\n-    return this.element.hasAttribute('hidden')\n-  }\n-\n-  set hidden (value) {\n-    if (value) {\n-      this.element.setAttribute('hidden', '')\n-    } else {\n-      this.element.removeAttribute('hidden')\n-    }\n-  }\n-\n-  get x () {\n-    return this._x\n-  }\n-\n-  set x (value) {\n-    this._x = value || 0\n-    this.element.setAttribute('x', Math.round(this.x))\n-  }\n-\n-  get y () {\n-    return this._y\n-  }\n-\n-  set y (value) {\n-    this._y = value || 0\n-    this.element.setAttribute('y', Math.round(this.y))\n-  }\n-\n-  get width () {\n-    return this._width\n-  }\n-\n-  set width (value) {\n-    this._width = Math.max(0, value || 0)\n-    this.element.setAttribute('width', Math.round(this.width))\n-  }\n-\n-  get height () {\n-    return this._height\n-  }\n-\n-  set height (value) {\n-    this._height = Math.max(0, value || 0)\n-    this.element.setAttribute('height', Math.round(this.height))\n-  }\n-\n-  get top () {\n-    return this.y\n-  }\n-\n-  get bottom () {\n-    return this.y + this.height\n-  }\n-\n-  set bottom (value) {\n-    this.y = (value || 0) - this.height\n-  }\n-\n-  get left () {\n-    return this.x\n-  }\n-\n-  get right () {\n-    return this.x + this.width\n-  }\n-\n-  set right (value) {\n-    this.x = (value || 0) - this.width\n-  }\n-\n-  set bottom (value) {\n-    this.y = value - this.height\n-  }\n-\n-  isLeftOf (other) {\n-    return this.right <= other.left\n-  }\n-\n-  isRightOf (other) {\n-    return this.left >= other.right\n-  }\n-\n-  isAbove (other) {\n-    return this.bottom <= other.top\n-  }\n-\n-  isBelow (other) {\n-    return this.top >= other.bottom\n-  }\n-\n-  overlaps (other) {\n-    return this.left < other.right &&\n-    this.right > other.left &&\n-    this.top < other.bottom &&\n-    this.bottom > other.top\n-  }\n-\n-  append ({element}) {\n-    this.element.appendChild(element)\n-  }\n-\n-  remove () {\n-    this.element.remove()\n-  }\n+    constructor(element) {\n+        this.element = element\n+        this.bounds = {}\n+    }\n+\n+    get hidden() {\n+        return this.element.hasAttribute('hidden')\n+    }\n+\n+    set hidden(value) {\n+        if (value) {\n+            this.element.setAttribute('hidden', '')\n+        } else {\n+            this.element.removeAttribute('hidden')\n+        }\n+    }\n+\n+    get x() {\n+        return this._x\n+    }\n+\n+    set x(value) {\n+        this._x = value || 0\n+        this.element.setAttribute('x', Math.round(this.x))\n+    }\n+\n+    get y() {\n+        return this._y\n+    }\n+\n+    set y(value) {\n+        this._y = value || 0\n+        this.element.setAttribute('y', Math.round(this.y))\n+    }\n+\n+    get width() {\n+        return this._width\n+    }\n+\n+    set width(value) {\n+        this._width = Math.max(0, value || 0)\n+        this.element.setAttribute('width', Math.round(this.width))\n+    }\n+\n+    get height() {\n+        return this._height\n+    }\n+\n+    set height(value) {\n+        this._height = Math.max(0, value || 0)\n+        this.element.setAttribute('height', Math.round(this.height))\n+    }\n+\n+    get top() {\n+        return this.y\n+    }\n+\n+    get bottom() {\n+        return this.y + this.height\n+    }\n+\n+    set bottom(value) {\n+        this.y = (value || 0) - this.height\n+    }\n+\n+    get left() {\n+        return this.x\n+    }\n+\n+    get right() {\n+        return this.x + this.width\n+    }\n+\n+    set right(value) {\n+        this.x = (value || 0) - this.width\n+    }\n+\n+    set bottom(value) {\n+        this.y = value - this.height\n+    }\n+\n+    isLeftOf(other) {\n+        return this.right <= other.left\n+    }\n+\n+    isRightOf(other) {\n+        return this.left >= other.right\n+    }\n+\n+    isAbove(other) {\n+        return this.bottom <= other.top\n+    }\n+\n+    isBelow(other) {\n+        return this.top >= other.bottom\n+    }\n+\n+    overlaps(other) {\n+        return this.left < other.right &&\n+            this.right > other.left &&\n+            this.top < other.bottom &&\n+            this.bottom > other.top\n+    }\n+\n+    append({ element }) {\n+        this.element.appendChild(element)\n+    }\n+\n+    remove() {\n+        this.element.remove()\n+    }\n }"
+    },
+    {
+      "sha": "6aca73ee087b7f78d8418fc9d31dc50a3a77a76e",
+      "filename": "src/controls.js",
+      "status": "modified",
+      "additions": 37,
+      "deletions": 37,
+      "changes": 74,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fcontrols.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fcontrols.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fcontrols.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -1,48 +1,48 @@\n import Body from './body.js'\n-import {DOWN, PRESSED} from './keys.js'\n+import { DOWN, PRESSED } from './keys.js'\n \n class Key extends Body {\n-  constructor (id, pressed) {\n-    super(document.getElementById(id))\n-    this.pressed = pressed\n-  }\n+    constructor(id, pressed) {\n+        super(document.getElementById(id))\n+        this.pressed = pressed\n+    }\n \n-  tick () {\n-    this.element.classList.toggle('dark', !this.pressed())\n-    this.element.classList.toggle('light', this.pressed())\n-  }\n+    tick() {\n+        this.element.classList.toggle('dark', !this.pressed())\n+        this.element.classList.toggle('light', this.pressed())\n+    }\n }\n \n export default class Controls extends Body {\n-  constructor (game) {\n-    super(document.getElementById('controls'))\n-    this.game = game\n-    this.keys = [\n-      new Key('key-w', () => DOWN.has('w')),\n-      new Key('key-a', () => DOWN.has('a')),\n-      new Key('key-d', () => DOWN.has('d')),\n-      new Key('key-space', () => DOWN.has(' ')),\n-      new Key('button-toggle', () => PRESSED.has(1)),\n-      new Key('button-jump', () => PRESSED.has(0)),\n-      new Key('button-left', () => PRESSED.has(14)),\n-      new Key('button-right', () => PRESSED.has(15)),\n-    ]\n-  }\n+    constructor(game) {\n+        super(document.getElementById('controls'))\n+        this.game = game\n+        this.keys = [\n+            new Key('key-w', () => DOWN.has('w')),\n+            new Key('key-a', () => DOWN.has('a')),\n+            new Key('key-d', () => DOWN.has('d')),\n+            new Key('key-space', () => DOWN.has(' ')),\n+            new Key('button-toggle', () => PRESSED.has(1)),\n+            new Key('button-jump', () => PRESSED.has(0)),\n+            new Key('button-left', () => PRESSED.has(14)),\n+            new Key('button-right', () => PRESSED.has(15)),\n+        ]\n+    }\n \n-  keydown ({key}) {\n-    switch (key) {\n-      case 'Enter':\n-        this.game.state = 'title'\n-        break\n-      case 'ArrowUp':\n-      case 'ArrowDown':\n-        this.element.querySelector('.menu .item').classList.add('selected')\n-        break\n+    keydown({ key }) {\n+        switch (key) {\n+            case 'Enter':\n+                this.game.state = 'title'\n+                break\n+            case 'ArrowUp':\n+            case 'ArrowDown':\n+                this.element.querySelector('.menu .item').classList.add('selected')\n+                break\n+        }\n     }\n-  }\n \n-  tick () {\n-    if (this.hidden) return\n-    for (const key of this.keys) key.tick()\n-  }\n+    tick() {\n+        if (this.hidden) return\n+        for (const key of this.keys) key.tick()\n+    }\n }"
+    },
+    {
+      "sha": "16af44d490e304e5efb91197289b989143ddf0cb",
+      "filename": "src/counter.js",
+      "status": "modified",
+      "additions": 19,
+      "deletions": 19,
+      "changes": 38,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fcounter.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fcounter.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fcounter.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -2,27 +2,27 @@ import Body from './body.js'\n import create from './create.js'\n \n export default class Counter extends Body {\n-  constructor (element) {\n-    super(element)\n-    this.value = 0\n-  }\n+    constructor(element) {\n+        super(element)\n+        this.value = 0\n+    }\n \n-  get value () {\n-    return this._value\n-  }\n+    get value() {\n+        return this._value\n+    }\n \n-  set value (value) {\n-    this._value = value || 0\n+    set value(value) {\n+        this._value = value || 0\n \n-    this.element.innerHTML = ''\n-    let index = 0\n-    for (let c of this.value.toString()) {\n-      const number = new Body(create('rect'))\n-      number.element.setAttribute('fill', `url(#n${c})`)\n-      number.width = 10\n-      number.height = 16\n-      number.x = 12 * index++\n-      this.append(number)\n+        this.element.innerHTML = ''\n+        let index = 0\n+        for (let c of this.value.toString()) {\n+            const number = new Body(create('rect'))\n+            number.element.setAttribute('fill', `url(#n${c})`)\n+            number.width = 10\n+            number.height = 16\n+            number.x = 12 * index++\n+            this.append(number)\n+        }\n     }\n-  }\n }"
+    },
+    {
+      "sha": "9d1c61d2d76f783ca63142f4d2ef94a146d2b891",
+      "filename": "src/editor.js",
+      "status": "modified",
+      "additions": 298,
+      "deletions": 299,
+      "changes": 597,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Feditor.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Feditor.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Feditor.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -2,366 +2,365 @@ import Bar from './bar.js'\n import Guy from './guy.js'\n import Goal from './goal.js'\n import Body from './body.js'\n-import create from './create.js'\n import Spikes from './spikes.js'\n-import {DOWN} from './keys.js'\n+import { DOWN } from './keys.js'\n \n const PADDING = 3\n \n const svg = document.getElementById('editor')\n const point = svg.createSVGPoint()\n-const translate = ({clientX, clientY}) => {\n-  point.x = clientX\n-  point.y = clientY\n-  return point.matrixTransform(svg.getScreenCTM().inverse())\n+const translate = ({ clientX, clientY }) => {\n+    point.x = clientX\n+    point.y = clientY\n+    return point.matrixTransform(svg.getScreenCTM().inverse())\n }\n \n let drag = null\n let previous = null\n \n document.addEventListener('mouseup', () => {\n-  drag = previous = null\n+    drag = previous = null\n })\n \n document.addEventListener('mousedown', (event) => {\n-  if (event.button !== 0) return\n-  previous = translate(event)\n+    if (event.button !== 0) return\n+    previous = translate(event)\n })\n \n document.addEventListener('mousemove', (event) => {\n-  if (!drag) return\n-  const {x, y} = translate(event)\n-  drag({\n-    x: x - previous.x,\n-    y: y - previous.y\n-  })\n-  previous = {x, y}\n+    if (!drag) return\n+    const { x, y } = translate(event)\n+    drag({\n+        x: x - previous.x,\n+        y: y - previous.y\n+    })\n+    previous = { x, y }\n })\n \n document.getElementById('close-dialog').addEventListener('click', () => {\n-  document.getElementById('dialog').hidden = true\n+    document.getElementById('dialog').hidden = true\n })\n \n class EditableBar extends Bar {\n-  constructor (...args) {\n-    super(...args)\n-    this.element.addEventListener('dblclick', this.dblclick.bind(this))\n-    this.element.addEventListener('mousemove', this.mousemove.bind(this))\n-    this.element.addEventListener('mousedown', this.mousedown.bind(this))\n-  }\n-\n-  dblclick () {\n-    this.on = !this.on\n-  }\n-\n-  mousemove (event) {\n-    const {x, y} = translate(event)\n-    this.element.style.cursor = this.cursor(this.region(x, y))\n-  }\n-\n-  mousedown (event) {\n-    if (event.button !== 0) return\n-    const {x, y} = translate(event)\n-    drag = this.resize.bind(this, this.region(x, y))\n-  }\n-\n-  resize (region, {x, y}) {\n-    switch (region) {\n-      case 'm':\n-        this.x += x\n-        this.y += y\n-        break\n-      case 'n':\n-        this.y += y\n-        this.height -= y\n-        break\n-      case 's':\n-        this.height += y\n-        break\n-      case 'e':\n-        this.width += x\n-        break\n-      case 'w':\n-        this.x += x\n-        this.width -= x\n-        break\n-      case 'nw':\n-        this.resize('n', {x, y})\n-        this.resize('w', {x, y})\n-        break\n-      case 'ne':\n-        this.resize('n', {x, y})\n-        this.resize('e', {x, y})\n-        break\n-      case 'sw':\n-        this.resize('s', {x, y})\n-        this.resize('w', {x, y})\n-        break\n-      case 'se':\n-        this.resize('s', {x, y})\n-        this.resize('e', {x, y})\n-        break\n+    constructor(...args) {\n+        super(...args)\n+        this.element.addEventListener('dblclick', this.dblclick.bind(this))\n+        this.element.addEventListener('mousemove', this.mousemove.bind(this))\n+        this.element.addEventListener('mousedown', this.mousedown.bind(this))\n+    }\n+\n+    dblclick() {\n+        this.on = !this.on\n     }\n-  }\n \n-  region (x, y) {\n-    x -= this.x\n-    y -= this.y\n+    mousemove(event) {\n+        const { x, y } = translate(event)\n+        this.element.style.cursor = this.cursor(this.region(x, y))\n+    }\n \n-    if (x <= PADDING) {\n-      if (y <= PADDING) return 'nw'\n-      else if (y < this.height - PADDING) return 'w'\n-      else return 'sw'\n+    mousedown(event) {\n+        if (event.button !== 0) return\n+        const { x, y } = translate(event)\n+        drag = this.resize.bind(this, this.region(x, y))\n     }\n \n-    else if (x < this.width - PADDING) {\n-      if (y <= PADDING) return 'n'\n-      else if (y < this.height - PADDING) return 'm'\n-      else return 's'\n+    resize(region, { x, y }) {\n+        switch (region) {\n+            case 'm':\n+                this.x += x\n+                this.y += y\n+                break\n+            case 'n':\n+                this.y += y\n+                this.height -= y\n+                break\n+            case 's':\n+                this.height += y\n+                break\n+            case 'e':\n+                this.width += x\n+                break\n+            case 'w':\n+                this.x += x\n+                this.width -= x\n+                break\n+            case 'nw':\n+                this.resize('n', { x, y })\n+                this.resize('w', { x, y })\n+                break\n+            case 'ne':\n+                this.resize('n', { x, y })\n+                this.resize('e', { x, y })\n+                break\n+            case 'sw':\n+                this.resize('s', { x, y })\n+                this.resize('w', { x, y })\n+                break\n+            case 'se':\n+                this.resize('s', { x, y })\n+                this.resize('e', { x, y })\n+                break\n+        }\n     }\n \n-    else {\n-      if (y <= PADDING) return 'ne'\n-      else if (y < this.height - PADDING) return 'e'\n-      else return 'se'\n+    region(x, y) {\n+        x -= this.x\n+        y -= this.y\n+\n+        if (x <= PADDING) {\n+            if (y <= PADDING) return 'nw'\n+            else if (y < this.height - PADDING) return 'w'\n+            else return 'sw'\n+        }\n+\n+        else if (x < this.width - PADDING) {\n+            if (y <= PADDING) return 'n'\n+            else if (y < this.height - PADDING) return 'm'\n+            else return 's'\n+        }\n+\n+        else {\n+            if (y <= PADDING) return 'ne'\n+            else if (y < this.height - PADDING) return 'e'\n+            else return 'se'\n+        }\n     }\n-  }\n-\n-  cursor (region) {\n-    switch (region) {\n-      case 'n':\n-      case 's':\n-        return 'ns-resize'\n-      case 'e':\n-      case 'w':\n-        return 'ew-resize'\n-      case 'nw':\n-      case 'se':\n-        return 'nwse-resize'\n-      case 'ne':\n-      case 'sw':\n-        return 'nesw-resize'\n-      case 'm':\n-        return 'move'\n+\n+    cursor(region) {\n+        switch (region) {\n+            case 'n':\n+            case 's':\n+                return 'ns-resize'\n+            case 'e':\n+            case 'w':\n+                return 'ew-resize'\n+            case 'nw':\n+            case 'se':\n+                return 'nwse-resize'\n+            case 'ne':\n+            case 'sw':\n+                return 'nesw-resize'\n+            case 'm':\n+                return 'move'\n+        }\n     }\n-  }\n }\n \n class EditableSpikes extends Spikes {\n-  constructor (...args) {\n-    super(...args)\n-    this.element.style.cursor = 'move'\n-    this.element.addEventListener('dblclick', this.dblclick.bind(this))\n-    this.element.addEventListener('mousedown', this.mousedown.bind(this))\n-    this.element.addEventListener('mousemove', this.mousemove.bind(this))\n-  }\n-\n-  get direction () {\n-    return super.direction\n-  }\n-\n-  set direction (value) {\n-    super.direction = value\n-    this.rect.setAttribute('fill', `url(#edit-spike-${this.direction})`)\n-  }\n-\n-  dblclick () {\n-    this.on = !this.on\n-  }\n-\n-  mousemove (event) {\n-    const {x, y} = translate(event)\n-    this.element.style.cursor = this.cursor(this.region(x, y))\n-  }\n-\n-  mousedown (event) {\n-    if (event.button !== 0) return\n-    const {x, y} = translate(event)\n-    drag = this.resize.bind(this, this.region(x, y))\n-  }\n-\n-  resize (region, {x, y}) {\n-    switch (region) {\n-      case 'n':\n-        this.y += y\n-        this.height -= y\n-        break\n-      case 's':\n-        this.height += y\n-        break\n-      case 'e':\n-        this.width += x\n-        break\n-      case 'w':\n-        this.x += x\n-        this.width -= x\n-        break\n-      case 'm':\n-        this.x += x\n-        this.y += y\n-        break\n+    constructor(...args) {\n+        super(...args)\n+        this.element.style.cursor = 'move'\n+        this.element.addEventListener('dblclick', this.dblclick.bind(this))\n+        this.element.addEventListener('mousedown', this.mousedown.bind(this))\n+        this.element.addEventListener('mousemove', this.mousemove.bind(this))\n+    }\n+\n+    get direction() {\n+        return super.direction\n+    }\n+\n+    set direction(value) {\n+        super.direction = value\n+        this.rect.setAttribute('fill', `url(#edit-spike-${this.direction})`)\n+    }\n+\n+    dblclick() {\n+        this.on = !this.on\n+    }\n+\n+    mousemove(event) {\n+        const { x, y } = translate(event)\n+        this.element.style.cursor = this.cursor(this.region(x, y))\n     }\n-  }\n \n-  region (x, y) {\n-    x -= this.x\n-    y -= this.y\n+    mousedown(event) {\n+        if (event.button !== 0) return\n+        const { x, y } = translate(event)\n+        drag = this.resize.bind(this, this.region(x, y))\n+    }\n \n-    if (this.isUp || this.isDown) {\n-      if (x <= PADDING) return 'w'\n-      else if (x < this.width - PADDING) return 'm'\n-      else return 'e'\n+    resize(region, { x, y }) {\n+        switch (region) {\n+            case 'n':\n+                this.y += y\n+                this.height -= y\n+                break\n+            case 's':\n+                this.height += y\n+                break\n+            case 'e':\n+                this.width += x\n+                break\n+            case 'w':\n+                this.x += x\n+                this.width -= x\n+                break\n+            case 'm':\n+                this.x += x\n+                this.y += y\n+                break\n+        }\n     }\n \n-    else {\n-      if (y <= PADDING) return 'n'\n-      else if (y < this.height - PADDING) return 'm'\n-      else return 's'\n+    region(x, y) {\n+        x -= this.x\n+        y -= this.y\n+\n+        if (this.isUp || this.isDown) {\n+            if (x <= PADDING) return 'w'\n+            else if (x < this.width - PADDING) return 'm'\n+            else return 'e'\n+        }\n+\n+        else {\n+            if (y <= PADDING) return 'n'\n+            else if (y < this.height - PADDING) return 'm'\n+            else return 's'\n+        }\n     }\n-  }\n-\n-  cursor (region) {\n-    switch (region) {\n-      case 'n':\n-      case 's':\n-        return 'ns-resize'\n-      case 'e':\n-      case 'w':\n-        return 'ew-resize'\n-      case 'm':\n-        return 'move'\n+\n+    cursor(region) {\n+        switch (region) {\n+            case 'n':\n+            case 's':\n+                return 'ns-resize'\n+            case 'e':\n+            case 'w':\n+                return 'ew-resize'\n+            case 'm':\n+                return 'move'\n+        }\n     }\n-  }\n }\n \n class EditableGuy extends Guy {\n-  constructor (...args) {\n-    super(...args)\n-    this.element.style.cursor = 'move'\n-    this.element.addEventListener('mousedown', this.mousedown.bind(this))\n-  }\n+    constructor(...args) {\n+        super(...args)\n+        this.element.style.cursor = 'move'\n+        this.element.addEventListener('mousedown', this.mousedown.bind(this))\n+    }\n \n-  mousedown (event) {\n-    if (event.button !== 0) return\n-    drag = ({x, y}) => {\n-      this.x += x\n-      this.y += y\n+    mousedown(event) {\n+        if (event.button !== 0) return\n+        drag = ({ x, y }) => {\n+            this.x += x\n+            this.y += y\n+        }\n     }\n-  }\n }\n \n class EditableGoal extends Goal {\n-  constructor (...args) {\n-    super(...args)\n-    this.element.style.cursor = 'move'\n-    this.element.addEventListener('mousedown', this.mousedown.bind(this))\n-  }\n+    constructor(...args) {\n+        super(...args)\n+        this.element.style.cursor = 'move'\n+        this.element.addEventListener('mousedown', this.mousedown.bind(this))\n+    }\n \n-  mousedown (event) {\n-    if (event.button !== 0) return\n-    drag = ({x, y}) => {\n-      this.x += x\n-      this.y += y\n+    mousedown(event) {\n+        if (event.button !== 0) return\n+        drag = ({ x, y }) => {\n+            this.x += x\n+            this.y += y\n+        }\n     }\n-  }\n }\n \n export default class Editor extends Body {\n-  constructor (levels, game) {\n-    super(document.getElementById('editor'))\n-    this.bars = []\n-    this.spikes = []\n-    this.levels = levels\n-    this.game = game\n-    this.guy = new EditableGuy\n-    this.append(this.guy)\n-    this.goal = new EditableGoal\n-    this.append(this.goal)\n-    this.level = 0\n-    document.addEventListener('keydown', this.keydown.bind(this))\n-  }\n-\n-  addBar (bar) {\n-    this.bars.push(bar)\n-    this.append(bar)\n-    bar.element.addEventListener('click', ({shiftKey}) => {\n-      if (!shiftKey) return\n-      bar.remove()\n-      this.bars = this.bars.filter((other) => other === bar)\n-    })\n-  }\n-\n-  addSpike (spike) {\n-    this.spikes.push(spike)\n-    this.append(spike)\n-    spike.element.addEventListener('click', ({shiftKey}) => {\n-      if (!shiftKey) return\n-      spike.remove()\n-      this.spikes = this.spikes.filter((other) => other === spike)\n-    })\n-  }\n+    constructor(levels, game) {\n+        super(document.getElementById('editor'))\n+        this.bars = []\n+        this.spikes = []\n+        this.levels = levels\n+        this.game = game\n+        this.guy = new EditableGuy\n+        this.append(this.guy)\n+        this.goal = new EditableGoal\n+        this.append(this.goal)\n+        this.level = 0\n+        document.addEventListener('keydown', this.keydown.bind(this))\n+    }\n \n-  get level () {\n-    return this._level\n-  }\n+    addBar(bar) {\n+        this.bars.push(bar)\n+        this.append(bar)\n+        bar.element.addEventListener('click', ({ shiftKey }) => {\n+            if (!shiftKey) return\n+            bar.remove()\n+            this.bars = this.bars.filter((other) => other === bar)\n+        })\n+    }\n \n-  set level (value) {\n-    this._level = Math.max(0, Math.min(this.levels.length - 1, value))\n+    addSpike(spike) {\n+        this.spikes.push(spike)\n+        this.append(spike)\n+        spike.element.addEventListener('click', ({ shiftKey }) => {\n+            if (!shiftKey) return\n+            spike.remove()\n+            this.spikes = this.spikes.filter((other) => other === spike)\n+        })\n+    }\n \n-    const [guy, goal, bars, spikes] = this.levels[this.level]\n-    this.guy.load(...guy)\n-    this.goal.load(...goal)\n-    while (this.bars.length) this.bars.pop().remove()\n-    for (const args of bars) {\n-      this.addBar(new EditableBar(...args))\n+    get level() {\n+        return this._level\n     }\n-    while (this.spikes.length) this.spikes.pop().remove()\n-    for (const args of spikes) {\n-      this.addSpike(new EditableSpikes(...args))\n+\n+    set level(value) {\n+        this._level = Math.max(0, Math.min(this.levels.length - 1, value))\n+\n+        const [guy, goal, bars, spikes] = this.levels[this.level]\n+        this.guy.load(...guy)\n+        this.goal.load(...goal)\n+        while (this.bars.length) this.bars.pop().remove()\n+        for (const args of bars) {\n+            this.addBar(new EditableBar(...args))\n+        }\n+        while (this.spikes.length) this.spikes.pop().remove()\n+        for (const args of spikes) {\n+            this.addSpike(new EditableSpikes(...args))\n+        }\n     }\n-  }\n-\n-  keydown ({key}) {\n-    if (this.hidden) return\n-\n-    switch (key) {\n-      case 'ArrowRight':\n-        this.level += 1\n-        break\n-      case 'ArrowLeft':\n-        this.level -= 1\n-        break\n-      case 'p':\n-        this.addBar(new EditableBar(0, 0, 48, 48, true))\n-        break\n-      case 'c':\n-        navigator.clipboard.writeText(JSON.stringify(this))\n-        break\n-      case 'u':\n-      case 'd':\n-      case 'l':\n-      case 'r':\n-        if (!DOWN.has('s')) return\n-        this.addSpike(key === 'u' || key === 'd'\n-          ? new EditableSpikes(0, 0, 64, 8, true, key === 'u' ? 'up' : 'down')\n-          : new EditableSpikes(0, 0, 8, 64, true, key === 'l' ? 'left' : 'right')\n-        )\n-        break\n-      case 'h':\n-        document.getElementById('dialog').hidden = !document.getElementById('dialog').hidden\n-        break\n-      case 'g':\n-        const url = new URL(window.location)\n-        url.searchParams.set('level', JSON.stringify(this))\n-        window.location = url.toString()\n-        break\n-      case 'Escape':\n-        if (this.game) this.game.state = 'title'\n-        break\n+\n+    keydown({ key }) {\n+        if (this.hidden) return\n+\n+        switch (key) {\n+            case 'ArrowRight':\n+                this.level += 1\n+                break\n+            case 'ArrowLeft':\n+                this.level -= 1\n+                break\n+            case 'p':\n+                this.addBar(new EditableBar(0, 0, 48, 48, true))\n+                break\n+            case 'c':\n+                navigator.clipboard.writeText(JSON.stringify(this))\n+                break\n+            case 'u':\n+            case 'd':\n+            case 'l':\n+            case 'r':\n+                if (!DOWN.has('s')) return\n+                this.addSpike(key === 'u' || key === 'd'\n+                    ? new EditableSpikes(0, 0, 64, 8, true, key === 'u' ? 'up' : 'down')\n+                    : new EditableSpikes(0, 0, 8, 64, true, key === 'l' ? 'left' : 'right')\n+                )\n+                break\n+            case 'h':\n+                document.getElementById('dialog').hidden = !document.getElementById('dialog').hidden\n+                break\n+            case 'g':\n+                const url = new URL(window.location)\n+                url.searchParams.set('level', JSON.stringify(this))\n+                window.location = url.toString()\n+                break\n+            case 'Escape':\n+                if (this.game) this.game.state = 'title'\n+                break\n+        }\n     }\n-  }\n \n-  toJSON () {\n-    return [this.guy, this.goal, this.bars, this.spikes]\n-  }\n+    toJSON() {\n+        return [this.guy, this.goal, this.bars, this.spikes]\n+    }\n }"
+    },
+    {
+      "sha": "71504f046d9e39033d3f3735a7c47327dd0fb8a0",
+      "filename": "src/goal.js",
+      "status": "modified",
+      "additions": 17,
+      "deletions": 17,
+      "changes": 34,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fgoal.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fgoal.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fgoal.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -2,23 +2,23 @@ import Body from './body.js'\n import create from './create.js'\n \n export default class Goal extends Body {\n-  constructor (x, y) {\n-    super(create('svg'))\n-    this.element.innerHTML = `\n-    <svg id=\"goal\"><g id=\"inner-goal\"><g id=\"inner-goal-finish\">\n-      <path d=\"M12 19.26L6.37 22.1a1 1 0 0 1-1.44-1.07l1.05-5.98-4.47-4.22a1 1 0 0 1 .55-1.72l6.22-.88 2.83-5.5a1 1 0 0 1 1.78 0l2.83 5.5 6.22.88a1 1 0 0 1 .55 1.72l-4.47 4.22 1.05 5.98a1 1 0 0 1-1.44 1.07L12 19.26z\"/>\n-    </g></g></svg>`\n-    this.width = 22\n-    this.height = 20\n-    this.load(x, y)\n-  }\n+    constructor(x, y) {\n+        super(create('svg'))\n+        this.element.innerHTML = `\n+        <svg id=\"goal\"><g id=\"inner-goal\"><g id=\"inner-goal-finish\">\n+        <path d=\"M12 19.26L6.37 22.1a1 1 0 0 1-1.44-1.07l1.05-5.98-4.47-4.22a1 1 0 0 1 .55-1.72l6.22-.88 2.83-5.5a1 1 0 0 1 1.78 0l2.83 5.5 6.22.88a1 1 0 0 1 .55 1.72l-4.47 4.22 1.05 5.98a1 1 0 0 1-1.44 1.07L12 19.26z\"/>\n+        </g></g></svg>`\n+        this.width = 22\n+        this.height = 20\n+        this.load(x, y)\n+    }\n \n-  load (x, y) {\n-    this.x = x\n-    this.y = y\n-  }\n+    load(x, y) {\n+        this.x = x\n+        this.y = y\n+    }\n \n-  toJSON () {\n-    return [Math.round(this.x), Math.round(this.y)]\n-  }\n+    toJSON() {\n+        return [Math.round(this.x), Math.round(this.y)]\n+    }\n }"
+    },
+    {
+      "sha": "cc045eb94833931b1785bbf19d79699c5e42c8c4",
+      "filename": "src/guy.js",
+      "status": "modified",
+      "additions": 56,
+      "deletions": 56,
+      "changes": 112,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fguy.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fguy.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fguy.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -1,70 +1,70 @@\n-import {leftKey, rightKey} from './keys.js'\n+import { leftKey, rightKey } from './keys.js'\n import Body from './body.js'\n import create from './create.js'\n \n export default class Guy extends Body {\n-  constructor (x, y) {\n-    super(create('svg'))\n-    this.element.innerHTML = `\n-    <svg id=\"guy\">\n-      <g id=\"inner-guy\">\n-        <rect class=\"accent\" x=\"0\" y=\"17\" width=\"24\" height=\"21\"/>\n-        <rect id=\"left_foot\" class=\"accent\" x=\"4\" y=\"38\" width=\"6\" height=\"10\"/>\n-        <rect id=\"right_foot\" class=\"accent\" x=\"14\" y=\"38\" width=\"6\" height=\"10\"/>\n-        <g id=\"head\">\n-          <rect class=\"accent\" x=\"0\" y=\"0\" width=\"26\" height=\"19\"/>\n-          <rect id=\"face\" x=\"4\" y=\"3\" width=\"20\" height=\"14\"/>\n-          <rect class=\"accent\" x=\"9\" y=\"7\" width=\"4\" height=\"4\"/>\n-          <rect class=\"accent\" x=\"17\" y=\"7\" width=\"4\" height=\"4\"/>\n+    constructor(x, y) {\n+        super(create('svg'))\n+        this.element.innerHTML = `\n+        <svg id=\"guy\">\n+        <g id=\"inner-guy\">\n+            <rect class=\"accent\" x=\"0\" y=\"17\" width=\"24\" height=\"21\"/>\n+            <rect id=\"left_foot\" class=\"accent\" x=\"4\" y=\"38\" width=\"6\" height=\"10\"/>\n+            <rect id=\"right_foot\" class=\"accent\" x=\"14\" y=\"38\" width=\"6\" height=\"10\"/>\n+            <g id=\"head\">\n+            <rect class=\"accent\" x=\"0\" y=\"0\" width=\"26\" height=\"19\"/>\n+            <rect id=\"face\" x=\"4\" y=\"3\" width=\"20\" height=\"14\"/>\n+            <rect class=\"accent\" x=\"9\" y=\"7\" width=\"4\" height=\"4\"/>\n+            <rect class=\"accent\" x=\"17\" y=\"7\" width=\"4\" height=\"4\"/>\n+            </g>\n         </g>\n-      </g>\n-    </svg>`\n-    this.load(x, y)\n-    this.height = 48\n-    this.width = 26\n-    this.speed = 360\n-    this.vx = 0\n-    this.vy = 0\n-  }\n-\n-  tick (scale) {\n-    if (leftKey() && !rightKey()) {\n-      this.vx = -scale(this.speed)\n-      this.faceLeft = true\n-    } else if (rightKey() && !leftKey()) {\n-      this.vx = scale(this.speed)\n-      this.faceLeft = false\n-    } else {\n-      this.vx = 0\n+        </svg>`\n+        this.load(x, y)\n+        this.height = 48\n+        this.width = 26\n+        this.speed = 360\n+        this.vx = 0\n+        this.vy = 0\n     }\n \n-    this.walking = leftKey() || rightKey()\n-  }\n+    tick(scale) {\n+        if (leftKey() && !rightKey()) {\n+            this.vx = -scale(this.speed)\n+            this.faceLeft = true\n+        } else if (rightKey() && !leftKey()) {\n+            this.vx = scale(this.speed)\n+            this.faceLeft = false\n+        } else {\n+            this.vx = 0\n+        }\n \n-  get faceLeft () {\n-    return !!this._faceLeft\n-  }\n+        this.walking = leftKey() || rightKey()\n+    }\n \n-  set faceLeft (value) {\n-    this._faceLeft = !!value\n-    this.element.classList.toggle('left', this.faceLeft)\n-  }\n+    get faceLeft() {\n+        return !!this._faceLeft\n+    }\n \n-  get walking () {\n-    return !!this._walking\n-  }\n+    set faceLeft(value) {\n+        this._faceLeft = !!value\n+        this.element.classList.toggle('left', this.faceLeft)\n+    }\n \n-  set walking (value) {\n-    this._walking = !!value\n-    this.element.classList.toggle('walk', this.walking)\n-  }\n+    get walking() {\n+        return !!this._walking\n+    }\n \n-  load (x, y) {\n-    this.x = x\n-    this.y = y\n-  }\n+    set walking(value) {\n+        this._walking = !!value\n+        this.element.classList.toggle('walk', this.walking)\n+    }\n+\n+    load(x, y) {\n+        this.x = x\n+        this.y = y\n+    }\n \n-  toJSON () {\n-    return [Math.round(this.x), Math.round(this.y)]\n-  }\n+    toJSON() {\n+        return [Math.round(this.x), Math.round(this.y)]\n+    }\n }"
+    },
+    {
+      "sha": "e7fe5c2612f1e097e57cefdbf137aaa589bf6615",
+      "filename": "src/keys.js",
+      "status": "modified",
+      "additions": 38,
+      "deletions": 38,
+      "changes": 76,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fkeys.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fkeys.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fkeys.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -2,60 +2,60 @@ export const DOWN = new Set\n export const PRESSED = new Set\n \n const NO_DEFAULT = new Set([\n-  'w',\n-  'a',\n-  's',\n-  'd',\n-  ' ',\n-  'ArrowUp',\n-  'ArrowDown',\n-  'ArrowLeft',\n-  'ArrowRight'\n+    'w',\n+    'a',\n+    's',\n+    'd',\n+    ' ',\n+    'ArrowUp',\n+    'ArrowDown',\n+    'ArrowLeft',\n+    'ArrowRight'\n ])\n \n export const upKey = () => (\n-  DOWN.has('w') || DOWN.has('ArrowUp') || PRESSED.has(0) || PRESSED.has(12)\n+    DOWN.has('w') || DOWN.has('ArrowUp') || PRESSED.has(0) || PRESSED.has(12)\n )\n \n export const leftKey = () => (\n-  DOWN.has('a') || DOWN.has('ArrowLeft') || PRESSED.has(14)\n+    DOWN.has('a') || DOWN.has('ArrowLeft') || PRESSED.has(14)\n )\n \n export const rightKey = () => (\n-  DOWN.has('d') || DOWN.has('ArrowRight') || PRESSED.has(15)\n+    DOWN.has('d') || DOWN.has('ArrowRight') || PRESSED.has(15)\n )\n \n-document.addEventListener('keydown', (event) => {\n-  DOWN.add(event.key)\n-  if (NO_DEFAULT.has(event.key)) event.preventDefault()\n-})\n+// document.addEventListener('keydown', (event) => {\n+//     DOWN.add(event.key)\n+//     if (NO_DEFAULT.has(event.key)) event.preventDefault()\n+// })\n \n-document.addEventListener('keyup', ({key}) => {\n-  DOWN.delete(key)\n-})\n+// document.addEventListener('keyup', ({ key }) => {\n+//     DOWN.delete(key)\n+// })\n \n const HANDLERS = new Map\n export const onPress = (index, f) => {\n-  if (!HANDLERS.has(index)) HANDLERS.set(index, [])\n-  HANDLERS.get(index).push(f)\n+    if (!HANDLERS.has(index)) HANDLERS.set(index, [])\n+    HANDLERS.get(index).push(f)\n }\n \n-requestAnimationFrame(function tick (time) {\n-  const pad = navigator.getGamepads()[0]\n-  if (!pad) {\n-    PRESSED.clear()\n-    return\n-  }\n-  pad.buttons.forEach((button, index) => {\n-    if (button.pressed) {\n-      if (!PRESSED.has(index)) {\n-        const handlers = HANDLERS.get(index)\n-        if (handlers) handlers.forEach((f) => f())\n-      }\n-      PRESSED.add(index)\n-    } else {\n-      PRESSED.delete(index)\n+requestAnimationFrame(function tick(time) {\n+    const pad = navigator.getGamepads()[0]\n+    if (!pad) {\n+        PRESSED.clear()\n+        return\n     }\n-  })\n-  requestAnimationFrame(tick)\n+    pad.buttons.forEach((button, index) => {\n+        if (button.pressed) {\n+            if (!PRESSED.has(index)) {\n+                const handlers = HANDLERS.get(index)\n+                if (handlers) handlers.forEach((f) => f())\n+            }\n+            PRESSED.add(index)\n+        } else {\n+            PRESSED.delete(index)\n+        }\n+    })\n+    requestAnimationFrame(tick)\n })"
+    },
+    {
+      "sha": "20ad937c672e620d50217634f7d3221a690b61c4",
+      "filename": "src/sleep.js",
+      "status": "modified",
+      "additions": 5,
+      "deletions": 5,
+      "changes": 10,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fsleep.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fsleep.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fsleep.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -1,7 +1,7 @@\n export default (delay) => new Promise((resolve, reject) => {\n-  let start = performance.now()\n-  requestAnimationFrame(function check (now) {\n-    if (now >= start + delay) return resolve()\n-    requestAnimationFrame(check)\n-  })\n+    let start = performance.now()\n+    requestAnimationFrame(function check(now) {\n+        if (now >= start + delay) return resolve()\n+        requestAnimationFrame(check)\n+    })\n })"
+    },
+    {
+      "sha": "6c27dfff69897b2b2489712380f295b52152f253",
+      "filename": "src/sound.js",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fsound.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Fsound.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Fsound.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -372,7 +372,7 @@ export const playWin = () => {\n   MUSIC_WINNING_HIGH.play()\n }\n \n-playMusic()\n+// playMusic()\n \n //  Sound Effects\n "
+    },
+    {
+      "sha": "689f3c3cd0106d1a5e581af70f7a9ca6946de74d",
+      "filename": "src/title.js",
+      "status": "modified",
+      "additions": 41,
+      "deletions": 41,
+      "changes": 82,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Ftitle.js",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/86e4ada4966ca2e17825711f6d673afdc12aae81/src%2Ftitle.js",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/src%2Ftitle.js?ref=86e4ada4966ca2e17825711f6d673afdc12aae81",
+      "patch": "@@ -6,52 +6,52 @@ const EDITOR = 2\n const ITEMS = [START, CONTROLS, EDITOR]\n \n export default class Title extends Body {\n-  constructor (game) {\n-    super(document.getElementById('title'))\n-    this.game = game\n-    this.items = [].slice.call(this.element.querySelectorAll('.menu .item'))\n-    this.selected = START\n-  }\n+    constructor(game) {\n+        super(document.getElementById('title'))\n+        this.game = game\n+        this.items = [].slice.call(this.element.querySelectorAll('.menu .item'))\n+        this.selected = START\n+    }\n \n-  keydown ({key}) {\n-    switch (key) {\n-      case 'ArrowUp':\n-        this.selected -= 1\n-        break\n-      case 'ArrowDown':\n-        this.selected += 1\n-        break\n-      case 'Enter':\n-        this.choose()\n-        break\n+    keydown({ key }) {\n+        switch (key) {\n+            case 'ArrowUp':\n+                this.selected -= 1\n+                break\n+            case 'ArrowDown':\n+                this.selected += 1\n+                break\n+            case 'Enter':\n+                this.choose()\n+                break\n+        }\n     }\n-  }\n \n-  choose () {\n-    switch (this.selected) {\n-      case START:\n-        this.game.scene.index = 0\n-        this.game.scene.paused = false\n-        this.game.state = 'play'\n-        break\n-      case EDITOR:\n-        this.game.state = 'edit'\n-        break\n-      case CONTROLS:\n-        this.game.state = 'controls'\n-        break\n+    choose() {\n+        switch (this.selected) {\n+            case START:\n+                this.game.scene.index = 0\n+                this.game.scene.paused = false\n+                this.game.state = 'play'\n+                break\n+            case EDITOR:\n+                this.game.state = 'edit'\n+                break\n+            case CONTROLS:\n+                this.game.state = 'controls'\n+                break\n+        }\n     }\n-  }\n \n-  get selected () {\n-    return this._selected\n-  }\n+    get selected() {\n+        return this._selected\n+    }\n \n-  set selected (value) {\n-    this._selected = Math.min(ITEMS.length - 1, Math.max(0, value || 0))\n+    set selected(value) {\n+        this._selected = Math.min(ITEMS.length - 1, Math.max(0, value || 0))\n \n-    this.items.forEach((item, index) => {\n-      item.classList.toggle('selected', index === this.selected)\n-    })\n-  }\n+        this.items.forEach((item, index) => {\n+            item.classList.toggle('selected', index === this.selected)\n+        })\n+    }\n }"
+    }
+  ]
+}

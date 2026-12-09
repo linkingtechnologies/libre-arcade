@@ -1,0 +1,105 @@
+{
+ "about": "tools/m2/model.mjs solve() on each draw evidence/m2/random-levels.json marks unwinnable, from every starting vy the guy can carry into a level (-20 to 10, even values only, as every speed in the game is even)",
+ "results": [
+  {
+   "seed": 37,
+   "level": 17,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 48,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 51,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 90,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 126,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 139,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 143,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 151,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 161,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 168,
+   "level": 17,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 175,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 183,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 183,
+   "level": 17,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 238,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 239,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 267,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 325,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 347,
+   "level": 17,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 348,
+   "level": 14,
+   "winnableFromVy": []
+  },
+  {
+   "seed": 361,
+   "level": 17,
+   "winnableFromVy": []
+  }
+ ]
+}

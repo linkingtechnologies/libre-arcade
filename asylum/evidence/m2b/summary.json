@@ -1,0 +1,167 @@
+{
+ "generated": "tools/m2b/run-all.mjs",
+ "oracle": "shipped GameCode (HamAsylum, 1995-01-30) on tools/m2b",
+ "runs": {
+  "tour-ego": {
+   "status": "time limit",
+   "frames": 1210,
+   "vsyncs": 1500,
+   "instructions": 65164832,
+   "safetyVsyncs": 2,
+   "pollVsyncs": 10,
+   "seconds": 12.599,
+   "comparedSteps": 1046,
+   "identicalSteps": 865,
+   "firstDivergence": 425,
+   "differences": {
+    "hvec": {
+     "steps": 175,
+     "ranges": [
+      "425-599"
+     ]
+    },
+    "vvec": {
+     "steps": 6,
+     "ranges": [
+      "650-651",
+      "685-686",
+      "720-721"
+     ]
+    }
+   },
+   "frameCheck": {
+    "sdlFrame": "06-ego-in-play.png",
+    "sdlFlip": 1000,
+    "framectr": 729,
+    "differingPixels": 3555,
+    "box": {
+     "x0": 16,
+     "y0": 9,
+     "x1": 303,
+     "y1": 244
+    }
+   }
+  },
+  "physics-ego": {
+   "status": "time limit",
+   "frames": 1706,
+   "vsyncs": 2000,
+   "instructions": 83885758,
+   "safetyVsyncs": 2,
+   "pollVsyncs": 5,
+   "seconds": 14.586,
+   "comparedSteps": 1548,
+   "identicalSteps": 1458,
+   "firstDivergence": 300,
+   "differences": {
+    "hvec": {
+     "steps": 78,
+     "ranges": [
+      "1125-1199",
+      "1400-1402"
+     ]
+    },
+    "vvec": {
+     "steps": 12,
+     "ranges": [
+      "300-301",
+      "700-701",
+      "735-736",
+      "770-771",
+      "805-806",
+      "840-841"
+     ]
+    }
+   }
+  },
+  "psyche": {
+   "status": "time limit",
+   "frames": 706,
+   "vsyncs": 1000,
+   "instructions": 37602931,
+   "safetyVsyncs": 2,
+   "pollVsyncs": 5,
+   "seconds": 6.512,
+   "comparedSteps": 499,
+   "identicalSteps": 499,
+   "firstDivergence": null,
+   "differences": {},
+   "frameCheck": {
+    "sdlFrame": "08-psyche-in-play.png",
+    "sdlFlip": 500,
+    "framectr": 231,
+    "differingPixels": 1408,
+    "box": {
+     "x0": 37,
+     "y0": 14,
+     "x1": 303,
+     "y1": 244
+    }
+   }
+  },
+  "id": {
+   "status": "time limit",
+   "frames": 706,
+   "vsyncs": 1000,
+   "instructions": 49693749,
+   "safetyVsyncs": 2,
+   "pollVsyncs": 5,
+   "seconds": 8.74,
+   "comparedSteps": 499,
+   "identicalSteps": 104,
+   "firstDivergence": 105,
+   "differences": {
+    "ypos": {
+     "steps": 392,
+     "ranges": [
+      "108-499"
+     ]
+    },
+    "vvec": {
+     "steps": 13,
+     "ranges": [
+      "107-119"
+     ]
+    },
+    "falling": {
+     "steps": 13,
+     "ranges": [
+      "106-118"
+     ]
+    },
+    "plstrength": {
+     "steps": 395,
+     "ranges": [
+      "105-499"
+     ]
+    }
+   },
+   "frameCheck": {
+    "sdlFrame": "09-id-in-play.png",
+    "sdlFlip": 500,
+    "framectr": 231,
+    "differingPixels": 40523,
+    "box": {
+     "x0": 16,
+     "y0": 8,
+     "x1": 303,
+     "y1": 244
+    }
+   }
+  }
+ },
+ "layoutCheck": {
+  "codeAddresses": [
+   "&9500",
+   "&A000"
+  ],
+  "scenario": "physics-ego",
+  "identical": {
+   "trace.tsv": true,
+   "objects.tsv": true,
+   "board.tsv": true,
+   "rng.tsv": true,
+   "sound.tsv": true
+  }
+ }
+}

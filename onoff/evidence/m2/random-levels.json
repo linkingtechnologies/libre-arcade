@@ -1,0 +1,11902 @@
+{
+ "about": "node tools/m2/random-levels.mjs, seeds 1-400 (mulberry32), run as four processes of 100 seeds and merged. winnable: true (a path was found), false (every reachable state explored, no path), null (search gave up). data: the drawn level, kept when it cannot be won.",
+ "generator": "mulberry32",
+ "seeds": [
+  1,
+  400
+ ],
+ "summary": {
+  "12": {
+   "draws": 400,
+   "winnable": 400,
+   "unwinnable": 0,
+   "undecided": 0,
+   "steps": {
+    "min": 114,
+    "max": 130
+   }
+  },
+  "14": {
+   "draws": 400,
+   "winnable": 385,
+   "unwinnable": 15,
+   "undecided": 0,
+   "steps": {
+    "min": 113,
+    "max": 136
+   }
+  },
+  "17": {
+   "draws": 400,
+   "winnable": 395,
+   "unwinnable": 5,
+   "undecided": 0,
+   "steps": {
+    "min": 113,
+    "max": 122
+   }
+  }
+ },
+ "results": [
+  {
+   "seed": 1,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 82566
+  },
+  {
+   "seed": 1,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 212554
+  },
+  {
+   "seed": 1,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16774
+  },
+  {
+   "seed": 2,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 72000
+  },
+  {
+   "seed": 2,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 253361
+  },
+  {
+   "seed": 2,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16555
+  },
+  {
+   "seed": 3,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 79121
+  },
+  {
+   "seed": 3,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 270069
+  },
+  {
+   "seed": 3,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 25370
+  },
+  {
+   "seed": 4,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 82233
+  },
+  {
+   "seed": 4,
+   "level": 14,
+   "winnable": true,
+   "steps": 124,
+   "states": 244888
+  },
+  {
+   "seed": 4,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17550
+  },
+  {
+   "seed": 5,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 69303
+  },
+  {
+   "seed": 5,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 241923
+  },
+  {
+   "seed": 5,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17570
+  },
+  {
+   "seed": 6,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 75257
+  },
+  {
+   "seed": 6,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 289030
+  },
+  {
+   "seed": 6,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26946
+  },
+  {
+   "seed": 7,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 119224
+  },
+  {
+   "seed": 7,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 278752
+  },
+  {
+   "seed": 7,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15171
+  },
+  {
+   "seed": 8,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 73569
+  },
+  {
+   "seed": 8,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 237017
+  },
+  {
+   "seed": 8,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18152
+  },
+  {
+   "seed": 9,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 95604
+  },
+  {
+   "seed": 9,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 233678
+  },
+  {
+   "seed": 9,
+   "level": 17,
+   "winnable": true,
+   "steps": 117,
+   "states": 23912
+  },
+  {
+   "seed": 10,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 101622
+  },
+  {
+   "seed": 10,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 222541
+  },
+  {
+   "seed": 10,
+   "level": 17,
+   "winnable": true,
+   "steps": 116,
+   "states": 14368
+  },
+  {
+   "seed": 11,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 79545
+  },
+  {
+   "seed": 11,
+   "level": 14,
+   "winnable": true,
+   "steps": 122,
+   "states": 266753
+  },
+  {
+   "seed": 11,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16396
+  },
+  {
+   "seed": 12,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 76834
+  },
+  {
+   "seed": 12,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 271157
+  },
+  {
+   "seed": 12,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14049
+  },
+  {
+   "seed": 13,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 81025
+  },
+  {
+   "seed": 13,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 265975
+  },
+  {
+   "seed": 13,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15727
+  },
+  {
+   "seed": 14,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 94346
+  },
+  {
+   "seed": 14,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 286089
+  },
+  {
+   "seed": 14,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17746
+  },
+  {
+   "seed": 15,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 84496
+  },
+  {
+   "seed": 15,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 252391
+  },
+  {
+   "seed": 15,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18272
+  },
+  {
+   "seed": 16,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 101264
+  },
+  {
+   "seed": 16,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 302778
+  },
+  {
+   "seed": 16,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15513
+  },
+  {
+   "seed": 17,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 72967
+  },
+  {
+   "seed": 17,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 192393
+  },
+  {
+   "seed": 17,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17995
+  },
+  {
+   "seed": 18,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 70756
+  },
+  {
+   "seed": 18,
+   "level": 14,
+   "winnable": true,
+   "steps": 126,
+   "states": 222230
+  },
+  {
+   "seed": 18,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17559
+  },
+  {
+   "seed": 19,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 106088
+  },
+  {
+   "seed": 19,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 299752
+  },
+  {
+   "seed": 19,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 25445
+  },
+  {
+   "seed": 20,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 89615
+  },
+  {
+   "seed": 20,
+   "level": 14,
+   "winnable": true,
+   "steps": 122,
+   "states": 285021
+  },
+  {
+   "seed": 20,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15058
+  },
+  {
+   "seed": 21,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76860
+  },
+  {
+   "seed": 21,
+   "level": 14,
+   "winnable": true,
+   "steps": 128,
+   "states": 131628
+  },
+  {
+   "seed": 21,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14491
+  },
+  {
+   "seed": 22,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 118573
+  },
+  {
+   "seed": 22,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 255665
+  },
+  {
+   "seed": 22,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27301
+  },
+  {
+   "seed": 23,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 81243
+  },
+  {
+   "seed": 23,
+   "level": 14,
+   "winnable": true,
+   "steps": 125,
+   "states": 266703
+  },
+  {
+   "seed": 23,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17532
+  },
+  {
+   "seed": 24,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 97247
+  },
+  {
+   "seed": 24,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 265849
+  },
+  {
+   "seed": 24,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16389
+  },
+  {
+   "seed": 25,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 79772
+  },
+  {
+   "seed": 25,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 209825
+  },
+  {
+   "seed": 25,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 16724
+  },
+  {
+   "seed": 26,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 84831
+  },
+  {
+   "seed": 26,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 222326
+  },
+  {
+   "seed": 26,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15390
+  },
+  {
+   "seed": 27,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 73769
+  },
+  {
+   "seed": 27,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 277518
+  },
+  {
+   "seed": 27,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16615
+  },
+  {
+   "seed": 28,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 79971
+  },
+  {
+   "seed": 28,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 261815
+  },
+  {
+   "seed": 28,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16933
+  },
+  {
+   "seed": 29,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 74637
+  },
+  {
+   "seed": 29,
+   "level": 14,
+   "winnable": true,
+   "steps": 125,
+   "states": 256089
+  },
+  {
+   "seed": 29,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23936
+  },
+  {
+   "seed": 30,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 105245
+  },
+  {
+   "seed": 30,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 305893
+  },
+  {
+   "seed": 30,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14923
+  },
+  {
+   "seed": 31,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 70794
+  },
+  {
+   "seed": 31,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 262142
+  },
+  {
+   "seed": 31,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23816
+  },
+  {
+   "seed": 32,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 76138
+  },
+  {
+   "seed": 32,
+   "level": 14,
+   "winnable": true,
+   "steps": 124,
+   "states": 239996
+  },
+  {
+   "seed": 32,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15770
+  },
+  {
+   "seed": 33,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 101717
+  },
+  {
+   "seed": 33,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 213170
+  },
+  {
+   "seed": 33,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 23963
+  },
+  {
+   "seed": 34,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 82780
+  },
+  {
+   "seed": 34,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 302354
+  },
+  {
+   "seed": 34,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14871
+  },
+  {
+   "seed": 35,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 75560
+  },
+  {
+   "seed": 35,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 270916
+  },
+  {
+   "seed": 35,
+   "level": 17,
+   "winnable": true,
+   "steps": 120,
+   "states": 17916
+  },
+  {
+   "seed": 36,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 97826
+  },
+  {
+   "seed": 36,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 230477
+  },
+  {
+   "seed": 36,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17197
+  },
+  {
+   "seed": 37,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 100940
+  },
+  {
+   "seed": 37,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 294106
+  },
+  {
+   "seed": 37,
+   "level": 17,
+   "winnable": false,
+   "steps": null,
+   "states": 27893,
+   "data": [
+    [
+     24,
+     64
+    ],
+    [
+     724,
+     130
+    ],
+    [
+     [
+      0,
+      335,
+      768,
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      0,
+      287,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      48,
+      136,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      96,
+      213,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      144,
+      223,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      192,
+      229,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      240,
+      307,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      288,
+      338,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      336,
+      160,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      384,
+      192,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      432,
+      313,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      480,
+      195,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      528,
+      278,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      576,
+      221,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      624,
+      293,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      672,
+      271,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      720,
+      176,
+      16,
+      8,
+      0,
+      "up"
+     ]
+    ]
+   ]
+  },
+  {
+   "seed": 38,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 87935
+  },
+  {
+   "seed": 38,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 274153
+  },
+  {
+   "seed": 38,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14643
+  },
+  {
+   "seed": 39,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 71845
+  },
+  {
+   "seed": 39,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 309171
+  },
+  {
+   "seed": 39,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15704
+  },
+  {
+   "seed": 40,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 83214
+  },
+  {
+   "seed": 40,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 261214
+  },
+  {
+   "seed": 40,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23638
+  },
+  {
+   "seed": 41,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 69822
+  },
+  {
+   "seed": 41,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 255350
+  },
+  {
+   "seed": 41,
+   "level": 17,
+   "winnable": true,
+   "steps": 118,
+   "states": 17953
+  },
+  {
+   "seed": 42,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 107855
+  },
+  {
+   "seed": 42,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 284184
+  },
+  {
+   "seed": 42,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17762
+  },
+  {
+   "seed": 43,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 115366
+  },
+  {
+   "seed": 43,
+   "level": 14,
+   "winnable": true,
+   "steps": 122,
+   "states": 236454
+  },
+  {
+   "seed": 43,
+   "level": 17,
+   "winnable": true,
+   "steps": 122,
+   "states": 17361
+  },
+  {
+   "seed": 44,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 74061
+  },
+  {
+   "seed": 44,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 273192
+  },
+  {
+   "seed": 44,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26465
+  },
+  {
+   "seed": 45,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 101005
+  },
+  {
+   "seed": 45,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 300874
+  },
+  {
+   "seed": 45,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17812
+  },
+  {
+   "seed": 46,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 135198
+  },
+  {
+   "seed": 46,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 279781
+  },
+  {
+   "seed": 46,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14524
+  },
+  {
+   "seed": 47,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 60018
+  },
+  {
+   "seed": 47,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 241020
+  },
+  {
+   "seed": 47,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14183
+  },
+  {
+   "seed": 48,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 110925
+  },
+  {
+   "seed": 48,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 133975,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     207
+    ],
+    [
+     [
+      0,
+      221,
+      8,
+      8,
+      1
+     ],
+     [
+      32,
+      318,
+      8,
+      8,
+      0
+     ],
+     [
+      64,
+      269,
+      8,
+      8,
+      0
+     ],
+     [
+      96,
+      321,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      256,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      410,
+      8,
+      8,
+      1
+     ],
+     [
+      192,
+      203,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      424,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      292,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      331,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      68,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      134,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      424,
+      8,
+      8,
+      0
+     ],
+     [
+      416,
+      119,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      118,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      166,
+      8,
+      8,
+      1
+     ],
+     [
+      512,
+      270,
+      8,
+      8,
+      1
+     ],
+     [
+      544,
+      164,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      194,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      159,
+      8,
+      8,
+      0
+     ],
+     [
+      640,
+      200,
+      8,
+      8,
+      0
+     ],
+     [
+      672,
+      296,
+      8,
+      8,
+      1
+     ],
+     [
+      704,
+      330,
+      8,
+      8,
+      1
+     ],
+     [
+      736,
+      430,
+      8,
+      8,
+      0
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 48,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14022
+  },
+  {
+   "seed": 49,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 77053
+  },
+  {
+   "seed": 49,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 249840
+  },
+  {
+   "seed": 49,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17087
+  },
+  {
+   "seed": 50,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 91139
+  },
+  {
+   "seed": 50,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 247858
+  },
+  {
+   "seed": 50,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14431
+  },
+  {
+   "seed": 51,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 75110
+  },
+  {
+   "seed": 51,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 216752,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     155
+    ],
+    [
+     [
+      0,
+      348,
+      8,
+      8,
+      1
+     ],
+     [
+      32,
+      244,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      113,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      336,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      149,
+      8,
+      8,
+      0
+     ],
+     [
+      160,
+      231,
+      8,
+      8,
+      1
+     ],
+     [
+      192,
+      282,
+      8,
+      8,
+      1
+     ],
+     [
+      224,
+      428,
+      8,
+      8,
+      0
+     ],
+     [
+      256,
+      376,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      455,
+      8,
+      8,
+      0
+     ],
+     [
+      320,
+      348,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      437,
+      8,
+      8,
+      1
+     ],
+     [
+      384,
+      364,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      108,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      311,
+      8,
+      8,
+      1
+     ],
+     [
+      480,
+      295,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      83,
+      8,
+      8,
+      1
+     ],
+     [
+      544,
+      70,
+      8,
+      8,
+      0
+     ],
+     [
+      576,
+      87,
+      8,
+      8,
+      1
+     ],
+     [
+      608,
+      181,
+      8,
+      8,
+      0
+     ],
+     [
+      640,
+      204,
+      8,
+      8,
+      0
+     ],
+     [
+      672,
+      218,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      101,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      240,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 51,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17324
+  },
+  {
+   "seed": 52,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 84375
+  },
+  {
+   "seed": 52,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 290462
+  },
+  {
+   "seed": 52,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 14601
+  },
+  {
+   "seed": 53,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 107510
+  },
+  {
+   "seed": 53,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 241264
+  },
+  {
+   "seed": 53,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13679
+  },
+  {
+   "seed": 54,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 104029
+  },
+  {
+   "seed": 54,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 286455
+  },
+  {
+   "seed": 54,
+   "level": 17,
+   "winnable": true,
+   "steps": 114,
+   "states": 17402
+  },
+  {
+   "seed": 55,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 72777
+  },
+  {
+   "seed": 55,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 282980
+  },
+  {
+   "seed": 55,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17721
+  },
+  {
+   "seed": 56,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 67858
+  },
+  {
+   "seed": 56,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 252696
+  },
+  {
+   "seed": 56,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23988
+  },
+  {
+   "seed": 57,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 75170
+  },
+  {
+   "seed": 57,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 181521
+  },
+  {
+   "seed": 57,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27327
+  },
+  {
+   "seed": 58,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 126789
+  },
+  {
+   "seed": 58,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 273367
+  },
+  {
+   "seed": 58,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15425
+  },
+  {
+   "seed": 59,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 74980
+  },
+  {
+   "seed": 59,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 264684
+  },
+  {
+   "seed": 59,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23934
+  },
+  {
+   "seed": 60,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 82924
+  },
+  {
+   "seed": 60,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 281437
+  },
+  {
+   "seed": 60,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24155
+  },
+  {
+   "seed": 61,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 59740
+  },
+  {
+   "seed": 61,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 256831
+  },
+  {
+   "seed": 61,
+   "level": 17,
+   "winnable": true,
+   "steps": 116,
+   "states": 18469
+  },
+  {
+   "seed": 62,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71840
+  },
+  {
+   "seed": 62,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 264846
+  },
+  {
+   "seed": 62,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24189
+  },
+  {
+   "seed": 63,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 99370
+  },
+  {
+   "seed": 63,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 275174
+  },
+  {
+   "seed": 63,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18025
+  },
+  {
+   "seed": 64,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 81239
+  },
+  {
+   "seed": 64,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 250514
+  },
+  {
+   "seed": 64,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17582
+  },
+  {
+   "seed": 65,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 64800
+  },
+  {
+   "seed": 65,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 302280
+  },
+  {
+   "seed": 65,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16758
+  },
+  {
+   "seed": 66,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76760
+  },
+  {
+   "seed": 66,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 257718
+  },
+  {
+   "seed": 66,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13147
+  },
+  {
+   "seed": 67,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 69982
+  },
+  {
+   "seed": 67,
+   "level": 14,
+   "winnable": true,
+   "steps": 126,
+   "states": 232066
+  },
+  {
+   "seed": 67,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23836
+  },
+  {
+   "seed": 68,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 102288
+  },
+  {
+   "seed": 68,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 306559
+  },
+  {
+   "seed": 68,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17073
+  },
+  {
+   "seed": 69,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 95682
+  },
+  {
+   "seed": 69,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 259827
+  },
+  {
+   "seed": 69,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14791
+  },
+  {
+   "seed": 70,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 77801
+  },
+  {
+   "seed": 70,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 264673
+  },
+  {
+   "seed": 70,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27067
+  },
+  {
+   "seed": 71,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 77828
+  },
+  {
+   "seed": 71,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 255586
+  },
+  {
+   "seed": 71,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17034
+  },
+  {
+   "seed": 72,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 91945
+  },
+  {
+   "seed": 72,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 253698
+  },
+  {
+   "seed": 72,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17821
+  },
+  {
+   "seed": 73,
+   "level": 12,
+   "winnable": true,
+   "steps": 121,
+   "states": 81120
+  },
+  {
+   "seed": 73,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 252926
+  },
+  {
+   "seed": 73,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17848
+  },
+  {
+   "seed": 74,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 78570
+  },
+  {
+   "seed": 74,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 301733
+  },
+  {
+   "seed": 74,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23959
+  },
+  {
+   "seed": 75,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 66724
+  },
+  {
+   "seed": 75,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 258626
+  },
+  {
+   "seed": 75,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16486
+  },
+  {
+   "seed": 76,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 94987
+  },
+  {
+   "seed": 76,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 250835
+  },
+  {
+   "seed": 76,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24000
+  },
+  {
+   "seed": 77,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 86200
+  },
+  {
+   "seed": 77,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 285074
+  },
+  {
+   "seed": 77,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16321
+  },
+  {
+   "seed": 78,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 94011
+  },
+  {
+   "seed": 78,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 310508
+  },
+  {
+   "seed": 78,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15129
+  },
+  {
+   "seed": 79,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 112044
+  },
+  {
+   "seed": 79,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 263107
+  },
+  {
+   "seed": 79,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23710
+  },
+  {
+   "seed": 80,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 70691
+  },
+  {
+   "seed": 80,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 229264
+  },
+  {
+   "seed": 80,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16839
+  },
+  {
+   "seed": 81,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 60307
+  },
+  {
+   "seed": 81,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 299292
+  },
+  {
+   "seed": 81,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17682
+  },
+  {
+   "seed": 82,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 79507
+  },
+  {
+   "seed": 82,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 264846
+  },
+  {
+   "seed": 82,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15785
+  },
+  {
+   "seed": 83,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 94386
+  },
+  {
+   "seed": 83,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 228864
+  },
+  {
+   "seed": 83,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15044
+  },
+  {
+   "seed": 84,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 68701
+  },
+  {
+   "seed": 84,
+   "level": 14,
+   "winnable": true,
+   "steps": 126,
+   "states": 205782
+  },
+  {
+   "seed": 84,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13551
+  },
+  {
+   "seed": 85,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 81578
+  },
+  {
+   "seed": 85,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 299184
+  },
+  {
+   "seed": 85,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13992
+  },
+  {
+   "seed": 86,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 106650
+  },
+  {
+   "seed": 86,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 297131
+  },
+  {
+   "seed": 86,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17859
+  },
+  {
+   "seed": 87,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 62678
+  },
+  {
+   "seed": 87,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 260473
+  },
+  {
+   "seed": 87,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14382
+  },
+  {
+   "seed": 88,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 80142
+  },
+  {
+   "seed": 88,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 246679
+  },
+  {
+   "seed": 88,
+   "level": 17,
+   "winnable": true,
+   "steps": 114,
+   "states": 14664
+  },
+  {
+   "seed": 89,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 82099
+  },
+  {
+   "seed": 89,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 249974
+  },
+  {
+   "seed": 89,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16714
+  },
+  {
+   "seed": 90,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 93170
+  },
+  {
+   "seed": 90,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 165312,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     298
+    ],
+    [
+     [
+      0,
+      162,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      129,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      433,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      145,
+      8,
+      8,
+      1
+     ],
+     [
+      128,
+      392,
+      8,
+      8,
+      0
+     ],
+     [
+      160,
+      397,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      243,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      405,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      358,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      283,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      347,
+      8,
+      8,
+      1
+     ],
+     [
+      352,
+      430,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      384,
+      8,
+      8,
+      0
+     ],
+     [
+      416,
+      369,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      359,
+      8,
+      8,
+      1
+     ],
+     [
+      480,
+      81,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      437,
+      8,
+      8,
+      1
+     ],
+     [
+      544,
+      204,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      257,
+      8,
+      8,
+      1
+     ],
+     [
+      608,
+      120,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      225,
+      8,
+      8,
+      0
+     ],
+     [
+      672,
+      346,
+      8,
+      8,
+      1
+     ],
+     [
+      704,
+      224,
+      8,
+      8,
+      1
+     ],
+     [
+      736,
+      406,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 90,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16266
+  },
+  {
+   "seed": 91,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 77546
+  },
+  {
+   "seed": 91,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 231517
+  },
+  {
+   "seed": 91,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23821
+  },
+  {
+   "seed": 92,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 73262
+  },
+  {
+   "seed": 92,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 287229
+  },
+  {
+   "seed": 92,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12301
+  },
+  {
+   "seed": 93,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 73971
+  },
+  {
+   "seed": 93,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 282648
+  },
+  {
+   "seed": 93,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17194
+  },
+  {
+   "seed": 94,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 92653
+  },
+  {
+   "seed": 94,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 288233
+  },
+  {
+   "seed": 94,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17955
+  },
+  {
+   "seed": 95,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 72632
+  },
+  {
+   "seed": 95,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 305658
+  },
+  {
+   "seed": 95,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15042
+  },
+  {
+   "seed": 96,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 104128
+  },
+  {
+   "seed": 96,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 289970
+  },
+  {
+   "seed": 96,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24006
+  },
+  {
+   "seed": 97,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 75126
+  },
+  {
+   "seed": 97,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 214731
+  },
+  {
+   "seed": 97,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17315
+  },
+  {
+   "seed": 98,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 92853
+  },
+  {
+   "seed": 98,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 235557
+  },
+  {
+   "seed": 98,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17443
+  },
+  {
+   "seed": 99,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 108141
+  },
+  {
+   "seed": 99,
+   "level": 14,
+   "winnable": true,
+   "steps": 123,
+   "states": 286454
+  },
+  {
+   "seed": 99,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17465
+  },
+  {
+   "seed": 100,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 63526
+  },
+  {
+   "seed": 100,
+   "level": 14,
+   "winnable": true,
+   "steps": 133,
+   "states": 320771
+  },
+  {
+   "seed": 100,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15071
+  },
+  {
+   "seed": 101,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 80330
+  },
+  {
+   "seed": 101,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 265278
+  },
+  {
+   "seed": 101,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27391
+  },
+  {
+   "seed": 102,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 71466
+  },
+  {
+   "seed": 102,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 266005
+  },
+  {
+   "seed": 102,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15495
+  },
+  {
+   "seed": 103,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 114863
+  },
+  {
+   "seed": 103,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 274618
+  },
+  {
+   "seed": 103,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23638
+  },
+  {
+   "seed": 104,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 84158
+  },
+  {
+   "seed": 104,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 255561
+  },
+  {
+   "seed": 104,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15490
+  },
+  {
+   "seed": 105,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 79544
+  },
+  {
+   "seed": 105,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 295121
+  },
+  {
+   "seed": 105,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 22122
+  },
+  {
+   "seed": 106,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 79896
+  },
+  {
+   "seed": 106,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 258928
+  },
+  {
+   "seed": 106,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16729
+  },
+  {
+   "seed": 107,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 74581
+  },
+  {
+   "seed": 107,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 265784
+  },
+  {
+   "seed": 107,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17448
+  },
+  {
+   "seed": 108,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 69242
+  },
+  {
+   "seed": 108,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 301032
+  },
+  {
+   "seed": 108,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14311
+  },
+  {
+   "seed": 109,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 92372
+  },
+  {
+   "seed": 109,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 310406
+  },
+  {
+   "seed": 109,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16010
+  },
+  {
+   "seed": 110,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71104
+  },
+  {
+   "seed": 110,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 222023
+  },
+  {
+   "seed": 110,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27173
+  },
+  {
+   "seed": 111,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 76966
+  },
+  {
+   "seed": 111,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 284479
+  },
+  {
+   "seed": 111,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24141
+  },
+  {
+   "seed": 112,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 93872
+  },
+  {
+   "seed": 112,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 199156
+  },
+  {
+   "seed": 112,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14366
+  },
+  {
+   "seed": 113,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 78160
+  },
+  {
+   "seed": 113,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 294677
+  },
+  {
+   "seed": 113,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17396
+  },
+  {
+   "seed": 114,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 73903
+  },
+  {
+   "seed": 114,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 218721
+  },
+  {
+   "seed": 114,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18312
+  },
+  {
+   "seed": 115,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 70163
+  },
+  {
+   "seed": 115,
+   "level": 14,
+   "winnable": true,
+   "steps": 125,
+   "states": 293236
+  },
+  {
+   "seed": 115,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17115
+  },
+  {
+   "seed": 116,
+   "level": 12,
+   "winnable": true,
+   "steps": 123,
+   "states": 110571
+  },
+  {
+   "seed": 116,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 222628
+  },
+  {
+   "seed": 116,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15589
+  },
+  {
+   "seed": 117,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 74533
+  },
+  {
+   "seed": 117,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 301962
+  },
+  {
+   "seed": 117,
+   "level": 17,
+   "winnable": true,
+   "steps": 116,
+   "states": 18236
+  },
+  {
+   "seed": 118,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 64689
+  },
+  {
+   "seed": 118,
+   "level": 14,
+   "winnable": true,
+   "steps": 131,
+   "states": 266027
+  },
+  {
+   "seed": 118,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14991
+  },
+  {
+   "seed": 119,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 66021
+  },
+  {
+   "seed": 119,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 292755
+  },
+  {
+   "seed": 119,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14617
+  },
+  {
+   "seed": 120,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 70547
+  },
+  {
+   "seed": 120,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 286994
+  },
+  {
+   "seed": 120,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15586
+  },
+  {
+   "seed": 121,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 103808
+  },
+  {
+   "seed": 121,
+   "level": 14,
+   "winnable": true,
+   "steps": 124,
+   "states": 266491
+  },
+  {
+   "seed": 121,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24054
+  },
+  {
+   "seed": 122,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 76847
+  },
+  {
+   "seed": 122,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 230981
+  },
+  {
+   "seed": 122,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15060
+  },
+  {
+   "seed": 123,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 64419
+  },
+  {
+   "seed": 123,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 263808
+  },
+  {
+   "seed": 123,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16553
+  },
+  {
+   "seed": 124,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 76849
+  },
+  {
+   "seed": 124,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 257944
+  },
+  {
+   "seed": 124,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27178
+  },
+  {
+   "seed": 125,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 69783
+  },
+  {
+   "seed": 125,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 220491
+  },
+  {
+   "seed": 125,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17139
+  },
+  {
+   "seed": 126,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 89022
+  },
+  {
+   "seed": 126,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 154764,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     267
+    ],
+    [
+     [
+      0,
+      167,
+      8,
+      8,
+      1
+     ],
+     [
+      32,
+      252,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      331,
+      8,
+      8,
+      0
+     ],
+     [
+      96,
+      405,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      277,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      387,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      427,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      452,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      395,
+      8,
+      8,
+      1
+     ],
+     [
+      288,
+      135,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      228,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      367,
+      8,
+      8,
+      1
+     ],
+     [
+      384,
+      96,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      193,
+      8,
+      8,
+      0
+     ],
+     [
+      448,
+      151,
+      8,
+      8,
+      1
+     ],
+     [
+      480,
+      155,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      76,
+      8,
+      8,
+      1
+     ],
+     [
+      544,
+      259,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      375,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      369,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      135,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      138,
+      8,
+      8,
+      1
+     ],
+     [
+      704,
+      134,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      133,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 126,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23802
+  },
+  {
+   "seed": 127,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 99376
+  },
+  {
+   "seed": 127,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 278070
+  },
+  {
+   "seed": 127,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23821
+  },
+  {
+   "seed": 128,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 88291
+  },
+  {
+   "seed": 128,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 247844
+  },
+  {
+   "seed": 128,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13530
+  },
+  {
+   "seed": 129,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76719
+  },
+  {
+   "seed": 129,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 200632
+  },
+  {
+   "seed": 129,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18180
+  },
+  {
+   "seed": 130,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 106029
+  },
+  {
+   "seed": 130,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 299565
+  },
+  {
+   "seed": 130,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24141
+  },
+  {
+   "seed": 131,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 143327
+  },
+  {
+   "seed": 131,
+   "level": 14,
+   "winnable": true,
+   "steps": 122,
+   "states": 265782
+  },
+  {
+   "seed": 131,
+   "level": 17,
+   "winnable": true,
+   "steps": 121,
+   "states": 23753
+  },
+  {
+   "seed": 132,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 116334
+  },
+  {
+   "seed": 132,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 266436
+  },
+  {
+   "seed": 132,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16643
+  },
+  {
+   "seed": 133,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 95216
+  },
+  {
+   "seed": 133,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 286216
+  },
+  {
+   "seed": 133,
+   "level": 17,
+   "winnable": true,
+   "steps": 114,
+   "states": 12910
+  },
+  {
+   "seed": 134,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 111293
+  },
+  {
+   "seed": 134,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 246854
+  },
+  {
+   "seed": 134,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14831
+  },
+  {
+   "seed": 135,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 75434
+  },
+  {
+   "seed": 135,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 297146
+  },
+  {
+   "seed": 135,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16852
+  },
+  {
+   "seed": 136,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 88461
+  },
+  {
+   "seed": 136,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 255406
+  },
+  {
+   "seed": 136,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15302
+  },
+  {
+   "seed": 137,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 60403
+  },
+  {
+   "seed": 137,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 260403
+  },
+  {
+   "seed": 137,
+   "level": 17,
+   "winnable": true,
+   "steps": 117,
+   "states": 18641
+  },
+  {
+   "seed": 138,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 100230
+  },
+  {
+   "seed": 138,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 258440
+  },
+  {
+   "seed": 138,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17564
+  },
+  {
+   "seed": 139,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 118450
+  },
+  {
+   "seed": 139,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 123011,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     209
+    ],
+    [
+     [
+      0,
+      175,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      263,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      160,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      378,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      371,
+      8,
+      8,
+      0
+     ],
+     [
+      160,
+      320,
+      8,
+      8,
+      1
+     ],
+     [
+      192,
+      313,
+      8,
+      8,
+      1
+     ],
+     [
+      224,
+      413,
+      8,
+      8,
+      0
+     ],
+     [
+      256,
+      380,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      86,
+      8,
+      8,
+      0
+     ],
+     [
+      320,
+      176,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      139,
+      8,
+      8,
+      1
+     ],
+     [
+      384,
+      99,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      440,
+      8,
+      8,
+      0
+     ],
+     [
+      448,
+      140,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      76,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      250,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      261,
+      8,
+      8,
+      0
+     ],
+     [
+      576,
+      259,
+      8,
+      8,
+      1
+     ],
+     [
+      608,
+      421,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      442,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      323,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      232,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      288,
+      8,
+      8,
+      0
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 139,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23968
+  },
+  {
+   "seed": 140,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 115929
+  },
+  {
+   "seed": 140,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 264073
+  },
+  {
+   "seed": 140,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23729
+  },
+  {
+   "seed": 141,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 96914
+  },
+  {
+   "seed": 141,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 279967
+  },
+  {
+   "seed": 141,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17126
+  },
+  {
+   "seed": 142,
+   "level": 12,
+   "winnable": true,
+   "steps": 123,
+   "states": 105029
+  },
+  {
+   "seed": 142,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 294688
+  },
+  {
+   "seed": 142,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14100
+  },
+  {
+   "seed": 143,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 80232
+  },
+  {
+   "seed": 143,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 244142,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     192
+    ],
+    [
+     [
+      0,
+      69,
+      8,
+      8,
+      1
+     ],
+     [
+      32,
+      240,
+      8,
+      8,
+      0
+     ],
+     [
+      64,
+      364,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      443,
+      8,
+      8,
+      1
+     ],
+     [
+      128,
+      79,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      218,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      157,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      183,
+      8,
+      8,
+      0
+     ],
+     [
+      256,
+      311,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      301,
+      8,
+      8,
+      0
+     ],
+     [
+      320,
+      260,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      451,
+      8,
+      8,
+      1
+     ],
+     [
+      384,
+      348,
+      8,
+      8,
+      0
+     ],
+     [
+      416,
+      276,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      452,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      445,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      111,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      121,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      79,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      154,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      133,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      90,
+      8,
+      8,
+      1
+     ],
+     [
+      704,
+      312,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      131,
+      8,
+      8,
+      0
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 143,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14599
+  },
+  {
+   "seed": 144,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 83353
+  },
+  {
+   "seed": 144,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 190041
+  },
+  {
+   "seed": 144,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14491
+  },
+  {
+   "seed": 145,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 63039
+  },
+  {
+   "seed": 145,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 295409
+  },
+  {
+   "seed": 145,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17939
+  },
+  {
+   "seed": 146,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 75269
+  },
+  {
+   "seed": 146,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 275930
+  },
+  {
+   "seed": 146,
+   "level": 17,
+   "winnable": true,
+   "steps": 121,
+   "states": 17091
+  },
+  {
+   "seed": 147,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 74316
+  },
+  {
+   "seed": 147,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 283083
+  },
+  {
+   "seed": 147,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14680
+  },
+  {
+   "seed": 148,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71975
+  },
+  {
+   "seed": 148,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 269472
+  },
+  {
+   "seed": 148,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15105
+  },
+  {
+   "seed": 149,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 68847
+  },
+  {
+   "seed": 149,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 287329
+  },
+  {
+   "seed": 149,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15716
+  },
+  {
+   "seed": 150,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 78036
+  },
+  {
+   "seed": 150,
+   "level": 14,
+   "winnable": true,
+   "steps": 136,
+   "states": 248379
+  },
+  {
+   "seed": 150,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 25531
+  },
+  {
+   "seed": 151,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 96020
+  },
+  {
+   "seed": 151,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 113824,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     130
+    ],
+    [
+     [
+      0,
+      119,
+      8,
+      8,
+      1
+     ],
+     [
+      32,
+      159,
+      8,
+      8,
+      0
+     ],
+     [
+      64,
+      457,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      384,
+      8,
+      8,
+      1
+     ],
+     [
+      128,
+      370,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      276,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      433,
+      8,
+      8,
+      1
+     ],
+     [
+      224,
+      442,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      393,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      169,
+      8,
+      8,
+      0
+     ],
+     [
+      320,
+      449,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      155,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      114,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      285,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      211,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      123,
+      8,
+      8,
+      1
+     ],
+     [
+      512,
+      402,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      363,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      283,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      243,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      166,
+      8,
+      8,
+      0
+     ],
+     [
+      672,
+      343,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      126,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      275,
+      8,
+      8,
+      0
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 151,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26897
+  },
+  {
+   "seed": 152,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 104302
+  },
+  {
+   "seed": 152,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 211711
+  },
+  {
+   "seed": 152,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14101
+  },
+  {
+   "seed": 153,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 86459
+  },
+  {
+   "seed": 153,
+   "level": 14,
+   "winnable": true,
+   "steps": 125,
+   "states": 276803
+  },
+  {
+   "seed": 153,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14910
+  },
+  {
+   "seed": 154,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 84467
+  },
+  {
+   "seed": 154,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 262483
+  },
+  {
+   "seed": 154,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 14695
+  },
+  {
+   "seed": 155,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 90795
+  },
+  {
+   "seed": 155,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 263655
+  },
+  {
+   "seed": 155,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24057
+  },
+  {
+   "seed": 156,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 99219
+  },
+  {
+   "seed": 156,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 268745
+  },
+  {
+   "seed": 156,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18840
+  },
+  {
+   "seed": 157,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 109233
+  },
+  {
+   "seed": 157,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 292558
+  },
+  {
+   "seed": 157,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18134
+  },
+  {
+   "seed": 158,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 72751
+  },
+  {
+   "seed": 158,
+   "level": 14,
+   "winnable": true,
+   "steps": 127,
+   "states": 280700
+  },
+  {
+   "seed": 158,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 25617
+  },
+  {
+   "seed": 159,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 82438
+  },
+  {
+   "seed": 159,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 253728
+  },
+  {
+   "seed": 159,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18185
+  },
+  {
+   "seed": 160,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 65989
+  },
+  {
+   "seed": 160,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 261996
+  },
+  {
+   "seed": 160,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23929
+  },
+  {
+   "seed": 161,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 58580
+  },
+  {
+   "seed": 161,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 194408,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     182
+    ],
+    [
+     [
+      0,
+      164,
+      8,
+      8,
+      1
+     ],
+     [
+      32,
+      440,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      256,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      167,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      409,
+      8,
+      8,
+      0
+     ],
+     [
+      160,
+      351,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      455,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      423,
+      8,
+      8,
+      0
+     ],
+     [
+      256,
+      235,
+      8,
+      8,
+      1
+     ],
+     [
+      288,
+      230,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      337,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      330,
+      8,
+      8,
+      1
+     ],
+     [
+      384,
+      349,
+      8,
+      8,
+      0
+     ],
+     [
+      416,
+      76,
+      8,
+      8,
+      0
+     ],
+     [
+      448,
+      355,
+      8,
+      8,
+      1
+     ],
+     [
+      480,
+      388,
+      8,
+      8,
+      1
+     ],
+     [
+      512,
+      131,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      66,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      222,
+      8,
+      8,
+      1
+     ],
+     [
+      608,
+      264,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      314,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      75,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      217,
+      8,
+      8,
+      1
+     ],
+     [
+      736,
+      389,
+      8,
+      8,
+      0
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 161,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23483
+  },
+  {
+   "seed": 162,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 105563
+  },
+  {
+   "seed": 162,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 279125
+  },
+  {
+   "seed": 162,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15326
+  },
+  {
+   "seed": 163,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 86276
+  },
+  {
+   "seed": 163,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 270392
+  },
+  {
+   "seed": 163,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14796
+  },
+  {
+   "seed": 164,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 89786
+  },
+  {
+   "seed": 164,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 299501
+  },
+  {
+   "seed": 164,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13075
+  },
+  {
+   "seed": 165,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 82072
+  },
+  {
+   "seed": 165,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 283582
+  },
+  {
+   "seed": 165,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16683
+  },
+  {
+   "seed": 166,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 99723
+  },
+  {
+   "seed": 166,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 294552
+  },
+  {
+   "seed": 166,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13888
+  },
+  {
+   "seed": 167,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 63840
+  },
+  {
+   "seed": 167,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 214143
+  },
+  {
+   "seed": 167,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17654
+  },
+  {
+   "seed": 168,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76824
+  },
+  {
+   "seed": 168,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 283864
+  },
+  {
+   "seed": 168,
+   "level": 17,
+   "winnable": false,
+   "steps": null,
+   "states": 27963,
+   "data": [
+    [
+     24,
+     64
+    ],
+    [
+     724,
+     143
+    ],
+    [
+     [
+      0,
+      350,
+      768,
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      0,
+      196,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      48,
+      181,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      96,
+      182,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      144,
+      213,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      192,
+      209,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      240,
+      236,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      288,
+      173,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      336,
+      241,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      384,
+      133,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      432,
+      334,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      480,
+      197,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      528,
+      212,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      576,
+      225,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      624,
+      280,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      672,
+      150,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      720,
+      135,
+      16,
+      8,
+      0,
+      "up"
+     ]
+    ]
+   ]
+  },
+  {
+   "seed": 169,
+   "level": 12,
+   "winnable": true,
+   "steps": 122,
+   "states": 83095
+  },
+  {
+   "seed": 169,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 217888
+  },
+  {
+   "seed": 169,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 18202
+  },
+  {
+   "seed": 170,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 74102
+  },
+  {
+   "seed": 170,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 250657
+  },
+  {
+   "seed": 170,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15762
+  },
+  {
+   "seed": 171,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 78094
+  },
+  {
+   "seed": 171,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 235671
+  },
+  {
+   "seed": 171,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12714
+  },
+  {
+   "seed": 172,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 82847
+  },
+  {
+   "seed": 172,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 300719
+  },
+  {
+   "seed": 172,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16074
+  },
+  {
+   "seed": 173,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 100904
+  },
+  {
+   "seed": 173,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 308152
+  },
+  {
+   "seed": 173,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15075
+  },
+  {
+   "seed": 174,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 100344
+  },
+  {
+   "seed": 174,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 276856
+  },
+  {
+   "seed": 174,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23720
+  },
+  {
+   "seed": 175,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 91087
+  },
+  {
+   "seed": 175,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 228116,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     143
+    ],
+    [
+     [
+      0,
+      305,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      168,
+      8,
+      8,
+      0
+     ],
+     [
+      64,
+      398,
+      8,
+      8,
+      0
+     ],
+     [
+      96,
+      68,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      330,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      457,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      394,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      335,
+      8,
+      8,
+      0
+     ],
+     [
+      256,
+      313,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      333,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      345,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      385,
+      8,
+      8,
+      1
+     ],
+     [
+      384,
+      177,
+      8,
+      8,
+      0
+     ],
+     [
+      416,
+      89,
+      8,
+      8,
+      0
+     ],
+     [
+      448,
+      146,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      83,
+      8,
+      8,
+      1
+     ],
+     [
+      512,
+      408,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      397,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      298,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      372,
+      8,
+      8,
+      0
+     ],
+     [
+      640,
+      153,
+      8,
+      8,
+      0
+     ],
+     [
+      672,
+      87,
+      8,
+      8,
+      1
+     ],
+     [
+      704,
+      388,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      189,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 175,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15344
+  },
+  {
+   "seed": 176,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 108832
+  },
+  {
+   "seed": 176,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 258366
+  },
+  {
+   "seed": 176,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12650
+  },
+  {
+   "seed": 177,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 94446
+  },
+  {
+   "seed": 177,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 261208
+  },
+  {
+   "seed": 177,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26512
+  },
+  {
+   "seed": 178,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 97704
+  },
+  {
+   "seed": 178,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 265217
+  },
+  {
+   "seed": 178,
+   "level": 17,
+   "winnable": true,
+   "steps": 119,
+   "states": 18322
+  },
+  {
+   "seed": 179,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 75746
+  },
+  {
+   "seed": 179,
+   "level": 14,
+   "winnable": true,
+   "steps": 131,
+   "states": 186103
+  },
+  {
+   "seed": 179,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14605
+  },
+  {
+   "seed": 180,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76548
+  },
+  {
+   "seed": 180,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 260929
+  },
+  {
+   "seed": 180,
+   "level": 17,
+   "winnable": true,
+   "steps": 120,
+   "states": 15011
+  },
+  {
+   "seed": 181,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 104211
+  },
+  {
+   "seed": 181,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 283371
+  },
+  {
+   "seed": 181,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23968
+  },
+  {
+   "seed": 182,
+   "level": 12,
+   "winnable": true,
+   "steps": 130,
+   "states": 100141
+  },
+  {
+   "seed": 182,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 269279
+  },
+  {
+   "seed": 182,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14765
+  },
+  {
+   "seed": 183,
+   "level": 12,
+   "winnable": true,
+   "steps": 121,
+   "states": 113867
+  },
+  {
+   "seed": 183,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 234461,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     153
+    ],
+    [
+     [
+      0,
+      207,
+      8,
+      8,
+      1
+     ],
+     [
+      32,
+      218,
+      8,
+      8,
+      0
+     ],
+     [
+      64,
+      325,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      442,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      403,
+      8,
+      8,
+      0
+     ],
+     [
+      160,
+      343,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      378,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      106,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      417,
+      8,
+      8,
+      1
+     ],
+     [
+      288,
+      374,
+      8,
+      8,
+      0
+     ],
+     [
+      320,
+      358,
+      8,
+      8,
+      1
+     ],
+     [
+      352,
+      433,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      185,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      319,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      307,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      435,
+      8,
+      8,
+      1
+     ],
+     [
+      512,
+      459,
+      8,
+      8,
+      1
+     ],
+     [
+      544,
+      304,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      397,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      66,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      73,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      120,
+      8,
+      8,
+      1
+     ],
+     [
+      704,
+      73,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      421,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 183,
+   "level": 17,
+   "winnable": false,
+   "steps": null,
+   "states": 26972,
+   "data": [
+    [
+     24,
+     64
+    ],
+    [
+     724,
+     153
+    ],
+    [
+     [
+      0,
+      351,
+      768,
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      0,
+      333,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      48,
+      243,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      96,
+      200,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      144,
+      241,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      192,
+      310,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      240,
+      232,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      288,
+      294,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      336,
+      304,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      384,
+      170,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      432,
+      294,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      480,
+      345,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      528,
+      209,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      576,
+      166,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      624,
+      277,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      672,
+      211,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      720,
+      300,
+      16,
+      8,
+      0,
+      "up"
+     ]
+    ]
+   ]
+  },
+  {
+   "seed": 184,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 107542
+  },
+  {
+   "seed": 184,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 248888
+  },
+  {
+   "seed": 184,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12956
+  },
+  {
+   "seed": 185,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 109240
+  },
+  {
+   "seed": 185,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 231562
+  },
+  {
+   "seed": 185,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23661
+  },
+  {
+   "seed": 186,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 99250
+  },
+  {
+   "seed": 186,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 251742
+  },
+  {
+   "seed": 186,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24783
+  },
+  {
+   "seed": 187,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 110576
+  },
+  {
+   "seed": 187,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 312436
+  },
+  {
+   "seed": 187,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16751
+  },
+  {
+   "seed": 188,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 90284
+  },
+  {
+   "seed": 188,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 243548
+  },
+  {
+   "seed": 188,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14201
+  },
+  {
+   "seed": 189,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 91172
+  },
+  {
+   "seed": 189,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 260742
+  },
+  {
+   "seed": 189,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17112
+  },
+  {
+   "seed": 190,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 95771
+  },
+  {
+   "seed": 190,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 289781
+  },
+  {
+   "seed": 190,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14550
+  },
+  {
+   "seed": 191,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 81689
+  },
+  {
+   "seed": 191,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 212218
+  },
+  {
+   "seed": 191,
+   "level": 17,
+   "winnable": true,
+   "steps": 121,
+   "states": 17376
+  },
+  {
+   "seed": 192,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 103701
+  },
+  {
+   "seed": 192,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 261538
+  },
+  {
+   "seed": 192,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14378
+  },
+  {
+   "seed": 193,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 94167
+  },
+  {
+   "seed": 193,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 295273
+  },
+  {
+   "seed": 193,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15795
+  },
+  {
+   "seed": 194,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 88437
+  },
+  {
+   "seed": 194,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 269164
+  },
+  {
+   "seed": 194,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17296
+  },
+  {
+   "seed": 195,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 64354
+  },
+  {
+   "seed": 195,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 280118
+  },
+  {
+   "seed": 195,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18332
+  },
+  {
+   "seed": 196,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 76900
+  },
+  {
+   "seed": 196,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 275583
+  },
+  {
+   "seed": 196,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13569
+  },
+  {
+   "seed": 197,
+   "level": 12,
+   "winnable": true,
+   "steps": 121,
+   "states": 98122
+  },
+  {
+   "seed": 197,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 288653
+  },
+  {
+   "seed": 197,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17950
+  },
+  {
+   "seed": 198,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 84442
+  },
+  {
+   "seed": 198,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 241129
+  },
+  {
+   "seed": 198,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18460
+  },
+  {
+   "seed": 199,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 69076
+  },
+  {
+   "seed": 199,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 237278
+  },
+  {
+   "seed": 199,
+   "level": 17,
+   "winnable": true,
+   "steps": 118,
+   "states": 13868
+  },
+  {
+   "seed": 200,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 84358
+  },
+  {
+   "seed": 200,
+   "level": 14,
+   "winnable": true,
+   "steps": 124,
+   "states": 217548
+  },
+  {
+   "seed": 200,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16391
+  },
+  {
+   "seed": 201,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71684
+  },
+  {
+   "seed": 201,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 279215
+  },
+  {
+   "seed": 201,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14957
+  },
+  {
+   "seed": 202,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 77298
+  },
+  {
+   "seed": 202,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 214177
+  },
+  {
+   "seed": 202,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14921
+  },
+  {
+   "seed": 203,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 67897
+  },
+  {
+   "seed": 203,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 216885
+  },
+  {
+   "seed": 203,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17192
+  },
+  {
+   "seed": 204,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71867
+  },
+  {
+   "seed": 204,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 250339
+  },
+  {
+   "seed": 204,
+   "level": 17,
+   "winnable": true,
+   "steps": 118,
+   "states": 16008
+  },
+  {
+   "seed": 205,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 95685
+  },
+  {
+   "seed": 205,
+   "level": 14,
+   "winnable": true,
+   "steps": 132,
+   "states": 259546
+  },
+  {
+   "seed": 205,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 16965
+  },
+  {
+   "seed": 206,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 103586
+  },
+  {
+   "seed": 206,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 287529
+  },
+  {
+   "seed": 206,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24182
+  },
+  {
+   "seed": 207,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 129358
+  },
+  {
+   "seed": 207,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 263440
+  },
+  {
+   "seed": 207,
+   "level": 17,
+   "winnable": true,
+   "steps": 114,
+   "states": 16920
+  },
+  {
+   "seed": 208,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 97487
+  },
+  {
+   "seed": 208,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 243959
+  },
+  {
+   "seed": 208,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16133
+  },
+  {
+   "seed": 209,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 98626
+  },
+  {
+   "seed": 209,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 224176
+  },
+  {
+   "seed": 209,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15572
+  },
+  {
+   "seed": 210,
+   "level": 12,
+   "winnable": true,
+   "steps": 121,
+   "states": 67257
+  },
+  {
+   "seed": 210,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 252482
+  },
+  {
+   "seed": 210,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14578
+  },
+  {
+   "seed": 211,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 64891
+  },
+  {
+   "seed": 211,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 269080
+  },
+  {
+   "seed": 211,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14776
+  },
+  {
+   "seed": 212,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 105768
+  },
+  {
+   "seed": 212,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 273319
+  },
+  {
+   "seed": 212,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17969
+  },
+  {
+   "seed": 213,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 73412
+  },
+  {
+   "seed": 213,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 233076
+  },
+  {
+   "seed": 213,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17886
+  },
+  {
+   "seed": 214,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 67807
+  },
+  {
+   "seed": 214,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 269078
+  },
+  {
+   "seed": 214,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14649
+  },
+  {
+   "seed": 215,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 107840
+  },
+  {
+   "seed": 215,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 155954
+  },
+  {
+   "seed": 215,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23443
+  },
+  {
+   "seed": 216,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 107536
+  },
+  {
+   "seed": 216,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 270424
+  },
+  {
+   "seed": 216,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16930
+  },
+  {
+   "seed": 217,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 102219
+  },
+  {
+   "seed": 217,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 296763
+  },
+  {
+   "seed": 217,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14061
+  },
+  {
+   "seed": 218,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 72559
+  },
+  {
+   "seed": 218,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 257981
+  },
+  {
+   "seed": 218,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18297
+  },
+  {
+   "seed": 219,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 94756
+  },
+  {
+   "seed": 219,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 246690
+  },
+  {
+   "seed": 219,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15521
+  },
+  {
+   "seed": 220,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 72662
+  },
+  {
+   "seed": 220,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 252575
+  },
+  {
+   "seed": 220,
+   "level": 17,
+   "winnable": true,
+   "steps": 116,
+   "states": 15878
+  },
+  {
+   "seed": 221,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 75101
+  },
+  {
+   "seed": 221,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 256706
+  },
+  {
+   "seed": 221,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14801
+  },
+  {
+   "seed": 222,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76258
+  },
+  {
+   "seed": 222,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 168382
+  },
+  {
+   "seed": 222,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14390
+  },
+  {
+   "seed": 223,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 72960
+  },
+  {
+   "seed": 223,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 244504
+  },
+  {
+   "seed": 223,
+   "level": 17,
+   "winnable": true,
+   "steps": 119,
+   "states": 17471
+  },
+  {
+   "seed": 224,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 87317
+  },
+  {
+   "seed": 224,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 265789
+  },
+  {
+   "seed": 224,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16682
+  },
+  {
+   "seed": 225,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 107378
+  },
+  {
+   "seed": 225,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 245749
+  },
+  {
+   "seed": 225,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23893
+  },
+  {
+   "seed": 226,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 101341
+  },
+  {
+   "seed": 226,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 274903
+  },
+  {
+   "seed": 226,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26739
+  },
+  {
+   "seed": 227,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 98641
+  },
+  {
+   "seed": 227,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 177373
+  },
+  {
+   "seed": 227,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18174
+  },
+  {
+   "seed": 228,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 75055
+  },
+  {
+   "seed": 228,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 303007
+  },
+  {
+   "seed": 228,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18047
+  },
+  {
+   "seed": 229,
+   "level": 12,
+   "winnable": true,
+   "steps": 125,
+   "states": 102453
+  },
+  {
+   "seed": 229,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 279163
+  },
+  {
+   "seed": 229,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14498
+  },
+  {
+   "seed": 230,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 69236
+  },
+  {
+   "seed": 230,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 282247
+  },
+  {
+   "seed": 230,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17677
+  },
+  {
+   "seed": 231,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 68255
+  },
+  {
+   "seed": 231,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 253208
+  },
+  {
+   "seed": 231,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17752
+  },
+  {
+   "seed": 232,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 97361
+  },
+  {
+   "seed": 232,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 302593
+  },
+  {
+   "seed": 232,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18057
+  },
+  {
+   "seed": 233,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 125708
+  },
+  {
+   "seed": 233,
+   "level": 14,
+   "winnable": true,
+   "steps": 127,
+   "states": 285506
+  },
+  {
+   "seed": 233,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14319
+  },
+  {
+   "seed": 234,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 89426
+  },
+  {
+   "seed": 234,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 275411
+  },
+  {
+   "seed": 234,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26847
+  },
+  {
+   "seed": 235,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 121201
+  },
+  {
+   "seed": 235,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 275790
+  },
+  {
+   "seed": 235,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27150
+  },
+  {
+   "seed": 236,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 91871
+  },
+  {
+   "seed": 236,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 254077
+  },
+  {
+   "seed": 236,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15144
+  },
+  {
+   "seed": 237,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 63047
+  },
+  {
+   "seed": 237,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 290603
+  },
+  {
+   "seed": 237,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18006
+  },
+  {
+   "seed": 238,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 85514
+  },
+  {
+   "seed": 238,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 250384,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     156
+    ],
+    [
+     [
+      0,
+      354,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      428,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      168,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      221,
+      8,
+      8,
+      1
+     ],
+     [
+      128,
+      198,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      156,
+      8,
+      8,
+      1
+     ],
+     [
+      192,
+      245,
+      8,
+      8,
+      1
+     ],
+     [
+      224,
+      310,
+      8,
+      8,
+      0
+     ],
+     [
+      256,
+      301,
+      8,
+      8,
+      1
+     ],
+     [
+      288,
+      317,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      66,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      245,
+      8,
+      8,
+      1
+     ],
+     [
+      384,
+      252,
+      8,
+      8,
+      0
+     ],
+     [
+      416,
+      336,
+      8,
+      8,
+      0
+     ],
+     [
+      448,
+      390,
+      8,
+      8,
+      1
+     ],
+     [
+      480,
+      82,
+      8,
+      8,
+      1
+     ],
+     [
+      512,
+      344,
+      8,
+      8,
+      1
+     ],
+     [
+      544,
+      149,
+      8,
+      8,
+      0
+     ],
+     [
+      576,
+      115,
+      8,
+      8,
+      1
+     ],
+     [
+      608,
+      377,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      409,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      217,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      226,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      407,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 238,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13715
+  },
+  {
+   "seed": 239,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 74245
+  },
+  {
+   "seed": 239,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 260112,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     146
+    ],
+    [
+     [
+      0,
+      186,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      370,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      304,
+      8,
+      8,
+      0
+     ],
+     [
+      96,
+      254,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      390,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      176,
+      8,
+      8,
+      1
+     ],
+     [
+      192,
+      391,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      452,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      275,
+      8,
+      8,
+      0
+     ],
+     [
+      288,
+      272,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      363,
+      8,
+      8,
+      1
+     ],
+     [
+      352,
+      234,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      235,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      298,
+      8,
+      8,
+      0
+     ],
+     [
+      448,
+      316,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      306,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      73,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      153,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      174,
+      8,
+      8,
+      1
+     ],
+     [
+      608,
+      348,
+      8,
+      8,
+      0
+     ],
+     [
+      640,
+      94,
+      8,
+      8,
+      0
+     ],
+     [
+      672,
+      185,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      169,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      234,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 239,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15325
+  },
+  {
+   "seed": 240,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 78860
+  },
+  {
+   "seed": 240,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 253371
+  },
+  {
+   "seed": 240,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26811
+  },
+  {
+   "seed": 241,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 89753
+  },
+  {
+   "seed": 241,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 227923
+  },
+  {
+   "seed": 241,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24068
+  },
+  {
+   "seed": 242,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 81254
+  },
+  {
+   "seed": 242,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 231462
+  },
+  {
+   "seed": 242,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13003
+  },
+  {
+   "seed": 243,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 99281
+  },
+  {
+   "seed": 243,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 292144
+  },
+  {
+   "seed": 243,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 25049
+  },
+  {
+   "seed": 244,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 69419
+  },
+  {
+   "seed": 244,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 247349
+  },
+  {
+   "seed": 244,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14463
+  },
+  {
+   "seed": 245,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 67787
+  },
+  {
+   "seed": 245,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 264721
+  },
+  {
+   "seed": 245,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 22052
+  },
+  {
+   "seed": 246,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 65402
+  },
+  {
+   "seed": 246,
+   "level": 14,
+   "winnable": true,
+   "steps": 133,
+   "states": 310075
+  },
+  {
+   "seed": 246,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15890
+  },
+  {
+   "seed": 247,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 71925
+  },
+  {
+   "seed": 247,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 304214
+  },
+  {
+   "seed": 247,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18128
+  },
+  {
+   "seed": 248,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 84778
+  },
+  {
+   "seed": 248,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 255320
+  },
+  {
+   "seed": 248,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13602
+  },
+  {
+   "seed": 249,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 97005
+  },
+  {
+   "seed": 249,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 276816
+  },
+  {
+   "seed": 249,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14547
+  },
+  {
+   "seed": 250,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 57900
+  },
+  {
+   "seed": 250,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 314415
+  },
+  {
+   "seed": 250,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23872
+  },
+  {
+   "seed": 251,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 133103
+  },
+  {
+   "seed": 251,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 238518
+  },
+  {
+   "seed": 251,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24079
+  },
+  {
+   "seed": 252,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 98331
+  },
+  {
+   "seed": 252,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 303176
+  },
+  {
+   "seed": 252,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15789
+  },
+  {
+   "seed": 253,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 65049
+  },
+  {
+   "seed": 253,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 181420
+  },
+  {
+   "seed": 253,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16350
+  },
+  {
+   "seed": 254,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 71596
+  },
+  {
+   "seed": 254,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 276306
+  },
+  {
+   "seed": 254,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26849
+  },
+  {
+   "seed": 255,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 82121
+  },
+  {
+   "seed": 255,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 303495
+  },
+  {
+   "seed": 255,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17743
+  },
+  {
+   "seed": 256,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 103268
+  },
+  {
+   "seed": 256,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 315630
+  },
+  {
+   "seed": 256,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18008
+  },
+  {
+   "seed": 257,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 97780
+  },
+  {
+   "seed": 257,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 291925
+  },
+  {
+   "seed": 257,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14329
+  },
+  {
+   "seed": 258,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 80172
+  },
+  {
+   "seed": 258,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 295418
+  },
+  {
+   "seed": 258,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15633
+  },
+  {
+   "seed": 259,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 79558
+  },
+  {
+   "seed": 259,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 280266
+  },
+  {
+   "seed": 259,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16905
+  },
+  {
+   "seed": 260,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 93348
+  },
+  {
+   "seed": 260,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 229221
+  },
+  {
+   "seed": 260,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13775
+  },
+  {
+   "seed": 261,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 78755
+  },
+  {
+   "seed": 261,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 264397
+  },
+  {
+   "seed": 261,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18366
+  },
+  {
+   "seed": 262,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 77458
+  },
+  {
+   "seed": 262,
+   "level": 14,
+   "winnable": true,
+   "steps": 126,
+   "states": 242613
+  },
+  {
+   "seed": 262,
+   "level": 17,
+   "winnable": true,
+   "steps": 114,
+   "states": 26713
+  },
+  {
+   "seed": 263,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 62848
+  },
+  {
+   "seed": 263,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 280986
+  },
+  {
+   "seed": 263,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12669
+  },
+  {
+   "seed": 264,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 95544
+  },
+  {
+   "seed": 264,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 215734
+  },
+  {
+   "seed": 264,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14726
+  },
+  {
+   "seed": 265,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 127089
+  },
+  {
+   "seed": 265,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 265620
+  },
+  {
+   "seed": 265,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13121
+  },
+  {
+   "seed": 266,
+   "level": 12,
+   "winnable": true,
+   "steps": 123,
+   "states": 118790
+  },
+  {
+   "seed": 266,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 260289
+  },
+  {
+   "seed": 266,
+   "level": 17,
+   "winnable": true,
+   "steps": 119,
+   "states": 15905
+  },
+  {
+   "seed": 267,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 89273
+  },
+  {
+   "seed": 267,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 292852,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     145
+    ],
+    [
+     [
+      0,
+      219,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      324,
+      8,
+      8,
+      0
+     ],
+     [
+      64,
+      81,
+      8,
+      8,
+      0
+     ],
+     [
+      96,
+      183,
+      8,
+      8,
+      1
+     ],
+     [
+      128,
+      325,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      446,
+      8,
+      8,
+      0
+     ],
+     [
+      192,
+      114,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      415,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      208,
+      8,
+      8,
+      1
+     ],
+     [
+      288,
+      91,
+      8,
+      8,
+      0
+     ],
+     [
+      320,
+      380,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      293,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      154,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      450,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      228,
+      8,
+      8,
+      1
+     ],
+     [
+      480,
+      418,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      292,
+      8,
+      8,
+      1
+     ],
+     [
+      544,
+      405,
+      8,
+      8,
+      0
+     ],
+     [
+      576,
+      283,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      356,
+      8,
+      8,
+      0
+     ],
+     [
+      640,
+      123,
+      8,
+      8,
+      0
+     ],
+     [
+      672,
+      373,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      158,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      220,
+      8,
+      8,
+      0
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 267,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16562
+  },
+  {
+   "seed": 268,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 92326
+  },
+  {
+   "seed": 268,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 241817
+  },
+  {
+   "seed": 268,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17620
+  },
+  {
+   "seed": 269,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 71686
+  },
+  {
+   "seed": 269,
+   "level": 14,
+   "winnable": true,
+   "steps": 126,
+   "states": 301234
+  },
+  {
+   "seed": 269,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 22130
+  },
+  {
+   "seed": 270,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 71487
+  },
+  {
+   "seed": 270,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 257400
+  },
+  {
+   "seed": 270,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18098
+  },
+  {
+   "seed": 271,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 88112
+  },
+  {
+   "seed": 271,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 300820
+  },
+  {
+   "seed": 271,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13654
+  },
+  {
+   "seed": 272,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 99706
+  },
+  {
+   "seed": 272,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 259358
+  },
+  {
+   "seed": 272,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24020
+  },
+  {
+   "seed": 273,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 76561
+  },
+  {
+   "seed": 273,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 296344
+  },
+  {
+   "seed": 273,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18242
+  },
+  {
+   "seed": 274,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 74245
+  },
+  {
+   "seed": 274,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 252409
+  },
+  {
+   "seed": 274,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14574
+  },
+  {
+   "seed": 275,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 97414
+  },
+  {
+   "seed": 275,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 268240
+  },
+  {
+   "seed": 275,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12594
+  },
+  {
+   "seed": 276,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 80626
+  },
+  {
+   "seed": 276,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 200902
+  },
+  {
+   "seed": 276,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18405
+  },
+  {
+   "seed": 277,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 81748
+  },
+  {
+   "seed": 277,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 273625
+  },
+  {
+   "seed": 277,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18128
+  },
+  {
+   "seed": 278,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 118715
+  },
+  {
+   "seed": 278,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 274987
+  },
+  {
+   "seed": 278,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14461
+  },
+  {
+   "seed": 279,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 70590
+  },
+  {
+   "seed": 279,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 226951
+  },
+  {
+   "seed": 279,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16938
+  },
+  {
+   "seed": 280,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 98755
+  },
+  {
+   "seed": 280,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 238811
+  },
+  {
+   "seed": 280,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16422
+  },
+  {
+   "seed": 281,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 105204
+  },
+  {
+   "seed": 281,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 295197
+  },
+  {
+   "seed": 281,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16457
+  },
+  {
+   "seed": 282,
+   "level": 12,
+   "winnable": true,
+   "steps": 122,
+   "states": 83807
+  },
+  {
+   "seed": 282,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 276465
+  },
+  {
+   "seed": 282,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23933
+  },
+  {
+   "seed": 283,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76581
+  },
+  {
+   "seed": 283,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 315780
+  },
+  {
+   "seed": 283,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16604
+  },
+  {
+   "seed": 284,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 96635
+  },
+  {
+   "seed": 284,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 232182
+  },
+  {
+   "seed": 284,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15615
+  },
+  {
+   "seed": 285,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 62144
+  },
+  {
+   "seed": 285,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 241574
+  },
+  {
+   "seed": 285,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15983
+  },
+  {
+   "seed": 286,
+   "level": 12,
+   "winnable": true,
+   "steps": 121,
+   "states": 70048
+  },
+  {
+   "seed": 286,
+   "level": 14,
+   "winnable": true,
+   "steps": 122,
+   "states": 255891
+  },
+  {
+   "seed": 286,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23754
+  },
+  {
+   "seed": 287,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 113261
+  },
+  {
+   "seed": 287,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 291983
+  },
+  {
+   "seed": 287,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16488
+  },
+  {
+   "seed": 288,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 70696
+  },
+  {
+   "seed": 288,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 262311
+  },
+  {
+   "seed": 288,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17747
+  },
+  {
+   "seed": 289,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 114940
+  },
+  {
+   "seed": 289,
+   "level": 14,
+   "winnable": true,
+   "steps": 128,
+   "states": 261028
+  },
+  {
+   "seed": 289,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16325
+  },
+  {
+   "seed": 290,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 78164
+  },
+  {
+   "seed": 290,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 287792
+  },
+  {
+   "seed": 290,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16042
+  },
+  {
+   "seed": 291,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 67019
+  },
+  {
+   "seed": 291,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 280198
+  },
+  {
+   "seed": 291,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15225
+  },
+  {
+   "seed": 292,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 85149
+  },
+  {
+   "seed": 292,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 165527
+  },
+  {
+   "seed": 292,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15712
+  },
+  {
+   "seed": 293,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 75961
+  },
+  {
+   "seed": 293,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 276964
+  },
+  {
+   "seed": 293,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16236
+  },
+  {
+   "seed": 294,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 76089
+  },
+  {
+   "seed": 294,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 302472
+  },
+  {
+   "seed": 294,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23870
+  },
+  {
+   "seed": 295,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 95287
+  },
+  {
+   "seed": 295,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 263186
+  },
+  {
+   "seed": 295,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17024
+  },
+  {
+   "seed": 296,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 137152
+  },
+  {
+   "seed": 296,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 278044
+  },
+  {
+   "seed": 296,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14387
+  },
+  {
+   "seed": 297,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 86559
+  },
+  {
+   "seed": 297,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 259662
+  },
+  {
+   "seed": 297,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24104
+  },
+  {
+   "seed": 298,
+   "level": 12,
+   "winnable": true,
+   "steps": 125,
+   "states": 78048
+  },
+  {
+   "seed": 298,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 241073
+  },
+  {
+   "seed": 298,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 25320
+  },
+  {
+   "seed": 299,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 99311
+  },
+  {
+   "seed": 299,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 275148
+  },
+  {
+   "seed": 299,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16225
+  },
+  {
+   "seed": 300,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 78918
+  },
+  {
+   "seed": 300,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 232686
+  },
+  {
+   "seed": 300,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15815
+  },
+  {
+   "seed": 301,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 68911
+  },
+  {
+   "seed": 301,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 253720
+  },
+  {
+   "seed": 301,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16587
+  },
+  {
+   "seed": 302,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 94056
+  },
+  {
+   "seed": 302,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 280223
+  },
+  {
+   "seed": 302,
+   "level": 17,
+   "winnable": true,
+   "steps": 120,
+   "states": 17475
+  },
+  {
+   "seed": 303,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 83011
+  },
+  {
+   "seed": 303,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 231749
+  },
+  {
+   "seed": 303,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15121
+  },
+  {
+   "seed": 304,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 63816
+  },
+  {
+   "seed": 304,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 251689
+  },
+  {
+   "seed": 304,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14901
+  },
+  {
+   "seed": 305,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 92344
+  },
+  {
+   "seed": 305,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 253043
+  },
+  {
+   "seed": 305,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23836
+  },
+  {
+   "seed": 306,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 65363
+  },
+  {
+   "seed": 306,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 273114
+  },
+  {
+   "seed": 306,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17475
+  },
+  {
+   "seed": 307,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 97932
+  },
+  {
+   "seed": 307,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 278470
+  },
+  {
+   "seed": 307,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14733
+  },
+  {
+   "seed": 308,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 91659
+  },
+  {
+   "seed": 308,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 248060
+  },
+  {
+   "seed": 308,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16510
+  },
+  {
+   "seed": 309,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 94900
+  },
+  {
+   "seed": 309,
+   "level": 14,
+   "winnable": true,
+   "steps": 133,
+   "states": 273314
+  },
+  {
+   "seed": 309,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26341
+  },
+  {
+   "seed": 310,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 106916
+  },
+  {
+   "seed": 310,
+   "level": 14,
+   "winnable": true,
+   "steps": 129,
+   "states": 251593
+  },
+  {
+   "seed": 310,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24034
+  },
+  {
+   "seed": 311,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 74417
+  },
+  {
+   "seed": 311,
+   "level": 14,
+   "winnable": true,
+   "steps": 123,
+   "states": 266619
+  },
+  {
+   "seed": 311,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17606
+  },
+  {
+   "seed": 312,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 85015
+  },
+  {
+   "seed": 312,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 296147
+  },
+  {
+   "seed": 312,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23603
+  },
+  {
+   "seed": 313,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 80583
+  },
+  {
+   "seed": 313,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 172280
+  },
+  {
+   "seed": 313,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14917
+  },
+  {
+   "seed": 314,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 67463
+  },
+  {
+   "seed": 314,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 259562
+  },
+  {
+   "seed": 314,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15539
+  },
+  {
+   "seed": 315,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 94178
+  },
+  {
+   "seed": 315,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 265903
+  },
+  {
+   "seed": 315,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17636
+  },
+  {
+   "seed": 316,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 74820
+  },
+  {
+   "seed": 316,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 191203
+  },
+  {
+   "seed": 316,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14855
+  },
+  {
+   "seed": 317,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 98451
+  },
+  {
+   "seed": 317,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 251612
+  },
+  {
+   "seed": 317,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14148
+  },
+  {
+   "seed": 318,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 101457
+  },
+  {
+   "seed": 318,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 257477
+  },
+  {
+   "seed": 318,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27602
+  },
+  {
+   "seed": 319,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 115378
+  },
+  {
+   "seed": 319,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 271748
+  },
+  {
+   "seed": 319,
+   "level": 17,
+   "winnable": true,
+   "steps": 117,
+   "states": 16675
+  },
+  {
+   "seed": 320,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 80263
+  },
+  {
+   "seed": 320,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 311884
+  },
+  {
+   "seed": 320,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14696
+  },
+  {
+   "seed": 321,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 83753
+  },
+  {
+   "seed": 321,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 263765
+  },
+  {
+   "seed": 321,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16551
+  },
+  {
+   "seed": 322,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 105398
+  },
+  {
+   "seed": 322,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 271181
+  },
+  {
+   "seed": 322,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16704
+  },
+  {
+   "seed": 323,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 83712
+  },
+  {
+   "seed": 323,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 264417
+  },
+  {
+   "seed": 323,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15222
+  },
+  {
+   "seed": 324,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 111373
+  },
+  {
+   "seed": 324,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 204450
+  },
+  {
+   "seed": 324,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15506
+  },
+  {
+   "seed": 325,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 80001
+  },
+  {
+   "seed": 325,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 234867,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     243
+    ],
+    [
+     [
+      0,
+      370,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      335,
+      8,
+      8,
+      1
+     ],
+     [
+      64,
+      279,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      198,
+      8,
+      8,
+      0
+     ],
+     [
+      128,
+      172,
+      8,
+      8,
+      1
+     ],
+     [
+      160,
+      187,
+      8,
+      8,
+      1
+     ],
+     [
+      192,
+      334,
+      8,
+      8,
+      1
+     ],
+     [
+      224,
+      288,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      332,
+      8,
+      8,
+      1
+     ],
+     [
+      288,
+      255,
+      8,
+      8,
+      1
+     ],
+     [
+      320,
+      101,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      405,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      309,
+      8,
+      8,
+      1
+     ],
+     [
+      416,
+      325,
+      8,
+      8,
+      0
+     ],
+     [
+      448,
+      78,
+      8,
+      8,
+      1
+     ],
+     [
+      480,
+      429,
+      8,
+      8,
+      1
+     ],
+     [
+      512,
+      446,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      431,
+      8,
+      8,
+      1
+     ],
+     [
+      576,
+      215,
+      8,
+      8,
+      1
+     ],
+     [
+      608,
+      135,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      293,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      122,
+      8,
+      8,
+      1
+     ],
+     [
+      704,
+      292,
+      8,
+      8,
+      1
+     ],
+     [
+      736,
+      178,
+      8,
+      8,
+      1
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 325,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14073
+  },
+  {
+   "seed": 326,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 131885
+  },
+  {
+   "seed": 326,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 223928
+  },
+  {
+   "seed": 326,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17140
+  },
+  {
+   "seed": 327,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 94930
+  },
+  {
+   "seed": 327,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 246120
+  },
+  {
+   "seed": 327,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14595
+  },
+  {
+   "seed": 328,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 80916
+  },
+  {
+   "seed": 328,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 299046
+  },
+  {
+   "seed": 328,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15748
+  },
+  {
+   "seed": 329,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 74594
+  },
+  {
+   "seed": 329,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 271558
+  },
+  {
+   "seed": 329,
+   "level": 17,
+   "winnable": true,
+   "steps": 121,
+   "states": 15159
+  },
+  {
+   "seed": 330,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 71347
+  },
+  {
+   "seed": 330,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 301883
+  },
+  {
+   "seed": 330,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14790
+  },
+  {
+   "seed": 331,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 79413
+  },
+  {
+   "seed": 331,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 235429
+  },
+  {
+   "seed": 331,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14558
+  },
+  {
+   "seed": 332,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 113951
+  },
+  {
+   "seed": 332,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 240746
+  },
+  {
+   "seed": 332,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14866
+  },
+  {
+   "seed": 333,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 80522
+  },
+  {
+   "seed": 333,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 244701
+  },
+  {
+   "seed": 333,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15620
+  },
+  {
+   "seed": 334,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 95826
+  },
+  {
+   "seed": 334,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 284875
+  },
+  {
+   "seed": 334,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26608
+  },
+  {
+   "seed": 335,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 79980
+  },
+  {
+   "seed": 335,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 272046
+  },
+  {
+   "seed": 335,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16224
+  },
+  {
+   "seed": 336,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 68141
+  },
+  {
+   "seed": 336,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 255165
+  },
+  {
+   "seed": 336,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17224
+  },
+  {
+   "seed": 337,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71906
+  },
+  {
+   "seed": 337,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 227298
+  },
+  {
+   "seed": 337,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17181
+  },
+  {
+   "seed": 338,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 93104
+  },
+  {
+   "seed": 338,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 304262
+  },
+  {
+   "seed": 338,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14220
+  },
+  {
+   "seed": 339,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 72957
+  },
+  {
+   "seed": 339,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 254810
+  },
+  {
+   "seed": 339,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15093
+  },
+  {
+   "seed": 340,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 68801
+  },
+  {
+   "seed": 340,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 276948
+  },
+  {
+   "seed": 340,
+   "level": 17,
+   "winnable": true,
+   "steps": 117,
+   "states": 24605
+  },
+  {
+   "seed": 341,
+   "level": 12,
+   "winnable": true,
+   "steps": 121,
+   "states": 116594
+  },
+  {
+   "seed": 341,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 215147
+  },
+  {
+   "seed": 341,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17803
+  },
+  {
+   "seed": 342,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 99729
+  },
+  {
+   "seed": 342,
+   "level": 14,
+   "winnable": true,
+   "steps": 127,
+   "states": 270654
+  },
+  {
+   "seed": 342,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24061
+  },
+  {
+   "seed": 343,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 89694
+  },
+  {
+   "seed": 343,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 277892
+  },
+  {
+   "seed": 343,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17300
+  },
+  {
+   "seed": 344,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 109763
+  },
+  {
+   "seed": 344,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 258909
+  },
+  {
+   "seed": 344,
+   "level": 17,
+   "winnable": true,
+   "steps": 114,
+   "states": 17390
+  },
+  {
+   "seed": 345,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 69598
+  },
+  {
+   "seed": 345,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 323479
+  },
+  {
+   "seed": 345,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23959
+  },
+  {
+   "seed": 346,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 93651
+  },
+  {
+   "seed": 346,
+   "level": 14,
+   "winnable": true,
+   "steps": 122,
+   "states": 252024
+  },
+  {
+   "seed": 346,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16378
+  },
+  {
+   "seed": 347,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 83877
+  },
+  {
+   "seed": 347,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 277144
+  },
+  {
+   "seed": 347,
+   "level": 17,
+   "winnable": false,
+   "steps": null,
+   "states": 28251,
+   "data": [
+    [
+     24,
+     64
+    ],
+    [
+     724,
+     138
+    ],
+    [
+     [
+      0,
+      351,
+      768,
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      0,
+      195,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      48,
+      339,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      96,
+      273,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      144,
+      139,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      192,
+      136,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      240,
+      252,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      288,
+      157,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      336,
+      210,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      384,
+      155,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      432,
+      128,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      480,
+      222,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      528,
+      299,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      576,
+      180,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      624,
+      313,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      672,
+      345,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      720,
+      181,
+      16,
+      8,
+      1,
+      "up"
+     ]
+    ]
+   ]
+  },
+  {
+   "seed": 348,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71502
+  },
+  {
+   "seed": 348,
+   "level": 14,
+   "winnable": false,
+   "steps": null,
+   "states": 128184,
+   "data": [
+    [
+     24,
+     8
+    ],
+    [
+     724,
+     354
+    ],
+    [
+     [
+      0,
+      222,
+      8,
+      8,
+      0
+     ],
+     [
+      32,
+      111,
+      8,
+      8,
+      0
+     ],
+     [
+      64,
+      260,
+      8,
+      8,
+      1
+     ],
+     [
+      96,
+      254,
+      8,
+      8,
+      1
+     ],
+     [
+      128,
+      192,
+      8,
+      8,
+      0
+     ],
+     [
+      160,
+      212,
+      8,
+      8,
+      1
+     ],
+     [
+      192,
+      415,
+      8,
+      8,
+      0
+     ],
+     [
+      224,
+      434,
+      8,
+      8,
+      1
+     ],
+     [
+      256,
+      456,
+      8,
+      8,
+      1
+     ],
+     [
+      288,
+      423,
+      8,
+      8,
+      0
+     ],
+     [
+      320,
+      144,
+      8,
+      8,
+      0
+     ],
+     [
+      352,
+      67,
+      8,
+      8,
+      0
+     ],
+     [
+      384,
+      76,
+      8,
+      8,
+      0
+     ],
+     [
+      416,
+      309,
+      8,
+      8,
+      1
+     ],
+     [
+      448,
+      157,
+      8,
+      8,
+      0
+     ],
+     [
+      480,
+      232,
+      8,
+      8,
+      0
+     ],
+     [
+      512,
+      229,
+      8,
+      8,
+      0
+     ],
+     [
+      544,
+      389,
+      8,
+      8,
+      0
+     ],
+     [
+      576,
+      180,
+      8,
+      8,
+      0
+     ],
+     [
+      608,
+      269,
+      8,
+      8,
+      1
+     ],
+     [
+      640,
+      148,
+      8,
+      8,
+      1
+     ],
+     [
+      672,
+      348,
+      8,
+      8,
+      0
+     ],
+     [
+      704,
+      446,
+      8,
+      8,
+      0
+     ],
+     [
+      736,
+      249,
+      8,
+      8,
+      0
+     ]
+    ],
+    []
+   ]
+  },
+  {
+   "seed": 348,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23737
+  },
+  {
+   "seed": 349,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 66715
+  },
+  {
+   "seed": 349,
+   "level": 14,
+   "winnable": true,
+   "steps": 124,
+   "states": 253808
+  },
+  {
+   "seed": 349,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17222
+  },
+  {
+   "seed": 350,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 97110
+  },
+  {
+   "seed": 350,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 247299
+  },
+  {
+   "seed": 350,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24255
+  },
+  {
+   "seed": 351,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 66359
+  },
+  {
+   "seed": 351,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 260558
+  },
+  {
+   "seed": 351,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15536
+  },
+  {
+   "seed": 352,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 92876
+  },
+  {
+   "seed": 352,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 268718
+  },
+  {
+   "seed": 352,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18389
+  },
+  {
+   "seed": 353,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 109130
+  },
+  {
+   "seed": 353,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 263262
+  },
+  {
+   "seed": 353,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24131
+  },
+  {
+   "seed": 354,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 83342
+  },
+  {
+   "seed": 354,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 203168
+  },
+  {
+   "seed": 354,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16783
+  },
+  {
+   "seed": 355,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 80724
+  },
+  {
+   "seed": 355,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 273391
+  },
+  {
+   "seed": 355,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14744
+  },
+  {
+   "seed": 356,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 65956
+  },
+  {
+   "seed": 356,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 261679
+  },
+  {
+   "seed": 356,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24004
+  },
+  {
+   "seed": 357,
+   "level": 12,
+   "winnable": true,
+   "steps": 126,
+   "states": 67212
+  },
+  {
+   "seed": 357,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 241104
+  },
+  {
+   "seed": 357,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14762
+  },
+  {
+   "seed": 358,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 95900
+  },
+  {
+   "seed": 358,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 252748
+  },
+  {
+   "seed": 358,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24020
+  },
+  {
+   "seed": 359,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 113045
+  },
+  {
+   "seed": 359,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 184079
+  },
+  {
+   "seed": 359,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24291
+  },
+  {
+   "seed": 360,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 79051
+  },
+  {
+   "seed": 360,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 284853
+  },
+  {
+   "seed": 360,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15171
+  },
+  {
+   "seed": 361,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 74999
+  },
+  {
+   "seed": 361,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 284682
+  },
+  {
+   "seed": 361,
+   "level": 17,
+   "winnable": false,
+   "steps": null,
+   "states": 27935,
+   "data": [
+    [
+     24,
+     64
+    ],
+    [
+     724,
+     133
+    ],
+    [
+     [
+      0,
+      343,
+      768,
+      2,
+      true
+     ]
+    ],
+    [
+     [
+      0,
+      248,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      48,
+      344,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      96,
+      220,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      144,
+      242,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      192,
+      190,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      240,
+      172,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      288,
+      255,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      336,
+      247,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      384,
+      330,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      432,
+      167,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      480,
+      188,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      528,
+      196,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      576,
+      242,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      624,
+      252,
+      16,
+      8,
+      1,
+      "up"
+     ],
+     [
+      672,
+      140,
+      16,
+      8,
+      0,
+      "up"
+     ],
+     [
+      720,
+      189,
+      16,
+      8,
+      0,
+      "up"
+     ]
+    ]
+   ]
+  },
+  {
+   "seed": 362,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 98282
+  },
+  {
+   "seed": 362,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 243217
+  },
+  {
+   "seed": 362,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15459
+  },
+  {
+   "seed": 363,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 74712
+  },
+  {
+   "seed": 363,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 266001
+  },
+  {
+   "seed": 363,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15971
+  },
+  {
+   "seed": 364,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 64916
+  },
+  {
+   "seed": 364,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 267265
+  },
+  {
+   "seed": 364,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12424
+  },
+  {
+   "seed": 365,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 54133
+  },
+  {
+   "seed": 365,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 269026
+  },
+  {
+   "seed": 365,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16772
+  },
+  {
+   "seed": 366,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 89625
+  },
+  {
+   "seed": 366,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 242399
+  },
+  {
+   "seed": 366,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14386
+  },
+  {
+   "seed": 367,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 98506
+  },
+  {
+   "seed": 367,
+   "level": 14,
+   "winnable": true,
+   "steps": 122,
+   "states": 166578
+  },
+  {
+   "seed": 367,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13840
+  },
+  {
+   "seed": 368,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 107974
+  },
+  {
+   "seed": 368,
+   "level": 14,
+   "winnable": true,
+   "steps": 128,
+   "states": 276875
+  },
+  {
+   "seed": 368,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15752
+  },
+  {
+   "seed": 369,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 79092
+  },
+  {
+   "seed": 369,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 269711
+  },
+  {
+   "seed": 369,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14465
+  },
+  {
+   "seed": 370,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 91370
+  },
+  {
+   "seed": 370,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 279261
+  },
+  {
+   "seed": 370,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14610
+  },
+  {
+   "seed": 371,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 84929
+  },
+  {
+   "seed": 371,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 274419
+  },
+  {
+   "seed": 371,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16578
+  },
+  {
+   "seed": 372,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 94950
+  },
+  {
+   "seed": 372,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 273136
+  },
+  {
+   "seed": 372,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16428
+  },
+  {
+   "seed": 373,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 99721
+  },
+  {
+   "seed": 373,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 243089
+  },
+  {
+   "seed": 373,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24064
+  },
+  {
+   "seed": 374,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 70384
+  },
+  {
+   "seed": 374,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 260877
+  },
+  {
+   "seed": 374,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15957
+  },
+  {
+   "seed": 375,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 64171
+  },
+  {
+   "seed": 375,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 298863
+  },
+  {
+   "seed": 375,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 17391
+  },
+  {
+   "seed": 376,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 119412
+  },
+  {
+   "seed": 376,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 268002
+  },
+  {
+   "seed": 376,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13781
+  },
+  {
+   "seed": 377,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 91444
+  },
+  {
+   "seed": 377,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 275335
+  },
+  {
+   "seed": 377,
+   "level": 17,
+   "winnable": true,
+   "steps": 118,
+   "states": 26679
+  },
+  {
+   "seed": 378,
+   "level": 12,
+   "winnable": true,
+   "steps": 117,
+   "states": 55623
+  },
+  {
+   "seed": 378,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 233358
+  },
+  {
+   "seed": 378,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18152
+  },
+  {
+   "seed": 379,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 74459
+  },
+  {
+   "seed": 379,
+   "level": 14,
+   "winnable": true,
+   "steps": 117,
+   "states": 290371
+  },
+  {
+   "seed": 379,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23966
+  },
+  {
+   "seed": 380,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 108451
+  },
+  {
+   "seed": 380,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 179337
+  },
+  {
+   "seed": 380,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14666
+  },
+  {
+   "seed": 381,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 74596
+  },
+  {
+   "seed": 381,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 270092
+  },
+  {
+   "seed": 381,
+   "level": 17,
+   "winnable": true,
+   "steps": 114,
+   "states": 14503
+  },
+  {
+   "seed": 382,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 72911
+  },
+  {
+   "seed": 382,
+   "level": 14,
+   "winnable": true,
+   "steps": 128,
+   "states": 274720
+  },
+  {
+   "seed": 382,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15559
+  },
+  {
+   "seed": 383,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 101683
+  },
+  {
+   "seed": 383,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 303935
+  },
+  {
+   "seed": 383,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 18228
+  },
+  {
+   "seed": 384,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 96429
+  },
+  {
+   "seed": 384,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 269242
+  },
+  {
+   "seed": 384,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15315
+  },
+  {
+   "seed": 385,
+   "level": 12,
+   "winnable": true,
+   "steps": 119,
+   "states": 102247
+  },
+  {
+   "seed": 385,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 287227
+  },
+  {
+   "seed": 385,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14066
+  },
+  {
+   "seed": 386,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 144243
+  },
+  {
+   "seed": 386,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 231836
+  },
+  {
+   "seed": 386,
+   "level": 17,
+   "winnable": true,
+   "steps": 118,
+   "states": 18267
+  },
+  {
+   "seed": 387,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 81364
+  },
+  {
+   "seed": 387,
+   "level": 14,
+   "winnable": true,
+   "steps": 115,
+   "states": 300890
+  },
+  {
+   "seed": 387,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 13813
+  },
+  {
+   "seed": 388,
+   "level": 12,
+   "winnable": true,
+   "steps": 115,
+   "states": 117002
+  },
+  {
+   "seed": 388,
+   "level": 14,
+   "winnable": true,
+   "steps": 118,
+   "states": 287147
+  },
+  {
+   "seed": 388,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15753
+  },
+  {
+   "seed": 389,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 106624
+  },
+  {
+   "seed": 389,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 252663
+  },
+  {
+   "seed": 389,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15354
+  },
+  {
+   "seed": 390,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 71719
+  },
+  {
+   "seed": 390,
+   "level": 14,
+   "winnable": true,
+   "steps": 114,
+   "states": 299869
+  },
+  {
+   "seed": 390,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16715
+  },
+  {
+   "seed": 391,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 95289
+  },
+  {
+   "seed": 391,
+   "level": 14,
+   "winnable": true,
+   "steps": 116,
+   "states": 269642
+  },
+  {
+   "seed": 391,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16284
+  },
+  {
+   "seed": 392,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 76495
+  },
+  {
+   "seed": 392,
+   "level": 14,
+   "winnable": true,
+   "steps": 120,
+   "states": 293220
+  },
+  {
+   "seed": 392,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 26775
+  },
+  {
+   "seed": 393,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 74649
+  },
+  {
+   "seed": 393,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 293466
+  },
+  {
+   "seed": 393,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 14902
+  },
+  {
+   "seed": 394,
+   "level": 12,
+   "winnable": true,
+   "steps": 116,
+   "states": 61308
+  },
+  {
+   "seed": 394,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 213802
+  },
+  {
+   "seed": 394,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 16344
+  },
+  {
+   "seed": 395,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 83981
+  },
+  {
+   "seed": 395,
+   "level": 14,
+   "winnable": true,
+   "steps": 119,
+   "states": 259476
+  },
+  {
+   "seed": 395,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 23661
+  },
+  {
+   "seed": 396,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 98779
+  },
+  {
+   "seed": 396,
+   "level": 14,
+   "winnable": true,
+   "steps": 136,
+   "states": 272317
+  },
+  {
+   "seed": 396,
+   "level": 17,
+   "winnable": true,
+   "steps": 115,
+   "states": 16252
+  },
+  {
+   "seed": 397,
+   "level": 12,
+   "winnable": true,
+   "steps": 120,
+   "states": 76936
+  },
+  {
+   "seed": 397,
+   "level": 14,
+   "winnable": true,
+   "steps": 121,
+   "states": 282968
+  },
+  {
+   "seed": 397,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 15753
+  },
+  {
+   "seed": 398,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 97125
+  },
+  {
+   "seed": 398,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 253771
+  },
+  {
+   "seed": 398,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 24169
+  },
+  {
+   "seed": 399,
+   "level": 12,
+   "winnable": true,
+   "steps": 118,
+   "states": 74560
+  },
+  {
+   "seed": 399,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 308831
+  },
+  {
+   "seed": 399,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 27082
+  },
+  {
+   "seed": 400,
+   "level": 12,
+   "winnable": true,
+   "steps": 114,
+   "states": 73634
+  },
+  {
+   "seed": 400,
+   "level": 14,
+   "winnable": true,
+   "steps": 113,
+   "states": 293816
+  },
+  {
+   "seed": 400,
+   "level": 17,
+   "winnable": true,
+   "steps": 113,
+   "states": 12993
+  }
+ ]
+}

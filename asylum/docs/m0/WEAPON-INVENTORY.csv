@@ -1,0 +1,18 @@
+plweapontype,map_tile,family,pickup_message (SDL player.c weaponcheck),pickup_score,projectile_speed_px,fire_interval_frames,projectile_flags (SDL),notes,confidence
+0,-,none,-,-,-,-,-,player starts unarmed; arms drawn by plotarms(),transcribed from SDL
+1,96,mini-gun,Standard Mini-Gun,1000,8,4,64*PROJ_TTL,single stream; vertical spread (random()&0xff)-0x7f per shot,transcribed from SDL
+2,97,mini-gun,Mini-Gun with spray,1000,8,4,4*PROJ_TTL|SPLIT,,transcribed from SDL
+3,98,mini-gun,Five Stream Gun,1000,8,4,4*PROJ_TTL|SPLIT|FIVEWAY,,transcribed from SDL
+4,99,mini-gun,Fast 5 way - zap those nasties!,1000,8,4,4*PROJ_TTL|SPLIT|FIVEWAY|SLOWSPLIT,,transcribed from SDL
+5,100,mini-gun,A weird one!,2000,2 (speed>>2),4,20*PROJ_TTL|SPLIT|SLOWSPLIT|WEIRDSPLIT,projectile.c line 120 carries a port comment 'hack better than original',transcribed from SDL; port deviation flagged
+6,101,mini-gun,Three Way Blitzer,2000,8,4,4*PROJ_TTL|SPLIT|EXPLO,,transcribed from SDL
+7,102,mini-gun,Blitzing Five Way - Lets Party,2000,8,4,4*PROJ_TTL|SPLIT|FIVEWAY|EXPLO,maze.c draws tiles 97-102 with the tile-97 sprite,transcribed from SDL
+8,103,mini-gun,MegaBlam 5000 Mini-Gun!!!!,4000,-,blamctr 128,blamfire() area weapon,_mpmgblamno; Rave sample on pickup,transcribed from SDL
+9,104,rocket,Standard Rocket Launcher,1000,2,12,rocket table (sine path),rocket path table built with sin() in SDL init_rockettab(); D2 builds its own table (to compare),transcribed from SDL
+10,105,rocket,Twin Rocket Launcher,1000,2,12,8*PROJ_TTL|SPLIT|ROCK_DIVIDE,,transcribed from SDL
+11,106,rocket,Quad Launcher - Open Fire!,1000,2,12,8*PROJ_TTL|SPLIT|ROCK_DIVIDE|ROCK_REDIVIDE,,transcribed from SDL
+12,107,rocket,Launcher with starburst,1000,2,12,20*PROJ_TTL|SPLIT|PROJ_ROCKET|ROCK_BURST,,transcribed from SDL
+13,108,rocket,Twin rockets with starburst - let's see some fireworks!,2000,2,12,14*PROJ_TTL|SPLIT|PROJ_ROCKET|ROCK_DIVIDE|ROCK_BURST,,transcribed from SDL
+14,109,rocket,Quad Launcher with starburst! Arrgghhhh!!!!,2000,2,12,8*PROJ_TTL|SPLIT|PROJ_ROCKET|ROCK_DIVIDE|ROCK_REDIVIDE|ROCK_BURST,,transcribed from SDL
+15,110,rocket,A Pot Pourri Rocket Launcher - mix and match!,2000,2,12,random()&7 picks one of the rocket kinds per shot,,transcribed from SDL
+16,111,rocket,MegaBlam Rocket Launcher!!!!  Six Shots Only!,4000,-,-,rocketblam() with rocketblamctr 5,drops back to plweapontype 9 when rocketblamctr runs out,transcribed from SDL

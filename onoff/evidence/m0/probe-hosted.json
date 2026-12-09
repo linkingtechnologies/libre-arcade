@@ -1,0 +1,84 @@
+{
+ "title_at_load": true,
+ "enter_starts_level1": {
+  "game": true,
+  "level": "0",
+  "deaths": "0",
+  "x": 24,
+  "y": 240
+ },
+ "controls_screen": {
+  "opened": true,
+  "back_to_title": true
+ },
+ "editor_opened": true,
+ "editor_shift_click": {
+  "bars_drawn_before": 1,
+  "bars_drawn_after": 0,
+  "exported_after_removal_and_two_new": [
+   [
+    100,
+    300
+   ],
+   [
+    500,
+    300
+   ],
+   [
+    [
+     84,
+     361,
+     362,
+     48,
+     1
+    ],
+    [
+     0,
+     0,
+     48,
+     48,
+     1
+    ],
+    [
+     0,
+     0,
+     48,
+     48,
+     1
+    ]
+   ],
+   [
+    [
+     446,
+     401,
+     176,
+     8,
+     1,
+     "up"
+    ]
+   ]
+  ],
+  "note": "the sample level has one bar [84,361,362,48,1]; it was shift-clicked away, then two new bars were added with p"
+ },
+ "exported_level_plays": true,
+ "esc_hint_visible": true,
+ "gamepad_present_at_load_walks_px": 120,
+ "gamepad_connected_later_walks_px": 0,
+ "gamepad_button1_toggles": true,
+ "gamepad_button0_jumps": true,
+ "realtime_http": {
+  "stateAtLoad": "suspended",
+  "stateAfterTrustedKeys": "running",
+  "gameVisibleAfterEnter": true,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ "realtime_file": {
+  "stateAtLoad": "suspended",
+  "stateAfterTrustedKeys": "running",
+  "gameVisibleAfterEnter": true,
+  "errors": []
+ },
+ "virtual_init_length": 1980
+}

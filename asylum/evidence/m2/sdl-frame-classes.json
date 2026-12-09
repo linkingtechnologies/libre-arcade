@@ -1,0 +1,58 @@
+{
+ "generated": "tools/m2/classify-frames.mjs",
+ "frames": [
+  {
+   "run": "tour-ego",
+   "framectr": 729,
+   "flip": 889,
+   "total": 3555,
+   "rounding": 2699,
+   "strengthBar": 617,
+   "areas": [
+    {
+     "pixels": 239,
+     "box": {
+      "x0": 270,
+      "y0": 70,
+      "x1": 296,
+      "y1": 82
+     },
+     "overlaps": [
+      "alien slot 0 type 18"
+     ]
+    }
+   ]
+  },
+  {
+   "run": "psyche",
+   "framectr": 231,
+   "flip": 389,
+   "total": 1408,
+   "rounding": 804,
+   "strengthBar": 604,
+   "areas": []
+  },
+  {
+   "run": "id",
+   "framectr": 231,
+   "flip": 389,
+   "total": 40523,
+   "rounding": 798,
+   "strengthBar": 605,
+   "areas": [
+    {
+     "pixels": 39120,
+     "box": {
+      "x0": 16,
+      "y0": 8,
+      "x1": 303,
+      "y1": 199
+     },
+     "overlaps": [
+      "player"
+     ]
+    }
+   ]
+  }
+ ]
+}

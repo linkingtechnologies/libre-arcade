@@ -1,0 +1,273 @@
+{
+  "game": "Asylum (Andy Southgate, Acorn Archimedes, 1994)",
+  "milestone": "M0.10",
+  "generated_by": "tools/m0/source-manifest.mjs",
+  "acquisition_note": "The owner downloaded the archives from http://asylum.acornarcade.com/a_download.php (fan site, online since 2002-12-11). Checked on 2026-12-08: the site files/asylumsrc.zip and files/asy201.zip, downloaded with the owner approval, have the same SHA-256 as A and C; D (383,731 bytes) differs in size from files/asy202.zip (375,437, not downloaded) and contains 2006-2008 material, so its origin is unknown. B is not hosted on that site. See docs/m0/HISTORICAL-PROVENANCE.md.",
+  "archives": [
+    {
+      "id": "A",
+      "role": "author source archive",
+      "path": "reference/original-source/asylumsrc.zip",
+      "listing": "evidence/m0/archive-listings/asylumsrc.zip.json",
+      "redistributable": true,
+      "licence": "Public domain, AsylumSrc/ReadMe: \"All content placed in the Public Domain by Andy Southgate 2002.\" Not CC0.",
+      "committed": true,
+      "present": true,
+      "bytes": 2387009,
+      "sha256": "80cad5b99bf9037e68b73e4bec7954b0e2a4fb62d8ebc3b25977e313ee86668d",
+      "listing_sha256": "80cad5b99bf9037e68b73e4bec7954b0e2a4fb62d8ebc3b25977e313ee86668d",
+      "members": 599
+    },
+    {
+      "id": "B",
+      "role": "SDL Asylum 0.3.2, C port by Hugh Robinson (equals Git f7b59d1 of https://github.com/M-HT/asylum, apart from the prebuilt binary)",
+      "path": "reference/sdl-0.3.2/asylum-0.3.2.tar.gz",
+      "listing": "evidence/m0/archive-listings/asylum-0.3.2.tar.gz.json",
+      "redistributable": true,
+      "licence": "GPL-3.0-or-later (11 .c files and asylum.h); GPL-3.0 (asylum_haiku.c, asylum_win.c, asylum_os.h, no header); data files public domain",
+      "committed": true,
+      "present": true,
+      "bytes": 462671,
+      "sha256": "94c5bc7de89f185cbc0ac7a4add21e890ca9680a6d01c21841aae69c4b9e724f",
+      "listing_sha256": "94c5bc7de89f185cbc0ac7a4add21e890ca9680a6d01c21841aae69c4b9e724f",
+      "members": 96
+    },
+    {
+      "id": "C",
+      "role": "Acorn release 2.01",
+      "path": "reference/original-acorn-2.01/Asylum 2.01 (2002)(Andy Southgate).zip",
+      "listing": "evidence/m0/archive-listings/Asylum-2.01.zip.json",
+      "redistributable": false,
+      "licence": "103 of 112 files byte-identical to archive A (public domain); 9 launcher files not covered",
+      "committed": false,
+      "present": true,
+      "bytes": 375453,
+      "sha256": "5494eac15c5019f767be79ed3b69d317a3d45627fb66fe7d8fdfe7ff91f3f97d",
+      "listing_sha256": "5494eac15c5019f767be79ed3b69d317a3d45627fb66fe7d8fdfe7ff91f3f97d",
+      "members": 125
+    },
+    {
+      "id": "D",
+      "role": "Acorn release 2.02",
+      "path": "reference/original-acorn-2.02/Asylum 2.02 (2002)(Andy Southgate).zip",
+      "listing": "evidence/m0/archive-listings/Asylum-2.02.zip.json",
+      "redistributable": false,
+      "licence": "97 of 113 files byte-identical to archive A; 2006 level cells, 2002-12-14 FastSpr and launcher files not covered",
+      "committed": false,
+      "present": true,
+      "bytes": 383731,
+      "sha256": "cdd6b305e8e7369e10ddf87963ae0e7278954ee900722e09136cbb41fc485046",
+      "listing_sha256": "cdd6b305e8e7369e10ddf87963ae0e7278954ee900722e09136cbb41fc485046",
+      "members": 125
+    }
+  ],
+  "nested": [
+    {
+      "id": "D1",
+      "inside": "D",
+      "member": "alllevs",
+      "riscos_filetype": "DDC",
+      "listing": "evidence/m0/archive-listings/Asylum-2.02-alllevs.zip.json",
+      "sha256": "1d681570a0566262c1b2686e986917ccb12b470a07796632f366e37c3b96b779",
+      "bytes": 12854,
+      "redistributable": false,
+      "note": "Psyche cells 2,3,4,5,8 and Id cells 2,8, all 2006, author unknown"
+    }
+  ],
+  "reference_layout": {
+    "reference/original-source/": "archive A, frozen, committed",
+    "reference/sdl-0.3.2/": "archive B, frozen, committed",
+    "reference/original-acorn-2.01/": "archive C, local only (.gitignore)",
+    "reference/original-acorn-2.02/": "archive D, local only (.gitignore)",
+    "reference/later-ports/": "reserved, local only (.gitignore); M-HT and GMH clones live outside the repository",
+    "reference/documentation/": "reserved, empty"
+  },
+  "forks_consulted": [
+    {
+      "name": "M-HT",
+      "url": "https://github.com/M-HT/asylum",
+      "head": "5bacb53819dba3968c5c68421ee5cce7e33dd9f9",
+      "head_date": "2024-03-28",
+      "commits": 41
+    },
+    {
+      "name": "GMH",
+      "url": "https://github.com/GMH-Code/Asylum",
+      "head": "8f8108cf3cc8fba47dcf5d0c0f8944ec84d6cd0e",
+      "head_date": "2025-02-25",
+      "commits": 27
+    }
+  ],
+  "tools": [
+    {
+      "path": "tools/m0/archive-manifest.mjs",
+      "sha256": "f0938024168e7e14b0cd22886350ebd8bb628df9ec83b594f0cf138d597bb988"
+    },
+    {
+      "path": "tools/m0/asset-inventory.mjs",
+      "sha256": "983f9664f16b3e0aeebcb0190c3304e9aea5cbfb9989d927fd33f2dea7c0a096"
+    },
+    {
+      "path": "tools/m0/asset-provenance.mjs",
+      "sha256": "3a9dde7d33596c594232abbebd03b9b5f96d1ba378fa9f127285d377a0d985b1"
+    },
+    {
+      "path": "tools/m0/bbc-detokenize.mjs",
+      "sha256": "c5de098a5d4fe774ac684fa09c1768c6724fda499f455d34232bf392ba29f8d1"
+    },
+    {
+      "path": "tools/m0/bmp-to-png.mjs",
+      "sha256": "80bee57d4f16ffad8541ff95410462d6a3a3fcd61c1600c8871236d4e0db060f"
+    },
+    {
+      "path": "tools/m0/content-inventory.mjs",
+      "sha256": "e4328808e0822af1084482f55cd3ddf81a622d355520a100a1decece71bf427f"
+    },
+    {
+      "path": "tools/m0/hammer.mjs",
+      "sha256": "0b71f418d5fff1951120035c1f5e8aee23a3fdc7111c13242d707547d3025022"
+    },
+    {
+      "path": "tools/m0/oracle/build-deps.sh",
+      "sha256": "2e2f51697f59907fe848922652e27815150306655ab7155ddc4f9007ae897d99"
+    },
+    {
+      "path": "tools/m0/oracle/build-sdl.sh",
+      "sha256": "c9a3aaabe843f5470e9a4c1c23d170634f8e98992f0c27a296cf895390e32b32"
+    },
+    {
+      "path": "tools/m0/oracle/gl-stub.c",
+      "sha256": "f32c4fe1128ec2697138e8c0b0d9e6088ccaf6d6530fb49615620b71cdce24f1"
+    },
+    {
+      "path": "tools/m0/oracle/run-all.sh",
+      "sha256": "c0a7a494aa92b6593bcc831841bc29b9718ea8665dbb2204cb44948bc93d806e"
+    },
+    {
+      "path": "tools/m0/oracle/run-sdl.sh",
+      "sha256": "cb0563e6fb84aafe688916e6b3d23e51aea227e1b088c73047a239f30ee901fb"
+    },
+    {
+      "path": "tools/m0/oracle/scenarios/physics-ego.txt",
+      "sha256": "4fc34f079496bd77a40597b39c93aa5857912acc5ce7927d0b589adf05b13d08"
+    },
+    {
+      "path": "tools/m0/oracle/scenarios/tour-ego.txt",
+      "sha256": "797879b178fb84acbc0e4493afe34362d5f98dd4920821e85ae53dae06285ad2"
+    },
+    {
+      "path": "tools/m0/oracle/scenarios/zone-start.txt",
+      "sha256": "da98ce4ad6958abd08b6585973cc7d74b06fc130324795f6c5c146c8fadf7a71"
+    },
+    {
+      "path": "tools/m0/oracle/shim.c",
+      "sha256": "bdf641d47f596b6e33227d60dc0d51872330250bd2169af933cc8042d02fa672"
+    },
+    {
+      "path": "tools/m0/source-manifest.mjs",
+      "sha256": "23810f3e9d2a3aea00bad953f3cf2db3f0a9b9040ce37a1f1b82f8cc6ed98faf"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "evidence/m0/archive-listings/Asylum-2.01.zip.json",
+      "sha256": "e2fdb7cb0373a819d7148ed0b03c7fcabfb745345335f7cac3f77f1e0337cdfb"
+    },
+    {
+      "path": "evidence/m0/archive-listings/Asylum-2.02-alllevs.zip.json",
+      "sha256": "063019b211afd6229445304e186606221df62d5bf676c328a4efdb414c8a326a"
+    },
+    {
+      "path": "evidence/m0/archive-listings/Asylum-2.02.zip.json",
+      "sha256": "160b8756fbc0352d114aaf656498176d0fa8c2c664dbf45894354d436dd9b53e"
+    },
+    {
+      "path": "evidence/m0/archive-listings/asylum-0.3.2.tar.gz.json",
+      "sha256": "3b48cf4032377529a044ee4c9fb54d7fb48227e50856f4e8692f029dc591a8f6"
+    },
+    {
+      "path": "evidence/m0/archive-listings/asylumsrc.zip.json",
+      "sha256": "58a1bd933df7bb73854c4f75853badf419d90be2d972576e419834efb301aff7"
+    },
+    {
+      "path": "evidence/m0/content-inventory.json",
+      "sha256": "8b6ee39dab61b7960f3994aecb80e2f1e5fe245bb467c9a9a2fc9ee203603293"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/build.log",
+      "sha256": "bd3593b0305997bbd5fbd22640461af8db892054b0251fc4a1c6a2724cb03082"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/01-loading.png",
+      "sha256": "ffa68e13f9c6c8925e032fe234b5ec3c1ab2ddddc8fe20913ef1ace463f6cf8c"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/02-prelude.png",
+      "sha256": "7bb8084f066ed80e3f121c50b5ad7a33ab1cb5807501752ec3c239e819b270e0"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/03-options-menu.png",
+      "sha256": "6eb0019d3bd5b9c6acae9d336bbfb1d1b9e4c49297c3614b9e9ac45008f63a2a"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/04-zone-menu.png",
+      "sha256": "ab38ebb2bcee8a58bf0e9fe8bd3e987c19a34166b65605bc100cacc1e5cf33b2"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/05-ego-lets-go.png",
+      "sha256": "89fa1ce99f6740a88526507f73354b54911d21e01530b45f483bedc2226a4176"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/06-ego-in-play.png",
+      "sha256": "ac2dd9d82f6f3183a6f274cc46655670da88b2240be2a6645ca23a34b765ea9f"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/07-pause-menu.png",
+      "sha256": "5d5a6e28a4734574daa6ff51aa7c665869f75cea8cbb8a07a2580f62a111f3ee"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/08-psyche-in-play.png",
+      "sha256": "78342bd599cc30608932984ab5743990ad90c7551d31472ae5066fbaf8133f0f"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/09-id-in-play.png",
+      "sha256": "a2c567dac026ac823830b95d06e7fa46736f608e0a5a61b4f5b3d1d37e5e3a58"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/frames/bmp-sha256.txt",
+      "sha256": "3b938009d16bf259c1a531c5b659e7a5757295ddd6b81dfcd4300e24391ccd57"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/id.stderr.txt",
+      "sha256": "6135ac355ab4a839ffb9452637d694b481c7b732c36bc3f9452d316f52f5e58f"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/id.tsv",
+      "sha256": "c8063801024b9448ce5f042c9e5d7ba2089ce2c08b190011087dffb78d62f7f1"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/physics-ego.stderr.txt",
+      "sha256": "61e1947f864357c597744f6273c43f026ef7fa7db004b191cfea1669c84fd487"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/physics-ego.tsv",
+      "sha256": "23171b5a184275b66b89c610c34e6f730a708c1c9b8739f781ab67c4df65fc61"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/psyche.stderr.txt",
+      "sha256": "d0e4bcc8c226bbe4d452bc3cafd90f8d9d07888940441d1f3117cb22d19011f5"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/psyche.tsv",
+      "sha256": "2db652965820c99247859cea6677830011f25ce7d1f2ae662d1686771380bc58"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/tour-ego.stderr.txt",
+      "sha256": "b7ce39d19f65206acaa75dc291957ba613014ae168762bbefb4a12ec4c7250d8"
+    },
+    {
+      "path": "evidence/m0/sdl-0.3.2/traces/tour-ego.tsv",
+      "sha256": "d25376f88090f46409b6abcb50ba7b2fb89ca7b71909ee0b1de6f62933510c66"
+    }
+  ]
+}

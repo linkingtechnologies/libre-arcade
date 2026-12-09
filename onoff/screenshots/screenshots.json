@@ -1,0 +1,32 @@
+[
+  {
+    "name": "01-in-play",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  },
+  {
+    "name": "02-in-play-walking",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  },
+  {
+    "name": "03-title",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  },
+  {
+    "name": "04-editor",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  },
+  {
+    "name": "05-mobile",
+    "width": 390,
+    "height": 844,
+    "touch": true
+  }
+]

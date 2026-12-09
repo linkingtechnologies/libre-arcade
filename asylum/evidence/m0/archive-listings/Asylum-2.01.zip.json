@@ -1,0 +1,2494 @@
+{
+  "archive": "Asylum 2.01 (2002)(Andy Southgate).zip",
+  "bytes": 375453,
+  "sha256": "5494eac15c5019f767be79ed3b69d317a3d45627fb66fe7d8fdfe7ff91f3f97d",
+  "entries": [
+    {
+      "name": "AsyNu/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:14",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a8b2",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:13.140Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:14",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a8b5",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:13.170Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/!Asylum",
+      "dir": false,
+      "method": 8,
+      "size": 36636,
+      "compressed": 14273,
+      "crc32": "382021f3",
+      "dos_time": "2002-11-30 15:53:12",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffff84b",
+        "exec": "0x9d907c74",
+        "attr": "0x00000003",
+        "filetype": "FF8",
+        "stamped": true,
+        "riscos_time": "2002-11-30T15:53:11.560Z"
+      },
+      "sha256": "4ff97d54cd552dfcecdda2ffbdb2e51151dacf0dcb0045d50cb0597c2d820f2a"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:14",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a8c0",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:13.280Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/!Boot",
+      "dir": false,
+      "method": 8,
+      "size": 158,
+      "compressed": 114,
+      "crc32": "3bcf7917",
+      "dos_time": "1993-08-26 15:59:20",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xcf601254",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-08-26T15:59:19.880Z"
+      },
+      "sha256": "98b726f175e793a84bd4761ccf3e3a04ccd4ac8fb61358a60b31db134b2c86d3"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/!Help",
+      "dir": false,
+      "method": 8,
+      "size": 218,
+      "compressed": 155,
+      "crc32": "734ccb2e",
+      "dos_time": "1993-10-25 21:47:08",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffff44",
+        "exec": "0xee661179",
+        "attr": "0x00000003",
+        "filetype": "FFF",
+        "stamped": true,
+        "riscos_time": "1993-10-25T21:47:06.810Z"
+      },
+      "sha256": "1362af915873c5122b856f1ac730510e648a8aa184a26d140cd943b8e5e0421e"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/!Run",
+      "dir": false,
+      "method": 8,
+      "size": 178,
+      "compressed": 141,
+      "crc32": "6f62a817",
+      "dos_time": "1993-08-26 15:59:38",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xcf601921",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-08-26T15:59:37.290Z"
+      },
+      "sha256": "25150e99c6c762fa66c5cba7c80954a5f032aa10b4aaea642a88467be2a23516"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/!Sprites",
+      "dir": false,
+      "method": 8,
+      "size": 396,
+      "compressed": 188,
+      "crc32": "6b6c5f82",
+      "dos_time": "1993-08-26 16:00:40",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffff944",
+        "exec": "0xcf603149",
+        "attr": "0x00000003",
+        "filetype": "FF9",
+        "stamped": true,
+        "riscos_time": "1993-08-26T16:00:39.130Z"
+      },
+      "sha256": "d98fbb93410b0738ba454e6291ab07fbd6d4652c76dd7c694e2c6adbf764bc36"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Backfile",
+      "dir": false,
+      "method": 0,
+      "size": 428,
+      "compressed": 428,
+      "crc32": "0355319a",
+      "dos_time": "1994-11-17 18:06:04",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6222c84",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:06:03.560Z"
+      },
+      "sha256": "f7d7ca33dfacd94af859efd25a24131d5c4d9f12bb7456a4102bdae0ad0c4d95"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Brain",
+      "dir": false,
+      "method": 8,
+      "size": 18287,
+      "compressed": 16370,
+      "crc32": "90660ac6",
+      "dos_time": "1994-11-17 18:15:04",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb622ffb5",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:15:04.210Z"
+      },
+      "sha256": "ae6c48465e016d674015a4b315bd8d0582d38803c137f3de6f7cf8a8359b3e13"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/FSPAliens",
+      "dir": false,
+      "method": 8,
+      "size": 2866,
+      "compressed": 2402,
+      "crc32": "5c3b112b",
+      "dos_time": "1994-11-17 18:01:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621c205",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:01:30.930Z"
+      },
+      "sha256": "bb3f400c3e5351d8cc6b8ec68a9e12ff65301784e6ada68286879e99f3f06c14"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/FSPBlocks",
+      "dir": false,
+      "method": 8,
+      "size": 26145,
+      "compressed": 19024,
+      "crc32": "24dda03c",
+      "dos_time": "1994-11-17 18:01:04",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621b710",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:01:02.880Z"
+      },
+      "sha256": "82571fa32d2b98c272ee9f20694be2c90705f82a7d7cfb582f49623ba1416da2"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/HighScores",
+      "dir": false,
+      "method": 8,
+      "size": 66,
+      "compressed": 14,
+      "crc32": "f89a40f2",
+      "dos_time": "1995-01-30 20:32:50",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xdc4b780e",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1995-01-30T20:32:48.780Z"
+      },
+      "sha256": "414d4821c4f4337b1ac3071738d9f89ce77702ea665cd742d5c2800731365481"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Music1",
+      "dir": false,
+      "method": 8,
+      "size": 6528,
+      "compressed": 1131,
+      "crc32": "9165bad2",
+      "dos_time": "1993-08-07 11:21:28",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xc57dbf49",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-08-07T11:21:26.490Z"
+      },
+      "sha256": "a177bf0736844b484f2c9c3d1858a58474f1c115f03519e85846f0b081281df9"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Music2",
+      "dir": false,
+      "method": 8,
+      "size": 4956,
+      "compressed": 565,
+      "crc32": "3071d6c3",
+      "dos_time": "1993-08-06 18:12:04",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xc51f815d",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-08-06T18:12:04.130Z"
+      },
+      "sha256": "16adbc4c3da78a87408bcb2d8aba5554275326720acb3ef942e6d6ed2527fe08"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:14",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a8ea",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:13.700Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/Backfile",
+      "dir": false,
+      "method": 0,
+      "size": 429,
+      "compressed": 429,
+      "crc32": "6c591b39",
+      "dos_time": "1994-11-17 18:05:50",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6222730",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:05:49.920Z"
+      },
+      "sha256": "f3a8b8deadbc8cb11d999f14e8fdae418291c0212a127a69d357074c56fcb681"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell1",
+      "dir": false,
+      "method": 0,
+      "size": 347,
+      "compressed": 347,
+      "crc32": "db14a1b9",
+      "dos_time": "1994-11-17 18:03:26",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621eecb",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:03:25.550Z"
+      },
+      "sha256": "5012abaf49ece3a3c150922d81bba11bd7e181699495325892b82a275b569f1e"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell2",
+      "dir": false,
+      "method": 8,
+      "size": 1060,
+      "compressed": 1050,
+      "crc32": "6cdb7bdc",
+      "dos_time": "1994-11-17 18:03:36",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621f255",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:03:34.610Z"
+      },
+      "sha256": "2a3f8c35f5c109ac3521c44edcc90225b08f5f193be18963ce96e79c526f3111"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell3",
+      "dir": false,
+      "method": 0,
+      "size": 250,
+      "compressed": 250,
+      "crc32": "b38110f7",
+      "dos_time": "1994-11-17 18:03:36",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621f2c5",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:03:35.730Z"
+      },
+      "sha256": "b82d21d865bf7f47c1fc87b07ae3901fee245d728987b6495eed4ffa02f93873"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell4",
+      "dir": false,
+      "method": 0,
+      "size": 375,
+      "compressed": 375,
+      "crc32": "e5bd058d",
+      "dos_time": "1994-11-17 18:03:38",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621f37a",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:03:37.540Z"
+      },
+      "sha256": "c69b157758f96c973ca2a63b18da3b4d465998261944dceddbf8458f2cd55cc9"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell5",
+      "dir": false,
+      "method": 0,
+      "size": 410,
+      "compressed": 410,
+      "crc32": "1b138591",
+      "dos_time": "1994-11-17 18:03:42",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621f496",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:03:40.380Z"
+      },
+      "sha256": "53fc8803e3ffe003edeec234180b00103dc2003cbd67105750f6593181d0c5aa"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell6",
+      "dir": false,
+      "method": 8,
+      "size": 2702,
+      "compressed": 2450,
+      "crc32": "40987304",
+      "dos_time": "1994-11-17 18:04:10",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb621ffad",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:04:08.770Z"
+      },
+      "sha256": "94ed40783477a7d2cc240039c1a9ff2d2fe41a2477cdc85bd7748f3c52d0a381"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell7",
+      "dir": false,
+      "method": 8,
+      "size": 373,
+      "compressed": 372,
+      "crc32": "27640a3d",
+      "dos_time": "1994-11-17 18:04:12",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb622007a",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:04:10.820Z"
+      },
+      "sha256": "b0964249c8b3a4c654e12da88f365767968fb4ae2c5872dfce092f24123869cf"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Ego/Neurons/cell8",
+      "dir": false,
+      "method": 8,
+      "size": 850,
+      "compressed": 793,
+      "crc32": "ff78228b",
+      "dos_time": "1994-11-17 18:04:18",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6220362",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T18:04:18.260Z"
+      },
+      "sha256": "98d6069fa425857d140880b8a4a35eaa5ec5e772789ec315c115e48eadb4573c"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Help",
+      "dir": false,
+      "method": 8,
+      "size": 252,
+      "compressed": 158,
+      "crc32": "dc3d7b69",
+      "dos_time": "1993-11-10 22:54:14",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xf6a9969b",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-11-10T22:54:14.030Z"
+      },
+      "sha256": "2b326ea1b01dde7e93aa9873b73e756df3718e2bcfb9dce7c0efbf3b258ec7f9"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:14",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a904",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:13.960Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/!Boot",
+      "dir": false,
+      "method": 8,
+      "size": 155,
+      "compressed": 112,
+      "crc32": "174ce51e",
+      "dos_time": "1993-11-10 15:47:54",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xf6828e1e",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-11-10T15:47:53.260Z"
+      },
+      "sha256": "d6001c0383c38e61863f0fc63e81a6aa0b29799ecf7e51540e0a903e00aadbf7"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/!Help",
+      "dir": false,
+      "method": 8,
+      "size": 218,
+      "compressed": 155,
+      "crc32": "734ccb2e",
+      "dos_time": "1993-10-25 21:47:08",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffff44",
+        "exec": "0xee661179",
+        "attr": "0x00000003",
+        "filetype": "FFF",
+        "stamped": true,
+        "riscos_time": "1993-10-25T21:47:06.810Z"
+      },
+      "sha256": "1362af915873c5122b856f1ac730510e648a8aa184a26d140cd943b8e5e0421e"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/!Run",
+      "dir": false,
+      "method": 8,
+      "size": 189,
+      "compressed": 148,
+      "crc32": "a7d7944a",
+      "dos_time": "1993-11-10 15:48:18",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xf6829792",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-11-10T15:48:17.460Z"
+      },
+      "sha256": "7f9cce20b167bc72a31c1fe6b3ca8c051397b452f0e399945bdd4d5621761a12"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/!Sprites",
+      "dir": false,
+      "method": 8,
+      "size": 396,
+      "compressed": 176,
+      "crc32": "81837457",
+      "dos_time": "1993-11-10 15:53:30",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffff944",
+        "exec": "0xf68311ab",
+        "attr": "0x00000003",
+        "filetype": "FF9",
+        "stamped": true,
+        "riscos_time": "1993-11-10T15:53:30.030Z"
+      },
+      "sha256": "7623be3b0cb4d7c0af93ad92649ffc6755ed54c006530149be7bd926674bf10c"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Backfile",
+      "dir": false,
+      "method": 0,
+      "size": 296,
+      "compressed": 296,
+      "crc32": "39199f40",
+      "dos_time": "1994-11-17 17:47:28",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb62078b6",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:47:27.900Z"
+      },
+      "sha256": "747eb1c65cabe5eecaeb7a00ea230c86807d4370a6d5f57b35a7421bf7cfc147"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Brain",
+      "dir": false,
+      "method": 8,
+      "size": 18421,
+      "compressed": 16463,
+      "crc32": "2de3337b",
+      "dos_time": "1994-11-17 17:51:10",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb620cecd",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:51:08.290Z"
+      },
+      "sha256": "31b4465a207680ec39ab0e4b4b29f85240e3eb0a3f81af51ecf8279841d40272"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/FSPAliens",
+      "dir": false,
+      "method": 8,
+      "size": 4348,
+      "compressed": 3708,
+      "crc32": "30430a3f",
+      "dos_time": "1994-11-17 17:47:02",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6206e47",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:47:01.190Z"
+      },
+      "sha256": "998dcadea38b363d1a42df0cf3a0f9b2b914eb066622927a161c5aae359f4f3f"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/FSPBlocks",
+      "dir": false,
+      "method": 8,
+      "size": 23612,
+      "compressed": 17859,
+      "crc32": "ada35a71",
+      "dos_time": "1994-11-17 17:45:36",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6204c9b",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:45:34.990Z"
+      },
+      "sha256": "bbba2ca90f3098ec430f54fae33e2b4b2c4e3bdc74bc47778c806737dac36392"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/HighScores",
+      "dir": false,
+      "method": 8,
+      "size": 66,
+      "compressed": 14,
+      "crc32": "f89a40f2",
+      "dos_time": "1995-01-30 20:32:50",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xdc4b780e",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1995-01-30T20:32:48.780Z"
+      },
+      "sha256": "414d4821c4f4337b1ac3071738d9f89ce77702ea665cd742d5c2800731365481"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Music1",
+      "dir": false,
+      "method": 8,
+      "size": 6416,
+      "compressed": 1112,
+      "crc32": "c0b8eb78",
+      "dos_time": "1993-11-14 14:00:12",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xf8880a16",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-11-14T14:00:11.740Z"
+      },
+      "sha256": "6a58567b21f2053b022e9c716692cc2e00713204b7b6fd4e016cc180d70c70bf"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Music2",
+      "dir": false,
+      "method": 8,
+      "size": 11896,
+      "compressed": 1825,
+      "crc32": "89dd31c1",
+      "dos_time": "1993-11-14 14:37:04",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xf88b69cc",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-11-14T14:37:02.840Z"
+      },
+      "sha256": "4899abba529f652b0c3de8df156dcf2084814b8ad2c32c0f3d6794156bde1d82"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a923",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:14.270Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/Backfile",
+      "dir": false,
+      "method": 8,
+      "size": 144,
+      "compressed": 55,
+      "crc32": "69963681",
+      "dos_time": "1994-11-17 17:51:46",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb620dd85",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:51:45.970Z"
+      },
+      "sha256": "79b8414b4d6712f382bda01fcf372a9b4e60b0d45e747b0c265eac58468ad17b"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell1",
+      "dir": false,
+      "method": 8,
+      "size": 2759,
+      "compressed": 2743,
+      "crc32": "a4a51860",
+      "dos_time": "1994-11-17 17:52:28",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb620ed83",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:52:26.910Z"
+      },
+      "sha256": "ffa751f35693ddade49f4d20990a2f9db259042245a0e607b3cf386b1d253bc4"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell2",
+      "dir": false,
+      "method": 8,
+      "size": 2568,
+      "compressed": 2391,
+      "crc32": "66dd2a98",
+      "dos_time": "1994-11-17 17:52:54",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb620f7ed",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:52:53.570Z"
+      },
+      "sha256": "72fe1f332a4338670ec1602e489132c979a780c57e0c5825ae1f707de6b5df4b"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell3",
+      "dir": false,
+      "method": 8,
+      "size": 2488,
+      "compressed": 2339,
+      "crc32": "08b11c82",
+      "dos_time": "1994-11-17 17:53:18",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6210174",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:53:17.960Z"
+      },
+      "sha256": "010bf7064fbb1001f64723f024731e18c5136c43bbdef2a1b94b730ce20b1048"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell4",
+      "dir": false,
+      "method": 8,
+      "size": 2527,
+      "compressed": 2385,
+      "crc32": "cc2482a4",
+      "dos_time": "1994-11-17 17:53:48",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6210c92",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:53:46.420Z"
+      },
+      "sha256": "c0e4b10ff10ece503681b84047b88690c13e5d2811de26e074d25e0a403eddb7"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell5",
+      "dir": false,
+      "method": 8,
+      "size": 2504,
+      "compressed": 2230,
+      "crc32": "a72c3b77",
+      "dos_time": "1994-11-17 17:54:16",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6211781",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:54:14.410Z"
+      },
+      "sha256": "8e7e1f0e0d3b8f3e516b2fc4797adfcca0906273a760db4e435db9d703f9b7a2"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell6",
+      "dir": false,
+      "method": 8,
+      "size": 2456,
+      "compressed": 2273,
+      "crc32": "3135c211",
+      "dos_time": "1994-11-17 17:54:40",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6212114",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:54:38.920Z"
+      },
+      "sha256": "e40ca5d85426061a9706790da3296683201ead4cdf015258f7b49f0ce2d4ee96"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell7",
+      "dir": false,
+      "method": 8,
+      "size": 2740,
+      "compressed": 2621,
+      "crc32": "5d89e606",
+      "dos_time": "1994-11-17 17:55:08",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6212bd5",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:55:06.450Z"
+      },
+      "sha256": "0ba58fd7e58d0995bf103b87785562abf94c9b1d0997eb875af82ff3c000c3ce"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Id/Neurons/cell8",
+      "dir": false,
+      "method": 8,
+      "size": 2689,
+      "compressed": 2524,
+      "crc32": "8ce7a8bb",
+      "dos_time": "1994-11-17 17:55:36",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb6213720",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T17:55:35.360Z"
+      },
+      "sha256": "3cd2826840c3217b18e9e7a3a7c4694fa14fa750274494b17981aeaf445c9e52"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a938",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:14.480Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/!Boot",
+      "dir": false,
+      "method": 8,
+      "size": 181,
+      "compressed": 124,
+      "crc32": "aaff959a",
+      "dos_time": "1993-08-25 20:16:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xcef3c883",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-08-25T20:16:32.030Z"
+      },
+      "sha256": "1de256d53af1f4a33e76b6acdd021840b556357507780ee7c71c02858b02b6c9"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/!Help",
+      "dir": false,
+      "method": 8,
+      "size": 218,
+      "compressed": 155,
+      "crc32": "734ccb2e",
+      "dos_time": "1993-10-25 21:47:08",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffff44",
+        "exec": "0xee661179",
+        "attr": "0x00000003",
+        "filetype": "FFF",
+        "stamped": true,
+        "riscos_time": "1993-10-25T21:47:06.810Z"
+      },
+      "sha256": "1362af915873c5122b856f1ac730510e648a8aa184a26d140cd943b8e5e0421e"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/!Run",
+      "dir": false,
+      "method": 8,
+      "size": 193,
+      "compressed": 147,
+      "crc32": "850e1686",
+      "dos_time": "1993-11-04 20:11:16",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xf383a705",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-11-04T20:11:15.890Z"
+      },
+      "sha256": "1570c1afb5b5177405bd9f18adf308f84c807a7b64f5ab058be60cbbb46d63f2"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/!Sprites",
+      "dir": false,
+      "method": 8,
+      "size": 396,
+      "compressed": 198,
+      "crc32": "6a561450",
+      "dos_time": "1993-07-27 19:43:22",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffff944",
+        "exec": "0xc0018087",
+        "attr": "0x00000003",
+        "filetype": "FF9",
+        "stamped": true,
+        "riscos_time": "1993-07-27T19:43:20.390Z"
+      },
+      "sha256": "f1155aa170d8dca5f7a02999f1cd54c66499d1b05c00106b936dd0b09f03a7b3"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Backfile",
+      "dir": false,
+      "method": 0,
+      "size": 626,
+      "compressed": 626,
+      "crc32": "05bb2ae4",
+      "dos_time": "1994-11-17 14:11:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60cb355",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:11:30.770Z"
+      },
+      "sha256": "5d1e8351878847f13185602b3ad94bd3dace897b6a95b8166efe7dde93324848"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Brain",
+      "dir": false,
+      "method": 8,
+      "size": 18661,
+      "compressed": 17008,
+      "crc32": "cc6e114c",
+      "dos_time": "1994-11-17 00:30:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb5c18977",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T00:30:31.590Z"
+      },
+      "sha256": "afb80b4a16586cf4f89d353f8276959d5a0080d87382617ee668daad5ce286ed"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/FSPAliens",
+      "dir": false,
+      "method": 8,
+      "size": 4577,
+      "compressed": 3840,
+      "crc32": "54cd62a6",
+      "dos_time": "1994-11-17 00:49:02",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb5c33b14",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T00:49:01.640Z"
+      },
+      "sha256": "ba3b75f7e8b5774a00d71d59187be79e82b6d55aa7bcc0f80d22d668a6143b35"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/FSPBlocks",
+      "dir": false,
+      "method": 8,
+      "size": 28810,
+      "compressed": 20610,
+      "crc32": "75da1b38",
+      "dos_time": "1994-11-17 01:07:06",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb5c4e278",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T01:07:05.520Z"
+      },
+      "sha256": "65be70533cab8c5a3418cd905c1fb663e803a19445d0791619493fa989bdefa5"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/HighScores",
+      "dir": false,
+      "method": 8,
+      "size": 66,
+      "compressed": 14,
+      "crc32": "f89a40f2",
+      "dos_time": "1995-01-30 20:32:50",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xdc4b780e",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1995-01-30T20:32:48.780Z"
+      },
+      "sha256": "414d4821c4f4337b1ac3071738d9f89ce77702ea665cd742d5c2800731365481"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Music1",
+      "dir": false,
+      "method": 8,
+      "size": 11184,
+      "compressed": 1937,
+      "crc32": "cfff6c94",
+      "dos_time": "1993-08-24 20:41:04",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xce72311d",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-08-24T20:41:03.010Z"
+      },
+      "sha256": "a9417659eb07a290c3bb563eef2b388e8721b71fbd4ab34130725de6fd9d6e46"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Music2",
+      "dir": false,
+      "method": 8,
+      "size": 8472,
+      "compressed": 926,
+      "crc32": "c01d8cbe",
+      "dos_time": "1993-11-03 22:03:54",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xf30a2087",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-11-03T22:03:53.030Z"
+      },
+      "sha256": "9b33a2313e90aa8a246fee898db7ab1cd274231ce39d3987de033ab94ba8222c"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a957",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:14.790Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/Backfile",
+      "dir": false,
+      "method": 0,
+      "size": 553,
+      "compressed": 553,
+      "crc32": "c98d6007",
+      "dos_time": "1994-11-17 14:11:20",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60caeb5",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:11:18.930Z"
+      },
+      "sha256": "d6bc275ec70b023c37fe9525a930d319c9856e95a726b11f61b819fceba7cc0c"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell1",
+      "dir": false,
+      "method": 8,
+      "size": 3400,
+      "compressed": 3216,
+      "crc32": "52adcacc",
+      "dos_time": "1994-11-17 14:13:36",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60ce3a5",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:13:34.450Z"
+      },
+      "sha256": "b9d520c19cd3ee31604e122537b0196662621f2e066f60a7146c43c4e13e37fe"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell2",
+      "dir": false,
+      "method": 8,
+      "size": 2962,
+      "compressed": 2753,
+      "crc32": "ae75d949",
+      "dos_time": "1994-11-17 14:14:08",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60cf09d",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:14:07.650Z"
+      },
+      "sha256": "f86e2a6b0a1da340e0224be3c8fede99eb2f88cc94fea85e7233984a3efadec4"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell3",
+      "dir": false,
+      "method": 8,
+      "size": 3238,
+      "compressed": 3003,
+      "crc32": "40dc4089",
+      "dos_time": "1994-11-17 14:14:44",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60cfe48",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:14:42.640Z"
+      },
+      "sha256": "6058f14efe6d1cb0a3bb4918ae7d13c2605dfa39cb3a714566d3eac464695767"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell4",
+      "dir": false,
+      "method": 8,
+      "size": 3373,
+      "compressed": 3137,
+      "crc32": "6a3a7342",
+      "dos_time": "1994-11-17 14:15:22",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60d0d97",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:15:21.830Z"
+      },
+      "sha256": "fc79531441fd2fac101067fcbdd7818b2c761f71ea66e88c5ed3ad54688bc79c"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell5",
+      "dir": false,
+      "method": 8,
+      "size": 2948,
+      "compressed": 2762,
+      "crc32": "123996f1",
+      "dos_time": "1994-11-17 14:15:54",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60d1990",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:15:52.480Z"
+      },
+      "sha256": "35765b52fbc5f8c9c352b66d0450f41706170161203844bccc2c4eb73244d68c"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell6",
+      "dir": false,
+      "method": 8,
+      "size": 3586,
+      "compressed": 3392,
+      "crc32": "966c0f89",
+      "dos_time": "1994-11-17 14:16:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60d28c5",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:16:31.410Z"
+      },
+      "sha256": "5ec35c9933627fc479df8fe1b5a63ff3390756a8d807b65632b0b0f131ac3c46"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell7",
+      "dir": false,
+      "method": 8,
+      "size": 2405,
+      "compressed": 2186,
+      "crc32": "647d9b6f",
+      "dos_time": "1994-11-17 14:16:58",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60d3301",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:16:57.610Z"
+      },
+      "sha256": "2c07f189881d0983a6d78c53025cdbeff88563fb23d5d7260883bca6a06938ea"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Psyche/Neurons/cell8",
+      "dir": false,
+      "method": 8,
+      "size": 2694,
+      "compressed": 2477,
+      "crc32": "e09a22d0",
+      "dos_time": "1994-11-17 14:17:28",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60d3e8c",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:17:27.160Z"
+      },
+      "sha256": "b8c555883bbb29e5daf1c555c616f13ecf99df869ec739e99d9cc744dade7fea"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Run",
+      "dir": false,
+      "method": 8,
+      "size": 695,
+      "compressed": 284,
+      "crc32": "5cdda22c",
+      "dos_time": "1991-04-01 09:27:16",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb43",
+        "exec": "0x0b143921",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1991-04-01T09:27:15.530Z"
+      },
+      "sha256": "e7a637b1aec72d5ca3b75b820158cbd4cc5f22672675762c6fe76d7fb3482d52"
+    },
+    {
+      "name": "AsyNu/!Asylum/!RunImage",
+      "dir": false,
+      "method": 8,
+      "size": 140,
+      "compressed": 91,
+      "crc32": "5d7ced6d",
+      "dos_time": "1993-11-03 19:40:14",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb44",
+        "exec": "0xf2fcf99f",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:40:13.750Z"
+      },
+      "sha256": "2a24dd0ef3c8cd3089b70a804929daef1d033ef00d8fb2490cf1c1d2789b3084"
+    },
+    {
+      "name": "AsyNu/!Asylum/!Sprites",
+      "dir": false,
+      "method": 8,
+      "size": 524,
+      "compressed": 249,
+      "crc32": "8015c2ad",
+      "dos_time": "1993-10-16 19:15:38",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffff944",
+        "exec": "0xe9b5ad3a",
+        "attr": "0x00000003",
+        "filetype": "FF9",
+        "stamped": true,
+        "riscos_time": "1993-10-16T19:15:38.180Z"
+      },
+      "sha256": "b1ec7850ee0f0e873a5ce44ffe1c43b24a36d310f4113e0d96cab40dc43dff2d"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a971",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:15.050Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/!RunImage2",
+      "dir": false,
+      "method": 8,
+      "size": 1632,
+      "compressed": 555,
+      "crc32": "d6df24cb",
+      "dos_time": "1995-08-07 20:09:10",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffeb46",
+        "exec": "0x3d9e4b48",
+        "attr": "0x00000003",
+        "filetype": "FEB",
+        "stamped": true,
+        "riscos_time": "1995-08-07T20:09:08.560Z"
+      },
+      "sha256": "eb66c7fcace4434a999cf91c006aa5dc6813746e12e3c7f537c9f7a0da93c258"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/!RunImage3",
+      "dir": false,
+      "method": 8,
+      "size": 1488,
+      "compressed": 925,
+      "crc32": "56774a32",
+      "dos_time": "2002-11-30 16:18:58",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffb4b",
+        "exec": "0x9d92d7ea",
+        "attr": "0x00000003",
+        "filetype": "FFB",
+        "stamped": true,
+        "riscos_time": "2002-11-30T16:18:56.420Z"
+      },
+      "sha256": "de70f4b27077ece877357a01692e672b4e4b388839dfb58d423e1bd3db306e46"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/!RunImage4",
+      "dir": false,
+      "method": 8,
+      "size": 1193,
+      "compressed": 782,
+      "crc32": "302b732c",
+      "dos_time": "1989-11-14 21:05:06",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffb42",
+        "exec": "0x084aa2ce",
+        "attr": "0x00000003",
+        "filetype": "FFB",
+        "stamped": true,
+        "riscos_time": "1989-11-14T21:05:06.060Z"
+      },
+      "sha256": "1259b4fbb1e381abf29c211114491671d785a92e38e8fc2f705afaa16276fbc5"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/ClaimSpace",
+      "dir": false,
+      "method": 8,
+      "size": 92,
+      "compressed": 80,
+      "crc32": "ab118c42",
+      "dos_time": "1993-11-03 11:22:34",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffff844",
+        "exec": "0xf2cf6900",
+        "attr": "0x00000003",
+        "filetype": "FF8",
+        "stamped": true,
+        "riscos_time": "1993-11-03T11:22:32.320Z"
+      },
+      "sha256": "43d83af5fc04eb4dd07f7c409c708d78578e29b13ce3a50661f92069d72b71db"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/GameCode",
+      "dir": false,
+      "method": 8,
+      "size": 27815,
+      "compressed": 24414,
+      "crc32": "1ed37cd9",
+      "dos_time": "1995-01-30 19:34:42",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xdc4625aa",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1995-01-30T19:34:41.060Z"
+      },
+      "sha256": "887126755eba8e0166cb6794d58ad31bb7522612d5719e065f057ad1c54ed5e4"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/MemTester",
+      "dir": false,
+      "method": 8,
+      "size": 160,
+      "compressed": 141,
+      "crc32": "c3a81bf3",
+      "dos_time": "1993-11-21 13:53:52",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffb44",
+        "exec": "0xfc224f8b",
+        "attr": "0x00000003",
+        "filetype": "FFB",
+        "stamped": true,
+        "riscos_time": "1993-11-21T13:53:51.470Z"
+      },
+      "sha256": "c9296950c33112c1b59dc09063dcbefbc250857e85bbc4e81104a0a43dba522f"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/Nukefile",
+      "dir": false,
+      "method": 8,
+      "size": 128,
+      "compressed": 105,
+      "crc32": "dfcdd1f0",
+      "dos_time": "1993-11-03 11:12:36",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffe44",
+        "exec": "0xf2ce800f",
+        "attr": "0x00000003",
+        "filetype": "FFE",
+        "stamped": true,
+        "riscos_time": "1993-11-03T11:12:35.990Z"
+      },
+      "sha256": "941485ccbe585c2e59251c0c35dfc79e655a1dfb656180cdd8b4758859862827"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/Patch",
+      "dir": false,
+      "method": 0,
+      "size": 124,
+      "compressed": 124,
+      "crc32": "f61e7c42",
+      "dos_time": "1980-01-01 00:00:00",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0x0000fc6c",
+        "exec": "0x0000fc6c",
+        "attr": "0x00000003",
+        "filetype": null,
+        "stamped": false,
+        "riscos_time": null
+      },
+      "sha256": "8addd3a4d6ff070817d1693d39aed5bce1b461e94842b4388272f39048099c2b"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/RunTheGame",
+      "dir": false,
+      "method": 8,
+      "size": 115,
+      "compressed": 98,
+      "crc32": "f6913af8",
+      "dos_time": "1993-11-14 20:50:10",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffe44",
+        "exec": "0xf8ad9273",
+        "attr": "0x00000003",
+        "filetype": "FFE",
+        "stamped": true,
+        "riscos_time": "1993-11-14T20:50:09.150Z"
+      },
+      "sha256": "48c0ef74b7f6246eddd2447421aebfe2a5b89705cf1db2a320c611f505b86bb2"
+    },
+    {
+      "name": "AsyNu/!Asylum/Code/ZeroAreas",
+      "dir": false,
+      "method": 8,
+      "size": 76,
+      "compressed": 42,
+      "crc32": "cf64bb0c",
+      "dos_time": "1993-11-03 11:08:28",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffc44",
+        "exec": "0xf2ce1f4e",
+        "attr": "0x00000003",
+        "filetype": "FFC",
+        "stamped": true,
+        "riscos_time": "1993-11-03T11:08:28.300Z"
+      },
+      "sha256": "ea67a0587558eb706efaaeb18fd3f83cfccb9b026700109524720731fdbd4282"
+    },
+    {
+      "name": "AsyNu/!Asylum/Modules/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a986",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:15.260Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/Modules/Blitz",
+      "dir": false,
+      "method": 8,
+      "size": 2628,
+      "compressed": 1374,
+      "crc32": "6c6a6a47",
+      "dos_time": "1994-12-05 23:16:56",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffa45",
+        "exec": "0xbf83ae66",
+        "attr": "0x00000003",
+        "filetype": "FFA",
+        "stamped": true,
+        "riscos_time": "1994-12-05T23:16:55.420Z"
+      },
+      "sha256": "b3f50b317ba671a50daba8b8f908626f5be0f78d7a7d6c01c46cf526194f43e5"
+    },
+    {
+      "name": "AsyNu/!Asylum/Modules/BodgeMusic",
+      "dir": false,
+      "method": 8,
+      "size": 1540,
+      "compressed": 964,
+      "crc32": "3b18871d",
+      "dos_time": "1993-09-22 19:07:54",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffa44",
+        "exec": "0xdd58e742",
+        "attr": "0x00000003",
+        "filetype": "FFA",
+        "stamped": true,
+        "riscos_time": "1993-09-22T19:07:52.340Z"
+      },
+      "sha256": "e87e885bcd323801a484fd0e5a680cd273c6f5cd1ecbf404cfe138bd3f99c790"
+    },
+    {
+      "name": "AsyNu/!Asylum/Modules/FastSpr",
+      "dir": false,
+      "method": 8,
+      "size": 8232,
+      "compressed": 3799,
+      "crc32": "b94488de",
+      "dos_time": "1994-10-12 23:50:24",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffa45",
+        "exec": "0xa3b79a6b",
+        "attr": "0x00000003",
+        "filetype": "FFA",
+        "stamped": true,
+        "riscos_time": "1994-10-12T23:50:22.510Z"
+      },
+      "sha256": "272b65fd93aeca6ac1caea45e1f5acb390d70ba2930e39fb37871b8930a958af"
+    },
+    {
+      "name": "AsyNu/!Asylum/Modules/Stasis",
+      "dir": false,
+      "method": 8,
+      "size": 10132,
+      "compressed": 4457,
+      "crc32": "c1912ab4",
+      "dos_time": "1993-10-17 18:14:58",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffa44",
+        "exec": "0xea33f4fd",
+        "attr": "0x00000003",
+        "filetype": "FFA",
+        "stamped": true,
+        "riscos_time": "1993-10-17T18:14:57.250Z"
+      },
+      "sha256": "bf593c868a3759856ec75c8afdaf798f71736f2638bbf6f81aede21b7758fa22"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a994",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:15.400Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/chatscreen",
+      "dir": false,
+      "method": 8,
+      "size": 19657,
+      "compressed": 7081,
+      "crc32": "cbe4ea0f",
+      "dos_time": "1993-07-25 20:34:28",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xbefe8256",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-07-25T20:34:26.780Z"
+      },
+      "sha256": "54cf9df56180606f9b50b2a32746039063d484367bb7e09a4fe417ee276c4c20"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/FSPBloke",
+      "dir": false,
+      "method": 8,
+      "size": 6203,
+      "compressed": 5070,
+      "crc32": "c767a897",
+      "dos_time": "1994-11-17 14:23:16",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60dc628",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:23:14.320Z"
+      },
+      "sha256": "6c2a9df4b0a57f49e2f2e06312ea3e240ea1ca10c46615829813b9e09a03027e"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/FSPChars",
+      "dir": false,
+      "method": 8,
+      "size": 28496,
+      "compressed": 7608,
+      "crc32": "22f4da3d",
+      "dos_time": "1994-11-17 14:43:28",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11345",
+        "exec": "0xb60fa004",
+        "attr": "0x00000003",
+        "filetype": "113",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:43:27.400Z"
+      },
+      "sha256": "25f105307f8cc89bc826e35cd2c46ca21c34b70e3ff4eefbd52e1f95a2e45820"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/FSPExplo",
+      "dir": false,
+      "method": 8,
+      "size": 7184,
+      "compressed": 6267,
+      "crc32": "d92302ff",
+      "dos_time": "1994-11-17 14:25:46",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd45",
+        "exec": "0xb60e0150",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1994-11-17T14:25:45.760Z"
+      },
+      "sha256": "528f981df335a6ada616376fbfbf8a969b13a848762038b8d539217afcd7b9f3"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/GameScreen",
+      "dir": false,
+      "method": 8,
+      "size": 18196,
+      "compressed": 6298,
+      "crc32": "259f1c6c",
+      "dos_time": "1993-11-21 21:57:12",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xfc4e8fbd",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-11-21T21:57:11.650Z"
+      },
+      "sha256": "3cc7332a6948f193a80ad3ead3693f8be7966ff3631b09da6f885f25d27c3e6e"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/Music1",
+      "dir": false,
+      "method": 8,
+      "size": 7568,
+      "compressed": 1354,
+      "crc32": "f1ba53c3",
+      "dos_time": "1993-08-06 19:15:30",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xc5254fec",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-08-06T19:15:29.720Z"
+      },
+      "sha256": "4fc29da720095d820120231797d570afc406e1fef7052f0d43c63868e950bc59"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/Music2",
+      "dir": false,
+      "method": 8,
+      "size": 2572,
+      "compressed": 422,
+      "crc32": "eb1dcb97",
+      "dos_time": "1993-08-06 18:50:40",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd44",
+        "exec": "0xc5230a06",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "1993-08-06T18:50:40.060Z"
+      },
+      "sha256": "dfb27b7c3f67f8bf2bcd5989f813ca2eadc83ae16112fb689d1dddedce4ad600"
+    },
+    {
+      "name": "AsyNu/!Asylum/Resources/Title",
+      "dir": false,
+      "method": 8,
+      "size": 7686,
+      "compressed": 5580,
+      "crc32": "c85b95a1",
+      "dos_time": "1995-01-12 22:42:44",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffff845",
+        "exec": "0xd31250dc",
+        "attr": "0x00000003",
+        "filetype": "FF8",
+        "stamped": true,
+        "riscos_time": "1995-01-12T22:42:43.480Z"
+      },
+      "sha256": "92c38aa6e96eeac38e68ee13ba3daf13574514479258a04c2b96d8b31108a357"
+    },
+    {
+      "name": "AsyNu/!Asylum/Templates",
+      "dir": false,
+      "method": 8,
+      "size": 676,
+      "compressed": 428,
+      "crc32": "8196d42e",
+      "dos_time": "2002-11-30 22:38:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffec4b",
+        "exec": "0x9db597dc",
+        "attr": "0x00000003",
+        "filetype": "FEC",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:38:30.040Z"
+      },
+      "sha256": "79eac8f0db017668afa5cee5255be0756eb32695d4bc37b303401873b9e8d96e"
+    },
+    {
+      "name": "AsyNu/!Asylum/Text/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a9ad",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:15.650Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/Text/HelpRO2",
+      "dir": false,
+      "method": 8,
+      "size": 621,
+      "compressed": 388,
+      "crc32": "40112812",
+      "dos_time": "1993-11-14 21:22:26",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffff44",
+        "exec": "0xf8b08702",
+        "attr": "0x00000003",
+        "filetype": "FFF",
+        "stamped": true,
+        "riscos_time": "1993-11-14T21:22:25.940Z"
+      },
+      "sha256": "b6f2986cbd74106a81a24f9a88ba6d219c592de1284c68c1428d707309a4c771"
+    },
+    {
+      "name": "AsyNu/!Asylum/Text/HelpRO3",
+      "dir": false,
+      "method": 8,
+      "size": 292,
+      "compressed": 204,
+      "crc32": "e39a92c3",
+      "dos_time": "1993-11-10 21:10:58",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffff44",
+        "exec": "0xf6a021ec",
+        "attr": "0x00000003",
+        "filetype": "FFF",
+        "stamped": true,
+        "riscos_time": "1993-11-10T21:10:57.080Z"
+      },
+      "sha256": "30d4416d704c6366ba0fd7bc8cdca46e5d232fdf74cc04fd0ad7f3433c343478"
+    },
+    {
+      "name": "AsyNu/!Asylum/Text/Instruct",
+      "dir": false,
+      "method": 8,
+      "size": 1806,
+      "compressed": 926,
+      "crc32": "de7bf62a",
+      "dos_time": "1995-01-13 00:11:56",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xffffff45",
+        "exec": "0xd31a7bbb",
+        "attr": "0x00000003",
+        "filetype": "FFF",
+        "stamped": true,
+        "riscos_time": "1995-01-13T00:11:56.110Z"
+      },
+      "sha256": "dd6a9264a6d54692b6286522fc28348e6f4ed7c5e60130295a33e49d4efb7bc4"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2002-11-30 22:39:16",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4b",
+        "exec": "0x9db5a9b8",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2002-11-30T22:39:15.760Z"
+      }
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/AtomExplo",
+      "dir": false,
+      "method": 8,
+      "size": 16428,
+      "compressed": 8486,
+      "crc32": "5d891cf2",
+      "dos_time": "1993-11-03 19:54:40",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe4bf4",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:54:39.880Z"
+      },
+      "sha256": "44a5dec5d1bc5b68a23eac2a2a64e0be9cd8f15276824df69b5240898486b29b"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/BassDrum",
+      "dir": false,
+      "method": 8,
+      "size": 2088,
+      "compressed": 1596,
+      "crc32": "33bf35fe",
+      "dos_time": "1993-11-03 19:55:40",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe638b",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:55:40.270Z"
+      },
+      "sha256": "7d95bf291cef51db6ea4f274e3dde1b4dd1f5ea777d78cbbee98dc94ff00bc62"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/BassHollow",
+      "dir": false,
+      "method": 8,
+      "size": 4136,
+      "compressed": 3232,
+      "crc32": "6819e133",
+      "dos_time": "1993-11-03 19:56:10",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe6efa",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:56:09.540Z"
+      },
+      "sha256": "96c0a74665c910b565f44acbe5f2643c3543c974d8504b643c7d9560d0a7d044"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/bigzap",
+      "dir": false,
+      "method": 8,
+      "size": 4124,
+      "compressed": 3715,
+      "crc32": "7d9bd2bd",
+      "dos_time": "1993-11-03 19:56:00",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe6afc",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:55:59.320Z"
+      },
+      "sha256": "4bf5f36e0501e82598f34999f6d0a6a647a67fb3c53bcadda4381520ed5e7d4a"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Bonus",
+      "dir": false,
+      "method": 8,
+      "size": 2092,
+      "compressed": 2024,
+      "crc32": "8c7ab9db",
+      "dos_time": "1993-11-03 19:57:44",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe9353",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:57:42.590Z"
+      },
+      "sha256": "03ba4281df301d686fe0c13b07a000e76d31a4b2ca979a38d76d56c0a3479f33"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Cannon",
+      "dir": false,
+      "method": 8,
+      "size": 2076,
+      "compressed": 1709,
+      "crc32": "2b1b7a4f",
+      "dos_time": "1993-11-03 19:57:06",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe84e1",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:57:05.610Z"
+      },
+      "sha256": "208ac66cc9828f3335a9e50bab45dd284f4773af120aa9337f4c54be7d568397"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Cymbal",
+      "dir": false,
+      "method": 8,
+      "size": 4684,
+      "compressed": 3750,
+      "crc32": "25fb67ba",
+      "dos_time": "1993-11-03 19:57:58",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe98df",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:57:56.790Z"
+      },
+      "sha256": "ced0b4774658c4ce932253765acd311c92e98e335b65ff7cdf2dc4b795bf8ed3"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Dome",
+      "dir": false,
+      "method": 8,
+      "size": 4136,
+      "compressed": 3701,
+      "crc32": "bc14c4da",
+      "dos_time": "1993-11-03 19:58:08",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fe9d35",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:58:07.890Z"
+      },
+      "sha256": "2006b01a2ef8d33f388f3a170c10c8426c1bb7cf28d4fd18d90477299b4788d2"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Explo",
+      "dir": false,
+      "method": 8,
+      "size": 8172,
+      "compressed": 4038,
+      "crc32": "b1afe306",
+      "dos_time": "1993-11-03 19:58:22",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fea257",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:58:21.030Z"
+      },
+      "sha256": "2f7a8bff0652cb9590ca47671700f87f3ae51d0b3eeef7192b6a98ae8be820f1"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Hiss",
+      "dir": false,
+      "method": 8,
+      "size": 8236,
+      "compressed": 7302,
+      "crc32": "e41495a1",
+      "dos_time": "1993-11-03 19:58:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fea609",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:58:30.490Z"
+      },
+      "sha256": "a5c171a3bcddc2e3b98cd39e93ecadc62307a916fbb5507d1649b5f3c1a490b4"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Jump",
+      "dir": false,
+      "method": 8,
+      "size": 8236,
+      "compressed": 6484,
+      "crc32": "5ef9bd0d",
+      "dos_time": "1993-11-03 19:58:42",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fea9ef",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:58:40.470Z"
+      },
+      "sha256": "206a4b51be641eac0621ef73b08bc868788c80bbd70045231cd607103da44f45"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/NasalBass",
+      "dir": false,
+      "method": 8,
+      "size": 4136,
+      "compressed": 2893,
+      "crc32": "7fb5320c",
+      "dos_time": "1993-11-03 19:59:14",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2feb714",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:59:14.120Z"
+      },
+      "sha256": "42b354d5f61b98a9c1ba6ba24e7d8edf8e201542a5505449c411cdf87d01d50f"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/NasalStr",
+      "dir": false,
+      "method": 8,
+      "size": 4136,
+      "compressed": 2837,
+      "crc32": "6f7dfd41",
+      "dos_time": "1993-11-03 19:59:24",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2feba93",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:59:23.070Z"
+      },
+      "sha256": "e1e39c68b37ae17294d39afe755b421f10113e1b77d1aca79d937891ec2d858c"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Organ",
+      "dir": false,
+      "method": 8,
+      "size": 8236,
+      "compressed": 7069,
+      "crc32": "5f141241",
+      "dos_time": "1993-11-03 19:59:32",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2febe09",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:59:31.930Z"
+      },
+      "sha256": "331807f0a9f16c8702b68f70ffde84b18ffd2c7b3b95e4582c4b1e3c0d95b6f6"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Plink",
+      "dir": false,
+      "method": 8,
+      "size": 4136,
+      "compressed": 3579,
+      "crc32": "ae0cb835",
+      "dos_time": "1993-11-03 19:59:44",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fec22a",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:59:42.500Z"
+      },
+      "sha256": "7b8b5aa085522ce775522baa385b37caf3d6f4e0b7c1ddad0744755f436bac72"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Plinkhard",
+      "dir": false,
+      "method": 8,
+      "size": 2088,
+      "compressed": 2030,
+      "crc32": "bbd5bed4",
+      "dos_time": "1993-11-03 19:59:52",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fec568",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T19:59:50.800Z"
+      },
+      "sha256": "901bc18a16730fe2628c7343ef426ae5551e55f3b0c3cda7ad544b46ecf38c89"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Raver",
+      "dir": false,
+      "method": 8,
+      "size": 4136,
+      "compressed": 543,
+      "crc32": "aab14aa2",
+      "dos_time": "1993-11-03 20:00:08",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fecbe1",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T20:00:07.370Z"
+      },
+      "sha256": "89974e5d39564e2adfc4a03e964b7131eb3994dbbb623cf4902599eab27ef4dd"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Rocket",
+      "dir": false,
+      "method": 8,
+      "size": 4140,
+      "compressed": 3466,
+      "crc32": "393437ac",
+      "dos_time": "1993-11-03 20:00:16",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fecf25",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T20:00:15.730Z"
+      },
+      "sha256": "3035370e3508f0998d9fc447c88d155cff08d128f168cb12c92026fe18a541ef"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/SmallZap",
+      "dir": false,
+      "method": 8,
+      "size": 4076,
+      "compressed": 2768,
+      "crc32": "1b13bb7d",
+      "dos_time": "1993-11-03 20:00:26",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fed2a0",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T20:00:24.640Z"
+      },
+      "sha256": "fc6be81b820c02b8eeb5b9a339be75d23fce6a5f614bcb394d17dfc3b7f22be8"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Snare",
+      "dir": false,
+      "method": 8,
+      "size": 3112,
+      "compressed": 2979,
+      "crc32": "dd53034b",
+      "dos_time": "1993-11-03 20:00:34",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fed5d7",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T20:00:32.870Z"
+      },
+      "sha256": "87e3e0ad5c59acb9f7d0ce7b08b267925bcbec4a34013a1bba216ed998f6cd47"
+    },
+    {
+      "name": "AsyNu/!Asylum/Voices/Stunned",
+      "dir": false,
+      "method": 8,
+      "size": 8236,
+      "compressed": 6768,
+      "crc32": "c4ffc175",
+      "dos_time": "1993-11-03 20:00:42",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfff11244",
+        "exec": "0xf2fed947",
+        "attr": "0x00000003",
+        "filetype": "112",
+        "stamped": true,
+        "riscos_time": "1993-11-03T20:00:41.670Z"
+      },
+      "sha256": "0c6a2f6769cdbd4d91556d346149f2379bb0050082fa60c44b953a4215ccf68e"
+    }
+  ]
+}

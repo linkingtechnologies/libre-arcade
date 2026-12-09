@@ -1,0 +1,5 @@
+# Leave the prelude and start the zone named in the config file (MentalZone), then stand still.
+6000 32 down
+6100 32 up
+9000 13 down
+9100 13 up

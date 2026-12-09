@@ -1,0 +1,10 @@
+level 1 start  {"x":24,"y":240,"level":"0","deaths":"0","on":true}
+level 1 done   true {"x":371,"y":51,"level":"1","deaths":"0","on":true}
+level 2 start  {"x":371,"y":52,"level":"1","deaths":"0","on":true}
+  toggle 1     {"x":371,"y":168,"level":"1","deaths":"0","on":false}
+  toggle 2     {"x":371,"y":284,"level":"1","deaths":"0","on":true}
+  toggle 3     {"x":371,"y":400,"level":"1","deaths":"0","on":false}
+level 2 done   true {"x":24,"y":239,"level":"2","deaths":"0","on":true}
+level 3 start  {"x":24,"y":240,"level":"2","deaths":"0","on":true}
+level 3 done   true {"x":23,"y":263,"level":"3","deaths":"0","on":true}
+game ms per real ms: 1 page errors: []

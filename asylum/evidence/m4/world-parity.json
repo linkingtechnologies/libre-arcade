@@ -1,0 +1,2732 @@
+{
+ "comparisons": 46262,
+ "differing": 0,
+ "routines": {
+  "moval": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 45,
+   "executed": 45,
+   "notExecutedLines": []
+  },
+  "procal": {
+   "calls": 6780,
+   "compared": 5852,
+   "differing": 0,
+   "instructions": 61,
+   "executed": 24,
+   "notExecutedLines": [
+    13930,
+    13940,
+    13945,
+    13950,
+    13955,
+    13960,
+    13965,
+    13970,
+    13975,
+    13980,
+    13985,
+    13990,
+    13995,
+    14000,
+    14005,
+    14010,
+    14015,
+    14020,
+    14025,
+    14030,
+    14035,
+    14040,
+    14045,
+    14050,
+    14055,
+    14060,
+    14065,
+    14070,
+    14075,
+    14080,
+    14085,
+    14090,
+    14095,
+    14100,
+    14105,
+    14110,
+    14115
+   ]
+  },
+  "alienwander": {
+   "calls": 806,
+   "compared": 658,
+   "differing": 0,
+   "instructions": 25,
+   "executed": 25,
+   "notExecutedLines": []
+  },
+  "jumpyalwander": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 6,
+   "executed": 6,
+   "notExecutedLines": []
+  },
+  "alienwanderfly": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 14,
+   "executed": 14,
+   "notExecutedLines": []
+  },
+  "alienwandernojump": {
+   "calls": 5882,
+   "compared": 1200,
+   "differing": 0,
+   "instructions": 85,
+   "executed": 85,
+   "notExecutedLines": []
+  },
+  "alientestplat": {
+   "calls": 806,
+   "compared": 658,
+   "differing": 0,
+   "instructions": 8,
+   "executed": 8,
+   "notExecutedLines": []
+  },
+  "alshoot": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 37,
+   "executed": 37,
+   "notExecutedLines": []
+  },
+  "alshootfast": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 68,
+   "executed": 68,
+   "notExecutedLines": []
+  },
+  "alshootnutter": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 0,
+   "executed": 0,
+   "notExecutedLines": []
+  },
+  "alshootnutterplus": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 31,
+   "executed": 31,
+   "notExecutedLines": []
+  },
+  "alshootnuttermental": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 37,
+   "executed": 37,
+   "notExecutedLines": []
+  },
+  "alshootmental": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 35,
+   "executed": 35,
+   "notExecutedLines": []
+  },
+  "alspinfire": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 58,
+   "executed": 58,
+   "notExecutedLines": []
+  },
+  "alspinpowerfire": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 55,
+   "executed": 55,
+   "notExecutedLines": []
+  },
+  "alsleep": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 14,
+   "executed": 14,
+   "notExecutedLines": []
+  },
+  "alkill": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 0,
+   "executed": 0,
+   "notExecutedLines": []
+  },
+  "hamsterspecial": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 23,
+   "executed": 23,
+   "notExecutedLines": []
+  },
+  "albcheck": {
+   "calls": 6688,
+   "compared": 1458,
+   "differing": 0,
+   "instructions": 100,
+   "executed": 100,
+   "notExecutedLines": []
+  },
+  "dvcheck": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 23,
+   "executed": 23,
+   "notExecutedLines": []
+  },
+  "colchadd": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 18,
+   "executed": 18,
+   "notExecutedLines": []
+  },
+  "bulcolchadd": {
+   "calls": 806,
+   "compared": 658,
+   "differing": 0,
+   "instructions": 17,
+   "executed": 17,
+   "notExecutedLines": []
+  },
+  "bulcolchaddshort": {
+   "calls": 5882,
+   "compared": 1200,
+   "differing": 0,
+   "instructions": 43,
+   "executed": 43,
+   "notExecutedLines": []
+  },
+  "plcolcheck": {
+   "calls": 6688,
+   "compared": 1458,
+   "differing": 0,
+   "instructions": 29,
+   "executed": 29,
+   "notExecutedLines": []
+  },
+  "bulcolcheck": {
+   "calls": 15,
+   "compared": 15,
+   "differing": 0,
+   "instructions": 17,
+   "executed": 17,
+   "notExecutedLines": []
+  },
+  "blowup": {
+   "calls": 366,
+   "compared": 366,
+   "differing": 0,
+   "instructions": 45,
+   "executed": 45,
+   "notExecutedLines": []
+  },
+  "settestal": {
+   "calls": 366,
+   "compared": 366,
+   "differing": 0,
+   "instructions": 0,
+   "executed": 0,
+   "notExecutedLines": []
+  },
+  "explo": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 47,
+   "executed": 47,
+   "notExecutedLines": []
+  },
+  "ember": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 73,
+   "executed": 73,
+   "notExecutedLines": []
+  },
+  "booby": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 73,
+   "executed": 73,
+   "notExecutedLines": []
+  },
+  "plat1": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 15,
+   "executed": 15,
+   "notExecutedLines": []
+  },
+  "plat2": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 17,
+   "executed": 17,
+   "notExecutedLines": []
+  },
+  "plat3": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 15,
+   "executed": 15,
+   "notExecutedLines": []
+  },
+  "plat4": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 19,
+   "executed": 19,
+   "notExecutedLines": []
+  },
+  "plat5": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 43,
+   "executed": 43,
+   "notExecutedLines": []
+  },
+  "scoreobj": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 30,
+   "executed": 30,
+   "notExecutedLines": []
+  },
+  "dyingbonus": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 91,
+   "executed": 91,
+   "notExecutedLines": []
+  },
+  "flyingbonus": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 159,
+   "executed": 159,
+   "notExecutedLines": []
+  },
+  "decoration": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 43,
+   "executed": 43,
+   "notExecutedLines": []
+  },
+  "extender": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 83,
+   "executed": 83,
+   "notExecutedLines": []
+  },
+  "alien1": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 72,
+   "executed": 72,
+   "notExecutedLines": []
+  },
+  "alien2": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 69,
+   "executed": 69,
+   "notExecutedLines": []
+  },
+  "alien3": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 75,
+   "executed": 75,
+   "notExecutedLines": []
+  },
+  "alien4": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 115,
+   "executed": 115,
+   "notExecutedLines": []
+  },
+  "alien5": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 116,
+   "executed": 116,
+   "notExecutedLines": []
+  },
+  "alien6": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 156,
+   "executed": 116,
+   "notExecutedLines": [
+    18725,
+    18730
+   ]
+  },
+  "alien7": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 78,
+   "executed": 78,
+   "notExecutedLines": []
+  },
+  "alien8": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 78,
+   "executed": 78,
+   "notExecutedLines": []
+  },
+  "alien9": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 75,
+   "executed": 75,
+   "notExecutedLines": []
+  },
+  "alien10": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 75,
+   "executed": 75,
+   "notExecutedLines": []
+  },
+  "alien11": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 72,
+   "executed": 72,
+   "notExecutedLines": []
+  },
+  "alien12": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 82,
+   "executed": 82,
+   "notExecutedLines": []
+  },
+  "alien13": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 71,
+   "executed": 71,
+   "notExecutedLines": []
+  },
+  "alien14": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 69,
+   "executed": 69,
+   "notExecutedLines": []
+  },
+  "wakeupal": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 27,
+   "executed": 27,
+   "notExecutedLines": []
+  },
+  "boxcheck": {
+   "calls": 14760,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 15,
+   "executed": 9,
+   "notExecutedLines": [
+    12875,
+    12880,
+    12885,
+    12890,
+    12895,
+    12900
+   ]
+  },
+  "saveal": {
+   "calls": 366,
+   "compared": 366,
+   "differing": 0,
+   "instructions": 44,
+   "executed": 44,
+   "notExecutedLines": []
+  },
+  "restoreal": {
+   "calls": 366,
+   "compared": 366,
+   "differing": 0,
+   "instructions": 25,
+   "executed": 25,
+   "notExecutedLines": []
+  },
+  "fuelairproc": {
+   "calls": 3693,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 61,
+   "executed": 61,
+   "notExecutedLines": []
+  },
+  "alfire": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 87,
+   "executed": 87,
+   "notExecutedLines": []
+  },
+  "bullets": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 12,
+   "executed": 12,
+   "notExecutedLines": []
+  },
+  "foundbul": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 161,
+   "executed": 147,
+   "notExecutedLines": [
+    6115,
+    6120
+   ]
+  },
+  "project": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 12,
+   "executed": 12,
+   "notExecutedLines": []
+  },
+  "foundproj": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 310,
+   "executed": 288,
+   "notExecutedLines": [
+    7825,
+    8095,
+    8100,
+    8370,
+    8375,
+    8525
+   ]
+  },
+  "bulsplit": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 0,
+   "executed": 0,
+   "notExecutedLines": []
+  },
+  "projsplit": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 0,
+   "executed": 0,
+   "notExecutedLines": []
+  },
+  "rocketsplit": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 0,
+   "executed": 0,
+   "notExecutedLines": []
+  },
+  "explogomaybe": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 9,
+   "executed": 9,
+   "notExecutedLines": []
+  },
+  "destroy": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 38,
+   "executed": 38,
+   "notExecutedLines": []
+  }
+ },
+ "variants": {
+  "objects": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "on-floor": {
+   "compared": 800,
+   "differing": 0
+  },
+  "contact": {
+   "compared": 800,
+   "differing": 0
+  },
+  "far": {
+   "compared": 400,
+   "differing": 0
+  },
+  "bullets": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "projectiles": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "alien-boxes": {
+   "compared": 532,
+   "differing": 0
+  },
+  "alfire": {
+   "compared": 800,
+   "differing": 0
+  },
+  "fuel-air-clouds": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "markers": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "projectile-hits-alien": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "projectile-offscreen": {
+   "compared": 800,
+   "differing": 0
+  },
+  "projectile-tiles": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "ember-bombs": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "on-platform": {
+   "compared": 800,
+   "differing": 0
+  },
+  "destroy-tiles": {
+   "compared": 736,
+   "differing": 0
+  },
+  "rockets": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "restore-valid": {
+   "compared": 366,
+   "differing": 0
+  }
+ },
+ "scenarios": {
+  "physics-ego": {
+   "routines": {
+    "moval": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "procal": {
+     "calls": 1548,
+     "compared": 1548,
+     "differing": 0,
+     "first": []
+    },
+    "alienwander": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "jumpyalwander": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwanderfly": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwandernojump": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alientestplat": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshoot": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootfast": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutter": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutterplus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnuttermental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootmental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinpowerfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alsleep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alkill": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "hamsterspecial": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "albcheck": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "dvcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colchadd": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchadd": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchaddshort": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "plcolcheck": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "blowup": {
+     "calls": 154,
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    },
+    "settestal": {
+     "calls": 154,
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    },
+    "explo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "ember": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "booby": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "scoreobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "flyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "decoration": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien6": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien7": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien8": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien9": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien10": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien11": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien12": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien13": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien14": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "wakeupal": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "boxcheck": {
+     "calls": 6192,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "saveal": {
+     "calls": 154,
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    },
+    "restoreal": {
+     "calls": 154,
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    },
+    "fuelairproc": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundbul": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "project": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundproj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "projsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "rocketsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogomaybe": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "destroy": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "objects": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-floor": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "contact": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "far": {
+     "compared": 100,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alien-boxes": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air-clouds": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "markers": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-hits-alien": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-offscreen": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-tiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "ember-bombs": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-platform": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "destroy-tiles": {
+     "compared": 309,
+     "differing": 0,
+     "first": []
+    },
+    "rockets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "restore-valid": {
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    }
+   }
+  },
+  "tour-ego": {
+   "routines": {
+    "moval": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "procal": {
+     "calls": 1046,
+     "compared": 1046,
+     "differing": 0,
+     "first": []
+    },
+    "alienwander": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "jumpyalwander": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwanderfly": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwandernojump": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alientestplat": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshoot": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootfast": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutter": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutterplus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnuttermental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootmental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinpowerfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alsleep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alkill": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "hamsterspecial": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "albcheck": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "dvcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colchadd": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchadd": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchaddshort": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "plcolcheck": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "blowup": {
+     "calls": 104,
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    },
+    "settestal": {
+     "calls": 104,
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    },
+    "explo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "ember": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "booby": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "scoreobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "flyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "decoration": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien6": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien7": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien8": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien9": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien10": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien11": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien12": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien13": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien14": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "wakeupal": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "boxcheck": {
+     "calls": 4184,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "saveal": {
+     "calls": 104,
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    },
+    "restoreal": {
+     "calls": 104,
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    },
+    "fuelairproc": {
+     "calls": 1047,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundbul": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "project": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundproj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "projsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "rocketsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogomaybe": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "destroy": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "objects": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-floor": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "contact": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "far": {
+     "compared": 100,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alien-boxes": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air-clouds": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "markers": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-hits-alien": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-offscreen": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-tiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "ember-bombs": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-platform": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "destroy-tiles": {
+     "compared": 209,
+     "differing": 0,
+     "first": []
+    },
+    "rockets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "restore-valid": {
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    }
+   }
+  },
+  "psyche": {
+   "routines": {
+    "moval": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "procal": {
+     "calls": 258,
+     "compared": 258,
+     "differing": 0,
+     "first": []
+    },
+    "alienwander": {
+     "calls": 258,
+     "compared": 258,
+     "differing": 0,
+     "first": []
+    },
+    "jumpyalwander": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwanderfly": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwandernojump": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alientestplat": {
+     "calls": 258,
+     "compared": 258,
+     "differing": 0,
+     "first": []
+    },
+    "alshoot": {
+     "calls": 4,
+     "compared": 4,
+     "differing": 0,
+     "first": []
+    },
+    "alshootfast": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutter": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutterplus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnuttermental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootmental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinpowerfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alsleep": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "alkill": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "hamsterspecial": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "albcheck": {
+     "calls": 258,
+     "compared": 258,
+     "differing": 0,
+     "first": []
+    },
+    "dvcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colchadd": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchadd": {
+     "calls": 258,
+     "compared": 258,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchaddshort": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plcolcheck": {
+     "calls": 258,
+     "compared": 258,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "blowup": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "settestal": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "explo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "ember": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "booby": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "scoreobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "flyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "decoration": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien6": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien7": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien8": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien9": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien10": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien11": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien12": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien13": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien14": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "wakeupal": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "boxcheck": {
+     "calls": 2192,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "saveal": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "restoreal": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "fuelairproc": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundbul": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "project": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundproj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "projsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "rocketsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogomaybe": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "destroy": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "objects": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-floor": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "contact": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "far": {
+     "compared": 100,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alien-boxes": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air-clouds": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "markers": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-hits-alien": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-offscreen": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-tiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "ember-bombs": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-platform": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "destroy-tiles": {
+     "compared": 109,
+     "differing": 0,
+     "first": []
+    },
+    "rockets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "restore-valid": {
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    }
+   }
+  },
+  "id": {
+   "routines": {
+    "moval": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "procal": {
+     "calls": 3928,
+     "compared": 3000,
+     "differing": 0,
+     "first": []
+    },
+    "alienwander": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "jumpyalwander": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwanderfly": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alienwandernojump": {
+     "calls": 3288,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alientestplat": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alshoot": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootfast": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutter": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnutterplus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootnuttermental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alshootmental": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alspinpowerfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alsleep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alkill": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "hamsterspecial": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "albcheck": {
+     "calls": 3836,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "dvcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colchadd": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchadd": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolchaddshort": {
+     "calls": 3288,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "plcolcheck": {
+     "calls": 3836,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bulcolcheck": {
+     "calls": 15,
+     "compared": 15,
+     "differing": 0,
+     "first": []
+    },
+    "blowup": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "settestal": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "explo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "ember": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "booby": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plat5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "scoreobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "flyingbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "decoration": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien2": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien3": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien4": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien5": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien6": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien7": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien8": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien9": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien10": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien11": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien12": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien13": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "alien14": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "wakeupal": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "boxcheck": {
+     "calls": 2192,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "saveal": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "restoreal": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "fuelairproc": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundbul": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "project": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "foundproj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bulsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "projsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "rocketsplit": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogomaybe": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "destroy": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "objects": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-floor": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "contact": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "far": {
+     "compared": 100,
+     "differing": 0,
+     "first": []
+    },
+    "bullets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alien-boxes": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "alfire": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air-clouds": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "markers": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-hits-alien": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-offscreen": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "projectile-tiles": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "ember-bombs": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "on-platform": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "destroy-tiles": {
+     "compared": 109,
+     "differing": 0,
+     "first": []
+    },
+    "rockets": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "restore-valid": {
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    }
+   }
+  }
+ }
+}

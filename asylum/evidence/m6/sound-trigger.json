@@ -1,0 +1,106 @@
+[
+ {
+  "name": "menus",
+  "flips": 66,
+  "engineCalls": 72,
+  "originalCalls": 72,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "play",
+  "flips": 1923,
+  "engineCalls": 122,
+  "originalCalls": 122,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "scores",
+  "flips": 1923,
+  "engineCalls": 122,
+  "originalCalls": 122,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "badscores",
+  "flips": 1923,
+  "engineCalls": 122,
+  "originalCalls": 122,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "noarm3",
+  "flips": 33,
+  "engineCalls": 14,
+  "originalCalls": 14,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "cheat",
+  "flips": 328,
+  "engineCalls": 42,
+  "originalCalls": 42,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "zones",
+  "flips": 454,
+  "engineCalls": 44,
+  "originalCalls": 44,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "idzone",
+  "flips": 244,
+  "engineCalls": 66,
+  "originalCalls": 66,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "zonedone",
+  "flips": 508,
+  "engineCalls": 53,
+  "originalCalls": 53,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "neuron",
+  "flips": 352,
+  "engineCalls": 56,
+  "originalCalls": 56,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "fight",
+  "flips": 1926,
+  "engineCalls": 1492,
+  "originalCalls": 1492,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "fight8",
+  "flips": 1926,
+  "engineCalls": 1974,
+  "originalCalls": 1974,
+  "differing": 0,
+  "osCommandsEqual": true
+ },
+ {
+  "name": "noscore",
+  "flips": 1688,
+  "engineCalls": 113,
+  "originalCalls": 113,
+  "differing": 0,
+  "osCommandsEqual": true
+ }
+]

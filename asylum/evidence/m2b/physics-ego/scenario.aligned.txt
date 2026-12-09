@@ -1,0 +1,15 @@
+# aligned by tools/m2b/align-scenario.mjs: c<K> = once framectr has reached K (see that file)
+6000 32 down
+6100 32 up
+9000 13 down
+c9 13 up
+c299 59 down
+c309 59 up
+c699 59 down
+c849 59 up
+c1099 120 down
+c1199 120 up
+c1399 120 down
+c1402 120 up
+c1599 122 down
+c1699 122 up

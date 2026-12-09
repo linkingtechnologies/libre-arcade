@@ -1,0 +1,426 @@
+{
+  "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/compare/gh-pages...dherault:onoff:gh-pages",
+  "html_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...dherault:onoff:gh-pages",
+  "permalink_url": "https://github.com/starzonmyarmz/js13k-2018/compare/starzonmyarmz:cb1e2e4...dherault:aabdf4a",
+  "diff_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...dherault:onoff:gh-pages.diff",
+  "patch_url": "https://github.com/starzonmyarmz/js13k-2018/compare/gh-pages...dherault:onoff:gh-pages.patch",
+  "base_commit": {
+    "sha": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "node_id": "C_kwDOCJ6aLtoAKGNiMWUyZTQ2MTVhZjYxOTVhZWIwZGFkZTA2YzA4NzM4NTExZGQzYjY",
+    "commit": {
+      "author": {
+        "name": "Daniel Marino",
+        "email": "starzonmyarmz@gmail.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "message": "Create LICENSE",
+      "tree": {
+        "sha": "cfcf4cc622af9d33891012ab5fc2a5e536a9696e",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/cfcf4cc622af9d33891012ab5fc2a5e536a9696e"
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJhYE3zCRBK7hj4Ov3rIwAAxuUIAAWq24xfpqYo/YgJ3jm+jVQV\nFVFfNblqTkWuq0E2qopVaC7p8lLjrvOFGKbr7mkty6j56cKqO2dWMo5AYbsA00Je\nbj1BQM2FJYqicm+cafIq4zTeEDI5U6GzzZjcrg4z9DLTKnT40yoxAY2yf/pOcL7+\nl2HF1jcyslIx3MgXeoFgb8vjLJUUFghCHXAnnMMp7xfKCDR8xKjIT0OKm09fJSPG\nY9bPtXC4g29X0qVNSEw8TiCSheKK7siRQU8qMHDFElJvLjHTVrJtFe12zl5t6vpa\nHCONUztyBYX882K5j6IrMQzyJRhFiDDZWjSDouCwpuIhTWHn5A282edy5irTgYc=\n=0oXr\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree cfcf4cc622af9d33891012ab5fc2a5e536a9696e\nparent 88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36\nauthor Daniel Marino <starzonmyarmz@gmail.com> 1633701363 -0400\ncommitter GitHub <noreply@github.com> 1633701363 -0400\n\nCreate LICENSE",
+        "verified_at": "2024-11-10T09:02:06Z"
+      }
+    },
+    "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6/comments",
+    "author": {
+      "login": "starzonmyarmz",
+      "id": 171375,
+      "node_id": "MDQ6VXNlcjE3MTM3NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/171375?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/starzonmyarmz",
+      "html_url": "https://github.com/starzonmyarmz",
+      "followers_url": "https://api.github.com/users/starzonmyarmz/followers",
+      "following_url": "https://api.github.com/users/starzonmyarmz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/starzonmyarmz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/starzonmyarmz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/starzonmyarmz/subscriptions",
+      "organizations_url": "https://api.github.com/users/starzonmyarmz/orgs",
+      "repos_url": "https://api.github.com/users/starzonmyarmz/repos",
+      "events_url": "https://api.github.com/users/starzonmyarmz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/starzonmyarmz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36"
+      }
+    ]
+  },
+  "merge_base_commit": {
+    "sha": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "node_id": "C_kwDOINRo6toAKGNiMWUyZTQ2MTVhZjYxOTVhZWIwZGFkZTA2YzA4NzM4NTExZGQzYjY",
+    "commit": {
+      "author": {
+        "name": "Daniel Marino",
+        "email": "starzonmyarmz@gmail.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2021-10-08T13:56:03Z"
+      },
+      "message": "Create LICENSE",
+      "tree": {
+        "sha": "cfcf4cc622af9d33891012ab5fc2a5e536a9696e",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/cfcf4cc622af9d33891012ab5fc2a5e536a9696e"
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJhYE3zCRBK7hj4Ov3rIwAAxuUIAAWq24xfpqYo/YgJ3jm+jVQV\nFVFfNblqTkWuq0E2qopVaC7p8lLjrvOFGKbr7mkty6j56cKqO2dWMo5AYbsA00Je\nbj1BQM2FJYqicm+cafIq4zTeEDI5U6GzzZjcrg4z9DLTKnT40yoxAY2yf/pOcL7+\nl2HF1jcyslIx3MgXeoFgb8vjLJUUFghCHXAnnMMp7xfKCDR8xKjIT0OKm09fJSPG\nY9bPtXC4g29X0qVNSEw8TiCSheKK7siRQU8qMHDFElJvLjHTVrJtFe12zl5t6vpa\nHCONUztyBYX882K5j6IrMQzyJRhFiDDZWjSDouCwpuIhTWHn5A282edy5irTgYc=\n=0oXr\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree cfcf4cc622af9d33891012ab5fc2a5e536a9696e\nparent 88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36\nauthor Daniel Marino <starzonmyarmz@gmail.com> 1633701363 -0400\ncommitter GitHub <noreply@github.com> 1633701363 -0400\n\nCreate LICENSE",
+        "verified_at": "2024-11-10T09:02:06Z"
+      }
+    },
+    "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6/comments",
+    "author": {
+      "login": "starzonmyarmz",
+      "id": 171375,
+      "node_id": "MDQ6VXNlcjE3MTM3NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/171375?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/starzonmyarmz",
+      "html_url": "https://github.com/starzonmyarmz",
+      "followers_url": "https://api.github.com/users/starzonmyarmz/followers",
+      "following_url": "https://api.github.com/users/starzonmyarmz/following{/other_user}",
+      "gists_url": "https://api.github.com/users/starzonmyarmz/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/starzonmyarmz/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/starzonmyarmz/subscriptions",
+      "organizations_url": "https://api.github.com/users/starzonmyarmz/orgs",
+      "repos_url": "https://api.github.com/users/starzonmyarmz/repos",
+      "events_url": "https://api.github.com/users/starzonmyarmz/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/starzonmyarmz/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36",
+        "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/88f24e3c9f01fbfb4db4d4a99b85aad19e2d7b36"
+      }
+    ]
+  },
+  "status": "ahead",
+  "ahead_by": 2,
+  "behind_by": 0,
+  "total_commits": 2,
+  "commits": [
+    {
+      "sha": "1e274bf3078788eb69cf9e2176f3fbc2b1a094a2",
+      "node_id": "C_kwDOCJ6aLtoAKDFlMjc0YmYzMDc4Nzg4ZWI2OWNmOWUyMTc2ZjNmYmMyYjFhMDk0YTI",
+      "commit": {
+        "author": {
+          "name": "David Hérault",
+          "email": "dherault@gmail.com",
+          "date": "2022-10-13T10:42:54Z"
+        },
+        "committer": {
+          "name": "David Hérault",
+          "email": "dherault@gmail.com",
+          "date": "2022-10-13T10:42:54Z"
+        },
+        "message": "Run build",
+        "tree": {
+          "sha": "db8cef791cbb7e668b2be352478c9b7382b6a90c",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/db8cef791cbb7e668b2be352478c9b7382b6a90c"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/1e274bf3078788eb69cf9e2176f3fbc2b1a094a2",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/1e274bf3078788eb69cf9e2176f3fbc2b1a094a2",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/1e274bf3078788eb69cf9e2176f3fbc2b1a094a2",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/1e274bf3078788eb69cf9e2176f3fbc2b1a094a2/comments",
+      "author": {
+        "login": "dherault",
+        "id": 4154003,
+        "node_id": "MDQ6VXNlcjQxNTQwMDM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4154003?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dherault",
+        "html_url": "https://github.com/dherault",
+        "followers_url": "https://api.github.com/users/dherault/followers",
+        "following_url": "https://api.github.com/users/dherault/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dherault/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dherault/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dherault/subscriptions",
+        "organizations_url": "https://api.github.com/users/dherault/orgs",
+        "repos_url": "https://api.github.com/users/dherault/repos",
+        "events_url": "https://api.github.com/users/dherault/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dherault/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "dherault",
+        "id": 4154003,
+        "node_id": "MDQ6VXNlcjQxNTQwMDM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4154003?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dherault",
+        "html_url": "https://github.com/dherault",
+        "followers_url": "https://api.github.com/users/dherault/followers",
+        "following_url": "https://api.github.com/users/dherault/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dherault/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dherault/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dherault/subscriptions",
+        "organizations_url": "https://api.github.com/users/dherault/orgs",
+        "repos_url": "https://api.github.com/users/dherault/repos",
+        "events_url": "https://api.github.com/users/dherault/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dherault/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/cb1e2e4615af6195aeb0dade06c08738511dd3b6"
+        }
+      ]
+    },
+    {
+      "sha": "aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "node_id": "C_kwDOCJ6aLtoAKGFhYmRmNGE5NGI0ODYzNzVmMzQxMWIyMTBkNzgzYmRmNjAxZDA2ZDY",
+      "commit": {
+        "author": {
+          "name": "David Hérault",
+          "email": "dherault@gmail.com",
+          "date": "2022-10-13T11:31:47Z"
+        },
+        "committer": {
+          "name": "David Hérault",
+          "email": "dherault@gmail.com",
+          "date": "2022-10-13T11:31:47Z"
+        },
+        "message": "Add firebase",
+        "tree": {
+          "sha": "5bc17db29b85a7ef4fd05d84d498360fa7266fa2",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/trees/5bc17db29b85a7ef4fd05d84d498360fa7266fa2"
+        },
+        "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/git/commits/aabdf4a94b486375f3411b210d783bdf601d06d6",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "comments_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/aabdf4a94b486375f3411b210d783bdf601d06d6/comments",
+      "author": {
+        "login": "dherault",
+        "id": 4154003,
+        "node_id": "MDQ6VXNlcjQxNTQwMDM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4154003?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dherault",
+        "html_url": "https://github.com/dherault",
+        "followers_url": "https://api.github.com/users/dherault/followers",
+        "following_url": "https://api.github.com/users/dherault/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dherault/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dherault/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dherault/subscriptions",
+        "organizations_url": "https://api.github.com/users/dherault/orgs",
+        "repos_url": "https://api.github.com/users/dherault/repos",
+        "events_url": "https://api.github.com/users/dherault/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dherault/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "dherault",
+        "id": 4154003,
+        "node_id": "MDQ6VXNlcjQxNTQwMDM=",
+        "avatar_url": "https://avatars.githubusercontent.com/u/4154003?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/dherault",
+        "html_url": "https://github.com/dherault",
+        "followers_url": "https://api.github.com/users/dherault/followers",
+        "following_url": "https://api.github.com/users/dherault/following{/other_user}",
+        "gists_url": "https://api.github.com/users/dherault/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/dherault/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/dherault/subscriptions",
+        "organizations_url": "https://api.github.com/users/dherault/orgs",
+        "repos_url": "https://api.github.com/users/dherault/repos",
+        "events_url": "https://api.github.com/users/dherault/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/dherault/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "1e274bf3078788eb69cf9e2176f3fbc2b1a094a2",
+          "url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/commits/1e274bf3078788eb69cf9e2176f3fbc2b1a094a2",
+          "html_url": "https://github.com/starzonmyarmz/js13k-2018/commit/1e274bf3078788eb69cf9e2176f3fbc2b1a094a2"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "sha": "71fc73f0720276181fb72e47f300c61a330dadd9",
+      "filename": ".firebase/hosting.b25vZmY.cache",
+      "status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/aabdf4a94b486375f3411b210d783bdf601d06d6/.firebase%2Fhosting.b25vZmY.cache",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/aabdf4a94b486375f3411b210d783bdf601d06d6/.firebase%2Fhosting.b25vZmY.cache",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/.firebase%2Fhosting.b25vZmY.cache?ref=aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "patch": "@@ -0,0 +1,3 @@\n+styles.css,1665657347000,a1c516fb35193412ae219b2f724abaa32dcab8786742849c4e92ad1387057d61\n+index.html,1665657347000,5a9da1674d3b2e9912aeaa0ca8e543df0ef3271efda27e2af26f2e78a2f6356b\n+index.js,1665657348000,f3731f2bd10e1a5918c5db2b5ba07c8fc1a5304190a843d0e867db2010080ab1"
+    },
+    {
+      "sha": "a21e295f9c7fba4ea4788812c62b9a0d8a11f92d",
+      "filename": ".firebaserc",
+      "status": "added",
+      "additions": 5,
+      "deletions": 0,
+      "changes": 5,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/aabdf4a94b486375f3411b210d783bdf601d06d6/.firebaserc",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/aabdf4a94b486375f3411b210d783bdf601d06d6/.firebaserc",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/.firebaserc?ref=aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "patch": "@@ -0,0 +1,5 @@\n+{\n+  \"projects\": {\n+    \"default\": \"plural-game\"\n+  }\n+}"
+    },
+    {
+      "sha": "df3b8cdcd08748876ddf147de1f7820e12e2c3f4",
+      "filename": ".github/workflows/firebase-hosting-merge.yml",
+      "status": "added",
+      "additions": 20,
+      "deletions": 0,
+      "changes": 20,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/aabdf4a94b486375f3411b210d783bdf601d06d6/.github%2Fworkflows%2Ffirebase-hosting-merge.yml",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/aabdf4a94b486375f3411b210d783bdf601d06d6/.github%2Fworkflows%2Ffirebase-hosting-merge.yml",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/.github%2Fworkflows%2Ffirebase-hosting-merge.yml?ref=aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "patch": "@@ -0,0 +1,20 @@\n+# This file was auto-generated by the Firebase CLI\n+# https://github.com/firebase/firebase-tools\n+\n+name: Deploy to Firebase Hosting on merge\n+'on':\n+  push:\n+    branches:\n+      - gh-pages\n+jobs:\n+  build_and_deploy:\n+    runs-on: ubuntu-latest\n+    steps:\n+      - uses: actions/checkout@v2\n+      - run: npm ci && npm run build\n+      - uses: FirebaseExtended/action-hosting-deploy@v0\n+        with:\n+          repoToken: '${{ secrets.GITHUB_TOKEN }}'\n+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_PLURAL_GAME }}'\n+          channelId: live\n+          projectId: plural-game"
+    },
+    {
+      "sha": "2d1b3849fbc5be193a0acc1552f713fbc891da91",
+      "filename": ".github/workflows/firebase-hosting-pull-request.yml",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/aabdf4a94b486375f3411b210d783bdf601d06d6/.github%2Fworkflows%2Ffirebase-hosting-pull-request.yml",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/aabdf4a94b486375f3411b210d783bdf601d06d6/.github%2Fworkflows%2Ffirebase-hosting-pull-request.yml",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/.github%2Fworkflows%2Ffirebase-hosting-pull-request.yml?ref=aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "patch": "@@ -0,0 +1,17 @@\n+# This file was auto-generated by the Firebase CLI\n+# https://github.com/firebase/firebase-tools\n+\n+name: Deploy to Firebase Hosting on PR\n+'on': pull_request\n+jobs:\n+  build_and_preview:\n+    if: '${{ github.event.pull_request.head.repo.full_name == github.repository }}'\n+    runs-on: ubuntu-latest\n+    steps:\n+      - uses: actions/checkout@v2\n+      - run: npm ci && npm run build\n+      - uses: FirebaseExtended/action-hosting-deploy@v0\n+        with:\n+          repoToken: '${{ secrets.GITHUB_TOKEN }}'\n+          firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_PLURAL_GAME }}'\n+          projectId: plural-game"
+    },
+    {
+      "sha": "f202a92dc008bd990056a81cdb70f37285b81d40",
+      "filename": ".gitignore",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/aabdf4a94b486375f3411b210d783bdf601d06d6/.gitignore",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/aabdf4a94b486375f3411b210d783bdf601d06d6/.gitignore",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/.gitignore?ref=aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "patch": "@@ -1,2 +1,3 @@\n onoff\n onoff.zip\n+node_modules"
+    },
+    {
+      "sha": "ec1a7f5fafd03432d50f9b48e67fd949b1342b35",
+      "filename": "firebase.json",
+      "status": "added",
+      "additions": 16,
+      "deletions": 0,
+      "changes": 16,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/aabdf4a94b486375f3411b210d783bdf601d06d6/firebase.json",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/aabdf4a94b486375f3411b210d783bdf601d06d6/firebase.json",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/firebase.json?ref=aabdf4a94b486375f3411b210d783bdf601d06d6",
+      "patch": "@@ -0,0 +1,16 @@\n+{\n+  \"hosting\": {\n+    \"public\": \"onoff\",\n+    \"ignore\": [\n+      \"firebase.json\",\n+      \"**/.*\",\n+      \"**/node_modules/**\"\n+    ],\n+    \"rewrites\": [\n+      {\n+        \"source\": \"**\",\n+        \"destination\": \"/index.html\"\n+      }\n+    ]\n+  }\n+}"
+    },
+    {
+      "sha": "31c90fbd35e3430bdcdfa516cafbc1b59496a6fd",
+      "filename": "package-lock.json",
+      "status": "modified",
+      "additions": 5292,
+      "deletions": 699,
+      "changes": 5991,
+      "blob_url": "https://github.com/starzonmyarmz/js13k-2018/blob/aabdf4a94b486375f3411b210d783bdf601d06d6/package-lock.json",
+      "raw_url": "https://github.com/starzonmyarmz/js13k-2018/raw/aabdf4a94b486375f3411b210d783bdf601d06d6/package-lock.json",
+      "contents_url": "https://api.github.com/repos/starzonmyarmz/js13k-2018/contents/package-lock.json?ref=aabdf4a94b486375f3411b210d783bdf601d06d6"
+    }
+  ]
+}

@@ -1,0 +1,3736 @@
+{
+ "comparisons": 53959,
+ "differing": 0,
+ "codeDataDiffs": [],
+ "codePadding": [
+  "completemes+71",
+  "nostickmes+43",
+  "startmess+30",
+  "startmess+31",
+  "bonus10mes+33",
+  "bonus10mes+34",
+  "bonus10mes+35",
+  "weapmestab+103",
+  "weapmestab+265",
+  "weapmestab+266",
+  "weapmestab+267",
+  "weapmestab+306",
+  "weapmestab+307",
+  "weapmestab+359",
+  "weapmestab+407",
+  "weapmestab+497",
+  "weapmestab+498",
+  "weapmestab+499",
+  "weapmestab+547",
+  "weapmestab+798",
+  "weapmestab+799",
+  "weapmestab+866",
+  "weapmestab+867"
+ ],
+ "routines": {
+  "plmove": {
+   "calls": 3694,
+   "compared": 3694,
+   "differing": 0,
+   "instructions": 323,
+   "executed": 323,
+   "notExecutedLines": []
+  },
+  "keyread": {
+   "calls": 3694,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 87,
+   "executed": 71,
+   "notExecutedLines": [
+    30785,
+    30790,
+    30795,
+    30800,
+    30805,
+    30810,
+    30815,
+    30820,
+    30825,
+    30830,
+    30835,
+    30840,
+    30850,
+    30855,
+    30860,
+    30865
+   ]
+  },
+  "windcheck": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 19,
+   "executed": 19,
+   "notExecutedLines": []
+  },
+  "seeifwind": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 18,
+   "executed": 18,
+   "notExecutedLines": []
+  },
+  "colcheck": {
+   "calls": 10382,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 57,
+   "executed": 57,
+   "notExecutedLines": []
+  },
+  "alheadcheck": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 13,
+   "executed": 0,
+   "notExecutedLines": [
+    37825,
+    37830,
+    37835,
+    37850,
+    37860,
+    37865,
+    37870,
+    37875,
+    37880,
+    37885,
+    37890,
+    37895,
+    37900
+   ]
+  },
+  "headonroof": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 30,
+   "executed": 0,
+   "notExecutedLines": [
+    37635,
+    37640,
+    37645,
+    37650,
+    37655,
+    37660,
+    37665,
+    37670,
+    37675,
+    37680,
+    37690,
+    37695,
+    37700,
+    37705,
+    37715,
+    37720,
+    37735,
+    37740,
+    37750,
+    37755,
+    37760,
+    37765,
+    37770,
+    37775,
+    37780,
+    37785,
+    37790,
+    37795,
+    37800,
+    37805
+   ]
+  },
+  "platfire": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 18,
+   "executed": 18,
+   "notExecutedLines": []
+  },
+  "platsurefire": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 19,
+   "executed": 3,
+   "notExecutedLines": [
+    37505,
+    37510,
+    37515,
+    37520,
+    37525,
+    37530,
+    37535,
+    37540,
+    37545,
+    37550,
+    37555,
+    37560,
+    37565,
+    37570,
+    37575,
+    37580
+   ]
+  },
+  "bcheck": {
+   "calls": 3694,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 62,
+   "executed": 62,
+   "notExecutedLines": []
+  },
+  "fallinggap": {
+   "calls": 3694,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 88,
+   "executed": 83,
+   "notExecutedLines": [
+    39205,
+    39210,
+    39215,
+    39225,
+    39230
+   ]
+  },
+  "noleft": {
+   "calls": 183,
+   "compared": 183,
+   "differing": 0,
+   "instructions": 6,
+   "executed": 6,
+   "notExecutedLines": []
+  },
+  "noright": {
+   "calls": 390,
+   "compared": 390,
+   "differing": 0,
+   "instructions": 6,
+   "executed": 6,
+   "notExecutedLines": []
+  },
+  "nodown": {
+   "calls": 6159,
+   "compared": 1363,
+   "differing": 0,
+   "instructions": 10,
+   "executed": 10,
+   "notExecutedLines": []
+  },
+  "nodownifplat": {
+   "calls": 3381,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 11,
+   "executed": 11,
+   "notExecutedLines": []
+  },
+  "noup": {
+   "calls": 700,
+   "compared": 556,
+   "differing": 0,
+   "instructions": 9,
+   "executed": 9,
+   "notExecutedLines": []
+  },
+  "translate": {
+   "calls": 50419,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 8,
+   "executed": 8,
+   "notExecutedLines": []
+  },
+  "backtranslate": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 34,
+   "executed": 34,
+   "notExecutedLines": []
+  },
+  "deletepoint": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 8,
+   "executed": 8,
+   "notExecutedLines": []
+  },
+  "dodeletepoint": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 52,
+   "executed": 52,
+   "notExecutedLines": []
+  },
+  "restartplayer": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 66,
+   "executed": 32,
+   "notExecutedLines": [
+    60205,
+    60210,
+    60215,
+    60220,
+    60225,
+    60395
+   ]
+  },
+  "screenwakeup": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 23,
+   "executed": 23,
+   "notExecutedLines": []
+  },
+  "dowakeup": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 25,
+   "executed": 24,
+   "notExecutedLines": [
+    13045
+   ]
+  },
+  "crumblecheck": {
+   "calls": 7388,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 16,
+   "executed": 11,
+   "notExecutedLines": [
+    33590,
+    33595,
+    33600,
+    33605,
+    33610
+   ]
+  },
+  "telep": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 92,
+   "executed": 92,
+   "notExecutedLines": []
+  },
+  "plattoobj": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 1,
+   "executed": 0,
+   "notExecutedLines": [
+    33340
+   ]
+  },
+  "plattoobjins": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 30,
+   "executed": 30,
+   "notExecutedLines": []
+  },
+  "playerfire": {
+   "calls": 3694,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 150,
+   "executed": 150,
+   "notExecutedLines": []
+  },
+  "getarms": {
+   "calls": 366,
+   "compared": 366,
+   "differing": 0,
+   "instructions": 4,
+   "executed": 4,
+   "notExecutedLines": []
+  },
+  "getrocket": {
+   "calls": 366,
+   "compared": 366,
+   "differing": 0,
+   "instructions": 11,
+   "executed": 11,
+   "notExecutedLines": []
+  },
+  "getmpmg": {
+   "calls": 366,
+   "compared": 366,
+   "differing": 0,
+   "instructions": 11,
+   "executed": 11,
+   "notExecutedLines": []
+  },
+  "makeobj": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 38,
+   "executed": 23,
+   "notExecutedLines": [
+    9215,
+    9220,
+    9225,
+    9230,
+    9235,
+    9240,
+    9250,
+    9255,
+    9260,
+    9265,
+    9270,
+    9275,
+    9280,
+    9285,
+    9290
+   ]
+  },
+  "softmakeobj": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 25,
+   "executed": 18,
+   "notExecutedLines": [
+    9085,
+    9090,
+    9095,
+    9100,
+    9115,
+    9120,
+    9125
+   ]
+  },
+  "makeproj": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 40,
+   "executed": 40,
+   "notExecutedLines": []
+  },
+  "makebul": {
+   "calls": 3,
+   "compared": 3,
+   "differing": 0,
+   "instructions": 82,
+   "executed": 67,
+   "notExecutedLines": [
+    6450,
+    6455,
+    6460,
+    6465,
+    6470,
+    6475,
+    6485,
+    6490,
+    6495,
+    6500,
+    6505,
+    6510,
+    6515,
+    6520,
+    6525
+   ]
+  },
+  "bidforsound": {
+   "calls": 25,
+   "compared": 25,
+   "differing": 0,
+   "instructions": 70,
+   "executed": 33,
+   "notExecutedLines": [
+    4060,
+    4065,
+    4070,
+    4075,
+    4080,
+    4085,
+    4090,
+    4095,
+    4100,
+    4105,
+    4110,
+    4115,
+    4120,
+    4125,
+    4130,
+    4135,
+    4140,
+    4145,
+    4150,
+    4155,
+    4160,
+    4165,
+    4170,
+    4175,
+    4180,
+    4185,
+    4190,
+    4195,
+    4200,
+    4205,
+    4210,
+    4215,
+    4220,
+    4225,
+    4230,
+    4235,
+    4240
+   ]
+  },
+  "bidforsoundforce": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 5,
+   "executed": 5,
+   "notExecutedLines": []
+  },
+  "explogo": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 4,
+   "executed": 4,
+   "notExecutedLines": []
+  },
+  "explogoquiet": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 4,
+   "executed": 4,
+   "notExecutedLines": []
+  },
+  "explogonopyro": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 3,
+   "executed": 3,
+   "notExecutedLines": []
+  },
+  "explogonopyroquiet": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 3,
+   "executed": 3,
+   "notExecutedLines": []
+  },
+  "explocreate": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 27,
+   "executed": 27,
+   "notExecutedLines": []
+  },
+  "explocreatequiet": {
+   "calls": 1,
+   "compared": 1,
+   "differing": 0,
+   "instructions": 12,
+   "executed": 12,
+   "notExecutedLines": []
+  },
+  "embercreate": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 11,
+   "executed": 11,
+   "notExecutedLines": []
+  },
+  "atomexplogo": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 50,
+   "executed": 50,
+   "notExecutedLines": []
+  },
+  "message": {
+   "calls": 7,
+   "compared": 7,
+   "differing": 0,
+   "instructions": 25,
+   "executed": 23,
+   "notExecutedLines": [
+    4775,
+    4780
+   ]
+  },
+  "deathmessage": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 25,
+   "executed": 7,
+   "notExecutedLines": [
+    60205,
+    60210,
+    60215,
+    60220,
+    60225,
+    60395
+   ]
+  },
+  "bonuscheck": {
+   "calls": 3694,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 28,
+   "executed": 28,
+   "notExecutedLines": []
+  },
+  "deadbonuslim": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 5,
+   "executed": 5,
+   "notExecutedLines": []
+  },
+  "bonuslim": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 49,
+   "executed": 49,
+   "notExecutedLines": []
+  },
+  "addbonus": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 49,
+   "executed": 29,
+   "notExecutedLines": [
+    60205,
+    60210,
+    60215,
+    60220,
+    60225,
+    60395
+   ]
+  },
+  "sortbonus": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 30,
+   "executed": 15,
+   "notExecutedLines": [
+    42860,
+    42865,
+    42870,
+    42875,
+    42880,
+    42885,
+    42890,
+    42895,
+    42900,
+    42905,
+    42910,
+    42915,
+    42920,
+    42925,
+    42935
+   ]
+  },
+  "bonusstrength": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 58,
+   "executed": 9,
+   "notExecutedLines": [
+    60205,
+    60210,
+    60215,
+    60220,
+    60225,
+    60395,
+    60415
+   ]
+  },
+  "bonusnumb": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 66,
+   "executed": 65,
+   "notExecutedLines": [
+    43460
+   ]
+  },
+  "bonus1": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 93,
+   "executed": 69,
+   "notExecutedLines": [
+    43685,
+    43690,
+    43695,
+    43700,
+    43705,
+    43710,
+    43715,
+    43720,
+    43725,
+    43730,
+    43735,
+    43740,
+    43825,
+    43830,
+    43835,
+    43840,
+    43845,
+    43850,
+    43855,
+    43860,
+    43865,
+    43870,
+    43875,
+    43880
+   ]
+  },
+  "weaponcheck": {
+   "calls": 14773,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 109,
+   "executed": 93,
+   "notExecutedLines": [
+    40715,
+    40720,
+    40725,
+    40730,
+    40735,
+    40740,
+    40745,
+    40750,
+    40755,
+    40760,
+    40765,
+    40770,
+    40775,
+    40780,
+    40785,
+    40790
+   ]
+  },
+  "plbombcheck": {
+   "calls": 14774,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 13,
+   "executed": 13,
+   "notExecutedLines": []
+  },
+  "bombcheck": {
+   "calls": 14775,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 16,
+   "executed": 16,
+   "notExecutedLines": []
+  },
+  "atombomb": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 50,
+   "executed": 50,
+   "notExecutedLines": []
+  },
+  "procatom": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 52,
+   "executed": 52,
+   "notExecutedLines": []
+  },
+  "normalbomb": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 51,
+   "executed": 43,
+   "notExecutedLines": [
+    41845,
+    41850,
+    41860,
+    41865,
+    41875,
+    41880,
+    41890,
+    41895
+   ]
+  },
+  "shoottarget": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 52,
+   "executed": 44,
+   "notExecutedLines": [
+    44515,
+    44520,
+    44525,
+    44530,
+    44540,
+    44545,
+    44550,
+    44555
+   ]
+  },
+  "elecdestroy": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 12,
+   "executed": 12,
+   "notExecutedLines": []
+  },
+  "eleccheck": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 13,
+   "executed": 13,
+   "notExecutedLines": []
+  },
+  "elecdelete": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 9,
+   "executed": 9,
+   "notExecutedLines": []
+  },
+  "deletetwin": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 7,
+   "executed": 7,
+   "notExecutedLines": []
+  },
+  "seeifdead": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 33,
+   "executed": 33,
+   "notExecutedLines": []
+  },
+  "scoreadd": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 43,
+   "executed": 43,
+   "notExecutedLines": []
+  },
+  "prepstrength": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 7,
+   "executed": 7,
+   "notExecutedLines": []
+  },
+  "playerplot": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 235,
+   "executed": 235,
+   "notExecutedLines": []
+  },
+  "dotelep": {
+   "calls": 0,
+   "compared": 0,
+   "differing": 0,
+   "instructions": 23,
+   "executed": 23,
+   "notExecutedLines": []
+  },
+  "seestars": {
+   "calls": 3690,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 73,
+   "executed": 45,
+   "notExecutedLines": [
+    9615,
+    9620,
+    9625,
+    9630,
+    9635,
+    9645,
+    9650,
+    9655,
+    9660,
+    9665,
+    9670,
+    9675,
+    9680,
+    9685,
+    9690,
+    9695,
+    9700,
+    9705,
+    9710,
+    9715,
+    9720,
+    9725,
+    9730,
+    9735,
+    9740,
+    9745,
+    9750,
+    9760
+   ]
+  },
+  "wipetexttab": {
+   "calls": 20,
+   "compared": 20,
+   "differing": 0,
+   "instructions": 7,
+   "executed": 7,
+   "notExecutedLines": []
+  },
+  "wipesoundtab": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 19,
+   "executed": 19,
+   "notExecutedLines": []
+  },
+  "initprojtab": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 10,
+   "executed": 10,
+   "notExecutedLines": []
+  },
+  "initbultab": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 10,
+   "executed": 10,
+   "notExecutedLines": []
+  },
+  "initweapon": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 13,
+   "executed": 13,
+   "notExecutedLines": []
+  },
+  "prepfueltab": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 12,
+   "executed": 12,
+   "notExecutedLines": []
+  },
+  "scorezero": {
+   "calls": 8,
+   "compared": 8,
+   "differing": 0,
+   "instructions": 10,
+   "executed": 10,
+   "notExecutedLines": []
+  },
+  "wipealtab": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 10,
+   "executed": 10,
+   "notExecutedLines": []
+  },
+  "boardreg": {
+   "calls": 8,
+   "compared": 8,
+   "differing": 0,
+   "instructions": 16,
+   "executed": 16,
+   "notExecutedLines": []
+  },
+  "initrockettab": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 1,
+   "executed": 1,
+   "notExecutedLines": []
+  },
+  "addtabinit": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 11,
+   "executed": 3,
+   "notExecutedLines": [
+    59805,
+    59810,
+    59815,
+    59820,
+    59825,
+    59830,
+    59835,
+    59840
+   ]
+  },
+  "getstrengthtab": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 21,
+   "executed": 3,
+   "notExecutedLines": [
+    59730,
+    59755
+   ]
+  },
+  "getvars": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 17,
+   "executed": 9,
+   "notExecutedLines": [
+    59555,
+    59560,
+    59565,
+    59570,
+    59575,
+    59580,
+    59585,
+    59590
+   ]
+  },
+  "setup": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 20,
+   "executed": 20,
+   "notExecutedLines": []
+  },
+  "switchcolch": {
+   "calls": 3694,
+   "compared": 1600,
+   "differing": 0,
+   "instructions": 17,
+   "executed": 17,
+   "notExecutedLines": []
+  },
+  "findplayer": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 25,
+   "executed": 25,
+   "notExecutedLines": []
+  },
+  "startmessage": {
+   "calls": 4,
+   "compared": 4,
+   "differing": 0,
+   "instructions": 12,
+   "executed": 4,
+   "notExecutedLines": [
+    60205,
+    60210,
+    60215,
+    60220,
+    60225,
+    60395
+   ]
+  }
+ },
+ "variants": {
+  "wind": {
+   "compared": 1231,
+   "differing": 0
+  },
+  "jump": {
+   "compared": 1231,
+   "differing": 0
+  },
+  "teleport": {
+   "compared": 1231,
+   "differing": 0
+  },
+  "platform-feet": {
+   "compared": 1231,
+   "differing": 0
+  },
+  "platform-head": {
+   "compared": 1231,
+   "differing": 0
+  },
+  "extender": {
+   "compared": 1231,
+   "differing": 0
+  },
+  "shutdown": {
+   "compared": 736,
+   "differing": 0
+  },
+  "crumble": {
+   "compared": 1231,
+   "differing": 0
+  },
+  "bounds": {
+   "compared": 526,
+   "differing": 0
+  },
+  "dying": {
+   "compared": 410,
+   "differing": 0
+  },
+  "fire": {
+   "compared": 1845,
+   "differing": 0
+  },
+  "joystick": {
+   "compared": 144,
+   "differing": 0
+  },
+  "pickups": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "atom-bombs": {
+   "compared": 320,
+   "differing": 0
+  },
+  "fuel-air": {
+   "compared": 228,
+   "differing": 0
+  },
+  "weapon-messages": {
+   "compared": 144,
+   "differing": 0
+  },
+  "plot": {
+   "compared": 1600,
+   "differing": 0
+  },
+  "death": {
+   "compared": 532,
+   "differing": 0
+  },
+  "score": {
+   "compared": 800,
+   "differing": 0
+  },
+  "platform-object": {
+   "compared": 1845,
+   "differing": 0
+  }
+ },
+ "codeInputs": [
+  "&7ddc",
+  "&7e08",
+  "&7e34",
+  "&7e5c",
+  "&7e88",
+  "&7eb4"
+ ],
+ "scenarios": {
+  "physics-ego": {
+   "routines": {
+    "plmove": {
+     "calls": 1549,
+     "compared": 1549,
+     "differing": 0,
+     "first": []
+    },
+    "keyread": {
+     "calls": 1549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "windcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifwind": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colcheck": {
+     "calls": 3097,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alheadcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "headonroof": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platsurefire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bcheck": {
+     "calls": 1549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "fallinggap": {
+     "calls": 1549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noleft": {
+     "calls": 34,
+     "compared": 34,
+     "differing": 0,
+     "first": []
+    },
+    "noright": {
+     "calls": 111,
+     "compared": 111,
+     "differing": 0,
+     "first": []
+    },
+    "nodown": {
+     "calls": 1516,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "nodownifplat": {
+     "calls": 1348,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noup": {
+     "calls": 78,
+     "compared": 78,
+     "differing": 0,
+     "first": []
+    },
+    "translate": {
+     "calls": 17279,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "backtranslate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dodeletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "restartplayer": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "screenwakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dowakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "crumblecheck": {
+     "calls": 3098,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "telep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobjins": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerfire": {
+     "calls": 1549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "getarms": {
+     "calls": 154,
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    },
+    "getrocket": {
+     "calls": 154,
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    },
+    "getmpmg": {
+     "calls": 154,
+     "compared": 154,
+     "differing": 0,
+     "first": []
+    },
+    "makeobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "softmakeobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "makeproj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "makebul": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsound": {
+     "calls": 12,
+     "compared": 12,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsoundforce": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogoquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyro": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyroquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explocreate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explocreatequiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "embercreate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "atomexplogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "message": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deathmessage": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuscheck": {
+     "calls": 1549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "deadbonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "addbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "sortbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusnumb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonus1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "weaponcheck": {
+     "calls": 6193,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "plbombcheck": {
+     "calls": 6194,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bombcheck": {
+     "calls": 6194,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atombomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "procatom": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "normalbomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "shoottarget": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdestroy": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "eleccheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdelete": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletetwin": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifdead": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "scoreadd": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "prepstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerplot": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "dotelep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seestars": {
+     "calls": 1548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "wipetexttab": {
+     "calls": 4,
+     "compared": 4,
+     "differing": 0,
+     "first": []
+    },
+    "wipesoundtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initprojtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initbultab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initweapon": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "prepfueltab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "scorezero": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "wipealtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "boardreg": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "initrockettab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "addtabinit": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getstrengthtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getvars": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "setup": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "switchcolch": {
+     "calls": 1549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "findplayer": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "startmessage": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "wind": {
+     "compared": 516,
+     "differing": 0,
+     "first": []
+    },
+    "jump": {
+     "compared": 516,
+     "differing": 0,
+     "first": []
+    },
+    "teleport": {
+     "compared": 516,
+     "differing": 0,
+     "first": []
+    },
+    "platform-feet": {
+     "compared": 516,
+     "differing": 0,
+     "first": []
+    },
+    "platform-head": {
+     "compared": 516,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "compared": 516,
+     "differing": 0,
+     "first": []
+    },
+    "shutdown": {
+     "compared": 309,
+     "differing": 0,
+     "first": []
+    },
+    "crumble": {
+     "compared": 516,
+     "differing": 0,
+     "first": []
+    },
+    "bounds": {
+     "compared": 221,
+     "differing": 0,
+     "first": []
+    },
+    "dying": {
+     "compared": 172,
+     "differing": 0,
+     "first": []
+    },
+    "fire": {
+     "compared": 774,
+     "differing": 0,
+     "first": []
+    },
+    "joystick": {
+     "compared": 61,
+     "differing": 0,
+     "first": []
+    },
+    "pickups": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atom-bombs": {
+     "compared": 80,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air": {
+     "compared": 57,
+     "differing": 0,
+     "first": []
+    },
+    "weapon-messages": {
+     "compared": 36,
+     "differing": 0,
+     "first": []
+    },
+    "plot": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "death": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "score": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "platform-object": {
+     "compared": 774,
+     "differing": 0,
+     "first": []
+    }
+   }
+  },
+  "tour-ego": {
+   "routines": {
+    "plmove": {
+     "calls": 1047,
+     "compared": 1047,
+     "differing": 0,
+     "first": []
+    },
+    "keyread": {
+     "calls": 1047,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "windcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifwind": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colcheck": {
+     "calls": 2093,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alheadcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "headonroof": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platsurefire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bcheck": {
+     "calls": 1047,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "fallinggap": {
+     "calls": 1047,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noleft": {
+     "calls": 19,
+     "compared": 19,
+     "differing": 0,
+     "first": []
+    },
+    "noright": {
+     "calls": 198,
+     "compared": 198,
+     "differing": 0,
+     "first": []
+    },
+    "nodown": {
+     "calls": 1011,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "nodownifplat": {
+     "calls": 939,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noup": {
+     "calls": 78,
+     "compared": 78,
+     "differing": 0,
+     "first": []
+    },
+    "translate": {
+     "calls": 11659,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "backtranslate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dodeletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "restartplayer": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "screenwakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dowakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "crumblecheck": {
+     "calls": 2094,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "telep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobjins": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerfire": {
+     "calls": 1047,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "getarms": {
+     "calls": 104,
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    },
+    "getrocket": {
+     "calls": 104,
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    },
+    "getmpmg": {
+     "calls": 104,
+     "compared": 104,
+     "differing": 0,
+     "first": []
+    },
+    "makeobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "softmakeobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "makeproj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "makebul": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsound": {
+     "calls": 6,
+     "compared": 6,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsoundforce": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogoquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyro": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyroquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explocreate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explocreatequiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "embercreate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "atomexplogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "message": {
+     "calls": 6,
+     "compared": 6,
+     "differing": 0,
+     "first": []
+    },
+    "deathmessage": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuscheck": {
+     "calls": 1047,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "deadbonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "addbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "sortbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusnumb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonus1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "weaponcheck": {
+     "calls": 4188,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "plbombcheck": {
+     "calls": 4188,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bombcheck": {
+     "calls": 4188,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atombomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "procatom": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "normalbomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "shoottarget": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdestroy": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "eleccheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdelete": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletetwin": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifdead": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "scoreadd": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "prepstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerplot": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "dotelep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seestars": {
+     "calls": 1046,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "wipetexttab": {
+     "calls": 8,
+     "compared": 8,
+     "differing": 0,
+     "first": []
+    },
+    "wipesoundtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initprojtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initbultab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initweapon": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "prepfueltab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "scorezero": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "wipealtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "boardreg": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "initrockettab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "addtabinit": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getstrengthtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getvars": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "setup": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "switchcolch": {
+     "calls": 1047,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "findplayer": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "startmessage": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "wind": {
+     "compared": 349,
+     "differing": 0,
+     "first": []
+    },
+    "jump": {
+     "compared": 349,
+     "differing": 0,
+     "first": []
+    },
+    "teleport": {
+     "compared": 349,
+     "differing": 0,
+     "first": []
+    },
+    "platform-feet": {
+     "compared": 349,
+     "differing": 0,
+     "first": []
+    },
+    "platform-head": {
+     "compared": 349,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "compared": 349,
+     "differing": 0,
+     "first": []
+    },
+    "shutdown": {
+     "compared": 209,
+     "differing": 0,
+     "first": []
+    },
+    "crumble": {
+     "compared": 349,
+     "differing": 0,
+     "first": []
+    },
+    "bounds": {
+     "compared": 149,
+     "differing": 0,
+     "first": []
+    },
+    "dying": {
+     "compared": 116,
+     "differing": 0,
+     "first": []
+    },
+    "fire": {
+     "compared": 523,
+     "differing": 0,
+     "first": []
+    },
+    "joystick": {
+     "compared": 41,
+     "differing": 0,
+     "first": []
+    },
+    "pickups": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atom-bombs": {
+     "compared": 80,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air": {
+     "compared": 57,
+     "differing": 0,
+     "first": []
+    },
+    "weapon-messages": {
+     "compared": 36,
+     "differing": 0,
+     "first": []
+    },
+    "plot": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "death": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "score": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "platform-object": {
+     "compared": 523,
+     "differing": 0,
+     "first": []
+    }
+   }
+  },
+  "psyche": {
+   "routines": {
+    "plmove": {
+     "calls": 549,
+     "compared": 549,
+     "differing": 0,
+     "first": []
+    },
+    "keyread": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "windcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifwind": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colcheck": {
+     "calls": 807,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alheadcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "headonroof": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platsurefire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bcheck": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "fallinggap": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noleft": {
+     "calls": 17,
+     "compared": 17,
+     "differing": 0,
+     "first": []
+    },
+    "noright": {
+     "calls": 10,
+     "compared": 10,
+     "differing": 0,
+     "first": []
+    },
+    "nodown": {
+     "calls": 163,
+     "compared": 163,
+     "differing": 0,
+     "first": []
+    },
+    "nodownifplat": {
+     "calls": 545,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "translate": {
+     "calls": 5265,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "backtranslate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dodeletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "restartplayer": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "screenwakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dowakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "crumblecheck": {
+     "calls": 1098,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "telep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobjins": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerfire": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "getarms": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "getrocket": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "getmpmg": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "makeobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "softmakeobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "makeproj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "makebul": {
+     "calls": 3,
+     "compared": 3,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsound": {
+     "calls": 3,
+     "compared": 3,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsoundforce": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogoquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyro": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyroquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explocreate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explocreatequiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "embercreate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "atomexplogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "message": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deathmessage": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuscheck": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "deadbonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "addbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "sortbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusnumb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonus1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "weaponcheck": {
+     "calls": 2196,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "plbombcheck": {
+     "calls": 2196,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bombcheck": {
+     "calls": 2196,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atombomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "procatom": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "normalbomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "shoottarget": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdestroy": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "eleccheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdelete": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletetwin": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifdead": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "scoreadd": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "prepstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerplot": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "dotelep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seestars": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "wipetexttab": {
+     "calls": 4,
+     "compared": 4,
+     "differing": 0,
+     "first": []
+    },
+    "wipesoundtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initprojtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initbultab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initweapon": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "prepfueltab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "scorezero": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "wipealtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "boardreg": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "initrockettab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "addtabinit": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getstrengthtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getvars": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "setup": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "switchcolch": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "findplayer": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "startmessage": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "wind": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "jump": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "teleport": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "platform-feet": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "platform-head": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "shutdown": {
+     "compared": 109,
+     "differing": 0,
+     "first": []
+    },
+    "crumble": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "bounds": {
+     "compared": 78,
+     "differing": 0,
+     "first": []
+    },
+    "dying": {
+     "compared": 61,
+     "differing": 0,
+     "first": []
+    },
+    "fire": {
+     "compared": 274,
+     "differing": 0,
+     "first": []
+    },
+    "joystick": {
+     "compared": 21,
+     "differing": 0,
+     "first": []
+    },
+    "pickups": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atom-bombs": {
+     "compared": 80,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air": {
+     "compared": 57,
+     "differing": 0,
+     "first": []
+    },
+    "weapon-messages": {
+     "compared": 36,
+     "differing": 0,
+     "first": []
+    },
+    "plot": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "death": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "score": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "platform-object": {
+     "compared": 274,
+     "differing": 0,
+     "first": []
+    }
+   }
+  },
+  "id": {
+   "routines": {
+    "plmove": {
+     "calls": 549,
+     "compared": 549,
+     "differing": 0,
+     "first": []
+    },
+    "keyread": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "windcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifwind": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "colcheck": {
+     "calls": 4385,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "alheadcheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "headonroof": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platfire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "platsurefire": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bcheck": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "fallinggap": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noleft": {
+     "calls": 113,
+     "compared": 113,
+     "differing": 0,
+     "first": []
+    },
+    "noright": {
+     "calls": 71,
+     "compared": 71,
+     "differing": 0,
+     "first": []
+    },
+    "nodown": {
+     "calls": 3469,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "nodownifplat": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "noup": {
+     "calls": 544,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "translate": {
+     "calls": 16216,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "backtranslate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dodeletepoint": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "restartplayer": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "screenwakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "dowakeup": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "crumblecheck": {
+     "calls": 1098,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "telep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobj": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "plattoobjins": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerfire": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "getarms": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "getrocket": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "getmpmg": {
+     "calls": 54,
+     "compared": 54,
+     "differing": 0,
+     "first": []
+    },
+    "makeobj": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "softmakeobj": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "makeproj": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "makebul": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsound": {
+     "calls": 4,
+     "compared": 4,
+     "differing": 0,
+     "first": []
+    },
+    "bidforsoundforce": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogoquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyro": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explogonopyroquiet": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "explocreate": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "explocreatequiet": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "embercreate": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "atomexplogo": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "message": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "deathmessage": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuscheck": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "deadbonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonuslim": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "addbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "sortbonus": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonusnumb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "bonus1": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "weaponcheck": {
+     "calls": 2196,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "plbombcheck": {
+     "calls": 2196,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "bombcheck": {
+     "calls": 2197,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atombomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "procatom": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "normalbomb": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "shoottarget": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdestroy": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "eleccheck": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "elecdelete": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "deletetwin": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seeifdead": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "scoreadd": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "prepstrength": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "playerplot": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "dotelep": {
+     "calls": 0,
+     "compared": 0,
+     "differing": 0,
+     "first": []
+    },
+    "seestars": {
+     "calls": 548,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "wipetexttab": {
+     "calls": 4,
+     "compared": 4,
+     "differing": 0,
+     "first": []
+    },
+    "wipesoundtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initprojtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initbultab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "initweapon": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "prepfueltab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "scorezero": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "wipealtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "boardreg": {
+     "calls": 2,
+     "compared": 2,
+     "differing": 0,
+     "first": []
+    },
+    "initrockettab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "addtabinit": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getstrengthtab": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "getvars": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "setup": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "switchcolch": {
+     "calls": 549,
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "findplayer": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    },
+    "startmessage": {
+     "calls": 1,
+     "compared": 1,
+     "differing": 0,
+     "first": []
+    }
+   },
+   "variants": {
+    "wind": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "jump": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "teleport": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "platform-feet": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "platform-head": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "extender": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "shutdown": {
+     "compared": 109,
+     "differing": 0,
+     "first": []
+    },
+    "crumble": {
+     "compared": 183,
+     "differing": 0,
+     "first": []
+    },
+    "bounds": {
+     "compared": 78,
+     "differing": 0,
+     "first": []
+    },
+    "dying": {
+     "compared": 61,
+     "differing": 0,
+     "first": []
+    },
+    "fire": {
+     "compared": 274,
+     "differing": 0,
+     "first": []
+    },
+    "joystick": {
+     "compared": 21,
+     "differing": 0,
+     "first": []
+    },
+    "pickups": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "atom-bombs": {
+     "compared": 80,
+     "differing": 0,
+     "first": []
+    },
+    "fuel-air": {
+     "compared": 57,
+     "differing": 0,
+     "first": []
+    },
+    "weapon-messages": {
+     "compared": 36,
+     "differing": 0,
+     "first": []
+    },
+    "plot": {
+     "compared": 400,
+     "differing": 0,
+     "first": []
+    },
+    "death": {
+     "compared": 133,
+     "differing": 0,
+     "first": []
+    },
+    "score": {
+     "compared": 200,
+     "differing": 0,
+     "first": []
+    },
+    "platform-object": {
+     "compared": 274,
+     "differing": 0,
+     "first": []
+    }
+   }
+  }
+ }
+}

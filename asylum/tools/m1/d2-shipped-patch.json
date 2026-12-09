@@ -1,0 +1,14 @@
+{
+ "description": "The three source differences between the final D2 (Asylum/Asylum/!Asylum/Sources/D2, 1995-07-03) and the shipped full-game object code (HamAsylum/!Asylum/Code/GAMECODE, 1995-01-30, byte-identical to 2.01's GameCode), as found by d2-compare.mjs. Each replacement is the HamDemo D2 (1995-01-27) text at the same place. Applied in memory only: the historical D2 file is never modified.",
+ "source": "Asylum/Asylum/!Asylum/Sources/D2",
+ "edits": [
+  { "line": 2310, "expect": "BGE zonedone", "replace": ["2310 BEQ zonedone", "2315 BL showhighscore"],
+    "why": "shipped: zone done only when neuronctr equals 8, and the high-score table follows every game that ends without the zone done; final D2: >= 8, and no high-score table on that path" },
+  { "line": 2391, "expect": "CMP R0,#1", "replace": ["2395 CMP R0,#0"],
+    "why": "same effect for the values 0 and 1 that findoutid stores" },
+  { "line": 2400, "expect": "BLNE permitid", "replace": ["2400 BLEQ permitid"],
+    "why": "pairs with the previous edit" },
+  { "line": 52751, "expect": "BEQ findoutid", "replace": ["52751 LDMEQFD R13!,{PC}"],
+    "why": "shipped: with no config file, loadconfig returns at once and the Idpermit file is not checked; final D2: it is checked either way" }
+ ]
+}

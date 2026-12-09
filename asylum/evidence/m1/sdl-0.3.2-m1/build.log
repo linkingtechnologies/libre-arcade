@@ -1,0 +1,16 @@
+# 2026-12-08T16:36:57Z g++ (Debian 12.2.0-14+deb12u1) 12.2.0
+# g++ -O3 -funsigned-char -DRESOURCEPATH="/usr/share/games/asylum" -DSCOREPATH="/var/games/asylum" -I/home/grugnetto/.cache/asylum-oracle/include -I/home/grugnetto/.cache/asylum-oracle/glroot/usr/include alien.c asylum.c bullet.c file.c keyboard.c maze.c menus.c player.c projectile.c sound.c vdu.c
+file.c: In function ‘int swi_osfile(int, const char*, char*, char*)’:
+file.c:350:1: warning: control reaches end of non-void function [-Wreturn-type]
+  350 | }
+      | ^
+keyboard.c: In function ‘int swi_joystick_read(int, int*, int*)’:
+keyboard.c:92:1: warning: no return statement in function returning non-void [-Wreturn-type]
+   92 | }
+      | ^
+sound.c: In function ‘int swi_sound_speaker(int)’:
+sound.c:397:1: warning: no return statement in function returning non-void [-Wreturn-type]
+  397 | }
+      | ^
+-rwxr-xr-x 1 grugnetto grugnetto 1026104 Dec  8 17:37 asylum-headless
+e8b3673ffa7ff8959da7d2ae2201983e5d90a1ef0e791b75b847e4ea06f2185b  asylum-headless

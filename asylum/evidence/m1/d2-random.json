@@ -1,0 +1,973 @@
+{
+ "source": "Asylum/Asylum/!Asylum/Sources/D2 + tools/m1/d2-shipped-patch.json (assembles to the shipped GameCode)",
+ "siteCount": 43,
+ "variants": {
+  "rnseed: EOR x,x,x,ROR #13; ADD x,x,#137": 2,
+  "rnseed: ADD x,x,#156; EOR x,x,x,ROR #14": 3,
+  "rnseed: EOR x,x,x,ROR #22; ADD x,x,#56<<8": 1,
+  "rnseed: EOR x,x,x,ROR #12; ADD x,x,#237": 1,
+  "lifeseed1: ADD x,x,#137; EOR x,x,x,ROR #13": 1,
+  "lifeseed2: ADD x,x,#137; EOR x,x,x,ROR #13": 1,
+  "rnseed: EOR x,x,x,ROR #12; ADD x,x,#124": 1,
+  "rnseed: (read only)": 10,
+  "rnseed: EOR x,x,x,ROR #14; ADD x,x,#211": 3,
+  "rnseed: EOR x,x,x,ROR #13; ADD x,x,#157": 1,
+  "rnseed: EOR x,x,x,ROR #14; ADD x,x,#157": 1,
+  "rnseed: EOR x,x,x,ROR #4; ADD x,x,#157": 1,
+  "rnseed: EOR x,x,x,ROR #17; ADD x,x,#97": 7,
+  "rnseed: ADD x,x,#27; EOR x,x,x,ROR #17": 2,
+  "rnseed: ADD x,x,#152; EOR x,x,x,ROR #17": 1,
+  "rnseed: ADD x,x,#137; EOR x,x,x,ROR #13": 5,
+  "rnseed: EOR x,x,x,ROR #3; ADD x,x,#217": 1,
+  "rnseed: EOR x,x,x,ROR #13; ADD x,x,#213": 1
+ },
+ "sites": [
+  {
+   "seed": "rnseed",
+   "line": 4980,
+   "routine": "alfire",
+   "register": "R3",
+   "step": "EOR x,x,x,ROR #13; ADD x,x,#137",
+   "storedAt": 4995,
+   "uses": [
+    "5000 AND R2,R3,#15",
+    "5005 AND R4,R3,#7<<4"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 5315,
+   "routine": "alfire",
+   "register": "R4",
+   "step": "ADD x,x,#156; EOR x,x,x,ROR #14",
+   "storedAt": 5330,
+   "uses": []
+  },
+  {
+   "seed": "rnseed",
+   "line": 6165,
+   "routine": "foundbul",
+   "register": "R6",
+   "step": "EOR x,x,x,ROR #22; ADD x,x,#56<<8",
+   "storedAt": 6180,
+   "uses": [
+    "6185 AND R4,R6,#7"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 7725,
+   "routine": "foundproj",
+   "register": "R6",
+   "step": "EOR x,x,x,ROR #12; ADD x,x,#237",
+   "storedAt": 7740,
+   "uses": [
+    "7745 AND R6,R6,#7"
+   ]
+  },
+  {
+   "seed": "lifeseed1",
+   "line": 10895,
+   "routine": "showstrength",
+   "register": "R9",
+   "step": "ADD x,x,#137; EOR x,x,x,ROR #13",
+   "storedAt": 10910,
+   "uses": []
+  },
+  {
+   "seed": "lifeseed2",
+   "line": 11070,
+   "routine": "showstrength",
+   "register": "R9",
+   "step": "ADD x,x,#137; EOR x,x,x,ROR #13",
+   "storedAt": null,
+   "uses": []
+  },
+  {
+   "seed": "rnseed",
+   "line": 11825,
+   "routine": "explogomaybe",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #12; ADD x,x,#124",
+   "storedAt": 11840,
+   "uses": [
+    "11845 ANDS R0,R0,#3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 14240,
+   "routine": "alienwander",
+   "register": "R4",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": []
+  },
+  {
+   "seed": "rnseed",
+   "line": 14365,
+   "routine": "alienwanderfly",
+   "register": "R4",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "14370 ANDS R4,R4,#&FF"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 14540,
+   "routine": "alienwandernojump",
+   "register": "R2",
+   "step": "EOR x,x,x,ROR #14; ADD x,x,#211",
+   "storedAt": 14555,
+   "uses": [
+    "14560 AND R2,R2,#1<<9"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 14595,
+   "routine": "alienwandernojump",
+   "register": "R2",
+   "step": "EOR x,x,x,ROR #14; ADD x,x,#211",
+   "storedAt": 14610,
+   "uses": []
+  },
+  {
+   "seed": "rnseed",
+   "line": 14785,
+   "routine": "alienwandernojump",
+   "register": "R4",
+   "step": "EOR x,x,x,ROR #13; ADD x,x,#157",
+   "storedAt": 14800,
+   "uses": [
+    "14805 ANDS R4,R4,#3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 14860,
+   "routine": "alienwandernojump",
+   "register": "R4",
+   "step": "EOR x,x,x,ROR #14; ADD x,x,#157",
+   "storedAt": 14875,
+   "uses": [
+    "14880 ANDS R4,R4,#&1F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 14930,
+   "routine": "alienwandernojump",
+   "register": "R4",
+   "step": "EOR x,x,x,ROR #4; ADD x,x,#157",
+   "storedAt": 14945,
+   "uses": [
+    "14950 ANDS R4,R4,#3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 16695,
+   "routine": "alien3",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #17; ADD x,x,#97",
+   "storedAt": 16710,
+   "uses": [
+    "16715 ANDS R0,R0,#&3F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 18770,
+   "routine": "alspinfire",
+   "register": "R0",
+   "step": "ADD x,x,#27; EOR x,x,x,ROR #17",
+   "storedAt": 18785,
+   "uses": [
+    "18790 AND R5,R0,#3",
+    "18795 AND R0,R0,#3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 19100,
+   "routine": "alspinpowerfire",
+   "register": "R0",
+   "step": "ADD x,x,#27; EOR x,x,x,ROR #17",
+   "storedAt": 19115,
+   "uses": [
+    "19120 AND R5,R0,#3",
+    "19125 AND R0,R0,#3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 19650,
+   "routine": "alien7",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #17; ADD x,x,#97",
+   "storedAt": 19665,
+   "uses": [
+    "19670 ANDS R0,R0,#&3F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 20070,
+   "routine": "alien8",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #17; ADD x,x,#97",
+   "storedAt": 20085,
+   "uses": [
+    "20090 ANDS R0,R0,#&3F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 20490,
+   "routine": "alien9",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #17; ADD x,x,#97",
+   "storedAt": 20505,
+   "uses": [
+    "20510 ANDS R0,R0,#&1F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 20900,
+   "routine": "alien10",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #17; ADD x,x,#97",
+   "storedAt": 20915,
+   "uses": [
+    "20920 ANDS R0,R0,#&1F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 21280,
+   "routine": "alien11",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #17; ADD x,x,#97",
+   "storedAt": 21295,
+   "uses": [
+    "21300 ANDS R0,R0,#&1F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 21395,
+   "routine": "alien11",
+   "register": "R0",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "21400 AND R0,R0,#3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 21730,
+   "routine": "alien12",
+   "register": "R0",
+   "step": "EOR x,x,x,ROR #17; ADD x,x,#97",
+   "storedAt": 21745,
+   "uses": [
+    "21750 ANDS R0,R0,#&1F"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 21845,
+   "routine": "alien12",
+   "register": "R0",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "21850 AND R0,R0,#3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 22900,
+   "routine": "alshoot",
+   "register": "R4",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "22905 AND R4,R4,#7<<8"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 23115,
+   "routine": "alshootfast",
+   "register": "R4",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "23120 AND R4,R4,#7<<8"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 23655,
+   "routine": "alshootnuttermental",
+   "register": "R4",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": []
+  },
+  {
+   "seed": "rnseed",
+   "line": 23865,
+   "routine": "alshootmental",
+   "register": "R4",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "23870 AND R4,R4,#2<<8"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 35130,
+   "routine": "dofire",
+   "register": "R3",
+   "step": "ADD x,x,#152; EOR x,x,x,ROR #17",
+   "storedAt": 35145,
+   "uses": [
+    "35150 AND R3,R3,#&FF"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 35985,
+   "routine": "getrocket",
+   "register": "R0",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "35990 AND R0,R0,#7"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 36050,
+   "routine": "getmpmg",
+   "register": "R0",
+   "step": "(read only)",
+   "storedAt": null,
+   "uses": [
+    "36055 AND R0,R0,#7"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 37420,
+   "routine": "platfire",
+   "register": "R4",
+   "step": "ADD x,x,#156; EOR x,x,x,ROR #14",
+   "storedAt": 37435,
+   "uses": []
+  },
+  {
+   "seed": "rnseed",
+   "line": 37525,
+   "routine": "platsurefire",
+   "register": "R4",
+   "step": "ADD x,x,#156; EOR x,x,x,ROR #14",
+   "storedAt": 37540,
+   "uses": [
+    "37545 AND R2,R4,#&FE<<2",
+    "37555 AND R3,R4,#&FE<<12"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 37655,
+   "routine": "headonroof",
+   "register": "R4",
+   "step": "EOR x,x,x,ROR #14; ADD x,x,#211",
+   "storedAt": 37670,
+   "uses": []
+  },
+  {
+   "seed": "rnseed",
+   "line": 40380,
+   "routine": "weaponcheck",
+   "register": "R0",
+   "step": "ADD x,x,#137; EOR x,x,x,ROR #13",
+   "storedAt": null,
+   "uses": [
+    "40395 MOV R4,R0",
+    "40400 ADD R0,R0,#137"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 42080,
+   "routine": "bonusobjgot",
+   "register": "R0",
+   "step": "ADD x,x,#137; EOR x,x,x,ROR #13",
+   "storedAt": null,
+   "uses": [
+    "42095 AND R0,R0,#&FE<<1"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 42670,
+   "routine": "addbonus",
+   "register": "R0",
+   "step": "ADD x,x,#137; EOR x,x,x,ROR #13",
+   "storedAt": null,
+   "uses": [
+    "42685 MOV R4,R0",
+    "42690 ADD R0,R0,#137"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 43135,
+   "routine": "bonusnumb",
+   "register": "R0",
+   "step": "ADD x,x,#137; EOR x,x,x,ROR #13",
+   "storedAt": null,
+   "uses": [
+    "43150 MOV R4,R0",
+    "43155 ADD R0,R0,#137"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 43970,
+   "routine": "bonus1",
+   "register": "R5",
+   "step": "EOR x,x,x,ROR #3; ADD x,x,#217",
+   "storedAt": null,
+   "uses": [
+    "43985 AND R3,R5,#&FE<<2",
+    "43995 EOR R5,R5,R5,ROR #3"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 44410,
+   "routine": "shoottarget",
+   "register": "R0",
+   "step": "ADD x,x,#137; EOR x,x,x,ROR #13",
+   "storedAt": null,
+   "uses": [
+    "44425 MOV R4,R0",
+    "44430 ADD R0,R0,#137"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 44915,
+   "routine": "dodeletepoint",
+   "register": "R3",
+   "step": "EOR x,x,x,ROR #13; ADD x,x,#137",
+   "storedAt": 44930,
+   "uses": [
+    "44935 AND R2,R3,#15",
+    "44940 AND R4,R3,#7<<4"
+   ]
+  },
+  {
+   "seed": "rnseed",
+   "line": 45525,
+   "routine": "mazeplot",
+   "register": "R1",
+   "step": "EOR x,x,x,ROR #13; ADD x,x,#213",
+   "storedAt": 45540,
+   "uses": [
+    "45545 AND R1,R1,#7"
+   ]
+  }
+ ],
+ "byRoutine": [
+  {
+   "routine": "alfire",
+   "d2Sites": 2,
+   "d2Lines": [
+    4980,
+    5315
+   ],
+   "sdlCalls": 3,
+   "sdlLines": [
+    "player.c:615",
+    "player.c:616"
+   ]
+  },
+  {
+   "routine": "foundbul",
+   "d2Sites": 1,
+   "d2Lines": [
+    6165
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "foundproj",
+   "d2Sites": 1,
+   "d2Lines": [
+    7725
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "showstrength",
+   "d2Sites": 2,
+   "d2Lines": [
+    10895,
+    11070
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "explogomaybe",
+   "d2Sites": 1,
+   "d2Lines": [
+    11825
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:1730"
+   ]
+  },
+  {
+   "routine": "alienwander",
+   "d2Sites": 1,
+   "d2Lines": [
+    14240
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:170"
+   ]
+  },
+  {
+   "routine": "alienwanderfly",
+   "d2Sites": 1,
+   "d2Lines": [
+    14365
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:191"
+   ]
+  },
+  {
+   "routine": "alienwandernojump",
+   "d2Sites": 5,
+   "d2Lines": [
+    14540,
+    14595,
+    14785,
+    14860,
+    14930
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "alien3",
+   "d2Sites": 1,
+   "d2Lines": [
+    16695
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:403"
+   ]
+  },
+  {
+   "routine": "alspinfire",
+   "d2Sites": 1,
+   "d2Lines": [
+    18770
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:548"
+   ]
+  },
+  {
+   "routine": "alspinpowerfire",
+   "d2Sites": 1,
+   "d2Lines": [
+    19100
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:569"
+   ]
+  },
+  {
+   "routine": "alien7",
+   "d2Sites": 1,
+   "d2Lines": [
+    19650
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:611"
+   ]
+  },
+  {
+   "routine": "alien8",
+   "d2Sites": 1,
+   "d2Lines": [
+    20070
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:643"
+   ]
+  },
+  {
+   "routine": "alien9",
+   "d2Sites": 1,
+   "d2Lines": [
+    20490
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:675"
+   ]
+  },
+  {
+   "routine": "alien10",
+   "d2Sites": 1,
+   "d2Lines": [
+    20900
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:706"
+   ]
+  },
+  {
+   "routine": "alien11",
+   "d2Sites": 2,
+   "d2Lines": [
+    21280,
+    21395
+   ],
+   "sdlCalls": 2,
+   "sdlLines": [
+    "alien.c:734",
+    "alien.c:739"
+   ]
+  },
+  {
+   "routine": "alien12",
+   "d2Sites": 2,
+   "d2Lines": [
+    21730,
+    21845
+   ],
+   "sdlCalls": 2,
+   "sdlLines": [
+    "alien.c:767",
+    "alien.c:772"
+   ]
+  },
+  {
+   "routine": "alshoot",
+   "d2Sites": 1,
+   "d2Lines": [
+    22900
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:851"
+   ]
+  },
+  {
+   "routine": "alshootfast",
+   "d2Sites": 1,
+   "d2Lines": [
+    23115
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:866"
+   ]
+  },
+  {
+   "routine": "alshootnuttermental",
+   "d2Sites": 1,
+   "d2Lines": [
+    23655
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:906"
+   ]
+  },
+  {
+   "routine": "alshootmental",
+   "d2Sites": 1,
+   "d2Lines": [
+    23865
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:928"
+   ]
+  },
+  {
+   "routine": "dofire",
+   "d2Sites": 1,
+   "d2Lines": [
+    35130
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "player.c:828"
+   ]
+  },
+  {
+   "routine": "getrocket",
+   "d2Sites": 1,
+   "d2Lines": [
+    35985
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "player.c:910"
+   ]
+  },
+  {
+   "routine": "getmpmg",
+   "d2Sites": 1,
+   "d2Lines": [
+    36050
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "player.c:918"
+   ]
+  },
+  {
+   "routine": "platfire",
+   "d2Sites": 1,
+   "d2Lines": [
+    37420
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:1494"
+   ]
+  },
+  {
+   "routine": "platsurefire",
+   "d2Sites": 1,
+   "d2Lines": [
+    37525
+   ],
+   "sdlCalls": 1,
+   "sdlLines": [
+    "alien.c:1506"
+   ]
+  },
+  {
+   "routine": "headonroof",
+   "d2Sites": 1,
+   "d2Lines": [
+    37655
+   ],
+   "sdlCalls": 2,
+   "sdlLines": [
+    "alien.c:1522",
+    "alien.c:1523"
+   ]
+  },
+  {
+   "routine": "weaponcheck",
+   "d2Sites": 1,
+   "d2Lines": [
+    40380
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "bonusobjgot",
+   "d2Sites": 1,
+   "d2Lines": [
+    42080
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "addbonus",
+   "d2Sites": 1,
+   "d2Lines": [
+    42670
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "bonusnumb",
+   "d2Sites": 1,
+   "d2Lines": [
+    43135
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "bonus1",
+   "d2Sites": 1,
+   "d2Lines": [
+    43970
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "shoottarget",
+   "d2Sites": 1,
+   "d2Lines": [
+    44410
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "dodeletepoint",
+   "d2Sites": 1,
+   "d2Lines": [
+    44915
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  },
+  {
+   "routine": "mazeplot",
+   "d2Sites": 1,
+   "d2Lines": [
+    45525
+   ],
+   "sdlCalls": 0,
+   "sdlLines": []
+  }
+ ],
+ "sdlFunctionsWithoutD2Site": [
+  {
+   "function": "alienstopped",
+   "calls": 1,
+   "lines": [
+    "alien.c:207"
+   ]
+  },
+  {
+   "function": "alienstoppedfly",
+   "calls": 1,
+   "lines": [
+    "alien.c:212"
+   ]
+  },
+  {
+   "function": "almightjump",
+   "calls": 1,
+   "lines": [
+    "alien.c:237"
+   ]
+  },
+  {
+   "function": "alpossjump",
+   "calls": 1,
+   "lines": [
+    "alien.c:244"
+   ]
+  },
+  {
+   "function": "almightwelljump",
+   "calls": 1,
+   "lines": [
+    "alien.c:251"
+   ]
+  },
+  {
+   "function": "projhital",
+   "calls": 1,
+   "lines": [
+    "alien.c:1325"
+   ]
+  },
+  {
+   "function": "bullets",
+   "calls": 1,
+   "lines": [
+    "bullet.c:171"
+   ]
+  },
+  {
+   "function": "foundtarget",
+   "calls": 1,
+   "lines": [
+    "maze.c:540"
+   ]
+  },
+  {
+   "function": "draw_block",
+   "calls": 1,
+   "lines": [
+    "maze.c:712"
+   ]
+  },
+  {
+   "function": "electrocute",
+   "calls": 2,
+   "lines": [
+    "player.c:151",
+    "player.c:152"
+   ]
+  },
+  {
+   "function": "deletepoint",
+   "calls": 3,
+   "lines": [
+    "player.c:598",
+    "player.c:600"
+   ]
+  },
+  {
+   "function": "makescoreobj",
+   "calls": 2,
+   "lines": [
+    "player.c:633",
+    "player.c:634"
+   ]
+  },
+  {
+   "function": "launchrocket",
+   "calls": 1,
+   "lines": [
+    "player.c:878"
+   ]
+  },
+  {
+   "function": "init_strengthcol",
+   "calls": 2,
+   "lines": [
+    "vdu.c:666",
+    "vdu.c:667"
+   ]
+  }
+ ],
+ "sdlRandomCallsTotal": 47
+}

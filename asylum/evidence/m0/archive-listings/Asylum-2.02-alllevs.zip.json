@@ -1,0 +1,185 @@
+{
+  "archive": "alllevs",
+  "bytes": 12854,
+  "sha256": "1d681570a0566262c1b2686e986917ccb12b470a07796632f366e37c3b96b779",
+  "entries": [
+    {
+      "name": "Id/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2006-04-16 17:46:34",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4e",
+        "exec": "0x188f1596",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-04-16T16:46:34.460Z"
+      }
+    },
+    {
+      "name": "Id/cell2",
+      "dir": false,
+      "method": 8,
+      "size": 992,
+      "compressed": 419,
+      "crc32": "83d7e215",
+      "dos_time": "2006-02-18 22:42:40",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd4d",
+        "exec": "0xfb4f8b27",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-02-18T21:42:39.750Z"
+      },
+      "sha256": "c8ba4b3673811c3a50b4c5b8b3cba598d6522c4e514d572dd8a81ab2e64ab2a7"
+    },
+    {
+      "name": "Id/cell8",
+      "dir": false,
+      "method": 8,
+      "size": 3632,
+      "compressed": 1636,
+      "crc32": "b8235142",
+      "dos_time": "2006-03-06 20:24:56",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd4e",
+        "exec": "0x03804f2d",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-03-06T19:24:56.130Z"
+      },
+      "sha256": "353d1553178010c306345616e1dc46a3618b0bcd6efbd8eed6dfffb26dbff25a"
+    },
+    {
+      "name": "Psyche/",
+      "dir": true,
+      "method": 0,
+      "size": 0,
+      "compressed": 0,
+      "crc32": "00000000",
+      "dos_time": "2006-04-16 17:47:34",
+      "host_os": 13,
+      "external_attr": "0x41c00010",
+      "riscos": {
+        "load": "0xfffffd4e",
+        "exec": "0x188f2d05",
+        "attr": "0x00000000",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-04-16T16:47:34.450Z"
+      }
+    },
+    {
+      "name": "Psyche/cell2",
+      "dir": false,
+      "method": 8,
+      "size": 1632,
+      "compressed": 365,
+      "crc32": "e1d94d20",
+      "dos_time": "2006-03-05 11:58:22",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd4e",
+        "exec": "0x02ce1878",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-03-05T10:58:22.000Z"
+      },
+      "sha256": "3d675998a988125925522e90b44abcb1f6206192f1e3f62db5b017075a4877ae"
+    },
+    {
+      "name": "Psyche/cell3",
+      "dir": false,
+      "method": 8,
+      "size": 10032,
+      "compressed": 1187,
+      "crc32": "3583906f",
+      "dos_time": "2006-03-05 12:00:58",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd4e",
+        "exec": "0x02ce55b9",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-03-05T11:00:58.810Z"
+      },
+      "sha256": "8492f6bd40fbd550e613a9c4d8a4f51ea816d324c6bb7948645eb7e5de5a67d5"
+    },
+    {
+      "name": "Psyche/cell4",
+      "dir": false,
+      "method": 8,
+      "size": 5072,
+      "compressed": 1588,
+      "crc32": "910967e3",
+      "dos_time": "2006-02-25 12:46:40",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd4d",
+        "exec": "0xfeb3d447",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-02-25T11:46:39.430Z"
+      },
+      "sha256": "d65fb7f6ed4570359a44a9729a478acca77ffa72fd96535bfae3c6c065b3f2c0"
+    },
+    {
+      "name": "Psyche/cell5",
+      "dir": false,
+      "method": 8,
+      "size": 6432,
+      "compressed": 2508,
+      "crc32": "f41c3325",
+      "dos_time": "2006-03-12 19:09:00",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd4e",
+        "exec": "0x06905f7e",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-03-12T18:09:00.140Z"
+      },
+      "sha256": "60dc6d8117971e080e7d7547c3f8edb96082a73bfad129983febe7eb3d92e44b"
+    },
+    {
+      "name": "Psyche/cell8",
+      "dir": false,
+      "method": 8,
+      "size": 10032,
+      "compressed": 3679,
+      "crc32": "2c216949",
+      "dos_time": "2006-03-03 23:09:16",
+      "host_os": 13,
+      "external_attr": "0x81800000",
+      "riscos": {
+        "load": "0xfffffd4e",
+        "exec": "0x0203d865",
+        "attr": "0x00000003",
+        "filetype": "FFD",
+        "stamped": true,
+        "riscos_time": "2006-03-03T22:09:15.250Z"
+      },
+      "sha256": "db5b83d7e6959a20c3199f66c1ec3a320d74c6a5afdd122d38bb8fa08166c3db"
+    }
+  ]
+}

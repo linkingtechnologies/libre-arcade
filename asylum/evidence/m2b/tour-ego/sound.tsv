@@ -1,0 +1,42 @@
+vsync	call	r0	r1	r2	r3
+0	launcher: VOICES 8, STEREO 5..8, Stasis_Control 8,8
+0	BodgeMusic_Load	1	<PsychoResource$Path>Music1	81920	0
+0	BodgeMusic_Load	2	<PsychoResource$Path>Music2	81920	0
+0	BodgeMusic_Start	1	0	81920	0
+450	Sound_Enable	2	1	255	0
+450	Sound_Configure	8	208	48	0
+450	Sound_QBeat	12	208	48	0
+450	Sound_QTempo	4096	208	48	0
+450	BodgeMusic_Volume	127	208	48	0
+450	Stasis_Control	0	1	48	0
+450	BodgeMusic_Load	0	<PsychoEgo$Path>Music1	1	1536
+450	BodgeMusic_Load	1	<PsychoEgo$Path>Music2	1	1536
+450	BodgeMusic_Stop				
+450	Stasis_VolSlide	7	64512	0	0
+450	Stasis_VolSlide	6	64512	0	0
+450	Stasis_VolSlide	5	64512	0	0
+450	Stasis_VolSlide	4	64512	0	0
+450	Stasis_VolSlide	3	64512	0	0
+450	Stasis_VolSlide	2	64512	0	0
+450	Stasis_VolSlide	1	64512	0	0
+450	Stasis_VolSlide	0	64512	0	0
+451	BodgeMusic_Start	0	0	2	200
+451	BodgeMusic_Volume	127	0	2	200
+1101	Stasis_Link	1	1	16777215	0
+1101	Sound_Control	1	351	17920	0
+1101	Sound_Stereo	1	0	17920	0
+1101	Stasis_VolSlide	1	0	0	0
+1101	Stasis_PitchSlide	1	0	0	0
+1136	Stasis_Link	1	1	16777215	0
+1136	Sound_Control	1	351	17920	0
+1136	Sound_Stereo	1	0	17920	0
+1136	Stasis_VolSlide	1	0	0	0
+1136	Stasis_PitchSlide	1	0	0	0
+1171	Stasis_Link	1	1	16777215	0
+1171	Sound_Control	1	351	17920	0
+1171	Sound_Stereo	1	0	17920	0
+1171	Stasis_VolSlide	1	0	0	0
+1171	Stasis_PitchSlide	1	0	0	0
+1351	BodgeMusic_Stop				
+1352	BodgeMusic_Start	0	0	2	200
+1352	BodgeMusic_Volume	127	0	2	200

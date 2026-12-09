@@ -1,0 +1,38 @@
+[
+  {
+    "name": "desktop-1280x800-editor-level-menu",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  },
+  {
+    "name": "phone-portrait-390x844-editor",
+    "width": 390,
+    "height": 844,
+    "touch": true
+  },
+  {
+    "name": "phone-portrait-390x844-editor-level-menu",
+    "width": 390,
+    "height": 844,
+    "touch": true
+  },
+  {
+    "name": "desktop-1280x800-editor-help-it",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  },
+  {
+    "name": "desktop-1280x800-share-link",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  },
+  {
+    "name": "desktop-1280x800-import-error",
+    "width": 1280,
+    "height": 800,
+    "touch": false
+  }
+]

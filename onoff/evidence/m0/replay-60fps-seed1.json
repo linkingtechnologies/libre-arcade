@@ -1,0 +1,287 @@
+{
+ "builds": [
+  "source",
+  "zip",
+  "hosted"
+ ],
+ "fps": 60,
+ "seed": 1,
+ "frames": 900,
+ "levels": [
+  {
+   "level": 1,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "8",
+   "reachedGoal": false,
+   "distinctPositions": 177
+  },
+  {
+   "level": 2,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "5",
+   "reachedGoal": false,
+   "distinctPositions": 355
+  },
+  {
+   "level": 3,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "11",
+   "reachedGoal": false,
+   "distinctPositions": 290
+  },
+  {
+   "level": 4,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "6",
+   "reachedGoal": false,
+   "distinctPositions": 309
+  },
+  {
+   "level": 5,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "9",
+   "reachedGoal": false,
+   "distinctPositions": 295
+  },
+  {
+   "level": 6,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "12",
+   "reachedGoal": false,
+   "distinctPositions": 179
+  },
+  {
+   "level": 7,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "9",
+   "reachedGoal": false,
+   "distinctPositions": 225
+  },
+  {
+   "level": 8,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "7",
+   "reachedGoal": false,
+   "distinctPositions": 267
+  },
+  {
+   "level": 9,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "7",
+   "reachedGoal": false,
+   "distinctPositions": 298
+  },
+  {
+   "level": 10,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "10",
+   "reachedGoal": false,
+   "distinctPositions": 176
+  },
+  {
+   "level": 11,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "14",
+   "reachedGoal": false,
+   "distinctPositions": 115
+  },
+  {
+   "level": 12,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "7",
+   "reachedGoal": false,
+   "distinctPositions": 249
+  },
+  {
+   "level": 13,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "14",
+   "reachedGoal": false,
+   "distinctPositions": 147
+  },
+  {
+   "level": 14,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "6",
+   "reachedGoal": false,
+   "distinctPositions": 217
+  },
+  {
+   "level": 15,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "17",
+   "reachedGoal": false,
+   "distinctPositions": 82
+  },
+  {
+   "level": 16,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "4",
+   "reachedGoal": false,
+   "distinctPositions": 218
+  },
+  {
+   "level": 17,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "11",
+   "reachedGoal": false,
+   "distinctPositions": 286
+  },
+  {
+   "level": 18,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "2",
+   "reachedGoal": true,
+   "distinctPositions": 116
+  },
+  {
+   "level": 19,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "7",
+   "reachedGoal": true,
+   "distinctPositions": 93
+  },
+  {
+   "level": 20,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "15",
+   "reachedGoal": false,
+   "distinctPositions": 151
+  },
+  {
+   "level": 21,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "15",
+   "reachedGoal": false,
+   "distinctPositions": 116
+  },
+  {
+   "level": 22,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "11",
+   "reachedGoal": false,
+   "distinctPositions": 234
+  },
+  {
+   "level": 23,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "6",
+   "reachedGoal": false,
+   "distinctPositions": 200
+  },
+  {
+   "level": 24,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "15",
+   "reachedGoal": false,
+   "distinctPositions": 109
+  },
+  {
+   "level": 25,
+   "agree": true,
+   "firstDiff": [
+    -1,
+    -1
+   ],
+   "deaths": "16",
+   "reachedGoal": false,
+   "distinctPositions": 83
+  }
+ ]
+}

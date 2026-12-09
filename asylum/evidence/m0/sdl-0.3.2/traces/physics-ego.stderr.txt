@@ -1,0 +1,5 @@
+Running as uninstalled, looking for files in local directory.
+WARNING: You are using the SDL disk writer audio driver!
+ Writing to file [/home/grugnetto/asy-runs/physics-ego/audio.raw].
+Building sound effects ......................................................... done.
+shim: virtual time limit reached at 28010 ms, 2168 flips

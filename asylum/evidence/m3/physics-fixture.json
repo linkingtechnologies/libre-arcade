@@ -1,0 +1,18 @@
+{
+ "physics-ego": {
+  "id": "physics-ego",
+  "rowsOfPlay": 1549,
+  "compared": 1548,
+  "equalFrames": 1548,
+  "firstBad": null,
+  "startRow": 157
+ },
+ "tour-ego": {
+  "id": "tour-ego",
+  "rowsOfPlay": 1051,
+  "compared": 1050,
+  "equalFrames": 1050,
+  "firstBad": null,
+  "startRow": 159
+ }
+}
