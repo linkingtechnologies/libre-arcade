@@ -7,7 +7,8 @@
 <style>
   html, body { margin: 0; background: #000; color: #ccc; font: 14px/1.4 system-ui, sans-serif; }
   main { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px; }
-  canvas { width: 960px; max-width: 100%; aspect-ratio: 320 / 256; image-rendering: pixelated; background: #000; outline: none; }
+  /* as wide as the window allows, but never taller than it: the picture is 5:4, and the status line stays in view */
+  canvas { width: min(960px, 100%, calc((100vh - 100px) * 1.25)); width: min(960px, 100%, calc((100dvh - 100px) * 1.25)); aspect-ratio: 320 / 256; image-rendering: pixelated; background: #000; outline: none; }
   canvas:focus { outline: 1px solid #333; }
   p { margin: 0; max-width: 960px; }
   button { font: inherit; color: #ccc; background: #222; border: 1px solid #555; border-radius: 4px; padding: 2px 10px; cursor: pointer; }
