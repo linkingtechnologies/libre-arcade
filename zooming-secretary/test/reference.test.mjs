@@ -62,7 +62,7 @@ test('no byte of the original is in the repository: no ROM, no CHR sheet, no tra
       else {
         const r = relative(ROOT, full).replaceAll('\\', '/');
         if (['.nes', '.chr', '.ftm', '.fms', '.pdf'].includes(extname(full)) || /^(game\.c|npc\.h|neslib\.(s|h)|crt0\.s)$/.test(name)) found.push(r);
-        else if (!/\.(js|mjs|json|md|txt|html|css|png)$/.test(name) && !['.gitattributes', '.gitignore', 'LICENSE'].includes(name)) found.push(`${r} (an unexpected kind of file)`);
+        else if (r !== 'cover.webp' && !/\.(js|mjs|json|md|txt|html|css|png)$/.test(name) && !['.gitattributes', '.gitignore', 'LICENSE'].includes(name)) found.push(`${r} (an unexpected kind of file)`);
       }
     }
   })(ROOT);

@@ -174,6 +174,49 @@ remote calls creeping in, not to forbid analytics.
 Add the snippet for every new game before considering it done, the same way
 "Play here" links are required above.
 
+## Cover art
+
+Every game folder holds its cover: `cover.png` (1000x1000, the master) and
+`cover.webp` (540x540, what the arcade page loads and shows as a cartridge
+label). Make both before considering a new game done; without them its card
+falls back to the screenshot.
+
+- A cover carries the artwork, the game's title and "LIBRE ARCADE", nothing
+  else: no authors, licence or year. The template adds the last two, so never
+  draw them into the artwork.
+- Build the artwork from the game's own graphics. A bare screenshot, with its
+  menus and score lines, makes a weak cover: crop it to the playfield, or
+  compose a scene from the sprites. If you have to draw something new, keep to
+  the game's colours and say that it is new. Don't use material that the game
+  itself excludes for licensing reasons.
+- A cover stays under the licence of the game's material, like the rest of the
+  game's folder.
+
+To make one, after the game is listed in the root `index.html` (the tools read
+the game list from there):
+
+1. Add the game to `base` in `covers-tool/specs.cjs`: `bg`, `layers`, and
+   `title` only if it differs from the one in the index. The simplest layer is
+   a crop of a screenshot: `shot('01-in-play.png', left, top, right, bottom)`,
+   as fractions of the picture.
+2. For a composed scene, add an override in `covers-tool/scenes.cjs`, or
+   generate an SVG in `covers-tool/art.mjs` and use it as the layer.
+3. From the repository root:
+
+   ```sh
+   node covers-tool/art.mjs
+   node covers-tool/build.cjs --png <folder>
+   node covers-tool/web.cjs <folder>
+   ```
+
+4. Look at `<folder>/cover.png` at full size: check for clipped edges, leftover
+   interface text and sprite backgrounds that were not made transparent.
+
+The tools need Node and Microsoft Edge on Windows (the path is set in
+`build.cjs` and `web.cjs`) and use Windows fonts, so another system may render
+the lettering differently. `art/` and `cover.html` are generated and ignored
+by git, which is why `art.mjs` runs first.
+
 ## Writing STORY.md (per-game narrative)
 
 Every game's own `STORY.md` is a short, human-readable piece for someone who

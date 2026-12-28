@@ -1,0 +1,4 @@
+# Generated. To rebuild the covers:
+#   node covers-tool/art.mjs && node covers-tool/build.cjs --png && node covers-tool/web.cjs
+art/
+cover.html

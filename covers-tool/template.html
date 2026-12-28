@@ -1,0 +1,79 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Libre Arcade, copertine</title>
+<!-- Modello quadrato. build.cjs lo riempie e scrive cover.html; una copertina per #id.
+     Sopra l'illustrazione ci sono solo il titolo e "Libre Arcade". -->
+<style>
+  html, body { margin: 0; width: 1000px; height: 1000px; overflow: hidden; }
+  .art { position: relative; width: 1000px; height: 1000px; overflow: hidden; }
+  .box { position: absolute; overflow: hidden; }
+  .win { position: absolute; overflow: hidden; }
+  .win img { position: absolute; max-width: none; }
+  .title { position: absolute; z-index: 5; left: 30px; right: 30px; top: 30px; height: 220px; display: flex; align-items: center;
+    justify-content: center; text-align: center; text-transform: uppercase; color: #fff;
+    font: 900 90px/1 "Arial Black", "Segoe UI Black", sans-serif; }
+  .title span { white-space: pre-line; -webkit-text-stroke: 14px #14141c; paint-order: stroke fill; filter: drop-shadow(0 8px 0 #0007); }
+  .brand { position: absolute; z-index: 6; left: 50%; bottom: 22px; transform: translateX(-50%); white-space: nowrap;
+    padding: 9px 20px 9px 26px; border-radius: 40px; background: #111c; color: #fff;
+    font: 24px "Arial Black", "Segoe UI Black", sans-serif; letter-spacing: 6px; }
+</style>
+<div class="art"></div>
+<script>
+  const DATA = /*DATA*/[];
+  function show() {
+    const g = DATA.find(d => d.id === location.hash.slice(1)) || DATA[0];
+    const art = document.querySelector('.art');
+    art.textContent = '';
+    art.style.background = g.bg;
+    for (const l of g.layers) {
+      // box: [x, y, w, h]; default is the square under the title.
+      const [x, y, w, h] = l.box || (g.showTitle ? [0, 260, 1000, 670] : [0, 0, 1000, 1000]);
+      const box = document.createElement('div');
+      box.className = 'box';
+      Object.assign(box.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+      if (l.rotate) Object.assign(box.style, { transform: `rotate(${l.rotate}deg)`, overflow: 'visible' });
+      art.append(box);
+      if (l.css) { box.style.cssText += ';' + l.css; continue; }
+      const win = document.createElement('div');
+      win.className = 'win';
+      const img = new Image();
+      img.onload = () => {
+        const nw = img.naturalWidth, nh = img.naturalHeight;
+        // rect: a sprite cut out in pixels; crop: a part of the picture as fractions.
+        const [x0, y0, x1, y1] = l.rect
+          ? [l.rect[0] / nw, l.rect[1] / nh, (l.rect[0] + l.rect[2]) / nw, (l.rect[1] + l.rect[3]) / nh]
+          : l.crop || [0, 0, 1, 1];
+        const cw = (x1 - x0) * nw, ch = (y1 - y0) * nh;
+        const s = (l.fit === 'cover' ? Math.max : Math.min)(w / cw, h / ch);
+        Object.assign(win.style, { width: cw * s + 'px', height: ch * s + 'px',
+          left: (w - cw * s) / 2 + 'px', top: (h - ch * s) / 2 + 'px' });
+        Object.assign(img.style, { width: nw * s + 'px', height: nh * s + 'px',
+          left: -x0 * nw * s + 'px', top: -y0 * nh * s + 'px',
+          imageRendering: (l.px ?? (s > 2.5 && !l.src.endsWith('.svg'))) ? 'pixelated' : 'auto' });
+        if (l.flip) win.style.transform = 'scaleX(-1)';
+        if (l.fade) win.style.maskImage = 'linear-gradient(#000 78%, transparent)';
+        if (l.shadow) { box.style.overflow = 'visible'; box.style.filter = 'drop-shadow(0 10px 20px #000a)'; }
+      };
+      img.src = l.src;
+      win.append(img);
+      box.append(win);
+    }
+    if (g.showTitle) {
+      const t = document.createElement('div');
+      t.className = 'title';
+      const s = document.createElement('span');
+      s.textContent = g.title;
+      t.append(s);
+      art.append(t);
+      let size = 96;
+      do { t.style.fontSize = size + 'px'; size -= 4; }
+      while ((s.getBoundingClientRect().height > 210 || t.scrollWidth > t.clientWidth) && size > 40);
+    }
+    const b = document.createElement('div');
+    b.className = 'brand';
+    b.textContent = 'LIBRE ARCADE';
+    art.append(b);
+  }
+  addEventListener('hashchange', show);
+  show();
+</script>
