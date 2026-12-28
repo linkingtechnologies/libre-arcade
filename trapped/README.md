@@ -40,7 +40,7 @@ node scripts/build-story.mjs   # regenerate public/story/*.html from source/ + t
 
 [`PROVENANCE.md`](PROVENANCE.md) · [`specs/design.md`](specs/design.md) (story analysis, passage graph, parity) ·
 [`specs/RIGHTS-REGISTER.md`](specs/RIGHTS-REGISTER.md) · [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) ·
-[`public/CREDITS.md`](public/CREDITS.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`STORY.md`](STORY.md)
+[`public/CREDITS.md`](public/CREDITS.md) · [`CHANGELOG.md`](CHANGELOG.md)
 
 ## License
 

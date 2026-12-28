@@ -8,7 +8,7 @@ A platformer where you do not kill zombies, you cure them. Find the key and the 
 [krzysu/game-off-2013](https://github.com/krzysu/game-off-2013) at commit `66950cd`. The original code, levels and
 Quintus engine run as the authors wrote them; this folder changes three lines of `game.js` and adds a small shim
 (local fonts, no analytics, Italian, resize and touch refit). **The sounds are new:** the 2013 ones could not be traced to an author or licence,
-so seven replacements (four CC0 from Kenney, three synthesised here) are used. [STORY.md](STORY.md) tells the story.
+so seven replacements (four CC0 from Kenney, three synthesised here) are used.
 
 Code GPL-3.0, graphics CC BY 4.0, Quintus MIT, fonts SIL OFL 1.1, Kenney sounds CC0. See
 [`public/CREDITS.md`](public/CREDITS.md), [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md), [`PROVENANCE.md`](PROVENANCE.md).
