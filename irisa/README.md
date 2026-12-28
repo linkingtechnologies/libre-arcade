@@ -64,7 +64,7 @@ hand checklist is in [`docs/MANUAL_TEST_CHECKLIST.md`](docs/MANUAL_TEST_CHECKLIS
 [`reference/SOURCE.md`](reference/SOURCE.md) commit, URL, checksums ·
 [`MANIFEST.sha256.txt`](MANIFEST.sha256.txt) every shipped file ·
 [`public/CREDITS.md`](public/CREDITS.md) credits ·
-[`STORY.md`](STORY.md) · [`CHANGELOG.md`](CHANGELOG.md)
+[`CHANGELOG.md`](CHANGELOG.md)
 
 ## License
 

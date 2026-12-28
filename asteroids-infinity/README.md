@@ -16,7 +16,7 @@ Any static web server works as well (`python3 -m http.server 8080` from `public/
 
 The original four menu actions (Play, Highscores, Options, Quit) remain grouped together. How to play and Credits are clearly separated as modern informational screens. Libre Arcade is linked **only from Credits**, not from the game's start screen or gameplay HUD. Sound and language controls are available at the top; all gameplay and saved scores remain on this device.
 
-For a short story of what makes this browser edition different, open **Credits → About the web version** (in Italian, **Riconoscimenti → La versione per il browser**), or read [`STORY.md`](STORY.md). For background and preservation details, see [`PORTING_NOTES.md`](PORTING_NOTES.md), [`PROVENANCE.md`](PROVENANCE.md), [`specs/port-map.md`](specs/port-map.md), [`specs/AUDIT.md`](specs/AUDIT.md) and [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md).
+For a short story of what makes this browser edition different, open **Credits → About the web version** (in Italian, **Riconoscimenti → La versione per il browser**). For background and preservation details, see [`PORTING_NOTES.md`](PORTING_NOTES.md), [`PROVENANCE.md`](PROVENANCE.md), [`specs/port-map.md`](specs/port-map.md), [`specs/AUDIT.md`](specs/AUDIT.md) and [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md).
 
 ## Audio
 

@@ -39,7 +39,7 @@ For touch/accessibility, `Puzzle → Direction` exposes the same clockwise/count
 - `src/*.js`: the editable source. `public/app.bundle.js` is generated from it by `npm run bundle` (`scripts/build-bundle.py`); edit `src/`, never the bundle directly.
 - `npm run check`: ESLint plus `test/run-all.cjs`, 7 checks (Node 18+, no dependencies, no JDK needed): the recovered rules, a 144,000-spin stress test, English/Italian strings, the geometry/shuffle/spin mechanics against stored oracle fixtures, the preserved archives' checksums, the bundled photo and cursor files' integrity, and the shipped player UI.
 - `test/PrintSpinnerOracle.java`: the executable oracle behind the geometry, mix and spin fixtures. `test/production-smoke.sh` (needs bash and a JDK) re-runs it live against `reference/puzzlegames.jar` and confirms the stored fixtures have not drifted from the real jar; see `AGENTS.md` for how to regenerate them if the game's geometry, shuffle or spin math ever changes.
-- [`specs/port-map.md`](specs/port-map.md): what maps to what, and how strong the evidence is. [`specs/ARCHAEOLOGY.md`](specs/ARCHAEOLOGY.md), [`specs/ORACLE.md`](specs/ORACLE.md): the delivered audit. [`PROVENANCE.md`](PROVENANCE.md), [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md), [`STORY.md`](STORY.md): origin, recovery and the short version for a reader.
+- [`specs/port-map.md`](specs/port-map.md): what maps to what, and how strong the evidence is. [`specs/ARCHAEOLOGY.md`](specs/ARCHAEOLOGY.md), [`specs/ORACLE.md`](specs/ORACLE.md): the delivered audit. [`PROVENANCE.md`](PROVENANCE.md), [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md): origin and recovery.
 
 ## Validation
 

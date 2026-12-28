@@ -27,7 +27,7 @@ The game includes the ten historical photographs, a local-image picker, 3×3 / 4
 - `src/*.js`: the editable source. `public/app.bundle.js` is generated from it by `npm run bundle` (`scripts/build-bundle.py`); edit `src/`, never the bundle directly.
 - `npm run check`: ESLint plus `test/run-all.cjs`, 8 checks (Node 18+, no dependencies, no JDK needed): the recovered rules and shuffle, a 750-move state regression, English/Italian strings, the shuffle algorithm and the background-color formula against stored oracle fixtures, the preserved archives' checksums, the bundled photographs' integrity, and the shipped player UI.
 - `test/PrintSliderMix.java`, `test/PrintBackgroundColors.java`: the executable oracles behind those two fixtures. `test/production-smoke.sh` (needs bash and a JDK) re-runs them live against `reference/puzzlegames.jar` and confirms the stored fixtures have not drifted from the real jar; see `AGENTS.md` for how to regenerate the fixtures if the game's shuffle or color math ever changes.
-- [`specs/port-map.md`](specs/port-map.md): what maps to what, and how strong the evidence is. [`specs/ARCHAEOLOGY.md`](specs/ARCHAEOLOGY.md), [`specs/ORACLE.md`](specs/ORACLE.md): the delivered audit. [`PROVENANCE.md`](PROVENANCE.md), [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md), [`STORY.md`](STORY.md): origin, recovery and the short version for a reader.
+- [`specs/port-map.md`](specs/port-map.md): what maps to what, and how strong the evidence is. [`specs/ARCHAEOLOGY.md`](specs/ARCHAEOLOGY.md), [`specs/ORACLE.md`](specs/ORACLE.md): the delivered audit. [`PROVENANCE.md`](PROVENANCE.md), [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md): origin and recovery.
 
 ## Preservation
 

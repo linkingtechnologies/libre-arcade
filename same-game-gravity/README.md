@@ -36,7 +36,7 @@ the score screen could crash after "Continue" in a new session (the second one f
 | [`ASSETS.md`](ASSETS.md) | Licence and provenance of every asset and the GPL compliance notes |
 | [`TEST_REPORT.md`](TEST_REPORT.md) | Automated and browser checks, and what is not covered |
 | [`reference/SOURCE.md`](reference/SOURCE.md) | Exact upstream commit, archive checksum, frozen snapshot |
-| [`CHANGELOG.md`](CHANGELOG.md), [`STORY.md`](STORY.md) | History, and the story of the restoration |
+| [`CHANGELOG.md`](CHANGELOG.md) | History |
 
 ## Run
 

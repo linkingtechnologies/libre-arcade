@@ -13,6 +13,6 @@ Andrew Frigaard's BBC Micro game (Firebird Software, 1984), ported to JavaScript
 
 `npm run dev`, `npm run build`, `npm start`, `npm test` (a few minutes), `npm run lint`, `npm run check`.
 
-See [`STORY.md`](STORY.md), [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md), [`PROVENANCE.md`](PROVENANCE.md), [`specs/port-map.md`](specs/port-map.md) and [`docs/m0/M0-REPORT.md`](docs/m0/M0-REPORT.md).
+See [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md), [`PROVENANCE.md`](PROVENANCE.md), [`specs/port-map.md`](specs/port-map.md) and [`docs/m0/M0-REPORT.md`](docs/m0/M0-REPORT.md).
 
 

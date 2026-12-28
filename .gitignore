@@ -7,6 +7,9 @@
 # Local drafts (articles and the like), not part of the collection
 /drafts/
 
+# Per-game stories, kept out of the repository for now
+STORY.md
+
 # Editors
 /.idea/
 /.vscode/

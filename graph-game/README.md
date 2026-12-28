@@ -45,7 +45,7 @@ as the Java classes of version 1.1a.
 - [ALGORITHM-ANALYSIS.md](ALGORITHM-ANALYSIS.md): how the generator and the computer player work
 - [QA-REPORT.md](QA-REPORT.md): what was checked and what was not
 - [LICENSE-AUDIT.md](LICENSE-AUDIT.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-- [SOFTWARE_ARCHAEOLOGY.md](SOFTWARE_ARCHAEOLOGY.md), [STORY.md](STORY.md), [CHANGELOG.md](CHANGELOG.md)
+- [SOFTWARE_ARCHAEOLOGY.md](SOFTWARE_ARCHAEOLOGY.md), [CHANGELOG.md](CHANGELOG.md)
 
 ## Licence
 

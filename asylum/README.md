@@ -4,7 +4,7 @@
 
 *Asylum* (Andy Southgate, Acorn Archimedes, 1994), a port of the original BBC BASIC V and ARM assembler source to
 JavaScript. Three zones of a mind (the Ego, the Psyche, the Id), each a maze of screens full of aliens, bombs and
-weapons; the keys are the original's. The story of the recovery is in [`STORY.md`](STORY.md) and
+weapons; the keys are the original's. The story of the recovery is in
 [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md); where everything comes from is in [`PROVENANCE.md`](PROVENANCE.md) and
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 

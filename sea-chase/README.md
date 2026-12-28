@@ -55,7 +55,7 @@ npm test        # about a minute and a half
 
 - [Where it comes from and what it may be used for](PROVENANCE.md), [notices](THIRD_PARTY_NOTICES.md)
 - [Original routine by routine](specs/port-map.md)
-- [Story](STORY.md), [software archaeology](SOFTWARE_ARCHAEOLOGY.md), [changes](CHANGELOG.md)
+- [Software archaeology](SOFTWARE_ARCHAEOLOGY.md), [changes](CHANGELOG.md)
 - [M0: what survives, its versions and rights](docs/m0/M0-REPORT.md), [M1: the oracle](docs/m1/M1-REPORT.md)
 
 The original code is MIT; the code written here is GPL-3.0-or-later ([LICENSE](LICENSE)).
