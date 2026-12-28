@@ -4,6 +4,9 @@
 # Local Claude Code session/runtime metadata — never meant to be published
 .claude/
 
+# Local drafts (articles and the like), not part of the collection
+/drafts/
+
 # Editors
 /.idea/
 /.vscode/

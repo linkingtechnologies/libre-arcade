@@ -664,7 +664,7 @@
             img.addEventListener('error', () => img.remove(), { once: true });
             img.src = game.shot;
           }, { once: true });
-          img.src = `covers/${game.href.split('/')[0]}.webp`;
+          img.src = `${game.href.split('/')[0]}/cover.webp`;
           cart.querySelector('.label').append(img);
           a.prepend(cart);
           a._game = game;
