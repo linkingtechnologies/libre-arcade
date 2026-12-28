@@ -50,6 +50,7 @@ test("no telemetry, ads or remote calls remain beyond the shared GoatCounter bea
   assert.doesNotMatch(html, /google-analytics|googlesyndication|_gaq|UA-\d/i);
   const allowed = [
     "https://grugnetto.goatcounter.com/count",
+    "https://gc.zgo.at/count.js", // the script of the same beacon
     "http://get.webgl.org/", // link shown only when WebGL is unavailable
   ];
   for (const [name, text] of Object.entries({ html, launch, mobile, audio })) {

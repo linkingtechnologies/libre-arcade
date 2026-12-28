@@ -223,6 +223,9 @@ by git, which is why `art.mjs` runs first.
 
 ## Writing STORY.md (per-game narrative)
 
+`STORY.md` may be absent from a checkout (most are not in git): no test may
+require it or read it.
+
 Every game's own `STORY.md` is a short, human-readable piece for someone who
 just found the collection, not another archaeology document, but it must
 still be grounded in that game's own `README.md`/`PROVENANCE.md`/

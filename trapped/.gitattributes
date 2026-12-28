@@ -1,0 +1,6 @@
+# Kept byte for byte (CRLF text): the recorded SHA-256 values were taken from these bytes, so line endings
+# must not be normalized on any platform.
+source/** -text
+public/story/*.html -text
+public/LICENSE-MIT-ANDY-WANG.txt -text
+LICENSE-MIT-ANDY-WANG.txt -text

@@ -1,0 +1,107 @@
+! SPDX-FileCopyrightText: 2026 Umberto Bresciani
+! SPDX-License-Identifier: GPL-3.0-or-later
+!
+! Appended by run.mjs to the routines cut from the original scopa.inf. It plays
+! whole rounds with them, taking from standard input (one number per line) the
+! shuffle draws and the human's choices, and prints everything that happens.
+
+! One number per input line. run.mjs writes each as "=n", so that the echo of
+! what was read can be told apart from what the routines print.
+Array inbuf -> 64;
+
+[ readnum i n r;
+  inbuf->0 = 60; inbuf->1 = 0;
+  @aread inbuf 0 -> r;
+  for (i=0:i<inbuf->1:i++)
+    if (inbuf->(i+2) >= '0' && inbuf->(i+2) <= '9') n = n*10 + inbuf->(i+2) - '0';
+  return n;
+];
+
+[ dumppile p i;
+  print p->0, " ";
+  for (i=1:i<=p->0:i++) print p->i, " ";
+];
+
+[ emitmove m i;
+  print m->0, " ", m->1, " ";
+  for (i=0:i<m->1:i++) print m->(i+2), " ";
+];
+
+[ dump;
+  print "S "; dumppile(table);
+  dumppile(player0+HANDOFFS); dumppile(player1+HANDOFFS);
+  dumppile(player0); dumppile(player1);
+  print player0->SWOOPOFFS, " ", player1->SWOOPOFFS, "^";
+];
+
+[ play youplay movesrem i m;
+  move_sp = 0;
+  if (youplay)
+    {
+    generate_all_moves(player0+HANDOFFS);
+    print "H ", nmoves, " ";
+    for (i=0:i<nmoves:i++) emitmove(moves+i*PSIZE);
+    print "^";
+    i = readnum();
+    m = moves+i*PSIZE;
+    makemove(m,player0,movesrem);
+    pilesqueeze(player0+HANDOFFS);
+    }
+  else
+    {
+    print "C ";
+    if (deck->0)
+      {
+      generate_all_moves(player1+HANDOFFS);
+      print nmoves, " ";
+      for (i=0:i<nmoves:i++)
+        { m = moves+i*PSIZE; emitmove(m); print evaluate(m), " "; }
+      }
+    computermove(movesrem);
+    pilesqueeze(player1+HANDOFFS);
+    print "^";
+    }
+  pilesqueeze(table);
+  dump();
+];
+
+[ playround youfirst h i movesrem s0 s1 ps0 ps1;
+  memzero(player0,48);
+  memzero(player1,48);
+  deal();
+  movesrem = 36;
+  for (h=0:h<6:h++)
+    {
+    deal33();
+    for (i=0:i<3:i++)
+      {
+      movesrem--;
+      play(youfirst,movesrem);
+      movesrem--;
+      play(youfirst==0,movesrem);
+      }
+    }
+  s1 = result(player1,0);
+  s0 = result(player0,0);
+  ps0 = player0->PRIPTOFFS;
+  ps1 = player1->PRIPTOFFS;
+  if (ps0 > ps1) s0++;
+  else if (ps0 < ps1) s1++;
+  player0->TOTALOFFS = player0->TOTALOFFS + s0;
+  player1->TOTALOFFS = player1->TOTALOFFS + s1;
+  print "R ", s0, " ", player0->TOTALOFFS, " ", ps0, " ",
+        s1, " ", player1->TOTALOFFS, " ", ps1, "^";
+];
+
+[ Main cmd;
+  for (::)
+    {
+    cmd = readnum();
+    switch (cmd)
+      {
+      1: player0->TOTALOFFS = 0; player1->TOTALOFFS = 0; ply = 1; lasttocap = player0;
+      2: playround(ply); ply = ~~ply;
+      default: print "END^"; quit;
+      }
+    }
+];

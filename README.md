@@ -26,6 +26,7 @@ safe embedding, but otherwise left exactly as its authors built it.
 |---|---|---|
 | [`klondike/`](klondike/) | [Grugnetto's Klondike](https://linkingtechnologies.github.io/libre-arcade/klondike/public/index.html) | *Ported.* Engine and sprite from `rjanjic/js-solitaire` (2021, MIT); solver architecture from `ShootMe/MinimalKlondike` (2023, MIT). Every deal is generated and solver-certified at runtime. |
 | [`briscola/`](briscola/) | [Grugnetto's Briscola (BriscoLab)](https://linkingtechnologies.github.io/libre-arcade/briscola/index.html) | *Ported.* Nine historical and modern Briscola-playing AIs (C++/Qt, Ruby, Python, Java, C#, Godot+ONNX, JS) ported to a shared engine and benchmarked against each other in an Arena. |
+| [`scopa/`](scopa/) | [Scopa](https://linkingtechnologies.github.io/libre-arcade/scopa/public/index.html) | *Ported.* Scopa (Aldo Cumani, 2011, GPL), a graphical game written in Inform 6 for version 6 of the Z-machine, rebuilt in JavaScript with its computer player and its habits kept. Verified at Level 1: the original routines, cut from the source and run in `dfrotz`, agree with the port over 10,000 rounds (moves, scores, chosen moves, piles). Interface in Italian and English; Cumani's Milanese cards, and Neapolitan (public domain) and Sicilian (CC BY-SA 3.0) cards cut from Wikimedia Commons photos. |
 | [`netris/`](netris/) | [Netris](https://linkingtechnologies.github.io/libre-arcade/netris/public/index.html) | *Ported.* Single-player core of Netris 0.52 (Mark H. Weaver, 1994-1999, GPL-2.0-or-later) — board, pieces, RNG and rules preserved exactly, including no score and no automatic speed-up. Also ports its bundled but never-shipped `sr.c` heuristic as a selectable autopilot. |
 | [`shariks/`](shariks/) | [Shariks](https://linkingtechnologies.github.io/libre-arcade/shariks/public/index.html) | *Ported.* Shariks 0.3.0 (Mikhail Kryshen, 2003-2014, GPL-3.0-or-later), a Java game of balls on elastic threads for one to four players. Seeded games are bit-identical to the original. |
 | [`graph-game/`](graph-game/) | [Graph Game](https://linkingtechnologies.github.io/libre-arcade/graph-game/public/index.html) | *Ported.* Graph Game 1.1a (Mikhail Kryshen, 2001-2010, GPL-3.0-or-later), the Shannon switching game: join two points of a network, or cut it apart. The graph generator and the computer player give the same results as the original Java, move for move. |
@@ -105,6 +106,7 @@ the full authorship and third-party library/font breakdown.
 | [ShootMe/MinimalKlondike](https://github.com/ShootMe/MinimalKlondike) | DevilSquirrel | MIT | `klondike/` — solver architecture |
 | [letele/playing-cards](https://github.com/letele/playing-cards) | letele contributors | CC0-1.0 | `klondike/` — Classic HD deck |
 | [SONDLecT/woodcut-cards](https://github.com/SONDLecT/woodcut-cards) | SONDLecT contributors | CC0-1.0 | `klondike/` — historical woodcut deck |
+| [Scopa](https://ifarchive.org/if-archive/games/zcode/scopa_z6.zip) (2011) | Aldo Cumani | GPL (no version named) | `scopa/` — the README says "Gnu General Public License (GPL - see the file COPYING for details)" and `COPYING` is version 2; no file says "or later". The port is GPL-3.0-or-later under GPLv2 section 9 (any version when none is named), an interpretation recorded in `scopa/docs/LICENSE-AUDIT.md`; the author was not contacted |
 | QBriscola (SourceForge) | Betti Sorbelli Francesco, Ciotti Roberto | GPL-2.0-or-later | `briscola/` |
 | [aaaasmile/CuperativaSoloRuby](https://github.com/aaaasmile/CuperativaSoloRuby) | Invido.it | MIT | `briscola/` |
 | smBrisCola (SourceForge) | Massimo Masson, Licia Salce | GPL-2.0-or-later | `briscola/` |
@@ -243,7 +245,7 @@ Apache-2.0 for the jsfxr sound library bundled with Reversed (its full text is
 `reversed/public/LICENSE-jsfxr-Apache-2.0.txt`);
 public domain, by the author's own statement, for the game files of Asylum (not relicensed as CC0; see `asylum/THIRD_PARTY_NOTICES.md`);
 CC0-1.0 for the Klondike card decks; a mix of GPL-2.0/MIT/CC BY 4.0 for
-Briscola's nine historical AI sources; and, for four assets bundled with
+Briscola's nine historical AI sources (its two regional card decks are British Museum images under CC BY-NC-SA 4.0, retouched by the project, including one AI-generated card back under the same license that is not a Museum image, see `briscola/public/THIRD_PARTY_NOTICES.md`); and, for four assets bundled with
 For Science! (a background image, two fonts, one sound effect), a mix of
 CC BY 2.0, CC BY 3.0, SIL OFL 1.1, and Apache-2.0 — see
 `for-science/THIRD_PARTY_NOTICES.md`; and, for 54321's original 2001

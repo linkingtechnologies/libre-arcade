@@ -34,8 +34,8 @@ before(async () => {
   browser = await launch();
 });
 after(async () => {
-  await browser.close();
-  server.close();
+  await browser?.close();
+  server?.close();
 });
 
 test("the original plays the whole game from the title without a death, with the pauses to the step", async () => {

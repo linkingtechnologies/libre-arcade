@@ -13,7 +13,9 @@ test('M3: every DOM id referenced by the interface exists in the published HTML'
 
 test('M3: interface does not reference remote runtime dependencies or telemetry endpoints',()=>{
   assert.match(html,/type="module" src="js\/app\.js"/);
-  assert.doesNotMatch(html,/<(?:script|link)[^>]+(?:src|href)="https?:\/\//i);
+  // the collection's GoatCounter snippet is the one remote script allowed (../AGENTS.md)
+  const beacon='<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>';
+  assert.doesNotMatch(html.replace(beacon,''),/<(?:script|link)[^>]+(?:src|href)="https?:\/\//i);
   assert.doesNotMatch(app,/\b(fetch|sendBeacon|XMLHttpRequest|WebSocket)\s*\(/);
   assert.match(css,/body\{margin:0;overflow:hidden\}/);
   assert.match(css,/height:100dvh/);

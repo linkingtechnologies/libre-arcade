@@ -9,7 +9,7 @@ import { existsSync } from "node:fs";
 import { mkdir } from "node:fs/promises";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { findChrome, launch } from "../tools/cdp.mjs";
+import { closeAll, findChrome, launch } from "../tools/cdp.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 let chromeOk = true;
@@ -60,7 +60,7 @@ const pressEnter = async (page) => { await page.key("rawKeyDown", "Enter", 13); 
 const texts = (page) => page.eval(`(function(){var out=[];(function w(o){(o.children||[]).forEach(function(c){if(typeof c.text==='string')out.push(c.text);if(c.children)w(c);});})(Phaser.GAMES[0].world._container);return out;})()`);
 
 test.before(async () => { if (!skip) { await mkdir(SHOTS, { recursive: true }); await up(); } });
-test.after(down);
+test.after(async () => { await closeAll(); down(); });
 
 test("desktop: title, play, original menu, level 1; no missing assets or foreign requests", { skip }, async () => {
   const { page, log } = await session({ width: 1280, height: 800 }, BASE, { play: false });

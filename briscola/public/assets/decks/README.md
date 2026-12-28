@@ -7,7 +7,12 @@ logical 40-card Briscola model; artwork is presentation-only.
 ## Bundled decks
 
 - **Viterbesi–Murari 1900** — restored historical deck already present in BriscoLab v1.6.1.
+  Source and license: [`viterbesi-murari-1900/NOTICE.txt`](viterbesi-murari-1900/NOTICE.txt).
 - **Napoletane Pignalosa 1882** — user-supplied historical restoration added later.
+  Source and license: [`napoletane-pignalosa-1882/NOTICE.txt`](napoletane-pignalosa-1882/NOTICE.txt).
+  British Museum images [951643001](https://www.britishmuseum.org/collection/image/951643001) and
+  [951644001](https://www.britishmuseum.org/collection/image/951644001),
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - **Symbols** — built-in CSS/text fallback when no bitmap deck is available.
 
 Both bitmap decks contain 40 fronts plus a back image and declare their mapping

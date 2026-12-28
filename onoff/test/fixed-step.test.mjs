@@ -23,8 +23,8 @@ before(async () => {
   browser = await launch();
 });
 after(async () => {
-  await browser.close();
-  server.close();
+  await browser?.close();
+  server?.close();
 });
 
 const q = (level) => `?seed=1&level=${encodeURIComponent(JSON.stringify(level))}`;

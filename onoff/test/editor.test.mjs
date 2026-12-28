@@ -51,8 +51,8 @@ before(async () => {
   });
 });
 after(async () => {
-  await browser.close();
-  server.close();
+  await browser?.close();
+  server?.close();
 });
 
 async function open(url, { bridge = !url.includes('/original/') } = {}) {

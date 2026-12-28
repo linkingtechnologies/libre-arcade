@@ -1,0 +1,24 @@
+[ clearall i; memzero(player0,50); memzero(player1,50); memzero(table,13); for (i=0:i<10:i++) parity->i = 0; ];
+[ mv cd a b p n; p = moves + 100*PSIZE; p->0 = cd; n = 0; if (a) n = 1; if (b) n = 2; p->1 = n; p->2 = a; p->3 = b; return p; ];
+[ hands i; for (i=0:i<3:i++) pileadd(player0+HANDOFFS, 31+i); ];
+
+[ Main i s;
+  ! A: place a 3 on a lone 2 (table sum 5); no five is unseen vs all fives unseen
+  clearall(); pileadd(table,2); pileadd(player1+HANDOFFS,23); pileadd(player1+HANDOFFS,11); pileadd(player1+HANDOFFS,12); hands(); pileadd(player0,6); pileadd(player0,7); pileadd(player0,8);
+  s = evaluate(mv(23,0,0)); print "A1 fives all unseen: score=", s, "^";
+  pileadd(player1,5); pileadd(player1,15); pileadd(player1,25); pileadd(player1,35);
+  s = evaluate(mv(23,0,0)); print "A2 no five unseen:   score=", s, "^";
+  ! B: parity bookkeeping after real moves
+  clearall(); pileadd(table,4); pileadd(table,13); pileadd(table,26); pileadd(player1+HANDOFFS,7);
+  print "B odd values before=", getnparity(), "^";
+  makemove(mv(7,4,13), player1, 30, 1);
+  print "B odd values after a real capture 7=4+3: ", getnparity(), " (table cards left=", table->0, ")^";
+  ! C: equal scores, which move wins
+  clearall(); pileadd(table,9); pileadd(table,29); pileadd(player1+HANDOFFS,39); hands();
+  move_sp = 0; generate_all_moves(player1+HANDOFFS); s = choosebestmove();
+  for (i=0:i<nmoves:i++) print "C move takes ", (moves+i*PSIZE)->2, " score=", evaluate(moves+i*PSIZE), "^";
+  print "C chosen takes ", s->2, "^";
+  ! D: endgame search, same position
+  savesituation(); evaltree(player1,0,1); restoresituation(); print "D endgame takes ", thebestmove->2, "^";
+  quit;
+];

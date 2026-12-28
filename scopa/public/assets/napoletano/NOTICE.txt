@@ -1,0 +1,9 @@
+Neapolitan cards (1.webp ... 40.webp)
+
+Cut from "Carte napoletane al completo.jpg" by Florixc, Wikimedia Commons:
+https://commons.wikimedia.org/wiki/File:Carte_napoletane_al_completo.jpg
+Marked there "own work", Public Domain Mark (read 2026-12-28). The maker of the
+photographed printed deck is not identified.
+
+Changes: each drawing cut out, paper whitened, resized and centred on a new
+card (tools/cards/crop.py). 0.svg, the back, is new: GPL-3.0-or-later.

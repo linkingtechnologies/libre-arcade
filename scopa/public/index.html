@@ -1,0 +1,121 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Umberto Bresciani -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#008200">
+  <title>Scopa</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="src/ui/app.js"></script>
+</head>
+<body>
+  <header>
+    <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>
+    <span id="status" aria-hidden="true"></span>
+    <span class="languages">
+      <button type="button" data-lang="it" lang="it">IT</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+    </span>
+  </header>
+
+  <main>
+    <section data-screen="menu" class="menu">
+      <h1>Scopa</h1>
+      <button type="button" class="button" data-goto="help" data-i18n="help"></button>
+      <button type="button" class="button" data-goto="credits" data-i18n="credits"></button>
+      <p class="prompt" data-i18n="begin"></p>
+      <div class="decks">
+        <button type="button" class="pick" data-deck="milanese"><img class="card" src="assets/milanese/1.svg" width="52" height="84" alt=""><span></span></button>
+        <button type="button" class="pick" data-deck="napoletano"><img class="card" src="assets/napoletano/1.webp" width="52" height="84" alt=""><span></span></button>
+        <button type="button" class="pick" data-deck="siciliano"><img class="card" src="assets/siciliano/1.webp" width="52" height="84" alt=""><span></span></button>
+      </div>
+    </section>
+
+    <section data-screen="help" class="page" hidden>
+      <article>
+        <h2 data-i18n="helpTitle"></h2>
+        <div data-i18n-list="helpText"></div>
+        <h2 data-i18n="howTitle"></h2>
+        <div data-i18n-list="howText"></div>
+      </article>
+      <button type="button" class="button" data-goto="menu" data-i18n="back"></button>
+    </section>
+
+    <section data-screen="credits" class="page" hidden>
+      <article>
+        <h2 data-i18n="creditsTitle"></h2>
+        <div data-i18n-list="creditsText"></div>
+        <p><span data-i18n="partOf"></span> <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>.</p>
+        <p><a href="https://ifarchive.org/if-archive/games/zcode/scopa_z6.zip" rel="noopener noreferrer" data-i18n="source"></a></p>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Carte_napoletane_al_completo.jpg" rel="noopener noreferrer">Carte napoletane al completo</a></li>
+          <li>Carte da gioco siciliane:
+            <a href="https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_coppe.jpg" rel="noopener noreferrer">coppe</a>,
+            <a href="https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_denari.jpg" rel="noopener noreferrer">denari</a>,
+            <a href="https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_spade.jpg" rel="noopener noreferrer">spade</a>,
+            <a href="https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_bastoni.jpg" rel="noopener noreferrer">bastoni</a>
+            (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener noreferrer">CC BY-SA 3.0</a>)</li>
+        </ul>
+      </article>
+      <button type="button" class="button" data-goto="menu" data-i18n="back"></button>
+    </section>
+
+    <section data-screen="game" class="game" hidden>
+      <div id="their-pile" class="pile" role="img"></div>
+      <div id="their-hand" class="hand"></div>
+      <div class="side">
+        <div id="their-deck"></div>
+        <button type="button" id="abort" class="button abort" data-i18n="abort"></button>
+      </div>
+
+      <div class="middle">
+        <span id="scopa" aria-live="polite"></span>
+        <div id="table"></div>
+        <span id="sum"></span>
+      </div>
+
+      <div id="my-pile" class="pile" role="img"></div>
+      <div id="my-hand" class="hand"></div>
+      <div class="side">
+        <div id="my-deck"></div>
+        <button type="button" id="ok" class="button"></button>
+      </div>
+
+      <p id="announce" class="announce" aria-live="polite"></p>
+
+      <div id="summary" class="summary" role="dialog" aria-modal="false" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th data-i18n="colScope"></th>
+              <th data-i18n="colCards"></th>
+              <th data-i18n="colCoins"></th>
+              <th data-i18n="colPrime"></th>
+              <th data-i18n="colSettebello"></th>
+            </tr>
+          </thead>
+          <tbody id="score-rows"></tbody>
+        </table>
+        <div class="details">
+          <div><h3 id="coins-title"></h3><div id="coins"></div></div>
+          <div><h3 data-i18n="primeTitle"></h3><div id="primes"></div></div>
+        </div>
+        <div id="totals"></div>
+        <p id="winner" role="status"></p>
+        <div id="tie" hidden>
+          <p data-i18n="tie"></p>
+          <button type="button" class="button" id="tie-yes" data-i18n="yes"></button>
+          <button type="button" class="button" id="tie-no" data-i18n="no"></button>
+        </div>
+        <button type="button" class="button" id="summary-ok" data-i18n="ok"></button>
+      </div>
+    </section>
+  </main>
+  <noscript>This game needs JavaScript. Questo gioco richiede JavaScript.</noscript>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

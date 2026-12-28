@@ -77,7 +77,7 @@ test("package.json has the collection's script names and the licence of the code
 });
 
 test('the documents of a ported game are there', () => {
-  for (const f of ['LICENSE', 'README.md', 'PROVENANCE.md', 'THIRD_PARTY_NOTICES.md', 'SOFTWARE_ARCHAEOLOGY.md', 'CHANGELOG.md', 'STORY.md', 'HOW_TO_PLAY.md',
+  for (const f of ['LICENSE', 'README.md', 'PROVENANCE.md', 'THIRD_PARTY_NOTICES.md', 'SOFTWARE_ARCHAEOLOGY.md', 'CHANGELOG.md', 'HOW_TO_PLAY.md',
     'specs/port-map.md', 'reference/SOURCE.md', 'reference/ORIGINAL_SHA256.txt', 'docs/development/README.md', 'docs/development/CHANGES.md', 'docs/development/MILESTONES.md', 'scripts/serve.mjs',
     'scripts/build.mjs', '.gitignore']) {
     assert.ok(existsSync(join(ROOT, f)), f);
@@ -89,20 +89,6 @@ test('the README has the "Play here" line under its title', () => {
   const lines = read('README.md').split('\n');
   assert.match(lines[0], /^# /);
   assert.equal(lines[2], '**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/turkey-cooking-simulator/public/index.html)**');
-});
-
-test("STORY.md follows the collection's rules: heading on line 1, subtitle on line 2, no em dash, sentence case, a sensible length", () => {
-  const story = read('STORY.md');
-  const lines = story.split('\n');
-  assert.equal(lines[0], '# Turkey Cooking Simulator');
-  assert.ok(lines[1].trim().length > 0 && !lines[1].startsWith('#'));
-  assert.ok(!story.includes('—'));
-  for (const h of lines.filter((l) => /^#{2,} /.test(l))) {
-    const words = h.replace(/^#+ /, '').split(' ').slice(1);
-    assert.ok(words.every((w) => !/^[A-Z][a-z]+$/.test(w) || /^(Skin|Body|Core|Game|Off|Libre|Arcade|Sheen|Kao|Italian)$/.test(w)), h);
-  }
-  const n = story.split(/\s+/).length;
-  assert.ok(n >= 500 && n <= 1800, `${n} words`);
 });
 
 test('the page keeps the persistence keys (session.v3: a save of the earlier thermal model cannot be resumed)', () => {

@@ -1,0 +1,78 @@
+Viterbesi Murari 1900
+Provenance and license note, checked 2026-12-28
+
+Taken over from BriscoLab, which recorded no source and no license.
+
+Established
+
+- The ace of coins and other cards name the maker, "Stabilimento Guglielmo
+  Murari, Bari". The back shows Michelangelo's Moses over the word "Viterbo".
+- The Viterbese pattern is attributed to Scipio Moscatelli of Viterbo, around
+  the middle of the 19th century. Murari of Bari was one of its producers.
+  The firm stopped trading, or changed hands, around 1929.
+- The design is old enough to be in the public domain. The engraver of this
+  edition is not named.
+
+Confirmed by the project owner (2026-12-28)
+
+- The card images come from the British Museum. The pack is, from search
+  results, museum number 1901,0110.7.1-40 (Murari of Bari, with this back,
+  late 19th century). The record page could not be opened (HTTP 403), and
+  the files were not compared image by image.
+- From the project's earlier notes, as reported by the owner: the original
+  image ID at the Museum is 981643001. It was not checked.
+
+Changes made to the images
+
+As reported by the project owner (2026-12-28): the BriscoLab project restored
+the scans digitally. The 40 cards were extracted (with Python scripts, which
+are not in this repository), perspective and cropping were corrected, and all
+were brought to 315 x 580 pixels.
+
+- The paper background around the card faces is a modern addition, not part
+  of the Museum's scans: a parchment texture generated with ChatGPT on
+  2026-08-12 ("Aged Vintage Parchment Texture.png", not in this repository).
+  Source: the owner's record of that conversation, which reports that the
+  margins match the texture scaled to 315 x 580 pixels. The 40 fronts do
+  share the same margin pixels; the texture file itself was not compared here.
+
+Not established
+
+- The year 1900 in the deck's name. No source for it was found; a British
+  Museum copy from the late 19th century would be older.
+
+What this means for reuse
+
+The card files are NOT covered by BriscoLab's GPL-3.0-only license.
+They are British Museum images, used under CC BY-NC-SA 4.0
+(https://creativecommons.org/licenses/by-nc-sa/4.0/):
+credit "(c) The Trustees of the British Museum", no commercial use,
+adaptations shared under the same license. Say that the images have been
+modified (restored by the BriscoLab project), as the license requires; the
+modified cards are shared under the same license. This also covers the four cards of
+this deck shown in the game's cover (cover.png, cover.webp).
+
+The parchment texture by itself, as far as the project holds any rights in it,
+is also released under CC BY-NC-SA 4.0 (owner's choice, 2026-12-28).
+
+A note on the law, not a legal opinion: a faithful reproduction of
+a public-domain work of visual art carries no new rights in the EU (Directive
+2019/790, art. 14; Italian law 633/1941, art. 32-quater). The Museum is in the
+United Kingdom and still asserts its license on its collection images.
+
+Replaced file
+
+swords_7.png was truncated in BriscoLab (196096 bytes, lower part of the card
+missing). On 2026-12-28 it was replaced with a complete copy supplied by the
+project owner, who did not state where it came from. The rows that could be
+decoded from the truncated file are pixel-identical to the same rows of the
+new one. The license note above applies to it as to the other cards.
+
+Sources consulted on 2026-12-28
+
+- https://www.7bellonline.it/cartedagioco/mazzistandard/nazione/?tipo=viterbesi
+- https://centrostudiomisteritaliani.com/2022/11/08/le-carte-da-gioco-baresi-e-la-fabbrica-murari/
+- https://www.britishmuseum.org/collection/object/P_1901-0110-7-1-40
+  (returned HTTP 403; known from search results only)
+- https://www.britishmuseum.org/terms-use/copyright-and-permissions
+  (license read from search results; the page itself returned HTTP 403)

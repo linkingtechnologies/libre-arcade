@@ -1,0 +1,245 @@
+/* SPDX-FileCopyrightText: 2026 Umberto Bresciani */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Colours and layout follow the original 640x480 screen. */
+
+:root {
+  --felt: #008200;
+  --panel: #006bb5;
+  --frame: #ef0000;
+  /* Four rows of cards must fit: the height decides on a desktop, the six
+     table columns on a phone. */
+  --cw: min(14vw, calc((100dvh - 150px) / 4 * 52 / 84), 120px);
+  --ch: calc(var(--cw) * 84 / 52); /* table rows and pile */
+  --gap: calc(var(--cw) * 0.09);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  background: var(--felt);
+  color: #fff;
+  font: 16px/1.4 system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a { color: inherit; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  font-size: 14px;
+}
+
+.languages button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.languages button[aria-pressed="true"] { border-color: #fff; }
+
+main { flex: 1; min-height: 0; display: flex; }
+section { flex: 1; min-width: 0; min-height: 0; }
+
+.button {
+  font: inherit;
+  color: #000;
+  background: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 6px 16px;
+  min-height: 34px;
+  cursor: pointer;
+}
+.button:disabled { cursor: default; opacity: 0.85; }
+.button.abort { background: var(--frame); color: #fff; border: 1px solid #fff; padding-inline: 8px; }
+
+:focus-visible { outline: 3px solid #ffff00; outline-offset: 2px; }
+
+.card {
+  display: block;
+  width: var(--cw);
+  height: calc(var(--cw) * 84 / 52); /* follows a local --cw */
+  user-select: none;
+}
+/* The Milanese cards are pixel art; the other two are photographs. */
+.card[src*="/milanese/"] { image-rendering: pixelated; }
+.card.framed { outline: 3px solid var(--frame); border-radius: calc(var(--cw) * 0.08); }
+.card.empty { visibility: hidden; }
+
+.pick {
+  padding: 0;
+  border: 0;
+  background: none;
+  border-radius: calc(var(--cw) * 0.08);
+  cursor: pointer;
+}
+.pick:disabled { cursor: default; }
+
+/* ---- menu and text pages ---- */
+
+.decks { display: flex; gap: 16px; justify-content: center; }
+.decks .pick { display: flex; flex-direction: column; align-items: center; gap: 4px; color: inherit; font: inherit; font-size: 14px; }
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2dvh;
+  text-align: center;
+}
+.menu h1 { margin: 0; font-size: clamp(2rem, 7dvh, 3.5rem); }
+.menu .button { min-width: 120px; }
+.menu .prompt { margin: 1dvh 0 0; background: #fff; color: #000; border-radius: 8px; padding: 6px 14px; }
+
+.page { display: flex; flex-direction: column; align-items: center; padding: 0 12px 12px; gap: 10px; }
+.page article {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  max-width: 46rem;
+  background: #fff;
+  color: #111;
+  border-radius: 8px;
+  padding: 0 18px;
+}
+
+/* ---- the table ---- */
+
+.game {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-rows: auto 1fr auto auto;
+  align-items: center;
+  padding: 4px 6px;
+  row-gap: 6px;
+}
+
+.hand { display: flex; gap: var(--gap); }
+
+.pile {
+  position: relative;
+  justify-self: start;
+  width: var(--cw);
+  height: var(--ch);
+}
+.pile .card { position: absolute; left: 0; top: 0; }
+/* Scopa cards peep out from under the pile. */
+#their-pile .card { transform: translate(calc(var(--i, 0) * 11px), calc(var(--i, 0) * 7px)); }
+#my-pile .card { transform: translate(calc(var(--i, 0) * 11px), calc(var(--i, 0) * -7px)); }
+
+.side {
+  justify-self: stretch;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+.side .button { margin-left: auto; font-size: 14px; }
+
+.middle {
+  grid-column: 1 / -1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  min-height: 0;
+}
+#table {
+  display: grid;
+  grid-template-columns: repeat(6, var(--cw));
+  grid-template-rows: repeat(2, var(--ch));
+  gap: var(--gap);
+}
+#sum, #scopa { position: absolute; font-weight: 700; white-space: nowrap; pointer-events: none; }
+#sum { right: 0; bottom: 0; }
+#scopa { left: 0; bottom: 0; color: #ffff00; font-size: 1.2rem; }
+
+.unseen { color: transparent; user-select: none; }
+.announce {
+  grid-column: 1 / -1;
+  margin: 0;
+  min-height: 2.8em;
+  text-align: center;
+  font-size: 13px;
+}
+
+.summary {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  gap: 6px;
+  padding: 8px;
+  background: var(--felt);
+  --cw: min(7.5vw, 6dvh, 52px);
+}
+.summary table, .summary .details > div, .summary #totals {
+  background: var(--panel);
+  border: 2px solid #fff;
+  border-radius: 4px;
+}
+.summary table { border-collapse: separate; border-spacing: 8px 0; font-size: clamp(12px, 3.4vw, 16px); }
+.summary td { text-align: center; }
+.summary .details { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.summary .details > div { padding: 2px 8px 8px; }
+.summary h3 { margin: 0 0 4px; font-size: 1rem; text-align: center; }
+.summary #totals { padding: 2px 10px; text-align: center; }
+.summary p { margin: 2px 0; }
+.fan { display: flex; align-items: center; min-height: calc(var(--cw) * 84 / 52); margin-top: 4px; }
+.fan b { min-width: 2.2em; }
+.fan .card + .card { margin-left: 2px; }
+#coins .card + .card { margin-left: calc(var(--cw) * -0.4); }
+#winner:not(:empty) { background: var(--frame); border: 2px solid #fff; padding: 4px 16px; font-weight: 700; }
+#tie { text-align: center; }
+
+/* A phone held sideways: the summary goes into two columns. */
+@media (max-height: 520px) {
+  :root { --cw: min(14vw, calc((100dvh - 100px) / 4 * 52 / 84)); }
+  header { padding-block: 1px; }
+  .announce { min-height: 1.4em; font-size: 12px; }
+  .game { row-gap: 3px; padding-block: 1px; }
+  .summary { --cw: min(3.4vw, 28px); flex-flow: row wrap; justify-content: center; align-content: safe center; gap: 4px 8px; padding: 2px 6px; }
+  .summary table { font-size: 12px; }
+  .summary h3 { font-size: 12px; margin: 0; }
+  .summary #totals { font-size: 12px; }
+  .summary .details { order: -1; flex-basis: 100%; }
+  .summary .details > div { padding-block: 0 3px; }
+  .menu { gap: 1dvh; }
+  .menu h1 { font-size: 1.6rem; }
+  .menu .card { --cw: 34px; }
+  .menu .prompt { margin: 0; padding-block: 2px; }
+  .menu .button { min-height: 28px; padding-block: 2px; }
+}
+
+/* Small upright phones. */
+@media (max-height: 660px) and (min-height: 521px) {
+  .summary { --cw: min(6vw, 24px); gap: 4px; padding-block: 2px; }
+  .summary table, .summary #totals, .summary h3 { font-size: 12px; }
+  .summary h3 { margin: 0; }
+  .summary .details > div { padding-block: 0 4px; }
+}

@@ -25,6 +25,10 @@ export function findChrome() {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Browsers still open, so that a test that failed half way can close its own.
+const running = new Set();
+export const closeAll = () => Promise.all([...running].map((close) => close()));
+
 export async function launch({ width = 1280, height = 800, mobile = false, port = 9300 + Math.floor(Math.random() * 600) } = {}) {
   const dir = await mkdtemp(join(tmpdir(), "e1-chrome-"));
   const proc = spawn(findChrome(), [
@@ -33,6 +37,15 @@ export async function launch({ width = 1280, height = 800, mobile = false, port 
     "--disable-background-timer-throttling", "--disable-renderer-backgrounding",
     `--window-size=${width},${height}`, "about:blank",
   ], { stdio: "ignore" });
+  let ws;
+  const close = async () => {
+    running.delete(close);
+    try { ws?.close(); } catch { /* ignore */ }
+    if (process.platform === "win32") { spawn("taskkill", ["/PID", String(proc.pid), "/T", "/F"], { stdio: "ignore" }); } else { proc.kill(); }
+    await sleep(300);
+    await rm(dir, { recursive: true, force: true }).catch(() => {});
+  };
+  running.add(close);
   let list;
   for (let i = 0; i < 60; i++) {
     try {
@@ -42,7 +55,7 @@ export async function launch({ width = 1280, height = 800, mobile = false, port 
     await sleep(250);
   }
   const target = list.find((t) => t.type === "page");
-  const ws = new WebSocket(target.webSocketDebuggerUrl);
+  ws = new WebSocket(target.webSocketDebuggerUrl);
   await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
   let id = 0;
   const pending = new Map();
@@ -91,12 +104,7 @@ export async function launch({ width = 1280, height = 800, mobile = false, port 
       await send("Input.dispatchTouchEvent", { type, touchPoints: type === "touchEnd" ? [] : [{ x, y, id: 1 }] });
     },
     sleep,
-    async close() {
-      try { ws.close(); } catch { /* ignore */ }
-      if (process.platform === "win32") { spawn("taskkill", ["/PID", String(proc.pid), "/T", "/F"], { stdio: "ignore" }); } else { proc.kill(); }
-      await sleep(300);
-      await rm(dir, { recursive: true, force: true }).catch(() => {});
-    },
+    close,
   };
   return page;
 }

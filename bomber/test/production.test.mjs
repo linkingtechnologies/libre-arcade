@@ -47,6 +47,6 @@ assert.equal(JSON.parse(read('package.json')).license, 'GPL-3.0-only', 'the lice
 assert(read('LICENSE').includes('Version 3, 29 June 2007'));
 
 // --- documents ----------------------------------------------------------------
-for (const file of ['README.md', 'PROVENANCE.md', 'THIRD_PARTY_NOTICES.md', 'SOFTWARE_ARCHAEOLOGY.md', 'STORY.md', 'AGENTS.md', 'CHANGELOG.md', 'specs/port-map.md']) assert(existsSync(join(root, file)), `missing ${file}`);
+for (const file of ['README.md', 'PROVENANCE.md', 'THIRD_PARTY_NOTICES.md', 'SOFTWARE_ARCHAEOLOGY.md', 'AGENTS.md', 'CHANGELOG.md', 'specs/port-map.md']) assert(existsSync(join(root, file)), `missing ${file}`);
 assert(read('README.md').includes('[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/bomber/public/index.html)'), 'Play here link');
 console.log('PRODUCTION CONTRACT PASS');

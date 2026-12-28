@@ -19,7 +19,12 @@ import { existsSync } from "node:fs";
 import { extname, join, resolve, sep } from "node:path";
 import { tmpdir } from "node:os";
 
-const CHROME = process.env.CHROME ?? "C:/Program Files/Google/Chrome/Application/chrome.exe";
+const CHROME = process.env.CHROME ?? [
+  "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
+  "/usr/bin/google-chrome",
+  "/usr/bin/chromium",
+].find((p) => existsSync(p)) ?? "google-chrome";
 
 const MIME = {
   ".html": "text/html; charset=utf-8",

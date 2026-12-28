@@ -1,0 +1,15 @@
+Sicilian cards (1.webp ... 40.webp)
+
+Cut from four photos by Matsoftware, Wikimedia Commons:
+https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_coppe.jpg
+https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_denari.jpg
+https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_spade.jpg
+https://commons.wikimedia.org/wiki/File:Carte_da_gioco_siciliane_-_bastoni.jpg
+
+Licence: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+(the photos are offered under it and under GFDL 1.2+; read 2026-12-28).
+The cut cards are adaptations and are under CC BY-SA 3.0 as well. The maker of
+the photographed printed deck is not identified.
+
+Changes: each drawing cut out, paper whitened, resized and centred on a new
+card (tools/cards/crop.py). 0.svg, the back, is new: GPL-3.0-or-later.

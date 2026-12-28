@@ -10,8 +10,10 @@ const nt = { showTitle: false };
 const base = {
   klondike: { authors: 'Libre Arcade', licence: `${GPL3o}; mazzo MIT / CC0`, title: "Grugnetto's Klondike", bg: '#1c4d35',
     layers: fan(['KS', 'KH', 'KC', 'KD'].map(c => `klondike/public/assets/decks/woodcut/${c}.svg`)) },
-  briscola: { authors: 'BriscoLab', licence: GPL3, bg: '#1c4d35',
+  briscola: { authors: 'BriscoLab', licence: `${GPL3}; mazzo CC BY-NC-SA 4.0 © The Trustees of the British Museum`, bg: '#1c4d35',
     layers: fan(['swords_king', 'coins_ace', 'coins_king', 'batons_king'].map(c => `briscola/public/assets/decks/viterbesi-murari-1900/${c}.png`)) },
+  scopa: { authors: 'Aldo Cumani', licence: `${GPL3o}; carte di pubblico dominio`, bg: '#008200',
+    layers: fan([1, 17, 29, 31].map(n => `scopa/tools/cards/cover/${n}.webp`)) },
   glparchis: { authors: 'Mariano Muñoz (Turulomio)', licence: GPL3, bg: '#f2eee4', layers: [shot('04-later.png', .12, .07, .7, 1)] },
   'game-of-the-goose': { authors: 'Robert Riesebos', licence: GPL3o, bg: '#d5f5e8', layers: [shot('02-board.png', .04, .26, .96, .93)] },
   'grugnettos-goose': { authors: 'Libre Arcade', licence: `${GPL3}; tabellone storico`, bg: '#e9d9b8',

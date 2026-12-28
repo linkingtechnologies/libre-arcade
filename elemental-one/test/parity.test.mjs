@@ -9,7 +9,7 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { findChrome } from "../tools/cdp.mjs";
+import { closeAll, findChrome } from "../tools/cdp.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 let chromeOk = true;
@@ -43,6 +43,7 @@ test("original and restored builds agree frame by frame on every level scenario"
       if (r.level.startsWith("fuzz-")) assert.ok(r.playerRange.x[1] - r.playerRange.x[0] > 150, `${r.level}: scenario moved the player`);
     }
   } finally {
+    await closeAll();
     for (const s of servers) s.kill();
   }
 });

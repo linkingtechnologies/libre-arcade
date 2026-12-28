@@ -31,8 +31,8 @@ before(async () => {
   browser = await launch();
 });
 after(async () => {
-  await browser.close();
-  server.close();
+  await browser?.close();
+  server?.close();
 });
 
 // Decision D13: public/src/draws.js draws the random levels from a list of

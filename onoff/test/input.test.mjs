@@ -46,8 +46,8 @@ before(async () => {
   await browser.cdp.send("Network.setBlockedURLs", { urls: ["*gc.zgo.at*", "*goatcounter*"] });
 });
 after(async () => {
-  await browser.close();
-  server.close();
+  await browser?.close();
+  server?.close();
 });
 
 test("the replay never toggles on two steps in a row, and is played OFFSET steps late", () => {

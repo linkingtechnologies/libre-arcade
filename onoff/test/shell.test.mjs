@@ -33,8 +33,8 @@ before(async () => {
   await new Promise((r) => setTimeout(r, 800));
 });
 after(async () => {
-  await browser.close();
-  server.close();
+  await browser?.close();
+  server?.close();
 });
 
 const page = (expr) => evaluate(browser.cdp, expr);

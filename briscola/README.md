@@ -81,7 +81,9 @@ top `Maestro` level always selects BriscolaBot v3, while the other levels retain
 broader pools of historical and learned opponents.
 
 Two real manifest-driven historical decks are bundled: **Viterbesi–Murari 1900**
-and **Napoletane Pignalosa 1882**, plus the symbolic fallback renderer.
+and **Napoletane Pignalosa 1882**, plus the symbolic fallback renderer. The
+card images are not GPL: see
+[`THIRD_PARTY_NOTICES.md`](public/THIRD_PARTY_NOTICES.md#artwork-and-other-assets).
 Benchmarking and AI-vs-AI simulation still belong to the Arena tooling.
 
 ## Distributing the game

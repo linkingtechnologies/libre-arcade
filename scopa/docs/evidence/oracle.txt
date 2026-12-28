@@ -1,0 +1,11 @@
+A1 fives all unseen: score=-34
+A2 no five unseen:   score=-101
+B odd values before=0
+B odd values after a real capture 7=4+3: 0 (table cards left=1)
+C move takes 9 score=-73
+C move takes 29 score=-73
+C chosen takes 9
+D endgame takes 29
+line 1479: Warning:  Local variable "colr" declared but not used
+Compiled with 1 warning
+same-as-tested

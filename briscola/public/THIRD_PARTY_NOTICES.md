@@ -134,9 +134,33 @@ branches are preserved.
 
 ## Artwork and other assets
 
-Regional card artwork is not bundled in this release. Any future card images,
-audio, fonts, or other non-code assets must carry their own explicit provenance
-and license information before being added to the distribution.
+Two regional card decks are bundled under `assets/decks/`. Their images are
+**not** covered by the `GPL-3.0-only` license of the code.
+
+| Deck | Underlying design | Scans | Note |
+|---|---|---|---|
+| Napoletane Pignalosa 1882 | 19th century, public domain by age | British Museum, 1882,0909.97-136 | `assets/decks/napoletane-pignalosa-1882/NOTICE.txt` |
+| Viterbesi Murari 1900 | 19th century, public domain by age | British Museum, 1901,0110.7.1-40 | `assets/decks/viterbesi-murari-1900/NOTICE.txt` |
+
+The card images come from the British Museum (confirmed by the project owner)
+and are used under **CC BY-NC-SA 4.0**, © The Trustees of the British Museum:
+attribution, non-commercial use only, share alike. The images have been
+modified: the BriscoLab project restored the Viterbesi scans (extraction,
+perspective, cropping, common size) and rebuilt the blue frame of the
+Pignalosa cards; the modified cards stay under the same license.
+
+Two elements were generated with ChatGPT and are not Museum images: the
+Pignalosa card back (`back.png`) and the parchment texture around the Viterbesi
+fronts. As far as the project holds rights in them, they are released under CC
+BY-NC-SA 4.0 too. The prompt for the back was not recovered.
+
+The collection's
+cover for this game (`cover.png`, `cover.webp`) includes four Viterbesi cards,
+and the same terms apply to them.
+
+Any future card images, audio, fonts, or other non-code assets must carry their
+own explicit provenance and license information before being added to the
+distribution.
 
 ## PoIAna / briscola-rl
 

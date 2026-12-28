@@ -1,5 +1,87 @@
 Napoletane Pignalosa 1882
+Provenance and license note, checked 2026-12-28
 
-Imported from the user-supplied archive `napoletane-pignalosa-1882.zip`.
-The bundle contains 40 card faces, `back.png`, and `briscolab_manifest.json`.
-Asset provenance/licensing must be reviewed independently before public redistribution.
+Imported from the user-supplied archive napoletane-pignalosa-1882.zip, which
+recorded no source and no license.
+
+Established
+
+- The ace of coins names the maker, "Luigi Pignalosa, Str. Mercanti al
+  Cerriglio, Napoli", and bears a duty stamp dated 30 MAR 82. Pignalosa
+  worked in Naples from about 1870.
+- The British Museum holds a 40-card hand-coloured woodcut pack by this maker,
+  dated 1882, museum number 1882,0909.97-136, with that name and address on
+  the ace of coins.
+- The design is a 19th-century work with no named artist. It is old enough to
+  be in the public domain.
+
+Confirmed by the project owner (2026-12-28)
+
+- The card images come from the British Museum (museum number
+  1882,0909.97-136: maker, address and year match). This does not cover
+  back.png, see below.
+
+Compared with the Museum's photographs
+
+Reported by the project owner (2026-12-28); the comparison was not repeated
+here and the Museum's images are not in this repository.
+
+- All 40 cards were checked against the two WOPC scans and the Museum's
+  images: coins and swords against asset 951643001 (pixel correlation 98.82%),
+  cups and batons against asset 951644001 (98.60%).
+- The differences are cropping, slight rotation, scaling, compression and
+  brightness. No substantial change to the drawing was found.
+- This shows that the scans derive from the Museum's photographs. It does not
+  show that the files are identical, and it grants no commercial permission.
+
+Changes made to the images
+
+As reported by the project owner (2026-12-28): the BriscoLab project kept the
+original illustrations and rebuilt the common blue frame around them.
+back.png is not a museum image and not a facsimile of a 19th-century back. It
+was generated with ChatGPT on 2026-08-14 from historical descriptions of the
+basilica of San Francesco di Paola in Naples ("Vintage Basilica Engraving in
+Symmetry.png", 987 x 1594, scaled to 231 x 373; original not in this
+repository).
+
+Where the scans were taken from
+
+The World of Playing Cards, which credits the British Museum: the files
+luigi-napolitan-1882-1.jpg and luigi-napolitan-1882-2a.jpg (page listed under
+"Sources consulted"). Source for this and for the back: the owner's record of
+the 2026-08 conversations; the files were not compared here.
+
+Not established
+
+- The prompt used for back.png was not recovered, so the use of reference
+  pictures cannot be ruled out. No direct use of anyone's photograph is known.
+- contact_sheet.jpg is an overview made from the same images and follows them.
+
+What this means for reuse
+
+The card files are NOT covered by BriscoLab's GPL-3.0-only license.
+They are British Museum images, used under CC BY-NC-SA 4.0
+(https://creativecommons.org/licenses/by-nc-sa/4.0/):
+credit "(c) The Trustees of the British Museum" (maker: Luigi Pignalosa,
+Naples, 1882; digital work: BriscoLab, 2026), no commercial use,
+adaptations shared under the same license. Say that the images have been
+modified (frame rebuilt by the BriscoLab project), as the license requires;
+the modified cards are shared under the same license.
+
+back.png, as far as the project holds any rights in it, is also released under
+CC BY-NC-SA 4.0 (owner's choice, 2026-12-28). The Museum credit does not apply
+to it, since it is not a Museum image.
+
+A note on the law, not a legal opinion: a faithful reproduction of
+a public-domain work of visual art carries no new rights in the EU (Directive
+2019/790, art. 14; Italian law 633/1941, art. 32-quater). The Museum is in the
+United Kingdom and still asserts its license on its collection images.
+
+Sources consulted on 2026-12-28
+
+- https://www.britishmuseum.org/collection/image/951643001
+- https://www.britishmuseum.org/collection/image/951644001
+  (both from the owner's comparison, not opened here)
+- https://www.wopc.co.uk/italy/neapolitan-pattern-by-luigi-pignalosa
+- https://www.britishmuseum.org/terms-use/copyright-and-permissions
+  (license read from search results; the page itself returned HTTP 403)

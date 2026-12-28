@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 // M7: what the collection requires of a game that ships (AGENTS.md at the repository root): the files, the page
-// carrying the visit counter and no other remote call, the Play here link, the arcade tile, the STORY rules.
+// carrying the visit counter and no other remote call, the Play here link, the arcade tile.
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -17,7 +17,7 @@ const read = (p) => readFileSync(join(root, p), 'utf8');
 const SNIPPET = '<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>';
 
 test('the files the collection requires of a ported game are there', () => {
-  for (const f of ['README.md', 'LICENSE', 'PROVENANCE.md', 'THIRD_PARTY_NOTICES.md', 'SOFTWARE_ARCHAEOLOGY.md', 'STORY.md',
+  for (const f of ['README.md', 'LICENSE', 'PROVENANCE.md', 'THIRD_PARTY_NOTICES.md', 'SOFTWARE_ARCHAEOLOGY.md',
     'CHANGELOG.md', 'specs/port-map.md', 'public/index.html', 'scripts/serve.mjs', 'scripts/build.mjs', '.gitignore']) {
     assert.ok(existsSync(join(root, f)), f);
   }
@@ -56,20 +56,6 @@ test('the README carries the Play here link and the page link matches the root t
   assert.ok(index.includes("shot: 'asylum/screenshots/01-in-play.png'"));
   assert.ok(existsSync(join(root, 'screenshots', '01-in-play.png')));
   assert.ok(readFileSync(join(arcade, 'README.md'), 'utf8').includes(link));
-});
-
-test('STORY.md follows the collection\'s rules', () => {
-  const story = read('STORY.md');
-  const lines = story.split('\n');
-  assert.match(lines[0], /^# Asylum$/);
-  assert.ok(lines[1].length > 0 && !lines[1].startsWith('#'));
-  assert.ok(!story.includes('\u2014'), 'no em dashes');
-  for (const h of lines.filter((l) => l.startsWith('## '))) {
-    const words = h.slice(3).split(' ');
-    assert.ok(words.slice(1).every((w) => w === w.toLowerCase() || /^[A-Z]{2,}$/.test(w)), `sentence case: ${h}`);
-  }
-  const n = story.split(/\s+/).length;
-  assert.ok(n >= 500 && n <= 1800, `${n} words`);
 });
 
 test('the public-domain game files are not relabelled', () => {

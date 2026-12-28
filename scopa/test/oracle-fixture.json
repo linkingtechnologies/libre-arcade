@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 1,
+    "rounds": 100,
+    "tokens": 153807,
+    "sha256": "a51c604bc6cf82c91b7bbc1b5450032830e1335e91327e55debcde09b8c2be59"
+  },
+  {
+    "seed": 2,
+    "rounds": 100,
+    "tokens": 153570,
+    "sha256": "301f762e44d3c71f761d9399da58370f6c8a64187b72a100275e118b7a2a5b58"
+  },
+  {
+    "seed": 3,
+    "rounds": 100,
+    "tokens": 153867,
+    "sha256": "998301559230bc5def03ac9f4d7da0efe87891f27b9637eca4321af91d0f80a9"
+  }
+]
