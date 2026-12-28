@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Join two points of a network, or cut it apart: the Shannon switching game by Mikhail Kryshen, playable offline.">
+<title>Graph Game — Libre Arcade</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 13L8 3l5 10' stroke='%23ffb938' stroke-width='2' fill='none'/%3E%3Ccircle cx='3' cy='13' r='2' fill='%23e8edf7'/%3E%3Ccircle cx='8' cy='3' r='2' fill='%23e8edf7'/%3E%3Ccircle cx='13' cy='13' r='2' fill='%23e8edf7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Graph Game</h1>
+  <nav>
+    <button type="button" id="open-setup" data-t="newGame"></button>
+    <button type="button" id="open-help" data-t="help"></button>
+    <button type="button" class="language" lang="it">IT</button>
+  </nav>
+</header>
+
+<div id="status" role="status" aria-live="polite">
+  <p class="side" id="side-short">
+    <span class="swatch"></span>
+    <span class="name"></span>
+    <span class="role" data-t="joins"></span>
+    <span class="count"></span>
+  </p>
+  <p id="turn-line"><strong id="turn"></strong><span id="clock"></span></p>
+  <p class="side" id="side-cut">
+    <span class="swatch"></span>
+    <span class="name"></span>
+    <span class="role" data-t="cuts"></span>
+    <span class="count"></span>
+  </p>
+</div>
+
+<main>
+  <svg id="board" tabindex="0" role="application" preserveAspectRatio="xMidYMid meet"></svg>
+  <div id="result" hidden>
+    <h2 id="result-title"></h2>
+    <p id="result-text"></p>
+    <button type="button" id="again" data-t="again"></button>
+    <button type="button" id="see-board" data-t="seeBoard"></button>
+  </div>
+</main>
+
+<footer>
+  <button type="button" id="confirm" hidden></button>
+  <p id="hint"></p>
+</footer>
+
+<!-- The original opened on a panel with its title, and so does this page.
+     title.png is the lettering cut out of that panel. -->
+<dialog id="title">
+  <form method="dialog">
+    <img class="lettering" src="title.png" width="322" height="51" alt="Graph Game">
+    <p class="tagline" data-t="tagline"></p>
+    <p class="intro" data-t="intro"></p>
+    <p class="author" data-t="author"></p>
+    <div class="buttons">
+      <button type="submit" value="play" class="primary" data-t="play" autofocus></button>
+      <button type="button" class="language" lang="it">IT</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="setup">
+  <form method="dialog">
+    <div class="top">
+      <p class="tagline" data-t="tagline"></p>
+      <button type="button" class="language" lang="it">IT</button>
+    </div>
+    <fieldset>
+      <legend data-t="opponent"></legend>
+      <label class="choice">
+        <input type="radio" name="mode" value="computer" checked>
+        <span><b data-t="vsComputer"></b><small data-t="vsComputerHint"></small></span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="mode" value="two">
+        <span><b data-t="twoPlayers"></b><small data-t="twoPlayersHint"></small></span>
+      </label>
+    </fieldset>
+    <label class="field" id="short-name-field"><span data-t="shortName"></span>
+      <input type="text" name="shortName" maxlength="16" autocomplete="off"></label>
+    <label class="field"><span data-t="cutName"></span>
+      <input type="text" name="cutName" maxlength="16" autocomplete="off"></label>
+    <label class="field"><span><span data-t="difficulty"></span> · <output id="level-output"></output></span>
+      <input type="range" name="level" min="1" max="5" step="1" value="3"></label>
+    <p class="scale"><span data-t="harderShort"></span><span data-t="harderCut"></span></p>
+    <div class="actions">
+      <button type="submit" value="start" class="primary" data-t="start"></button>
+      <button type="submit" value="cancel" id="resume" data-t="resume"></button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="help">
+  <form method="dialog">
+    <h2 data-t="rulesTitle"></h2>
+    <ul>
+      <li data-t="rule1"></li>
+      <li data-t="rule2"></li>
+      <li data-t="rule3"></li>
+      <li data-t="rule4"></li>
+    </ul>
+    <p class="about" data-t="about"></p>
+    <p class="links">
+      <a href="https://www.games1729.com/archive/" target="_blank" rel="noopener" data-t="original"></a>
+      <a href="LICENSE.txt" target="_blank" rel="noopener" data-t="licence"></a>
+    </p>
+    <div class="actions"><button type="submit" class="primary" data-t="close"></button></div>
+  </form>
+</dialog>
+
+<noscript><p>This game needs JavaScript. / Il gioco richiede JavaScript.</p></noscript>
+<script src="src/graph.js"></script>
+<script src="src/generator.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/rules.js"></script>
+<script src="src/match.js"></script>
+<script src="src/i18n.js"></script>
+<script src="src/app.js"></script>
+<!-- https: on purpose. A protocol-relative address becomes a network share
+     when the page is opened from disk, and Edge then stays blank for half a
+     minute. -->
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

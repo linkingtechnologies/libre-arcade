@@ -152,8 +152,12 @@ without a `public/` layer) carries the same GoatCounter snippet just before
 `</body>`, and so does the root `index.html`:
 
 ```html
-<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 ```
+
+Keep `https:` in the script address: the protocol-relative `//gc.zgo.at` form
+becomes a network share lookup (`file://gc.zgo.at/...`) when a page is opened
+from disk on Windows, which stalls loading for tens of seconds.
 
 This is inlined per-game on purpose, not loaded from one shared file — see
 "Every game is a fully independent folder" above. A shared

@@ -76,6 +76,7 @@ const base = {
   'xo-world': { authors: 'Milan Babuškov', licence: GPL3o, bg: '#17130f', layers: [shot('01-in-play.png', .25, .13, .75, .98)] },
   bomber: { ...nt, authors: 'Juan José Luna Espinosa, da Joseph Duffy', licence: GPL3, bg: '#008080', layers: [shot('02-title.png', .31, .05, .69, .97)] },
   'lawn-mower': { ...nt, authors: 'Shiru', licence: 'pubblico dominio', bg: '#000', layers: [shot('02-title.png', .18, 0, .82, 1, { px: true })] },
+  'ant-eater': { authors: 'Ed Fries', year: '1983', licence: MIT, bg: '#000', layers: [shot('01-in-play.png', .3125, .1675, .6875, .7675, { px: true })] },
   'zooming-secretary': { ...nt, authors: 'Shiru, Alexei "PinWizz" Bespalko', licence: 'CC BY (versione non indicata)', bg: '#000',
     layers: [shot('02-title.png', .37, .27, .63, .74, { px: true })] },
   'ri-li': { ...nt, authors: 'Dominique Roux-Serret', year: '2006–2007', licence: 'GPL versione 2 o 3', bg: '#1c1c1c',
@@ -91,6 +92,18 @@ const base = {
   caph: { ...nt, authors: 'Roman Belov', licence: GPL3o, bg: '#d9d7d2', layers: [shot('01-in-play.png', 0, 0, 1, 1)] },
   'raging-gardens': { authors: 'Petar Petrov', licence: `${GPL3o}; logica MIT`, bg: '#4c8c34', layers: [shot('01-in-play.jpg', .1, .06, .9, 1)] },
   asylum: { authors: 'Andy Southgate', licence: `pubblico dominio; port ${GPL3o}`, bg: '#000', layers: [shot('01-in-play.png', .13, 0, .87, 1)] },
+  // The title is the game's own lettering, cut out of the panel it opened with (3x, so its stripes stay even).
+  'graph-game': { ...nt, authors: 'Mikhail Kryshen', licence: GPL3o, bg: '#0e1526', layers: [
+    shot('01-in-play.png', .14, .2, .86, .9, { box: [0, 260, 1000, 670] }),
+    art('graph-game/reference/graphg-1.1a/res/skins/default/0200about.gif', { rect: [55, 9, 322, 51], box: [17, 55, 966, 153], px: true })] },
+  // The lettering is the game's own title page, teletext blocks and all.
+  'bird-strike': { ...nt, authors: 'Andrew Frigaard', licence: GPL3, bg: '#000', layers: [
+    shot('02-title.png', .05, 0, .93, .165, { box: [40, 45, 920, 170], px: true }),
+    shot('01-in-play.png', 0, .095, 1, 1, { box: [0, 225, 1000, 695], px: true })] },
+  // The lettering is the game's own title screen; below it the sea, without score line or gauge.
+  'sea-chase': { ...nt, authors: 'Ed Fries', year: '1983', licence: `${MIT}; port ${GPL3o}`, bg: '#000', layers: [
+    shot('02-title.png', .275, .205, .725, .295, { box: [60, 45, 880, 140], px: true }),
+    shot('01-in-play.png', .155, .148, .86, .893, { box: [0, 225, 1000, 660], px: true })] },
 };
 
 module.exports = { ...base, ...require('./scenes.cjs')(base) };

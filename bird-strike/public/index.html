@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bird Strike</title>
+  <meta name="description" content="Bird Strike by Andrew Frigaard (Firebird, 1984, BBC Micro), ported to JavaScript.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="arcade" href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>
+    <h1>Bird Strike</h1>
+    <div class="tools">
+      <button type="button" id="pause" aria-pressed="false">Pause</button>
+      <button type="button" id="mute" aria-pressed="false">Sound on</button>
+      <button type="button" id="help-button" aria-haspopup="dialog">Help</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="stage">
+      <div class="monitor">
+        <canvas id="screen" role="img" aria-label="The game screen"></canvas>
+      </div>
+    </div>
+
+    <form id="name-entry" hidden>
+      <label for="name-field">New high score. Your name:</label>
+      <input id="name-field" type="text" maxlength="8" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="submit">Enter</button>
+    </form>
+
+    <div class="pad" aria-label="Touch controls">
+      <button type="button" data-key="left" aria-label="Move left">&#9664;</button>
+      <button type="button" data-key="right" aria-label="Move right">&#9654;</button>
+      <button type="button" data-key="start">Start</button>
+      <button type="button" data-key="fire">Fire</button>
+    </div>
+  </main>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <form method="dialog"><button autofocus>Close</button></form>
+    <h2 id="help-title">How to play</h2>
+    <p>Shoot the planes down, and the pigeons they disturb: each pigeon puts a note on the stave, and a full stave earns a
+      bonus. Hit a plane in the middle to destroy it.</p>
+    <dl class="keys">
+      <dt><kbd>Z</kbd> <kbd>X</kbd> or <kbd>&#8592;</kbd> <kbd>&#8594;</kbd></dt><dd>move the gun</dd>
+      <dt><kbd>Enter</kbd></dt><dd>fire</dd>
+      <dt><kbd>Space</kbd></dt><dd>start</dd>
+      <dt><kbd>Q</kbd> <kbd>S</kbd></dt><dd>sound off, sound on</dd>
+      <dt><kbd>R</kbd></dt><dd>rest, until another key</dd>
+    </dl>
+    <h2>About</h2>
+    <p>Bird Strike &copy; Andrew Frigaard 1984, published by Firebird Software for the BBC Micro. Source released by its
+      author in 2021 under the <a href="LICENSE" target="_blank">GNU GPL v3</a>
+      (<a href="https://github.com/qurm/BirdStrike" target="_blank" rel="noopener noreferrer">repository</a>).</p>
+    <p>This is a JavaScript port, not an emulator. One change to the game: at most 11 bombs, because the original crashes in
+      level 22. The sound, the letters and the lines of the scenery are reconstructions.
+      <a href="CREDITS.md" target="_blank">Credits</a>.</p>
+  </dialog>
+
+  <script type="module" src="src/main.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

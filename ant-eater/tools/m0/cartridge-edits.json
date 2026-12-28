@@ -1,0 +1,18 @@
+{
+ "dspant.src:10": "      *=  $A000",
+ "dspant.src:15": "CARBASE = $AA00",
+ "dspant.src:40": "DSPLIST = $AC00",
+ "dspant.src:45": "AUXLIST = $AC30",
+ "dspant.src:50": "DSP2LIST = $AC50",
+ "dspant.src:55": "TITLE =   $B700",
+ "dspant.src:3287": "; removed",
+ "dspant.src:60": "DEMDAT =  $BB30",
+ "dspant.src:675": "     BPL SCCLOOP\n     LDA #$00\n     LDX #40\nINITCLR STA $0600,X\n     INX \n     BNE INITCLR",
+ "dspant.src:1691": ";",
+ "dspant.src:1692": ";",
+ "dspant.src:1693": ";",
+ "dspant.src:1694": ";",
+ "dspant.src:1695": ";",
+ "dspant.src:1660": "     CMP #$02",
+ "dspant.src:1920": "     .BYTE 0,2,2,2,2,2,2,0,0"
+}

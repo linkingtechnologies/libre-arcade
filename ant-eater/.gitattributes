@@ -1,0 +1,2 @@
+# the reference files are byte exact copies of upstream and are hashed
+reference/** -text

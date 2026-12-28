@@ -94,9 +94,9 @@ test("the toolbar page frames game.html and loads nothing remote but GoatCounter
   const html = await text("public/index.html");
   assert.match(html, /<title>ONOFF<\/title>/);
   assert.match(html, /<iframe id="game" src="game\.html"/);
-  assert.match(html, /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
+  assert.match(html, /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="https:\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
   const remote = [...html.matchAll(/\b(?:src|href)="((?:https?:)?\/\/[^"]+)"/g)].map((m) => m[1]);
-  const allowed = ["//gc.zgo.at/count.js", "https://github.com/starzonmyarmz/js13k-2018", "https://linkingtechnologies.github.io/libre-arcade/"];
+  const allowed = ["https://gc.zgo.at/count.js", "https://github.com/starzonmyarmz/js13k-2018", "https://linkingtechnologies.github.io/libre-arcade/"];
   assert.deepEqual(remote.filter((url) => !allowed.includes(url)), []);
   const game = await text("public/game.html");
   assert.doesNotMatch(game, /goatcounter|https?:\/\//, "nothing remote inside the game page");

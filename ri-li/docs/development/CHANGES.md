@@ -17,7 +17,7 @@ things within a frame, in how the keys are read, in the state that the original 
 <!--HASHES-->
 | File | The package's SHA-256 | Now |
 |---|---|---|
-| `public/index.html` | `20cc62642323765db6128d11d9d623c78e5b32b95463b2ca60d72480d3263c2a` | `550c708af5e7f7662ffd94d3fae20e71a0707ebd28eac53c1f062c87326d9a67` |
+| `public/index.html` | `20cc62642323765db6128d11d9d623c78e5b32b95463b2ca60d72480d3263c2a` | `f65d20d7ebe3581fb90716fb611242fc64c641fed9e5103a857e55416bec3c88` |
 | `public/styles.css` | `3f0e96210ed9455899fac3fa373186d0978e7c18abc44dfd27a34a74ad454cfc` | unchanged |
 | `public/src/app.mjs` | `18ef260a01c49a99a4d5904e16113c5c922e8c987283a06e9ef7c2a9cbd9085f` | `e692ff093bb4dc19d0f91ad4c41e9803270e78b1c81e710d886388319ab0084c` |
 | `public/src/audio.mjs` | `e7f4cdf2abddf9836fe7b978fc30c67fdb61848fa15997a1b3a2c78efd2b7066` | `166a795c137fad42de9b15bdeca9d7710184ef00e112a058fb0f118be458bf44` |

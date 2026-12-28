@@ -35,7 +35,7 @@ test("every file the app fetches is in public/", () => {
 });
 
 test("the GoatCounter snippet is the only remote address loaded, just before </body>", () => {
-  const snippet = '<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>';
+  const snippet = '<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>';
   assert.ok(html.includes(`${snippet}\n</body>`));
   // links the player can follow are not loads: take them out, then nothing remote may remain but the analytics
   const loaded = html.replace(/<a href="https:\/\/[^"]+" target="_blank" rel="noopener noreferrer">/g, "<a>");

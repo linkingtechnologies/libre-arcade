@@ -19,7 +19,7 @@ files. `public/data/` and the other files of `src/` and `web/` are the package's
 | `web/app.js` | `99ecaad4b03fb526ed3e126ac779189ec738462315c4ab6789d7928715228fc7` | `7c3e4b8e1de59de3b219dc6c9f6a6eebf67ab08f42745ec8546fb51bff7541a0` | +177 -37 |
 | `web/style.css` | `8ebcc43b204ff3e9413d97813b4e08e416abe138ce40f30b8f4c46609604a8f5` | `a342863fabc0fd23bf33ab2d70f32cedff77e20f0578e5bf1bf9ae3ad473c378` | +42 -2 |
 | `web/sounds.js` | (new) | `4eef23e6d664dc7f161f598f55aa43bbb5e474dc484347ce45dc6313c1a2ed97` | |
-| `index.html` | `52bf231f7af0aeb3acd6d8288fe46ef1d0f27382b660ddedc38542b49d1a12f9` | `f29372c10b8eef6d306f8320b0053bee1712bfd4f2e462e0934e35e2eebb6b2b` | +7 -0 |
+| `index.html` | `52bf231f7af0aeb3acd6d8288fe46ef1d0f27382b660ddedc38542b49d1a12f9` | `e3b98b38855c0dbafc802ac1fec701dcf9848cdd9237977503791652195225c3` | +7 -0 |
 
 By file:
 

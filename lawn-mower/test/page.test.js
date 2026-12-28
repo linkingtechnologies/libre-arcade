@@ -85,8 +85,8 @@ test('every JavaScript file of the page carries the licence identifier, and ever
 test('the page loads nothing from outside but the counter that the whole collection uses, and uses no eval', async () => {
   const html = await text('../public/index.html');
   const remote = [...html.matchAll(/(?:src|href)="((?:https?:)?\/\/[^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(remote, ['//gc.zgo.at/count.js']);
-  assert.match(html, /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
+  assert.deepEqual(remote, ['https://gc.zgo.at/count.js']);
+  assert.match(html, /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="https:\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
   for (const name of ['app.js', ...(await readdir(here('../public/src/'))).filter((n) => n.endsWith('.js')).map((n) => `src/${n}`)]) {
     const source = await text(`../public/${name}`);
     assert.doesNotMatch(source, /\beval\s*\(|new Function\(|document\.write/, name);

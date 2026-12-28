@@ -35,8 +35,8 @@ test('the deployed tree is the page and its modules: no ROM-like binary, jar, cl
 test('the page loads nothing from outside but the counter that the whole collection uses, and uses no eval', () => {
   const html = text('../public/index.html');
   const remote = [...html.matchAll(/(?:src|href)="((?:https?:)?\/\/[^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(remote, ['//gc.zgo.at/count.js']);
-  assert.match(html, /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
+  assert.deepEqual(remote, ['https://gc.zgo.at/count.js']);
+  assert.match(html, /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="https:\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
   for (const file of walk(here('../public')).filter((f) => f.endsWith('.js'))) {
     const source = text(`../public/${file}`);
     assert.doesNotMatch(source, /\beval\s*\(|new Function\(|document\.write/, file);

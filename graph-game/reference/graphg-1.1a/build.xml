@@ -1,0 +1,135 @@
+<?xml version="1.0"?>
+<project name="graphg" default="dist" basedir=".">
+
+    <property name="version"  value="1.1a"/>
+
+    <property name="src"          value="src"/>
+    <property name="build"        value="build"/>
+    <property name="dist"         value="dist"/>
+    <property name="res"          value="res"/>
+    <property name="jar_file"     value="graphg.jar"/>
+    <property name="skin.default" value="${dist}/skins/default.bin"/>
+    <property name="skin.default.src" value="${res}/skins/default"/>
+    <property name="main_class"   value="kryshen.graphg.Game"/>
+
+    <target name="init">
+        <tstamp/>
+        <mkdir dir="${build}"/>
+    </target>
+
+    <target name="compile" depends="init">
+        <javac srcdir="${src}" destdir="${build}" source="1.3" target="1.1"
+	       deprecation="on" optimize="on" debug="off"/>
+    </target>
+
+    <target name="resources.check" depends="init">
+        <condition property="resources.uptodate">
+            <and>
+                <available file="${skin.default}"/>
+                <uptodate targetfile="${skin.default}">
+                    <srcfiles dir= "${skin.default.src}" includes="**"/>
+                </uptodate>
+            </and>
+        </condition>
+    </target>
+
+    <target name="resources" depends="resources.check,resources.builder"
+            unless="resources.uptodate">
+        <mkdir dir="${dist}/skins"/>
+        <java classname="ResourceBuilder">
+            <classpath path="${res}"/>
+            <arg value="Graph Game Skin"/>
+            <arg path="${skin.default}"/>
+            <arg path="${skin.default.src}"/>
+        </java>
+    </target>
+
+    <target name="resources.builder">
+        <javac srcdir="${res}" source="1.3" target="1.1"
+	       deprecation="on" optimize="on" debug="off"/>
+    </target>
+
+    <target name="dist" depends="compile,resources">
+        <manifest file="${build}/MANIFEST.MF">
+            <attribute name="Main-Class" value="${main_class}"/>
+            <attribute name="Application-Name" value="Graph Game"/>
+            <attribute name="Permissions" value="sandbox"/>
+            <attribute name="Codebase" value="*"/>
+            <attribute name="Application-Library-Allowable-Codebase"
+                       value="*"/>
+        </manifest>
+
+        <jar jarfile="${dist}/${jar_file}" manifest="${build}/MANIFEST.MF">
+            <fileset dir="${build}" includes="**/*.class"/>
+        </jar>
+
+        <copy file="COPYING" tofile="${dist}/copying.txt"/>
+    </target>
+
+    <target name="run" depends="compile,resources">
+        <java classname="${main_class}" dir="${dist}" fork="true">
+            <classpath>
+                <pathelement location="${build}"/>
+            </classpath>
+        </java>
+    </target>
+
+    <target name="package.tar.src" depends="init">
+        <tar destfile="${dist}/${ant.project.name}-${version}-src.tar.gz"
+             compression="gzip">
+            <tarfileset dir="${basedir}"
+                        prefix="${ant.project.name}-${version}">
+                <exclude name="${build}/**"/>
+                <exclude name="nbproject/**"/>
+                <exclude name="${dist}/skins/**"/>
+                <exclude name="${dist}/${ant.project.name}.jar"/>
+                <exclude name="${dist}/${ant.project.name}-*.tar.gz"/>
+                <exclude name="${dist}/${ant.project.name}-*.zip"/>
+                <exclude name="${dist}/${ant.project.name}"/>
+                <exclude name="${dist}/copying.txt"/>
+                <exclude name="${res}/*.class"/>
+                <exclude name="${res}/skins/*/src/**"/>
+                <exclude name=".*/**"/>
+                <exclude name=".*"/>
+            </tarfileset>
+            <tarfileset dir="${basedir}"
+                        prefix="${ant.project.name}-${version}"
+                        mode="755">
+                <include name="${dist}/${ant.project.name}"/>
+            </tarfileset>
+        </tar>
+    </target>
+
+    <target name="package.zip.bin" depends="dist,resources">
+        <zip destfile="${dist}/${ant.project.name}-${version}.zip">
+            <zipfileset dir="${dist}"
+                        prefix="${ant.project.name}-${version}">
+                <exclude name="${ant.project.name}-*.tar.gz"/>
+                <exclude name="${ant.project.name}-*.zip"/>
+                <exclude name="${ant.project.name}"/>
+            </zipfileset>
+            <zipfileset dir="${dist}"
+                        prefix="${ant.project.name}-${version}"
+                        filemode="755">
+                <include name="${ant.project.name}"/>
+            </zipfileset>
+        </zip>
+    </target>
+
+    <target name="package" depends="package.tar.src,package.zip.bin"/>
+
+    <target name="clean" depends="resources.clean">
+        <delete>
+            <fileset dir="${build}" includes="**/*.class"/>
+        </delete>
+        <delete file="${dist}/${jar_file}"/>
+    </target>
+    
+    <target name="resources.clean" depends="init">
+        <delete>
+            <fileset dir="${res}" includes="*.class"/>
+        </delete>
+        <delete file="${skin.default}"/>
+    </target>
+    
+</project>

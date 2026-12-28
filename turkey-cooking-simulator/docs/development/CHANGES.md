@@ -13,7 +13,7 @@ day), so the thermal model, the score and the door were changed, and the units w
 | `js/gameplay-state.js` | `426cd0198c6226f1f262da991b18f587fa5b32f35a8a2b2740f01e348130a4e3` | `f3d42f88039cd1bfdd6b43e65def96aa6d67d5522fe2edc317bd403461cf1aa6` | 19 |
 | `js/app.js` | `5ece119357d5e9d8b2b96f045a209994857e2a3f8bd287650978ba7c106e9609` | `f0cdf73b52c1483350de1f1c9827109b664fa83ee78bb2d5d751bf19ad0f6ffb` | 81 |
 | `js/ui-shell.js` | `1a4dffe82c2f56c71fc9cf085da63954b440112c737f631c6161277944918da8` | `909c39e5630d400481721dbb45b13e03e1da21bfcfe12801ed20d77bede0664a` | 22 |
-| `index.html` | `efe599da0c32c4c424c0a621e7527b50264abe9c7bafbadc519ab23707303ed4` | `a5cc6d6990a3b0e026d146d5f65465b0a920c80fbfef00d2c1af0363573216ca` | 2 |
+| `index.html` | `efe599da0c32c4c424c0a621e7527b50264abe9c7bafbadc519ab23707303ed4` | `3978ebb9799d5b338cb82b593071ee43d15576d76d80d5d60c10973a83a0e89a` | 2 |
 
 By file:
 

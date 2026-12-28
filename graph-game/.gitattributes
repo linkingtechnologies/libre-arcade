@@ -1,0 +1,8 @@
+# LF everywhere, so that MANIFEST.sha256 holds on any checkout.
+* text=auto eol=lf
+# The recovered original is kept byte for byte.
+reference/** -text
+*.gz binary
+*.png binary
+*.webp binary
+*.zip binary

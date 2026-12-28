@@ -14,7 +14,7 @@ The port in `public/` started as the package `milcity-libre-arcade-1.0.0-archaeo
 | `src/ui/app.js` | `4451af1df984ffb81ff5894f02bcf19aadfb5dcfdcca6b0dd9be7a8e26b59e22` | `b88c963e3d5e89a85c19cf65617ef5fe692a74f018cb295bf357d7a26b6babdf` | 89 |
 | `src/ui/m5-model.js` | `0bab3cd75572bad8bdd38fc8aa9cd994a7a53cc532941f0312ba70cf25264f4b` | the same file with a licence header | 3 |
 | `src/ui/m6-renderer.js` | `32a1882cc50b50d168dd6cf1853b9e8035a27428def927c6528a6a8d07614295` | `0552084b418a6b6f4b1cf89f87bb45aabada752ec7db5b0df5997d05d3e8cf51` | 20 |
-| `index.html` | `79e2f50f16a5b38f9991284f23df78d7c06e0e4a11221b6ae61fd90c5fea989c` | `7fee3ed191704771fad36d51c099cedd74ca10ed7fd616b8e3e4c452045d8f93` | 11 |
+| `index.html` | `79e2f50f16a5b38f9991284f23df78d7c06e0e4a11221b6ae61fd90c5fea989c` | `3d3802a608e36bb6cc943517ba2ac289bc569b0f00f2e69e66345b4aa803f833` | 11 |
 
 Every JavaScript file also has a two-line SPDX header added (the "lines changed" count includes it).
 

@@ -16,7 +16,7 @@ in four places where the page had something wrong.
 
 | File | The package's SHA-256 | Now |
 |---|---|---|
-| `public/index.html` | `b9e0d7ff113a2b4ec3441f3db8e8ebc00ccf41c35aaeba0889d09d2bf0285ef0` | `c3a56c0c625c34746cd55b0f870adfdfb2f2703a545b530e091c6682c444864b` |
+| `public/index.html` | `b9e0d7ff113a2b4ec3441f3db8e8ebc00ccf41c35aaeba0889d09d2bf0285ef0` | `cdc0d81cb5f0f7c89896fa28b8a6c82d7f97dc84386a5564003a3e200b54f44e` |
 | `public/src/app.js` | `edb42e45d467018f10169d44736b49000677df65719377808fcfc3462efc8287` | `01e6da072c76d19a23c39995a99381974f8c8a4b16a71c40a15b970e0a1c5166` |
 | `public/src/audio-data.js` | `f31812de74d3ba1dd6051868abb41814b48737d883a771452c4b2190fda3d31a` | unchanged |
 | `public/src/core.js` | `692ff052b915e02d8fddafdf73cfdc3ac0e6db7b5dc9bc67645292540d14f9f4` | `ca0d46d80a3e855dff2c6956677f1c8ef51cf5a69f8a78f9bd17ea50b86e499f` |

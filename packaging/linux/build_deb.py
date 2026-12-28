@@ -35,7 +35,13 @@ def _copy_game(src_root: Path, share: Path, href: str) -> None:
     if public_src.is_dir():
         shutil.copytree(public_src, public_dst)
 
-    # Screenshots are referenced from root index.html.
+    # The cover is the card's picture in root index.html (cover.png is only its master).
+    cover = game_src / 'cover.webp'
+    if cover.is_file():
+        (share / game_dir).mkdir(parents=True, exist_ok=True)
+        shutil.copy2(cover, share / game_dir / 'cover.webp')
+
+    # Screenshots are the fallback for a game without a cover.
     shots = game_src / 'screenshots'
     if shots.is_dir():
         shutil.copytree(shots, share / game_dir / 'screenshots')

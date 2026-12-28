@@ -1,0 +1,78 @@
+name: Test
+
+# Every game is independent, so each one is tested in its own job. A push or pull
+# request tests the game folders it touches; a change to this file, or a manual
+# run, tests them all.
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    outputs:
+      games: ${{ steps.pick.outputs.games }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Pick the games to test
+        id: pick
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          node <<'JS' >> "$GITHUB_OUTPUT"
+          const fs = require('fs'), { execFileSync } = require('child_process');
+          const tested = d => fs.existsSync(`${d}/package.json`) &&
+            Boolean(JSON.parse(fs.readFileSync(`${d}/package.json`, 'utf8')).scripts?.test);
+          let games = fs.readdirSync('.').filter(tested);
+          const base = process.env.BASE;
+          if (base && !/^0+$/.test(base)) {
+            try {
+              const changed = execFileSync('git', ['diff', '--name-only', base, 'HEAD'], { encoding: 'utf8', maxBuffer: 1 << 26 }).split('\n');
+              if (!changed.includes('.github/workflows/test.yml')) {
+                const touched = new Set(changed.map(f => f.split('/')[0]));
+                games = games.filter(g => touched.has(g));
+              }
+            } catch {
+              // The base commit is gone (a forced push): test everything.
+            }
+          }
+          console.log(`games=${JSON.stringify(games)}`);
+          JS
+
+  test:
+    needs: select
+    if: needs.select.outputs.games != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        game: ${{ fromJSON(needs.select.outputs.games) }}
+    defaults:
+      run:
+        working-directory: ${{ matrix.game }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+
+      - name: Test
+        run: npm test

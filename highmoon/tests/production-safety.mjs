@@ -18,7 +18,7 @@ for (const file of runtimeFiles) {
   const withoutCreditsLinks = file.endsWith('index.html')
     ? text
       .replace(/<a\b[^>]*\bhref="https?:\/\/[^"]+"[^>]*>/gi, '<a>')
-      .replace(/<script\b[^>]*\bdata-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count"[^>]*src="\/\/gc\.zgo\.at\/count\.js"[^>]*><\/script>/i, '')
+      .replace(/<script\b[^>]*\bdata-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count"[^>]*src="https:\/\/gc\.zgo\.at\/count\.js"[^>]*><\/script>/i, '')
     : text;
   assert.equal(/https?:\/\//i.test(withoutCreditsLinks), false, `${path.basename(file)} must not require external resources`);
   assert.equal(/\.(?:gif|wav|mp3|ogg|flac|jpg|jpeg|png)\b/i.test(text), false, `${path.basename(file)} must not reference historical/media assets`);

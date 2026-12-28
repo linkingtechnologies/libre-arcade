@@ -1,0 +1,55 @@
+# reference copy against the clone
+ok   LICENSE
+ok   README.md
+ok   anteater.jpg
+ok   bl1ant.src
+ok   bl2ant.src
+ok   bl3ant.src
+ok   datant.src
+ok   dspant.src
+ok   title.src
+
+# disk catalogue
+     anteater.xfd 92160 bytes sha256 ab783987c4beb0c7cee470d8be22e2997d42fa4697d0291acdc4da6b4fbc195d
+     DOS.SYS         5500 B 6fadc3b9a99d8e9d
+     MAC65.COM      13483 B 4a2c70398c4e6dcc
+     BUG65.COM       9223 B 642e42d5d77edc04
+     STARTUP.EXC       15 B 7d04e1c0bc3b1303
+     KEYBUF.COM       131 B f6f7e9eddbaccf00
+     DSPANT.OBJ      4345 B c295f3a907ec40d1
+     BL1ANT.SRC      2451 B ba3fec0d3ea7d00f
+     BL2ANT.SRC      4092 B 13b5250f9cb81c0c
+     BL3ANT.SRC      3069 B a9cd1fe6b96b7565
+     TITLE.SRC       4131 B 0d3b7cb8f2b9c60f
+     ANTSET.CHR      1238 B 9fb35663af830420
+     DATANT.OBJ       344 B 9b4706fc24f2fa1d
+     DATANT.SRC      1318 B fc18f0e4cd52d628
+     TITLE.OBJ        969 B e84a931c61e222a8
+     DSPANT.SRC     12195 B 22193261f68fdb29
+     BL2ANT.BAK      4063 B 6448328f4750b2d9
+     DSPANT.BAK     12195 B 22193261f68fdb29
+     BL1ANT.OBJ         2 B deleted ca2fd00fa0011907
+     non-empty sectors outside live files: 650 651 652 653 654 655 656 657
+
+# tokenized sources on the disk against the exported text
+ok   BL1ANT: 218 of 218 lines equal
+ok   BL2ANT: 400 of 400 lines equal
+ok   BL3ANT: 320 of 320 lines equal
+ok   DATANT: 49 of 49 lines equal
+ok   DSPANT: 1189 of 1189 lines equal
+ok   TITLE: 316 of 316 lines equal
+ok   no unknown token (2492 lines)
+     BL2ANT.BAK is an earlier revision: 13 of its 395 lines differ from BL2ANT.SRC
+ok   DSPANT.BAK equals DSPANT.SRC
+
+# assembling the exported text against the object files on the disk
+ok   TITLE.OBJ: 951 bytes, 0 differences, source unchanged
+ok   DATANT.OBJ: 326 bytes, 0 differences, source unchanged
+ok   DSPANT.OBJ: 4263 bytes, 0 differences with 16 line edits (cartridge-edits.json)
+
+# cartridge image from the disk files
+ok   no overlap, 6772 of 8192 bytes covered
+ok   header: run $b700, flags $4, init $bff9
+     sha256 8f1db4528ac8dacfcb683a4e6a2996720b261e57df93c92cf4c4c01add3d72f9
+
+all checks passed

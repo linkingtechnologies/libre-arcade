@@ -1,0 +1,265 @@
+{
+  "repository": "https://github.com/savetz/edfries-seachase",
+  "commit": "1138143c41610c350444f5d7ef062b156663d07c",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1064,
+      "sha256": "5e34e5a96ca2d578f3cf6e012769271b49fdb092cbf8fa28f60eeaf944edcaf8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1894,
+      "sha256": "ca551c1c0a2543e23095eab668e2dc2431bc7a370dd0de687b50e440873e2c03"
+    },
+    {
+      "path": "Resources/Title.jpg",
+      "bytes": 231588,
+      "sha256": "a301647248a87dae9705df96f645ecc34e6b99a644bcb603626c7cb8497a46d1"
+    },
+    {
+      "path": "Source/Readable/bonus.src",
+      "bytes": 433,
+      "sha256": "c8edaed34c80ad5aeafc875a8fa966e1913e68a5f32d316ad017d2ece637b7c5"
+    },
+    {
+      "path": "Source/Readable/brdsea.src",
+      "bytes": 2727,
+      "sha256": "8e324e81c93ca77d4af9fd00eb6675a0cd5713aafdddb4a0d67ca0d583c0080f"
+    },
+    {
+      "path": "Source/Readable/dspsea.src",
+      "bytes": 37239,
+      "sha256": "ad755debee5a864e40585c94707a279b99391e8bab442a6b8809333eb56676ff"
+    },
+    {
+      "path": "Source/Readable/player.src",
+      "bytes": 1369,
+      "sha256": "b9557d5a35ad38ccb8e40425238dbe43bb646d3269f663de57bd64a555125e5e"
+    },
+    {
+      "path": "Source/Readable/scorer.src",
+      "bytes": 1026,
+      "sha256": "2853e8ce965f41ee9b32848d0244a2e1f69c32543c92c33ed2f853b182bc7f43"
+    },
+    {
+      "path": "Source/Readable/title.src",
+      "bytes": 3376,
+      "sha256": "4a428cfcd34835b778a85b8d8afde456a81ca17554a4a4ea1702d3ae9c979bcd"
+    },
+    {
+      "path": "Source/seachase.xfd",
+      "bytes": 92160,
+      "sha256": "43c59b3023aa63ef09e1a984e1aebaee44f218dcd0a059c763c02c49c3afa12e"
+    },
+    {
+      "path": "Source/title.pdf",
+      "bytes": 13205,
+      "sha256": "c57bf78904b44aa2bcdfc2ceaf388f659efd87f949f345f5b71447c48b677a4d"
+    }
+  ],
+  "dumps": {
+    "cartridge": {
+      "bytes": 8208,
+      "sha256": "97435494d1a99eee385edfd8c63e31ca15689916df6c182a364ce616e0054de4"
+    },
+    "prototype": {
+      "bytes": 8198,
+      "sha256": "3fb86d27d7674f2249370a24e5e926d9e0eea904d58ab32da53cc35b0553c9a7"
+    }
+  },
+  "disk": [
+    {
+      "slot": 0,
+      "name": "DOS.SYS",
+      "flags": "$42",
+      "sectors": 44,
+      "bytes": 5500,
+      "sha256": "09a4c33c1784c2334128918de7ca4da5a2534182414c53f99e7ac438b43a245d"
+    },
+    {
+      "slot": 1,
+      "name": "BUG65.COM",
+      "flags": "$42",
+      "sectors": 74,
+      "bytes": 9223,
+      "sha256": "c03f30451a8e142c4d429f559279c3da180f4d11e21bb99f20ea1635da1bb5e3"
+    },
+    {
+      "slot": 2,
+      "name": "SWITCH.EXC",
+      "flags": "$42",
+      "sectors": 1,
+      "bytes": 82,
+      "sha256": "2fdc79f445ea0db17d61e17757695165f07a7fa45ef7fed0c0401583d91e5f0b"
+    },
+    {
+      "slot": 3,
+      "name": "SCORER.SRC",
+      "flags": "$42",
+      "sectors": 4,
+      "bytes": 500,
+      "sha256": "6f338df393f3abdec9c4edec678c252a646b4e51aa262be8efa309c6a47891bf"
+    },
+    {
+      "slot": 4,
+      "name": "BONUS.SRC",
+      "flags": "$42",
+      "sectors": 2,
+      "bytes": 189,
+      "sha256": "f4a020f829ddfaa6082a029b2cefc5b1b78fba6ef7a40519c269db614a68bb22"
+    },
+    {
+      "slot": 5,
+      "name": "DATSEA.BAK",
+      "flags": "$42",
+      "sectors": 9,
+      "bytes": 1039,
+      "sha256": "8c1358d4636b52ecbb69a4229f78b1276b5c9240d419ec3620945cccf31134bf"
+    },
+    {
+      "slot": 6,
+      "name": "DATSEA.OBJ",
+      "flags": "$42",
+      "sectors": 3,
+      "bytes": 338,
+      "sha256": "3509628940c676b3ca1c191f2fbcfd5f3a6908329b01a2b36e7644cb6b20501b"
+    },
+    {
+      "slot": 7,
+      "name": "DSPSEA.SRC",
+      "flags": "$42",
+      "sectors": 160,
+      "bytes": 19991,
+      "sha256": "13610a82b622b9bbd2fde4ba6049fe565bd44b9ef5f745371370f425d82105b3"
+    },
+    {
+      "slot": 8,
+      "name": "DSPSEA.BAK",
+      "flags": "$42",
+      "sectors": 160,
+      "bytes": 19991,
+      "sha256": "2b179625a8e856d6ced05116e2c7a1d6062fb33a238ac2a76488fcc8f9334e45"
+    },
+    {
+      "slot": 9,
+      "name": "BRDSEA.SRC",
+      "flags": "$42",
+      "sectors": 11,
+      "bytes": 1332,
+      "sha256": "2833b62cedf2e04c47d2c8d35708a4208c71d958157816ed993a3e76e7f86026"
+    },
+    {
+      "slot": 10,
+      "name": "DATSEA.SRC",
+      "flags": "$42",
+      "sectors": 11,
+      "bytes": 1315,
+      "sha256": "a16c85b1a7a49ad984a284fad05d30de063a5b52d808a8f2d197568427634c0c"
+    },
+    {
+      "slot": 11,
+      "name": "MOVIT.COM",
+      "flags": "$42",
+      "sectors": 1,
+      "bytes": 58,
+      "sha256": "fac60560cc852cfc0011af2631c5a80443aa31c9b0173e94e28650a7786e4fa3"
+    },
+    {
+      "slot": 12,
+      "name": "TITLE.OBJ",
+      "flags": "$42",
+      "sectors": 6,
+      "bytes": 720,
+      "sha256": "154739050f5a102e64649f53640b6a4302519cad7c724df9a65edcf60886b992"
+    },
+    {
+      "slot": 13,
+      "name": "TITLE.BAK",
+      "flags": "$42",
+      "sectors": 15,
+      "bytes": 1875,
+      "sha256": "56e6515a0d6a4bda56795809b0af6cf4931c5801d0c2a8b1213ab312b0df1a74"
+    },
+    {
+      "slot": 14,
+      "name": "TITLE.SRC",
+      "flags": "$42",
+      "sectors": 15,
+      "bytes": 1875,
+      "sha256": "2738f590e41630a63697b68c0e2547c0629e29cbde9a2c72ab2cf2cbf8efe5d5"
+    },
+    {
+      "slot": 15,
+      "name": "STARTUP.EXC",
+      "flags": "$42",
+      "sectors": 1,
+      "bytes": 15,
+      "sha256": "7d04e1c0bc3b1303e0cfe90a66fc440e3ac5884f5e759177664a8924ec2198a5"
+    },
+    {
+      "slot": 16,
+      "name": "DSPSEA.OBJ",
+      "flags": "$43",
+      "sectors": 0,
+      "bytes": 2,
+      "sha256": "ca2fd00fa001190744c15c317643ab092e7048ce086a243e2be9437c898de1bb"
+    },
+    {
+      "slot": 17,
+      "name": "KEYBUF.COM",
+      "flags": "$42",
+      "sectors": 2,
+      "bytes": 131,
+      "sha256": "f6f7e9eddbaccf00e1df038a0dbd93c982b79dd9717834a82ef2c752101fcf74"
+    },
+    {
+      "slot": 18,
+      "name": "SETSEA.CHR",
+      "flags": "$42",
+      "sectors": 9,
+      "bytes": 1024,
+      "sha256": "9aa195b41d42028c8fe9028d5324796a8ce45c3f7d7227808c6539ddc87d7b18"
+    },
+    {
+      "slot": 19,
+      "name": "SETSEA.OBJ",
+      "flags": "$42",
+      "sectors": 5,
+      "bytes": 518,
+      "sha256": "dd4da9e98d979bdf9257036291f43f430a426427a3e02625d29d1375f7a76d51"
+    },
+    {
+      "slot": 20,
+      "name": "PLAYER.SRC",
+      "flags": "$42",
+      "sectors": 7,
+      "bytes": 806,
+      "sha256": "d9ebf64e7bfc6587ca85213dc2d2d930cb996e3288677986c0e853e073341e7d"
+    },
+    {
+      "slot": 21,
+      "name": "MAC65.COM",
+      "flags": "$42",
+      "sectors": 108,
+      "bytes": 13483,
+      "sha256": "5810e37b3c1f0336081013f951c5b7fd24e170bafa67c7f41fb31ddf274d7931"
+    },
+    {
+      "slot": 22,
+      "name": "RAINBOW.OBJ",
+      "flags": "$42",
+      "sectors": 1,
+      "bytes": 71,
+      "sha256": "423fdfc65d69a1a710c41af4b837e31000d1b8d2dc3dedb430bb2da9def28293"
+    },
+    {
+      "slot": 23,
+      "name": "DSPSEA.OBJ",
+      "flags": "$42",
+      "sectors": 35,
+      "bytes": 4352,
+      "sha256": "72a53ae050c10d62890d9ea4b0c18bb1c6d78a945e46bf16d00510bf6858b6de"
+    }
+  ]
+}

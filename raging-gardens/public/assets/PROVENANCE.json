@@ -61,8 +61,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 5641,
-      "sha256": "a810d628b6cd0d0c669be2ee91eaeedc7dd3c4b2b3cf8e0d7c43a9b726d1954a",
+      "bytes": 5647,
+      "sha256": "b318be94df61b9aa12ad45ca1a11ad97c07f4e3e712fb66da4d5998e33880c45",
       "kind": "markup",
       "author": "Umberto Bresciani (this restoration)",
       "source": "this repository",

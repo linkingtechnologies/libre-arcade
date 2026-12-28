@@ -39,7 +39,7 @@ need('public/index.html','id="infoDialog"');
 need('public/index.html','aria-atomic="true"');
 need('public/index.html','aria-describedby="boardHelp"');
 need('public/index.html','https://linkingtechnologies.github.io/libre-arcade/');
-need('public/index.html','<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>');
+need('public/index.html','<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>');
 const html=read('public/index.html');
 if(/<details\b/i.test(html))throw new Error('legacy inline help still present');
 if(/shotxo|slikax|slikao/i.test(html))throw new Error('historical raster asset leaked into browser HTML');

@@ -1,0 +1,4 @@
+# The preserved files are kept byte for byte (reference/SHA256SUMS), whatever core.autocrlf says.
+reference/** -text
+evidence/** -text
+docs/m0/*.json -text

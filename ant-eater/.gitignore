@@ -1,0 +1,9 @@
+/node_modules/
+.claude/
+*.xfd
+*.bin
+/game/
+*.log
+.DS_Store
+Thumbs.db
+!evidence/m0/verify.log

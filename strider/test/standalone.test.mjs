@@ -50,7 +50,7 @@ test("no Game Jolt client or other remote dependency is shipped", async () => {
   const html = await read("index.html");
   // Only the collection's GoatCounter beacon may point off-site.
   const remote = [...html.matchAll(/(?:src|href)="((?:https?:)?\/\/[^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(remote, ["//gc.zgo.at/count.js"]);
+  assert.deepEqual(remote, ["https://gc.zgo.at/count.js"]);
   assert.match(html, /data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count"/);
   assert.equal(await exists("lib/gj-js-api.js"), false);
   assert.equal(await exists("lib/gj-js-api-min.js"), false);

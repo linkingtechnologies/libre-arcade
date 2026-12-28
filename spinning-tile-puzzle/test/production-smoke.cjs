@@ -26,6 +26,6 @@ for (const forbidden of [/milestone/i, /oracle/i, /connectedset/i, /debug/i, /se
 
 // The only remote script allowed is the collection's GoatCounter beacon.
 const remote = [...html.matchAll(/<script[^>]+src=["']((?:https?:)?\/\/[^"']+)["']/g)].map((m) => m[1]);
-assert.deepEqual(remote, ['//gc.zgo.at/count.js'], `unexpected remote scripts: ${JSON.stringify(remote)}`);
+assert.deepEqual(remote, ['https://gc.zgo.at/count.js'], `unexpected remote scripts: ${JSON.stringify(remote)}`);
 
 console.log('production-smoke: ok');

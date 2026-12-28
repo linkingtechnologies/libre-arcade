@@ -19,7 +19,7 @@ test("public/index.html is the game itself, at the root; its only remote referen
   const html = await text("index.html");
   assert.match(html, /<script src="compat\.js">/);
   const urls = [...new Set([...html.matchAll(/(?:https?:)?\/\/[\w.-]+(?:\/[\w./-]*)?/g)].map(m => m[0]))].filter(u => !u.includes("w3.org"));
-  assert.deepEqual(urls.sort(), ["//gc.zgo.at/count.js", "https://grugnetto.goatcounter.com/count", "https://linkingtechnologies.github.io/libre-arcade/"]);
+  assert.deepEqual(urls.sort(), ["https://gc.zgo.at/count.js", "https://grugnetto.goatcounter.com/count", "https://linkingtechnologies.github.io/libre-arcade/"]);
   assert.doesNotMatch(html, /googleapis|google-analytics|gstatic/i);
 });
 

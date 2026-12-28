@@ -14,7 +14,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arcade = join(root, '..');
 const read = (p) => readFileSync(join(root, p), 'utf8');
 
-const SNIPPET = '<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>';
+const SNIPPET = '<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>';
 
 test('the files the collection requires of a ported game are there', () => {
   for (const f of ['README.md', 'LICENSE', 'PROVENANCE.md', 'THIRD_PARTY_NOTICES.md', 'SOFTWARE_ARCHAEOLOGY.md', 'STORY.md',

@@ -17,7 +17,7 @@ assert(!publicFiles.some((f) => /\.(png|gif|jpe?g|webp|bmp|ico|jar|class|zip)$/i
 const html = read('public/index.html');
 const code = publicFiles.filter((f) => f.endsWith('.js')).map(read).join('\n');
 assert(!/res\/|\.png|Bomber\.jar|loadscreen|buildings\.png/i.test(html + code), 'the build must not load the original images');
-assert(html.includes('<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'), 'GoatCounter snippet');
+assert(html.includes('<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'), 'GoatCounter snippet');
 assert(html.includes('https://linkingtechnologies.github.io/libre-arcade/'), 'link to Libre Arcade in the credits');
 assert(html.includes('<title>Bomber</title>'));
 assert(!/localhost|127\.0\.0\.1|TODO|FIXME/i.test(html + code), 'development residue');

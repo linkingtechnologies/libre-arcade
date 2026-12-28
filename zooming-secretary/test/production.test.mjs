@@ -52,7 +52,7 @@ test('the page loads nothing from outside but the counter that the whole collect
   }
   const unexpected = remote.filter((r) => !/gc\.zgo\.at\/count\.js|linkingtechnologies\.github\.io\/libre-arcade/.test(r));
   assert.deepEqual(unexpected, []);
-  assert.match(text(join(PUBLIC, 'index.html')), /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
+  assert.match(text(join(PUBLIC, 'index.html')), /<script data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count" async src="https:\/\/gc\.zgo\.at\/count\.js"><\/script>\s*<\/body>/);
 });
 
 test('every relative import of the page and the modules exists', () => {

@@ -1,0 +1,2 @@
+# The frozen upstream snapshot is hashed by the tests: no line-ending conversion.
+reference/** -text

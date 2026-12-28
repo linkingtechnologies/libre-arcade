@@ -16,7 +16,7 @@ for(const required of ['id="saveBtn"','id="saveInput"','id="galleryBtn"','id="im
 if(!bundle.includes('libre-jigsaw-html5'))throw new Error('save format missing from bundle');
 if(/^\s*import\s/m.test(bundle))throw new Error('browser bundle still contains ES module imports');
 const remote=[...html.matchAll(/<script[^>]+src=["']((?:https?:)?\/\/[^"']+)["']/g)].map(m=>m[1]);
-if(remote.length!==1||remote[0]!=='//gc.zgo.at/count.js')throw new Error(`unexpected remote scripts: ${JSON.stringify(remote)}`);
+if(remote.length!==1||remote[0]!=='https://gc.zgo.at/count.js')throw new Error(`unexpected remote scripts: ${JSON.stringify(remote)}`);
 for(const f of ['LICENSE','THIRD_PARTY_NOTICES.md','LICENSES/JS-Nature-Photos-attribution.txt','LICENSES/CC-BY-SA-3.0-US.html']){
   if(!fs.existsSync(path.join(root,f)))throw new Error(`missing ${f}`);
 }

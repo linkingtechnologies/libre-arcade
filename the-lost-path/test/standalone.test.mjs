@@ -22,7 +22,7 @@ test("no Google tracking and no remote dependency other than GoatCounter", async
   assert.doesNotMatch(html, /googletagmanager|gtag|google-analytics/i);
   const scripts = [...html.matchAll(/<script[^>]*\ssrc="([^"]+)"/g)].map((m) => m[1]);
   for (const src of scripts) {
-    if (/^(https?:)?\/\//.test(src)) assert.equal(src, "//gc.zgo.at/count.js");
+    if (/^(https?:)?\/\//.test(src)) assert.equal(src, "https://gc.zgo.at/count.js");
   }
   assert.match(html, /data-goatcounter="https:\/\/grugnetto\.goatcounter\.com\/count"/);
   const js = await read("../public/src/script.js");

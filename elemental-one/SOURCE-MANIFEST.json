@@ -403,8 +403,8 @@
       "source": "google/fonts ofl/jersey10 (SIL OFL 1.1)"
     },
     "index.html": {
-      "sha256": "7c4203820de455e59bb9129b576b8d28ecd471c74637976d6174e91c14356f5e",
-      "bytes": 3820,
+      "sha256": "4d940433a5b26202678ff3486da14065d897e1466c60f64da82cd4c004d2a7a1",
+      "bytes": 3826,
       "kind": "integration-layer"
     },
     "js/arcade.js": {

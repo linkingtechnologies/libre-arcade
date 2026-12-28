@@ -39,7 +39,7 @@ test("no framework, bundle or build output ships", () => {
 
 test("GoatCounter snippet is present exactly as the collection prescribes", () => {
   const html = text(join(PUB, "index.html"));
-  assert.ok(html.includes('<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'));
+  assert.ok(html.includes('<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'));
   assert.ok(!/Content-Security-Policy/i.test(html));
 });
 
