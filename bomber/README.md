@@ -7,12 +7,14 @@ HTML5 port of **Bomber**, the one-button plane-and-city game written for Java ME
 ## Play
 
 - **Space**, **Enter**, a **click** or a **tap** (or the **DROP** button on a touch screen) drops a bomb, even if the press is short; the same key starts a game from the title screen. One bomb can be in the air at a time.
-- The plane flies a row at a time and drops one column lower after each row. Bomb the buildings: each block you destroy scores a point. The plane crashes if it meets a block, and it lands only when every building on its path has been levelled.
+- The plane crosses the screen from left to right and comes back one step lower after each pass. Bomb the buildings: each block you destroy scores a point. The plane crashes if it meets a block, and it lands only when every building on its path has been levelled.
 - After a landing the next city is generated taller. **IT/EN** switches the language, the speaker button the sound, **Credits** opens the credits.
 
 ## What is preserved
 
 The 141 ms turn, the 26-building city and its generator, the single bomb, the impact that destroys up to three blocks, the collision test, the difficulty growth (`landings * 3 + 8`), the three melodies and the tone data are the original's. The graphics are drawn on a canvas: none of the original's images is redistributed (see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).
+
+The original paints the city sideways on the phone's upright screen, so the phone had to be turned to play. The browser version shows it the right way up, buildings standing on the ground.
 
 Where each part of the Java loop went and what was checked is in [`specs/port-map.md`](specs/port-map.md); the sources, their licence and the evidence are in [`PROVENANCE.md`](PROVENANCE.md).
 

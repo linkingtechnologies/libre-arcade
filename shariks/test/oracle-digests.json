@@ -1,0 +1,182 @@
+[
+  {
+    "seed": 1001,
+    "placement": 78,
+    "players": 1,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "f522cfe9edf304d1d112fb1f8b9a4883678806e840caa831b244dc8500eaa0cd"
+  },
+  {
+    "seed": 1002,
+    "placement": 79,
+    "players": 1,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "087b042b9cf2939355e342dc73979ac8597d4ad35858ed959de9294732509d32"
+  },
+  {
+    "seed": 1003,
+    "placement": 80,
+    "players": 1,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "981b76e8a5c9c24f9b7c330db6c988bc9593c04ce568567bf1ce4bd22ed50f5a"
+  },
+  {
+    "seed": 1004,
+    "placement": 81,
+    "players": 1,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "2822c22f29db165f31287bd0d793aa0f1b4f02b6e58705658a2c8387556ce58e"
+  },
+  {
+    "seed": 1005,
+    "placement": 82,
+    "players": 1,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "d43b8644d0fbdb7f35cf122a27773aaed4412ec79fdf0545db56dc84ba87620d"
+  },
+  {
+    "seed": 2001,
+    "placement": 155,
+    "players": 2,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "af9b5e6febd248b4540866e379653062d1b966852b3699e472f37386ca963413"
+  },
+  {
+    "seed": 2002,
+    "placement": 156,
+    "players": 2,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "1317b41c1042f93655878d62a2eebfc9452ffd534202cd2877b745e6a3d35e5b"
+  },
+  {
+    "seed": 2003,
+    "placement": 157,
+    "players": 2,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "9eb00c0a713b697510b589f0f28a085c86d138881094944a555a80f9b2221aa7"
+  },
+  {
+    "seed": 2004,
+    "placement": 158,
+    "players": 2,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "a6eb73ffbed3b65d073baf46847b06e54ffd19e0f44ed867100583bf3ad67c03"
+  },
+  {
+    "seed": 2005,
+    "placement": 159,
+    "players": 2,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "07ed78a395d4e57ea455c56da6d51658318076a4391b0bb8c19e11b07f07ddda"
+  },
+  {
+    "seed": 3001,
+    "placement": 232,
+    "players": 3,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "72a9a784198b44a42d6f220ebea61e26b1d1d4f8665c239d03f2dd6934ff8706"
+  },
+  {
+    "seed": 3002,
+    "placement": 233,
+    "players": 3,
+    "frames": 7200,
+    "ran": 4942,
+    "state": 2,
+    "sha256": "263135dd926903e90eb3a7a745ccff936fea9c4b7a3855d74fad240ceb9053de"
+  },
+  {
+    "seed": 3003,
+    "placement": 234,
+    "players": 3,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "568573a5080b731bf5adc5fac6276d59e8ab514b65569372be3e5a5c863b3f6f"
+  },
+  {
+    "seed": 3004,
+    "placement": 235,
+    "players": 3,
+    "frames": 7200,
+    "ran": 7077,
+    "state": 2,
+    "sha256": "0611c2e9bad28fdd5c7bfe01864d9a1ec5a328dbb9cae420151b1afdefdfe85d"
+  },
+  {
+    "seed": 3005,
+    "placement": 236,
+    "players": 3,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "0fa361ae30dffdd5a08c761eb6c12072c364c77464eda874e623066a9c777fb9"
+  },
+  {
+    "seed": 4001,
+    "placement": 309,
+    "players": 4,
+    "frames": 7200,
+    "ran": 2624,
+    "state": 2,
+    "sha256": "7fa4b08e5e75fd20623af5cda93076a86c72d2be731635d4af0b7fdfb4d13c8e"
+  },
+  {
+    "seed": 4002,
+    "placement": 310,
+    "players": 4,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "45bc046db511074c55e8e2ece265a8c970ea158cc483d871a9f0035d75f057bc"
+  },
+  {
+    "seed": 4003,
+    "placement": 311,
+    "players": 4,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "348bdb8028b60a061d062c5cc0f79772db875da00de8b99d7aad57ca253d3124"
+  },
+  {
+    "seed": 4004,
+    "placement": 312,
+    "players": 4,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "30315e1229ce8c2cf87c12ec5a1f10f73dc1c1a74e80b0e3205a709e1c8bf6ad"
+  },
+  {
+    "seed": 4005,
+    "placement": 313,
+    "players": 4,
+    "frames": 7200,
+    "ran": 7200,
+    "state": 3,
+    "sha256": "b0c63ae16c32c3d17c26ba1fe706f3a8c288820f2df78400d255a2d2dbffa52b"
+  }
+]

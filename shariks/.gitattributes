@@ -1,0 +1,3 @@
+# The upstream snapshot is frozen and hashed: never convert its bytes.
+reference/** -text
+public/assets/** -text

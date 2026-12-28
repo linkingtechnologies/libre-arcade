@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+
+<project name="Shariks" default="dist" basedir=".">
+
+    <property name="src"      value="src"/>
+    <property name="build"    value="build"/>
+    <property name="dist"     value="dist"/>
+    <property name="res"      value="res"/>
+    <property name="jar_file" value="shariks.jar"/>
+
+    <target name="init">
+	<tstamp/>
+	<mkdir dir="${build}"/>
+    </target>
+
+    <target name="compile" depends="init">
+        <javac srcdir="${src}" destdir="${build}" 
+	       source="1.6" target="1.6"
+	       deprecation="on" optimize="on" debug="on">
+          <compilerarg value="-Xlint:unchecked"/>
+	</javac>
+    </target>
+
+    <target name="resources" depends="resource_builder">
+    	<mkdir dir="${dist}/skins"/>
+	<java classname="ResourceBuilder">
+	    <classpath path="${res}"/>
+	    <arg value="Shariks Skin"/>
+	    <arg value="${basedir}/${dist}/skins/default.bin"/>
+	    <arg value="${basedir}/${res}/skins/default/"/>
+	</java>
+    </target>
+
+    <target name="resource_builder">
+        <javac srcdir="${res}" source="1.3" target="1.1"
+	       deprecation="on" optimize="on" debug="off"/>
+    </target>
+
+    <target name="dist" depends="compile">
+	<jar jarfile="${dist}/${jar_file}" manifest="${src}/Manifest.mf">
+	    <fileset dir="${build}" includes="**/*.class"/>
+	</jar>
+    </target>
+
+    <target name="clean">
+	<delete>
+	    <fileset dir="${build}" includes="**/*.class"/>
+	</delete>
+	<delete file="${dist}/${jar_file}"/>
+    </target>
+    
+    <target name="clean_resources">
+    	<delete>
+	    <fileset dir="${res}" includes="*.class"/>
+	</delete>
+	<delete file="${dist}/skins/default.bin"/>
+    </target>
+    
+</project>

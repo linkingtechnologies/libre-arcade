@@ -1,0 +1,5 @@
+repo: a90feb212ec40dc563d79f7b7470f8e64e691b1e
+node: 25ef3f33b145d6065fb309d8607814957e3e38b2
+branch: default
+latesttag: v0.3.0
+latesttagdistance: 1

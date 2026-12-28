@@ -1,0 +1,21 @@
+/* SPDX-FileCopyrightText: 2026 Umberto Bresciani */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+html { background: #000; color: #bbb; font: 14px/1.5 system-ui, sans-serif; }
+body { margin: 0; display: flex; flex-direction: column; align-items: center; }
+main { position: relative; line-height: 0; }
+/* The original window is 780 x 546; keep its shape at any size. */
+canvas {
+  width: min(100vw, calc((100vh - 56px) * 780 / 546), 1170px);
+  aspect-ratio: 780 / 546;
+  touch-action: manipulation;
+}
+#status { position: absolute; inset: 45% 0 auto; margin: 0; text-align: center; line-height: 1.5; color: #fff; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; padding: 10px; }
+a { color: #8cf; }
+button { font: inherit; color: #eee; background: #222; border: 1px solid #555; border-radius: 4px; padding: 4px 14px; cursor: pointer; }
+dialog { max-width: min(640px, 92vw); max-height: 88vh; color: #ddd; background: #161616; border: 1px solid #555; border-radius: 8px; }
+dialog::backdrop { background: rgb(0 0 0 / 70%); }
+h2 { margin-top: 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #444; padding: 2px 10px; text-align: center; white-space: nowrap; }

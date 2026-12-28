@@ -1,0 +1,5 @@
+^build/
+^dist/shariks\.jar$
+^dist/skins/
+^res/.*\.class$
+^nbproject/private/

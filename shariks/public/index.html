@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shariks</title>
+  <link rel="icon" href="assets/0101sharik-tail.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <canvas id="game" width="780" height="546" aria-label="Shariks game field" role="img"></canvas>
+    <p id="status">Shariks 0.3.0 — loading…</p>
+  </main>
+  <nav>
+    <button type="button" data-open="help" data-en="Instructions" data-it="Istruzioni">Instructions</button>
+    <button type="button" data-open="credits" data-en="Credits" data-it="Crediti">Credits</button>
+    <button type="button" id="lang-toggle" lang="it" title="Italiano">IT</button>
+    <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>
+  </nav>
+
+  <dialog id="help" aria-label="Instructions">
+    <div data-lang="en" lang="en">
+      <h2>How to play</h2>
+      <p><strong>Goal:</strong> turn all the small balls your colour and keep them all tied to you.</p>
+      <ul>
+        <li>Pick the number of players in the menu and press Enter. Alone, you are the big green ball.</li>
+        <li>Come close to a small ball: a thread ties it to you and it takes your colour.</li>
+        <li>Your balls catch other balls, so you tow a cluster around.</li>
+        <li>Pull too hard and a thread snaps. Go back and pick the ball up.</li>
+        <li>The ringed balls bump into you, sometimes dart off suddenly, and can take your balls, turning them white.</li>
+        <li>With more players, you steal balls from each other.</li>
+        <li>You win when every small ball is yours and connected to you, for a moment.</li>
+      </ul>
+      <p>Menu: ↑ ↓ Enter, or click. Esc opens the menu and resumes. Pause freezes the game.</p>
+      <table>
+        <tr><th>Players</th><th>Green</th><th>Blue</th><th>Red</th><th>Black</th></tr>
+        <tr><td>1</td><td>← ↑ ↓ →</td><td></td><td></td><td></td></tr>
+        <tr><td>2</td><td>← ↑ ↓ →</td><td>W A S D</td><td></td><td></td></tr>
+        <tr><td>3</td><td>← ↑ ↓ →</td><td>P L ; '</td><td>W A S D</td><td></td></tr>
+        <tr><td>4</td><td>← ↑ ↓ →</td><td>P L ; '</td><td>Y G H J</td><td>W A S D</td></tr>
+      </table>
+      <p>A physical keyboard is needed.</p>
+    </div>
+    <div data-lang="it" lang="it" hidden>
+      <h2>Come si gioca</h2>
+      <p><strong>Scopo:</strong> far diventare tutte le palline piccole del tuo colore e tenerle tutte legate a te.</p>
+      <ul>
+        <li>Scegli il numero di giocatori nel menu e premi Invio. Da solo sei la pallina verde grande.</li>
+        <li>Avvicinati a una pallina piccola: un filo la lega a te e prende il tuo colore.</li>
+        <li>Le tue palline ne agganciano altre, quindi ti porti dietro un grappolo.</li>
+        <li>Se tiri troppo il filo si spezza. Torna a riprendere la pallina.</li>
+        <li>Le palle con l'anello ti urtano, a volte scattano all'improvviso e possono portarti via le palline, che tornano bianche.</li>
+        <li>In più giocatori vi rubate le palline a vicenda.</li>
+        <li>Vinci quando tutte le palline piccole sono tue e collegate a te, per un attimo.</li>
+      </ul>
+      <p>Menu: ↑ ↓ Invio, oppure clic. Esc apre il menu e riprende. Pausa ferma il gioco.</p>
+      <table>
+        <tr><th>Giocatori</th><th>Verde</th><th>Blu</th><th>Rosso</th><th>Nero</th></tr>
+        <tr><td>1</td><td>← ↑ ↓ →</td><td></td><td></td><td></td></tr>
+        <tr><td>2</td><td>← ↑ ↓ →</td><td>W A S D</td><td></td><td></td></tr>
+        <tr><td>3</td><td>← ↑ ↓ →</td><td>P L ; '</td><td>W A S D</td><td></td></tr>
+        <tr><td>4</td><td>← ↑ ↓ →</td><td>P L ; '</td><td>Y G H J</td><td>W A S D</td></tr>
+      </table>
+      <p>Serve una tastiera fisica.</p>
+    </div>
+    <form method="dialog"><button data-en="Close" data-it="Chiudi">Close</button></form>
+  </dialog>
+
+  <dialog id="credits" aria-label="Credits">
+    <div data-lang="en" lang="en">
+      <h2>Credits</h2>
+      <p><strong>Shariks</strong> 0.3.0 by Mikhail Kryshen (2003&ndash;2014), written in Java and released under the GNU
+        GPL, version 3 or later. <a href="https://www.games1729.com/archive/" target="_blank" rel="noopener noreferrer">Original project</a>.</p>
+      <p>The pictures are the original release's own files, unchanged.</p>
+      <p>JavaScript port and preservation by <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>. Source: <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener noreferrer">github.com/linkingtechnologies/libre-arcade</a>.</p>
+    </div>
+    <div data-lang="it" lang="it" hidden>
+      <h2>Crediti</h2>
+      <p><strong>Shariks</strong> 0.3.0 di Mikhail Kryshen (2003&ndash;2014), scritto in Java e pubblicato sotto la GNU
+        GPL, versione 3 o successive. <a href="https://www.games1729.com/archive/" target="_blank" rel="noopener noreferrer">Progetto originale</a>.</p>
+      <p>Le immagini sono i file della versione originale, invariati.</p>
+      <p>Porting in JavaScript e conservazione a cura di <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>. Sorgenti: <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener noreferrer">github.com/linkingtechnologies/libre-arcade</a>.</p>
+    </div>
+    <form method="dialog"><button data-en="Close" data-it="Chiudi">Close</button></form>
+  </dialog>
+
+  <script type="module" src="src/main.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

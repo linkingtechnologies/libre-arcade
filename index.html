@@ -160,41 +160,80 @@
   }
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 1.75rem 1.25rem;
   }
   a.card {
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
-    padding: 1.25rem;
-    overflow: hidden;
-    background: var(--panel);
-    border: 1px solid var(--panel-border);
-    border-left: 3px solid var(--dot);
-    border-radius: 12px;
     text-decoration: none;
     color: inherit;
-    transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
   }
-  a.card:hover, a.card:focus-visible {
-    border-color: var(--accent);
-    border-left-color: var(--dot);
-    background: var(--panel-hover);
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+  a.card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 6px;
+  }
+  /* The cover is the label of a cartridge: shell, grip ridges and an arrow in the category's colour. */
+  .cart {
+    position: relative;
+    isolation: isolate;
+    padding: 16px 5px 15px;
+    margin-bottom: 0.5rem;
+    filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.6));
+    transition: transform 0.18s ease;
+  }
+  .cart::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 10px 10px 6px 6px;
+    background:
+      linear-gradient(90deg, #ffffff2e, #0000 9%, #0000 91%, #0000004d),
+      linear-gradient(#6d7179, #4a4d55 45%, #383a41);
+    clip-path: polygon(0 0, calc(100% - 13px) 0, calc(100% - 13px) 5px, 100% 5px, 100% calc(100% - 8px), calc(100% - 5px) calc(100% - 8px), calc(100% - 5px) 100%, 5px 100%, 5px calc(100% - 8px), 0 calc(100% - 8px));
+  }
+  .cart i {
+    position: absolute;
+    left: 28%;
+    right: 28%;
+    top: 4px;
+    height: 8px;
+    background: repeating-linear-gradient(#0007 0 2px, #ffffff26 2px 3px, #0000 3px 5px);
+  }
+  .cart b {
+    position: absolute;
+    left: 50%;
+    bottom: 4px;
+    transform: translateX(-50%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 7px solid var(--dot);
+  }
+  .label {
+    position: relative;
+    aspect-ratio: 1;
+    border: 2px solid #23242a;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #000;
+  }
+  .label::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(118deg, #ffffff30, #fff0 34%, #fff0 70%, #ffffff17);
+    box-shadow: inset 0 0 0 1px #ffffff33;
   }
   a.card .shot {
     display: block;
-    width: calc(100% + 2.5rem);
-    max-width: none;
-    height: auto;
-    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
-    margin: -1.25rem -1.25rem 0.5rem;
-    background: #000;
-    border-bottom: 1px solid var(--panel-border);
   }
+  a.card:hover .cart, a.card:focus-visible .cart { transform: translateY(-9px) rotate(-0.6deg); }
   a.card .top-row {
     display: flex;
     align-items: baseline;
@@ -208,12 +247,12 @@
   }
   a.card h3 {
     margin: 0;
-    font-size: 1.1rem;
+    font-size: 1rem;
   }
   a.card p {
     margin: 0.2rem 0 0;
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: 0.85rem;
   }
   [hidden] { display: none !important; }
   .no-results {
@@ -228,6 +267,16 @@
     font-size: 0.85rem;
   }
   footer a { color: var(--muted); }
+  @media (max-width: 34rem) {
+    main { padding-left: 1rem; padding-right: 1rem; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0.75rem; }
+    .cart { padding: 13px 4px 13px; }
+    .cart i { top: 3px; height: 7px; }
+    .cart b { bottom: 3px; }
+    a.card h3 { font-size: 0.9rem; }
+    a.card p { font-size: 0.78rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .cart { transition: none; } }
 </style>
 </head>
 <body>
@@ -423,6 +472,10 @@
         shot: 'njam/screenshots/04-maze-later.png',
         title: 'Njam',
         desc: { it: 'Un gioco di inseguimento nel labirinto, con potenziamenti e duelli.', en: 'A maze chase game with power-ups and duels.' } },
+      { href: 'shariks/public/index.html', year: '2014', category: 'arcade',
+        shot: 'shariks/screenshots/03-four-players.png',
+        title: 'Shariks',
+        desc: { it: 'Trascina le palline col tuo filo e falle diventare tutte del tuo colore. Fino a quattro sulla stessa tastiera.', en: 'Tie the little balls to you and turn them all your colour. Up to four on one keyboard.' } },
       { href: 'html5-breakout/public/index.html', year: '2017', category: 'arcade',
         shot: 'html5-breakout/screenshots/02-launch.png',
         title: 'Breakout',
@@ -595,18 +648,25 @@
           a.href = game.href;
           a.dataset.category = cat.id;
           a.innerHTML = `<div class="top-row"><span class="year">${game.year}</span></div><h3 data-role="title"></h3><p data-role="desc"></p>`;
-          if (game.shot) {
-            const img = document.createElement('img');
-            img.className = 'shot';
-            img.src = game.shot;
-            img.alt = '';
-            img.width = 1920;
-            img.height = 1080;
-            img.loading = 'lazy';
-            img.decoding = 'async';
+          const cart = document.createElement('div');
+          cart.className = 'cart';
+          cart.innerHTML = '<i></i><div class="label"></div><b></b>';
+          const img = document.createElement('img');
+          img.className = 'shot';
+          img.alt = '';
+          img.width = 540;
+          img.height = 540;
+          img.loading = 'lazy';
+          img.decoding = 'async';
+          // A game without a cover yet shows its screenshot instead.
+          img.addEventListener('error', () => {
+            if (!game.shot) return img.remove();
             img.addEventListener('error', () => img.remove(), { once: true });
-            a.prepend(img);
-          }
+            img.src = game.shot;
+          }, { once: true });
+          img.src = `covers/${game.href.split('/')[0]}.webp`;
+          cart.querySelector('.label').append(img);
+          a.prepend(cart);
           a._game = game;
           section.querySelector('[data-role="grid"]').append(a);
         }

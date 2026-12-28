@@ -17,8 +17,8 @@ function s(){return STRINGS[lang];}
 function localize(){ const t=s(); document.documentElement.lang=lang; document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t[el.dataset.i18n]); const langBtn=document.querySelector('#langBtn'); langBtn.textContent=lang==='en'?'IT':'EN'; langBtn.setAttribute('aria-label',t.changeLanguage); document.querySelector('#toolbar').setAttribute('aria-label',t.controls); canvas.setAttribute('aria-label',t.gameArea); document.querySelector('#audioBtn').setAttribute('aria-label',t.audio); }
 function resize(){
   const stage=document.querySelector('#stage');
-  const scale=Math.max(.25,Math.min(stage.clientWidth/240,stage.clientHeight/320));
-  canvas.style.width=`${Math.floor(240*scale)}px`;canvas.style.height=`${Math.floor(320*scale)}px`;
+  const scale=Math.max(.25,Math.min(stage.clientWidth/256,stage.clientHeight/240));
+  canvas.style.width=`${Math.floor(256*scale)}px`;canvas.style.height=`${Math.floor(240*scale)}px`;
 }
 addEventListener('resize',resize); resize(); localize();
 

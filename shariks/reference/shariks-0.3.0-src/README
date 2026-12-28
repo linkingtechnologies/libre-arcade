@@ -1,0 +1,19 @@
+ 
+ Shariks version 0.3.0
+ =====================
+
+To build Shariks you'll need Apache Ant (http://ant.apache.org/) 
+and Java SDK (http://java.sun.com/) version 1.6 or later.
+
+Run the following command:
+
+$ ant dist resources
+
+To run the game:
+
+$ cd dist
+$ java -jar shariks.jar
+
+Or open dist/shariks.html using any java-enabled browser.
+
+You'll need Java Runtime Environment version 1.6 or later to run Shariks.
