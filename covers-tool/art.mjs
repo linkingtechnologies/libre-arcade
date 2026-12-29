@@ -305,4 +305,20 @@ mkdirSync(new URL('covers-tool/art/', root), { recursive: true });
     at('ball_g15', 610, 300, 145, 145, 12), at('ball_r15', 70, 390, 140, 140, -15), at('ball_b15', 800, 480, 125, 125, 18),
   ].join(''), '<radialGradient id="night" cx="50%" cy="95%" r="90%"><stop offset="0" stop-color="#6b2a10"/><stop offset=".45" stop-color="#1d100c"/><stop offset="1" stop-color="#050507"/></radialGradient>');
 }
+/* Katchit: its own tiles and sprites, the player below, the penguin above and the rings between. */
+{
+  const A = 'katchit/public/assets/';
+  const map = ['11000111', '10010001', '00110100', '00000100', '00010000', '10000100', '10000010', '00000000'];
+  // One frame of a strip of 32, centred on a square of the board (125 pixels each).
+  const sprite = (name, frame, col, row, extra = 'filter="url(#sh)"') => {
+    const b = read(A + name + '.png'), W = b.readUInt32BE(16), H = b.readUInt32BE(20), w = W / 32;
+    const s = 125 / 32;
+    return `<g ${extra}>${sheet(A + name + '.png', [frame * w, 0, w, H], [W, H], (col + .5) * 125 - w * s / 2, (row + .5) * 125 - H * s / 2, w * s, H * s, PX)}</g>`;
+  };
+  save('katchit', [
+    ...map.flatMap((line, y) => [...line].map((c, x) => img(A + (c === '1' ? 'water' : 'land') + '.png', x * 125, y * 125, 125, 125, PX))),
+    sprite('penguin', 0, 4, 2), sprite('orange', 2, 1, 3), sprite('blue', 14, 6, 3), sprite('yellow', 6, 6, 5),
+    sprite('bonus2', 0, 1, 5), sprite('target', 0, 3, 5), sprite('player', 0, 3, 6),
+  ].join(''));
+}
 console.log('art written');

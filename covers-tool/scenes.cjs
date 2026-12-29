@@ -174,6 +174,7 @@ module.exports = base => {
     ...with_('shariks', [img('covers-tool/art/shariks.svg', all)], { showTitle: true }),
     ...with_('turkey-cooking-simulator', [img('covers-tool/art/turkey-cooking-simulator.svg', all)], { showTitle: true }),
     ...with_('wok', [img('covers-tool/art/wok.svg', all)], { showTitle: true }),
+    ...with_('katchit', [img('covers-tool/art/katchit.svg', all)], { showTitle: true }),
     // Lawn Mower: the title screen without the date line, with the bottom grass moved to the edge.
     ...with_('lawn-mower', [part('02-title.png', [.18, 0, .82, .82], [0, 0, 1000, 801], { px: true }),
       part('02-title.png', [.18, .87, .82, 1], [0, 868, 1000, 132], { px: true })], { bg: '#005000' }),

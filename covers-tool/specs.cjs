@@ -8,6 +8,8 @@ const fan = (files) => files.map((src, i) => art(src, { box: [55 + i * 225, 340 
 const nt = { showTitle: false };
 
 const base = {
+  xpat2: { authors: 'Heiko Eißfeldt, Michael Bischoff', year: '1993–2000', licence: `${GPL3o}; mazzo CC0`, title: 'XPat2', bg: '#14543a',
+    layers: fan(['S-K', 'H-Q', 'D-J', 'C-A'].map(c => `xpat2/public/assets/decks/letele/${c}.svg`)) },
   klondike: { authors: 'Libre Arcade', licence: `${GPL3o}; mazzo MIT / CC0`, title: "Grugnetto's Klondike", bg: '#1c4d35',
     layers: fan(['KS', 'KH', 'KC', 'KD'].map(c => `klondike/public/assets/decks/woodcut/${c}.svg`)) },
   briscola: { authors: 'BriscoLab', licence: `${GPL3}; mazzo CC BY-NC-SA 4.0 © The Trustees of the British Museum`, bg: '#1c4d35',
@@ -18,6 +20,8 @@ const base = {
   'game-of-the-goose': { authors: 'Robert Riesebos', licence: GPL3o, bg: '#d5f5e8', layers: [shot('02-board.png', .04, .26, .96, .93)] },
   'grugnettos-goose': { authors: 'Libre Arcade', licence: `${GPL3}; tabellone storico`, bg: '#e9d9b8',
     layers: [art('grugnettos-goose/public/assets/boards/original/Ganzenbordspel.jpg')] },
+  'grugnettos-five-pairs': { authors: 'William Shubert', year: '1994–2001', licence: GPL3o, bg: '#d9b36c',
+    layers: [shot('01-in-play.png', .196, .339, .539, .797)] },
   netris: { authors: 'Mark H. Weaver', year: '1994–1999', licence: GPL3o, bg: '#0b100f', layers: [shot('03-autopilot.png', .36, .1, .64, 1)] },
   'same-game-gravity': { authors: 'Gaëtan Renaudeau (@greweb)', licence: GPL3, bg: '#000', layers: [shot('01-game-it.jpg', .09, .08, .91, 1)] },
   hextris: { authors: 'Logan Engstrom, Garrett Finucane e altri', licence: GPL3, bg: '#ecf0f1', layers: [shot('04-stacking.png', .27, .03, .73, .83)] },
@@ -106,6 +110,19 @@ const base = {
   'sea-chase': { ...nt, authors: 'Ed Fries', year: '1983', licence: `${MIT}; port ${GPL3o}`, bg: '#000', layers: [
     shot('02-title.png', .275, .205, .725, .295, { box: [60, 45, 880, 140], px: true }),
     shot('01-in-play.png', .155, .148, .86, .893, { box: [0, 225, 1000, 660], px: true })] },
+  // The lettering is the game's own title logo, drawn with its balls; below it, a scene composed from the game's ball, marker and colours.
+  'xonix-jahu': { ...nt, authors: 'Jan Hubicka', licence: `GPL-2.0-or-later; port ${GPL3o}`, bg: '#87ceeb', layers: [
+    shot('02-title.png', .225, .315, .785, .675, { box: [40, 40, 920, 400], px: true }),
+    shot('cover-field.png', 0, 0, 1, 1, { box: [0, 465, 1000, 535], px: true })] },
+  katchit: { authors: 'Pascal Georges', year: '1999', licence: 'GPL-2.0-or-later', bg: '#000', layers: [shot('01-in-play.png', .183, .123, .817, .935)] },
+  // A patch of the lost board; above it, the face of a won game.
+  xdemineur: { authors: 'Marc Baudoin', year: '1993–1999', licence: `HPND; port ${GPL3o}`, bg: '#b3b3b3', layers: [
+    shot('03-lost.png', 30 / 1322, 160 / 864, 704 / 1322, 834 / 864, { box: [160, 240, 680, 680], px: true }),
+    shot('02-won.png', 620 / 1322, 40 / 864, 700 / 1322, 120 / 864, { box: [350, 430, 300, 300], px: true })] },
+  // The original title, without its menu; below it, the level with the painted tree.
+  'holotz-castle': { ...nt, authors: 'Juan Carlos Seijo Pérez', year: '2004–2009', licence: 'GPL-2.0-or-later', bg: '#000', layers: [
+    shot('02-title.png', .07, .035, .93, .645, { box: [80, 15, 840, 448] }),
+    shot('cover-field.png', .281, .292, .719, .708, { box: [196, 480, 608, 434], px: true })] },
 };
 
 module.exports = { ...base, ...require('./scenes.cjs')(base) };
