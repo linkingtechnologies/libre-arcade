@@ -1,0 +1,34 @@
+/* XPM */
+
+static char *xpm_question[] =
+{
+   /* width height ncolors chars_per_pixel */
+   "20 20 5 1" ,
+   /* colors */
+   "  c white" ,
+   "# c black" ,
+   "X c gray50 m black" ,
+   "* c gray70 m black" ,
+   ". c gray70 m white" ,
+   /* pixels */
+   "                    " ,
+   "                   X" ,
+   "                  XX" ,
+   "   *.*.*.*.*.*.*.XXX" ,
+   "   .*.*######.*.*XXX" ,
+   "   *.*########.*.XXX" ,
+   "   .*###*.*.###.*XXX" ,
+   "   *.###.*.*###*.XXX" ,
+   "   .*.*.*.*###*.*XXX" ,
+   "   *.*.*.*###*.*.XXX" ,
+   "   .*.*.*.###.*.*XXX" ,
+   "   *.*.*.###.*.*.XXX" ,
+   "   .*.*.*.*.*.*.*XXX" ,
+   "   *.*.*.###.*.*.XXX" ,
+   "   .*.*.*###*.*.*XXX" ,
+   "   *.*.*.###.*.*.XXX" ,
+   "   .*.*.*.*.*.*.*XXX" ,
+   "   XXXXXXXXXXXXXXXXX" ,
+   "  XXXXXXXXXXXXXXXXXX" ,
+   " XXXXXXXXXXXXXXXXXXX" ,
+} ;

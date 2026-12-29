@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XDémineur</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="../../index.html">Libre Arcade</a>
+  <h1>XDémineur</h1>
+  <nav>
+    <button type="button" id="new" data-text="newGame"></button>
+    <button type="button" id="flag"></button>
+    <label><span data-text="size"></span> <select id="size"></select></label>
+    <button type="button" id="help" data-text="help"></button>
+    <button type="button" id="language" data-text="language"></button>
+  </nav>
+</header>
+<main id="stage">
+  <div id="frame">
+    <canvas width="661" height="432" role="img" aria-label="XDémineur"></canvas>
+    <div id="cursor" hidden></div>
+  </div>
+</main>
+<dialog id="help-dialog" aria-labelledby="help-title">
+  <h2 id="help-title" data-text="helpTitle"></h2>
+  <p data-text="goal"></p>
+  <p data-text="mouse"></p>
+  <p data-text="touch"></p>
+  <p data-text="keys"></p>
+  <p class="credits"><span data-text="credits"></span>
+    <a href="CREDITS.md" target="_blank" data-text="creditsLink"></a> · <a href="LICENSE" target="_blank" data-text="licenceLink"></a></p>
+  <form method="dialog"><button data-text="close"></button></form>
+</dialog>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
