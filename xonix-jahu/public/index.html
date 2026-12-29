@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xonix-Jahu</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="https://linkingtechnologies.github.io/libre-arcade/" target="_blank" rel="noopener noreferrer">Libre Arcade</a>
+  <h1>Xonix-Jahu</h1>
+  <nav>
+    <button type="button" id="pause"></button>
+    <button type="button" id="help"></button>
+    <button type="button" id="language"></button>
+  </nav>
+</header>
+<main>
+  <div id="stage">
+    <div id="frame">
+      <canvas width="800" height="520"></canvas>
+      <div id="paused" hidden></div>
+    </div>
+  </div>
+  <div id="pad">
+    <button type="button" tabindex="-1" data-key="ArrowUp">▲</button>
+    <button type="button" tabindex="-1" data-key="ArrowLeft">◀</button>
+    <button type="button" tabindex="-1" data-key="ArrowRight">▶</button>
+    <button type="button" tabindex="-1" data-key="ArrowDown">▼</button>
+  </div>
+</main>
+<dialog id="help-dialog" aria-labelledby="help-title">
+  <h2 id="help-title" data-text="helpTitle"></h2>
+  <p data-text="goal"></p>
+  <p data-text="danger"></p>
+  <p data-text="keys"></p>
+  <p data-text="touch"></p>
+  <p data-text="credits"></p>
+  <p><a href="CREDITS.md" target="_blank" data-text="creditsLink"></a> · <a href="LICENSE" target="_blank">GNU GPL</a></p>
+  <form method="dialog"><button data-text="close"></button></form>
+</dialog>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

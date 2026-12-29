@@ -1,0 +1,57 @@
+{
+ "random-1": {
+  "lines": 128888,
+  "sha256": "215bbb0b76db6cfbf7d1286d2d17cf11600fdf9ed4341c1b1a9fba00862fc684",
+  "script": "604f6a724f7df920fb130cbc6172d2b97b1afe5e82240192cb7b94181150eb67"
+ },
+ "random-2": {
+  "lines": 110321,
+  "sha256": "b7e9e9449712c156f189d7d7fa4722497510d102061b48f5dcab5c3f4cb65a72",
+  "script": "e7d2e20a1e8bca32502a8680ccc6d250dcc73f93f5c5a997662eac89d326c52d"
+ },
+ "random-3": {
+  "lines": 113448,
+  "sha256": "9eb5f71c0796d16da73543ef194ec27e93379739b52853bc516c9185ef46f2de",
+  "script": "c768376f4b2a5306468e1fe59f6e4b622853ef0a69a2ba1c280dd2d4587d5514"
+ },
+ "carver-1": {
+  "lines": 80673,
+  "sha256": "1aca6595cdb215e822092aaf5c72e133f8f9c748a7d1c9a9e13ffc296e8b46c7",
+  "script": "a8e8e2fa4da7adaa6ee1b8feb6f39e5bc93d15a90dbb7362f9bedd97adcbde8c"
+ },
+ "carver-2": {
+  "lines": 86903,
+  "sha256": "193331e0111eb5148c719c3aae66c4af1bf4c26dd9eed06d44696901cc13720c",
+  "script": "8d2845c6dcfea65348536acfc9f476ab8919a4e50c451c6da4470fec95832f9d"
+ },
+ "levels-1": {
+  "lines": 129036,
+  "sha256": "35e85c3bf61647d1bf3cc1a0a10ededd3797c2e89165121f55ea9a6025f972d1",
+  "script": "16557d359e854522e97afde197455e924f9f59c338d7dae70186f08972c72f3f"
+ },
+ "levels-2": {
+  "lines": 221353,
+  "sha256": "01aa74c9d89419bb372641f9a7eeebc4baedf78ad1c3c79c61c0e6de48aa9420",
+  "script": "f3fb1269d64834315498afc29d2f3240a4a3db88ed01a6688ca0b0525956203b"
+ },
+ "levels-3": {
+  "lines": 809229,
+  "sha256": "6b33b8af49a1f652dbc2e56902c0fba6a2e9bd96495825357bc937803d58022d",
+  "script": "1337dd62e96a5bec7a27743b9c0ff5c9daa4ebae2d904edad33f6ec3e7c9bc2e"
+ },
+ "speed-up": {
+  "lines": 214191,
+  "sha256": "18c1b097254c750eba9e3e3e0a2cb62f497ee570440cc2e50ef1194505691ae5",
+  "script": "a732ae7d894c3d160e8a0568eec956bd35e3b2dabc364d6ae63f070b9943ef83"
+ },
+ "gif-1": {
+  "lines": 87884,
+  "sha256": "5a3fdc63b5f508989d095fd45cb917fca8c214ff3063c4962aee2669d7c76701",
+  "script": "617bb1682d15c74793236f63351216ddb6be6a11328eb9588067f52f59650b49"
+ },
+ "gif-2": {
+  "lines": 110276,
+  "sha256": "90ff191e0fb9a568f426733dc28b3f6993f51e4855580030b72de662ae0db44e",
+  "script": "6c5dc8e5b54ec23ca1f038e3cdefaef7695bb66ffb122fe0f3dd71b78177fb8c"
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "xonix-jahu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "XONIX 1.1 by JAHUSOFT (Jan Hubicka, 1995, C/Xlib), a direct port to JavaScript checked against the original program.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 8080",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs game 8080",
+    "test": "node --test",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "eslint": "9.39.4"
+  },
+  "engines": { "node": ">=18" },
+  "license": "GPL-3.0-or-later",
+  "displayName": "Xonix-Jahu"
+}

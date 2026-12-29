@@ -1,0 +1,4 @@
+# Archives and hashed records: keep byte for byte
+reference/** -text
+docs/checksums.sha256 text eol=lf
+*.sh text eol=lf

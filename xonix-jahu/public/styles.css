@@ -1,0 +1,90 @@
+/* SPDX-FileCopyrightText: 2026 Libre Arcade contributors
+   SPDX-License-Identifier: GPL-3.0-or-later */
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body {
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: #111;
+  color: #ddd;
+  font: 15px/1.4 system-ui, sans-serif;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; padding: 4px 8px; }
+h1 { margin: 0; font-size: 15px; }
+nav { display: flex; gap: 6px; }
+a { color: #87ceeb; }
+button {
+  font: inherit;
+  color: #ddd;
+  background: #222;
+  border: 1px solid #555;
+  border-radius: 6px;
+  padding: 3px 10px;
+  cursor: pointer;
+}
+
+main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+#stage { flex: 1; min-height: 0; min-width: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+#frame { position: relative; border: 3px solid #000; line-height: 0; }
+/* The size is set by main.js: the 800 x 520 window of the original. */
+canvas { display: block; touch-action: none; }
+#paused {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 45%);
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* The arrows: only where there are fingers. */
+#pad {
+  display: none;
+  grid-template: "  .    up     .  " var(--key)
+                 "left   .   right" var(--key)
+                 "  .   down    .  " var(--key) / var(--key) var(--key) var(--key);
+  --key: clamp(44px, 9vh, 64px);
+  justify-content: center;
+  align-content: center;
+  padding: 8px;
+  touch-action: none;
+}
+#pad button { padding: 0; font-size: 20px; touch-action: none; }
+#pad button:active { background: #444; }
+[data-key="ArrowUp"] { grid-area: up; }
+[data-key="ArrowLeft"] { grid-area: left; }
+[data-key="ArrowRight"] { grid-area: right; }
+[data-key="ArrowDown"] { grid-area: down; }
+
+body.touch #pad { display: grid; }
+@media (orientation: landscape) {
+  body.touch main { flex-direction: row; }
+}
+
+dialog {
+  max-width: min(34rem, calc(100vw - 24px));
+  max-height: calc(100vh - 24px);
+  overflow: auto;
+  background: #1c1c1c;
+  color: #ddd;
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+dialog::backdrop { background: rgb(0 0 0 / 60%); }
+dialog h2 { margin: 0 0 8px; font-size: 18px; }
+dialog p { margin: 0 0 8px; }
