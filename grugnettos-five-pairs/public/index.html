@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grugnetto's Five Pairs</title>
+  <meta name="description" content="Five in a row or five pairs, with William Shubert's 1990s computer opponent.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="play">
+  <header>
+    <h1>Grugnetto's Five Pairs <small data-t="subtitle">Five in a row or five pairs</small></h1>
+    <nav>
+      <button type="button" id="rules-button" data-t="rules">Rules</button>
+      <a href="../../index.html" data-t="arcade">Libre Arcade</a>
+      <button type="button" id="language">IT</button>
+    </nav>
+  </header>
+  <main>
+    <div id="stage"><canvas id="board" tabindex="0" role="application"></canvas></div>
+    <aside>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p id="hint"></p>
+      <dl>
+        <dt data-t="pairs">Pairs captured</dt>
+        <dd><span class="stone white"></span><span data-t="white">White</span> <b id="captures0">0</b>/5</dd>
+        <dd><span class="stone black"></span><span data-t="black">Black</span> <b id="captures1">0</b>/5</dd>
+      </dl>
+      <div class="field">
+        <div class="row"><label for="level" data-t="skill">Opponent skill</label><button type="button" id="levels-button">ⓘ</button></div>
+        <select id="level"></select>
+      </div>
+      <label><span data-t="youPlay">You play</span><select id="side"><option value="0"></option><option value="1"></option></select></label>
+      <div class="buttons">
+        <button type="button" id="new" data-t="newGame">New game</button>
+        <button type="button" id="undo" data-t="undo">Undo</button>
+      </div>
+      <label class="check"><input type="checkbox" id="sound" checked> <span data-t="sound">Sound</span></label>
+      <details>
+        <summary data-t="advanced">Advanced options</summary>
+        <label><span data-t="engine">Specific program</span><select id="engine"></select></label>
+      </details>
+    </aside>
+  </main>
+  <dialog id="rules">
+    <h2 data-t="rulesTitle">How to play</h2>
+    <ul id="rules-list"></ul>
+    <p data-t="credits"></p>
+    <form method="dialog"><button data-t="close">Close</button></form>
+  </dialog>
+  <dialog id="levels">
+    <h2 data-t="levelsTitle">Programs behind each level</h2>
+    <p data-t="levelsIntro"></p>
+    <dl id="levels-list"></dl>
+    <form method="dialog"><button data-t="close">Close</button></form>
+  </dialog>
+  <script type="module" src="src/app.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

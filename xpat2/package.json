@@ -1,0 +1,22 @@
+{
+  "name": "xpat2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "XPat2 (Heiko Eißfeldt e Michael Bischoff, 1993-2000): 16 solitari di carte, portati nel browser e confrontati con l'originale.",
+  "engines": { "node": ">=20.15" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 8102",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs game 8102",
+    "test": "node --test test/*.test.js",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "eslint": "9.39.4",
+    "globals": "14.0.0"
+  },
+  "license": "GPL-3.0-or-later"
+}

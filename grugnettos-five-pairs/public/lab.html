@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grugnetto's Five Pairs · AI lab</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="lab">
+  <header>
+    <h1>Grugnetto's Five Pairs <small data-t="lab">AI lab</small></h1>
+    <nav>
+      <a href="index.html" data-t="game">Play</a>
+      <a href="../../index.html" data-t="arcade">Libre Arcade</a>
+      <button type="button" id="language">IT</button>
+    </nav>
+  </header>
+  <main>
+    <p data-t="labIntro"></p>
+    <form id="setup">
+      <label><span data-t="a">First program</span><select id="a"></select></label>
+      <label><span data-t="b">Second program</span><select id="b"></select></label>
+      <label><span data-t="games">Games</span><input id="games" type="number" min="1" max="1000" value="10"></label>
+      <div class="buttons">
+        <button type="submit" id="start" data-t="start">Start</button>
+        <button type="button" id="stop" data-t="stop" disabled>Stop</button>
+      </div>
+    </form>
+    <p id="progress" role="status" aria-live="polite"></p>
+    <div class="table">
+      <table>
+        <thead>
+          <tr>
+            <th data-t="program">Program</th>
+            <th data-t="won">Won</th>
+            <th data-t="asFirst">of which moving first</th>
+            <th data-t="captureWins">of which by captures</th>
+            <th data-t="ms">ms per move</th>
+          </tr>
+        </thead>
+        <tbody id="results"></tbody>
+      </table>
+    </div>
+    <p id="summary"></p>
+    <p class="note" data-t="labNote"></p>
+  </main>
+  <script type="module" src="src/lab.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

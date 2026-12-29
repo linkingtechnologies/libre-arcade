@@ -1,68 +1,67 @@
-# Audit delle licenze
+# Licence audit
 
-Non è un parere legale.
+This is not legal advice.
 
-## Codice
+## Code
 
-**Testo dell'autore** (README, ripetuto nei Credits del gioco): "Its source code
+**The author's text** (README, repeated in the game's Credits): "Its source code
 (in the source/ folder of the distribution) is released under the Gnu General
 Public License (GPL - see the file COPYING for details)."
 
-- `scopa.inf` e `milcards.h` non hanno intestazioni di licenza né di copyright.
-- `COPYING` è il testo della GPL versione 2, giugno 1991.
-- In nessun file l'autore scrive "version 2", "only" o "or later".
+- `scopa.inf` and `milcards.h` have no licence or copyright headers.
+- `COPYING` is the text of the GPL version 2, June 1991.
+- In no file does the author write "version 2", "only" or "or later".
 
-**Sezione 9 della GPLv2**: "If the Program does not specify a version number of
+**Section 9 of the GPLv2**: "If the Program does not specify a version number of
 this License, you may choose any version ever published by the Free Software
 Foundation."
 
-| Lettura | Argomenti |
+| Reading | Arguments |
 |---|---|
-| A: qualsiasi versione, quindi GPLv3 possibile | L'avviso dell'autore nomina la "GPL" senza numero; il rimando a COPYING serve "for details"; il testo della sezione 9 si applica direttamente |
-| B: solo GPLv2 | L'autore ha allegato proprio la v2 e vi rimanda; la regola di `AGENTS.md` sul COPYING senza "or later" va in questa direzione |
+| A: any version, so GPLv3 is possible | The author's notice names the "GPL" without a number; the reference to COPYING is "for details"; the text of section 9 applies directly |
+| B: GPLv2 only | The author attached precisely v2 and refers to it; the `AGENTS.md` rule on a COPYING without "or later" points this way |
 
-**Decisione del proprietario, 2026-12-28: lettura A.** Il port è
-`GPL-3.0-or-later`.
+**Owner's decision, 2026-12-28: reading A.** The port is `GPL-3.0-or-later`.
 
-La lettura A è, a mio giudizio, la più forte, ma è un'interpretazione. Non ho
-trovato una fonte esterna autorevole sul caso esatto (la documentazione Fedora
-ha rifiutato l'accesso automatico; la FAQ della GPLv2 non tratta la versione
-omessa).
+Reading A is, in my judgement, the stronger one, but it is an interpretation. I
+found no authoritative external source on the exact case (the Fedora
+documentation refused automated access; the GPLv2 FAQ does not deal with an
+omitted version).
 
-Con la lettura B un port derivato dal motore dovrebbe essere GPL-2.0-only,
-contro il requisito "codice nuovo GPLv3".
+Under reading B a port derived from the engine would have to be GPL-2.0-only,
+against the requirement "new code GPLv3".
 
-L'AI non ha una licenza separata: è parte di `scopa.inf`. Riscriverla in
-JavaScript seguendo il sorgente è un'opera derivata.
+The AI has no separate licence: it is part of `scopa.inf`. Rewriting it in
+JavaScript by following the source is a derivative work.
 
-## Inventario dei componenti
+## Component inventory
 
-| Componente | Contenuto | Licenza dichiarata | Uso nel port | Rischio |
+| Component | Content | Declared licence | Use in the port | Risk |
 |---|---|---|---|---|
-| `source/scopa.inf` | regole, AI, interfaccia | GPL senza versione | derivato come GPLv3 (dopo D1) | medio fino a D1 |
-| `source/milcards.h` | mazzo milanese a righe compresse | sorgente GPL; disegni di pubblico dominio "as far as I'm concerned" | sì | basso |
-| `scopa.z6` | binario | come il sorgente | solo riferimento | nessuno |
-| `scopa.blb` Pict 100–140 | napoletano, 52×84 | pubblico dominio (autore e Commons) | sì, meglio dalla scansione Commons | medio: il marchio PD è dichiarato da chi ha caricato, il produttore del mazzo non è identificato |
-| `scopa.blb` Pict 300–340 | siciliano, 52×84 | GFDL secondo l'autore | non riusare le immagini del Blorb; ritagliare di nuovo da Commons in CC BY-SA | medio: diritti sul disegno del mazzo stampato ignoti |
-| dorso (Pict 100, 300) | motivo geometrico | non dichiarata a parte | ridisegnare | basso |
-| testi (Help, Credits, messaggi) | inglese | GPL con il sorgente | riscrivere in italiano e inglese, mantenendo i crediti | basso |
-| `README` | documentazione | non dichiarata a parte | solo riferimento | basso |
-| `COPYING` | GPLv2 | testo FSF, copia libera | riferimento | nessuno |
-| `fdl.txt` | GFDL 1.3 | testo FSF, copia libera | riferimento | nessuno |
+| `source/scopa.inf` | rules, AI, interface | GPL without version | derived as GPLv3 (after D1) | medium until D1 |
+| `source/milcards.h` | Milanese deck in compressed rows | GPL source; drawings public domain "as far as I'm concerned" | yes | low |
+| `scopa.z6` | binary | as the source | reference only | none |
+| `scopa.blb` Pict 100–140 | Neapolitan, 52×84 | public domain (author and Commons) | yes, better from the Commons scan | medium: the PD mark is declared by the uploader, the maker of the deck is not identified |
+| `scopa.blb` Pict 300–340 | Sicilian, 52×84 | GFDL according to the author | do not reuse the Blorb images; crop again from Commons under CC BY-SA | medium: rights on the design of the printed deck unknown |
+| card back (Pict 100, 300) | geometric pattern | not declared separately | redraw | low |
+| texts (Help, Credits, messages) | English | GPL with the source | rewrite in Italian and English, keeping the credits | low |
+| `README` | documentation | not declared separately | reference only | low |
+| `COPYING` | GPLv2 | FSF text, free to copy | reference | none |
+| `fdl.txt` | GFDL 1.3 | FSF text, free to copy | reference | none |
 
-## Grafica e GPLv3
+## Graphics and GPLv3
 
-- La GFDL non è compatibile con la GPL. I file di Commons offrono però anche
-  CC BY-SA 3.0: si sceglie quella, si attribuisce a Matsoftware e le immagini
-  restano sotto la loro licenza, separate dal codice. La versione rielaborata
-  da Cumani è dichiarata solo GFDL, per questo va rifatta dagli originali.
-- Nel repository restano comunque, in `reference/`, i file come distribuiti,
-  con `fdl.txt` e `COPYING` accanto.
+- The GFDL is not compatible with the GPL. The Commons files, however, also offer
+  CC BY-SA 3.0: that one is chosen, attribution goes to Matsoftware and the images
+  stay under their licence, separate from the code. The version reworked by Cumani
+  is declared GFDL only, so it must be redone from the originals.
+- The repository still holds, in `reference/`, the files as distributed, with
+  `fdl.txt` and `COPYING` beside them.
 
-## Mazzi alternativi
+## Alternative decks
 
-- **BriscoLab**: i mazzi bitmap non sono dichiarati CC0 (vedi il report). Non
-  usarli senza una verifica propria.
-- **Klondike** (`letele/playing-cards`, `SONDLecT/woodcut-cards`): CC0 secondo
-  il suo `THIRD_PARTY_NOTICES.md`; semi francesi, con J, Q, K che corrispondono
-  a 8, 9, 10 del mazzo milanese originale. Buon ripiego.
+- **BriscoLab**: the bitmap decks are not declared CC0 (see the report). Do not
+  use them without a check of one's own.
+- **Klondike** (`letele/playing-cards`, `SONDLecT/woodcut-cards`): CC0 according
+  to its `THIRD_PARTY_NOTICES.md`; French suits, with J, Q, K matching 8, 9, 10
+  of the original Milanese deck. A good fallback.

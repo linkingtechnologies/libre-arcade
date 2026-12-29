@@ -1,124 +1,121 @@
-# M0: Scopa di Aldo Cumani (2011), audit di recupero
+# M0: Aldo Cumani's Scopa (2011), recovery audit
 
-Data dell'audit: 2026-12-28. Nessun gioco implementato, nulla pubblicato.
+Audit date: 2026-12-28. No game implemented, nothing published.
 
-## Verdetto: GO
+## Verdict: GO
 
-**Aggiornamento 2026-12-28.** Il proprietario ha accettato la lettura A della
-licenza (D1), ha autorizzato M1 e ha deciso di mantenere GoatCounter (D4). Il
-verdetto passa da HOLD a GO; il testo che segue resta com'era al momento
-dell'audit.
+**Update 2026-12-28.** The owner accepted reading A of the licence (D1),
+authorised M1 and decided to keep GoatCounter (D4). The verdict moves from HOLD to
+GO; the text that follows stands as it was at the time of the audit.
 
-### Verdetto dell'audit: HOLD
+### Verdict of the audit: HOLD
 
-Il recupero è tecnicamente pronto e interessante. Resta un solo punto da
-decidere, sulla licenza del codice (D1). Se il proprietario accetta la lettura
-della sezione 9 della GPLv2 descritta in [LICENSE-AUDIT.md](LICENSE-AUDIT.md),
-il verdetto diventa **GO**.
+The recovery is technically ready and interesting. A single point remains to be
+decided, on the licence of the code (D1). If the owner accepts the reading of
+section 9 of the GPLv2 described in [LICENSE-AUDIT.md](LICENSE-AUDIT.md), the
+verdict becomes **GO**.
 
-Perché non GO subito: l'autore scrive "GNU General Public License (GPL - see
-the file COPYING for details)" senza numero di versione, i sorgenti non hanno
-intestazioni di licenza e COPYING è la GPLv2. La sezione 9 consente di scegliere
-qualsiasi versione quando il programma non ne indica una; si può però
-sostenere che il rimando a COPYING indichi la 2. Inoltre `AGENTS.md` della
-collezione dice che un COPYING GPL-2.0 senza "or later" esplicito resta
-GPL-2.0-only.
+Why not GO at once: the author writes "GNU General Public License (GPL - see the
+file COPYING for details)" without a version number, the sources have no licence
+headers and COPYING is the GPLv2. Section 9 allows choosing any version when the
+program states none; one can however argue that the reference to COPYING points to
+version 2. Besides, the collection's `AGENTS.md` says that a GPL-2.0 COPYING
+without an explicit "or later" stays GPL-2.0-only.
 
-| Criterio per il GO | Esito |
+| Criterion for GO | Outcome |
 |---|---|
-| Sorgenti disponibili e completi | Sì, ricompilati (5 byte di differenza: il numero di serie) |
-| Licenze compatibili con GPLv3 | **Da decidere** (codice); grafica risolvibile |
-| Interesse archeologico | Sì: Z-machine V6 grafica e un'AI con anomalie documentabili |
-| Giocabilità dell'originale | Sì, con una patch di prova su Frotz 2.54 |
-| Nessun port HTML5/JS nativo | Nessuno trovato (ricerca non esaustiva) |
+| Sources available and complete | Yes, rebuilt (5 bytes of difference: the serial number) |
+| Licences compatible with GPLv3 | **To be decided** (code); graphics solvable |
+| Archaeological interest | Yes: graphical Z-machine V6 and an AI with anomalies that can be documented |
+| Playability of the original | Yes, with a test patch on Frotz 2.54 |
+| No native HTML5/JS port | None found (search not exhaustive) |
 
-## Fatti verificati
+## Verified facts
 
-**Distribuzione e storia**
-- `scopa_z6.zip` da IF Archive: 259219 byte, SHA-256 `e31c2d72…9fd8ac`
-  (tutti gli hash in [../reference/SHA256SUMS](../reference/SHA256SUMS)).
-- Release 1, serial 110321; pubblicazione 21 marzo 2011 (IF Archive, IFWiki).
-- Un solo autore, Aldo Cumani. Nel README la data è febbraio 2011.
+**Distribution and history**
+- `scopa_z6.zip` from the IF Archive: 259219 bytes, SHA-256 `e31c2d72…9fd8ac`
+  (all the hashes in [../reference/SHA256SUMS](../reference/SHA256SUMS)).
+- Release 1, serial 110321; published on 21 March 2011 (IF Archive, IFWiki).
+- A single author, Aldo Cumani. The date in the README is February 2011.
 
-**Sorgenti**
-- `scopa.inf` e `milcards.h` bastano: non includono la libreria Inform.
-- Inform 6.31 (la versione indicata nell'header del binario) produce 101376
-  byte identici a `scopa.z6` tranne 5 byte del numero di serie (data di
-  compilazione). Inform 6.41 compila senza avvisi ma genera codice diverso.
+**Sources**
+- `scopa.inf` and `milcards.h` are enough: they do not include the Inform library.
+- Inform 6.31 (the version stated in the binary's header) produces 101376 bytes
+  identical to `scopa.z6` except for 5 bytes of the serial number (compilation
+  date). Inform 6.41 compiles without warnings but generates different code.
 
-**Esecuzione** (dettagli sotto)
-- Il binario originale **si ferma con "Illegal opcode"** in Frotz SDL 2.54 al
-  primo pulsante disegnato; togliendo le due chiamate `EXT:29` si gioca.
+**Execution** (details below)
+- The original binary **stops with "Illegal opcode"** in Frotz SDL 2.54 at the
+  first button drawn; with the two `EXT:29` calls removed it plays.
 
-**AI**: deterministica, a un solo turno, più ricerca completa nell'ultima
-smazzata. Tre anomalie, dettagliate in
-[ORIGINAL-AI-ANALYSIS.md](ORIGINAL-AI-ANALYSIS.md).
+**AI**: deterministic, one turn deep, plus a full search in the last deal. Three
+anomalies, detailed in [ORIGINAL-AI-ANALYSIS.md](ORIGINAL-AI-ANALYSIS.md).
 
-## Test effettivamente eseguiti
+## Tests actually run
 
-Interprete: `sfrotz` 2.54 (Debian) in WSL, driver video `dummy`, clic simulati.
+Interpreter: `sfrotz` 2.54 (Debian) in WSL, `dummy` video driver, simulated
+clicks.
 
-| Verifica | Esito | Come |
+| Check | Outcome | How |
 |---|---|---|
-| Avvio dell'originale non modificato | Errore "Illegal opcode" | fotogramma |
-| Avvio della copia di prova | Menu e tavolo corretti | fotogrammi |
-| Partita completa contro il computer | 13 a 1 per il computer, "I WIN!!!", ritorno al menu | clic automatici sempre sulle carte della mano |
-| Riepiloghi di mano | Punti coerenti con i conteggi mostrati nei fotogrammi controllati | lettura visiva |
-| Mazzi francese, napoletano, siciliano | Tutti disegnati | fotogrammi |
-| Penalità di scopa, parità, spareggi | Confermati | routine originali in un banco di prova ([evidence/oracle.txt](evidence/oracle.txt)) |
+| Start of the unmodified original | "Illegal opcode" error | frame |
+| Start of the test copy | Menu and table correct | frames |
+| Complete game against the computer | 13 to 1 for the computer, "I WIN!!!", back to the menu | automatic clicks always on the cards in hand |
+| Hand summaries | Points consistent with the counts shown in the frames checked | visual reading |
+| French, Neapolitan, Sicilian decks | All drawn | frames |
+| Scopa penalty, parity, tie-breaks | Confirmed | original routines in a test bench ([evidence/oracle.txt](evidence/oracle.txt)) |
 
-**Non verificati in esecuzione**: che ogni presa rispetti le regole (letto nel
-sorgente, non controllato mossa per mossa), la scelta fra più combinazioni, il
-pareggio a 11 o più, la primiera con un seme mancante, ESC e "abort", le
-schermate Help e Credits, la vittoria del giocatore umano, altri interpreti
-(Windows Frotz, Bocfel).
+**Not verified in execution**: that every capture follows the rules (read in the
+source, not checked move by move), the choice among several combinations, a tie at
+11 or more, the primiera with a suit missing, ESC and "abort", the Help and
+Credits screens, a win by the human player, other interpreters (Windows Frotz,
+Bocfel).
 
-## Porting esistenti
+## Existing ports
 
-- Nessun port HTML5/JavaScript del gioco di Cumani trovato con ricerche web.
-- L'originale gira in interpreti V6 (Frotz). Il supporto grafico V6 negli
-  interpreti web risulta parziale o assente
-  ([Bocfel](https://cspiegel.github.io/bocfel/v6.html)); non provato.
-- Esistono molte Scope online e almeno alcune in JavaScript
+- No HTML5/JavaScript port of Cumani's game found with web searches.
+- The original runs in V6 interpreters (Frotz). V6 graphics support in web
+  interpreters appears to be partial or absent
+  ([Bocfel](https://cspiegel.github.io/bocfel/v6.html)); not tried.
+- There are many online Scopas and at least a few in JavaScript
   ([OMerkel/Scopa](https://github.com/OMerkel/Scopa),
-  [scopa.nongnu.org](https://scopa.nongnu.org)): dai risultati di ricerca non
-  risultano derivate da questo gioco. Il codice non è stato confrontato.
+  [scopa.nongnu.org](https://scopa.nongnu.org)): from the search results they do
+  not appear to derive from this game. The code was not compared.
 
-## Abbandono
+## Abandonment
 
-**Inattività, non abbandono dichiarato.** Non è stata trovata nessuna versione
-successiva, nessun repository, fork o manutenzione di Scopa, e nessuna
-dichiarazione dell'autore. IF Archive ospita di suo anche Zen Speaks! (1999) e
-Mysterious Adventures in Z6 (gennaio 2011); l'autore ha inoltre scritto
-`sfrotz`, poi confluito in Frotz (da ricerca web, date non concordi). La
-ricerca non è esaustiva.
+**Inactivity, not declared abandonment.** No later version, no repository, fork or
+maintenance of Scopa was found, and no statement by the author. The IF Archive
+also hosts, by the same author, Zen Speaks! (1999) and Mysterious Adventures in Z6
+(January 2011); the author also wrote `sfrotz`, later merged into Frotz (from web
+search, dates do not agree). The search is not exhaustive.
 
-## Ipotesi (non provate)
+## Hypotheses (not proven)
 
-- L'errore `EXT:29` dipende dall'interprete (Frotz attuale), non dal gioco: lo
-  `sfrotz` dell'autore probabilmente gestiva l'opcode.
-- Le tre anomalie dell'AI sono sviste e non scelte di progetto.
-- Il serial 110321 indica che `scopa.z6` corrisponde al `scopa.inf` distribuito
-  (la ricompilazione lo conferma a meno dei 5 byte).
+- The `EXT:29` error depends on the interpreter (current Frotz), not on the game:
+  the author's `sfrotz` probably handled the opcode.
+- The three anomalies of the AI are oversights and not design choices.
+- Serial 110321 indicates that `scopa.z6` matches the distributed `scopa.inf` (the
+  rebuild confirms it except for the 5 bytes).
 
-## Decisioni per il proprietario
+## Decisions for the owner
 
-| | Domanda | Proposta |
+| | Question | Proposal |
 |---|---|---|
-| D1 | Accettare la GPL "qualsiasi versione" (sezione 9) e quindi GPLv3? | Sì, documentandolo in PROVENANCE. In alternativa, chiedere conferma all'autore (indirizzo nel README; non contattato) |
-| D2 | Riprodurre le anomalie dell'AI? | Sì nel giocatore fedele; eventuale variante corretta separata, più avanti |
-| D3 | Quali mazzi nella release? | Milanese (vettorializzato da `milcards.h`) più napoletano; siciliano rifatto dagli originali Commons in CC BY-SA |
-| D4 | Contatore GoatCounter? | Il brief dice nessun tracking, `AGENTS.md` lo richiede in ogni gioco: senza indicazioni seguo il brief |
+| D1 | Accept the GPL "any version" (section 9) and therefore GPLv3? | Yes, documenting it in PROVENANCE. Alternatively, ask the author for confirmation (address in the README; not contacted) |
+| D2 | Reproduce the AI's anomalies? | Yes in the faithful player; a separate corrected variant, if any, later |
+| D3 | Which decks in the release? | Milanese (vectorised from `milcards.h`) plus Neapolitan; Sicilian redone from the Commons originals under CC BY-SA |
+| D4 | GoatCounter counter? | The brief says no tracking, `AGENTS.md` requires it in every game: without instructions I follow the brief |
 
-## Altri avvisi
+## Other warnings
 
-- **La premessa sui mazzi CC0 di BriscoLab non regge.** I mazzi bitmap in
-  `briscola/public/assets/decks` non sono dichiarati CC0: il loro `NOTICE.txt`
-  chiede una verifica prima della ridistribuzione e
-  `THIRD_PARTY_NOTICES.md` dice che la grafica regionale non è inclusa, mentre
-  lo è. Mazzi CC0 dichiarati si trovano in `klondike/` (semi francesi).
-- Il brief chiede `docs/` e `reference/`: ho usato quelli dentro `scopa/`,
-  anche se gli altri giochi usano `specs/` e `reference/<nome>/`.
+- **The premise about BriscoLab's CC0 decks does not hold.** The bitmap decks in
+  `briscola/public/assets/decks` are not declared CC0: their `NOTICE.txt` asks for
+  a check before redistribution and `THIRD_PARTY_NOTICES.md` says the regional
+  graphics are not included, while they are. Decks declared CC0 are found in
+  `klondike/` (French suits).
+- The brief asks for `docs/` and `reference/`: I used those inside `scopa/`, even
+  though the other games use `specs/` and `reference/<name>/`.
 
-Stima e tappe: [PORTING-ROADMAP.md](PORTING-ROADMAP.md). M1 non inizia senza
-autorizzazione.
+Estimate and stages: [PORTING-ROADMAP.md](PORTING-ROADMAP.md). M1 does not start
+without authorisation.

@@ -15,7 +15,7 @@ HTML5 port of **Scopa**, the Italian card game that Aldo Cumani wrote in 2011 in
 ## What is preserved
 
 - **The rules** of the original program, including dealing again when three or four kings open the table and asking whether to go on after a tie at 11 or more.
-- **The computer player**, with its habits and its mistakes: the odd/even counting that never updates, and the fear of a scopa that no unseen card can make. See [`docs/ORIGINAL-AI-ANALYSIS.md`](docs/ORIGINAL-AI-ANALYSIS.md) (in Italian).
+- **The computer player**, with its habits and its mistakes: the odd/even counting that never updates, and the fear of a scopa that no unseen card can make. See [`docs/ORIGINAL-AI-ANALYSIS.md`](docs/ORIGINAL-AI-ANALYSIS.md) (in English).
 - **The Milanese cards** that Cumani drew, pixel for pixel.
 - **The table layout**: where the piles, the deck and the cards lie, and the round summary.
 

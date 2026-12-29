@@ -1,59 +1,59 @@
-# Architettura dell'originale
+# Architecture of the original
 
-Inform 6, Z-machine versione 6, senza libreria standard. `scopa.inf` ha 1859
-righe; `milcards.h` contiene le carte milanesi.
+Inform 6, Z-machine version 6, without the standard library. `scopa.inf` has 1859
+lines; `milcards.h` contains the Milanese cards.
 
-## Dati
+## Data
 
-| Struttura | Significato |
+| Structure | Meaning |
 |---|---|
-| carta | intero 1–40: seme = (c−1)/10 (0 coppe, 1 denari, 2 spade, 3 bastoni, come nei disegni di tutti i mazzi; le sigle di debug `pcard` invertono gli ultimi due), valore = (c−1)%10+1; 0 = vuoto; settebello = 17 |
-| pila | byte 0 = numero di carte, poi le carte |
-| `deck[41]`, `table[13]` | mazzo e tavolo |
-| `player0[50]`, `player1[50]` | prese (0–40), mano (41–44), scope (45), denari (46), settebello (47), primiera (48), totale (49); 0 = umano |
-| `moves` (256 × 16) | pila di mosse: carta, numero di prese, carte prese |
-| `dis_hand0/1`, `dis_table` | posizioni a schermo, stabili quando una carta esce |
+| card | integer 1–40: suit = (c−1)/10 (0 coppe, 1 denari, 2 spade, 3 bastoni, as in the drawings of every deck; the `pcard` debug abbreviations swap the last two), value = (c−1)%10+1; 0 = empty; settebello = 17 |
+| pile | byte 0 = number of cards, then the cards |
+| `deck[41]`, `table[13]` | deck and table |
+| `player0[50]`, `player1[50]` | captures (0–40), hand (41–44), scope (45), denari (46), settebello (47), primiera (48), total (49); 0 = human |
+| `moves` (256 × 16) | stack of moves: card, number of captures, captured cards |
+| `dis_hand0/1`, `dis_table` | screen positions, stable when a card leaves |
 
-## Flusso
+## Flow
 
-`Main` → `menu` → `Game` → `Hand` (mescola, 4 carte al tavolo, 6 smazzate di 3+3)
-→ `play` → `computermove` o scelta umana → `makemove` → `result`.
+`Main` → `menu` → `Game` → `Hand` (shuffle, 4 cards to the table, 6 deals of 3+3)
+→ `play` → `computermove` or human choice → `makemove` → `result`.
 
-## Regole come implementate
+## Rules as implemented
 
-| Regola | Dettaglio |
+| Rule | Detail |
 |---|---|
-| Mescolamento (105–118) | Fisher–Yates con `random` della Z-machine; **rimescola se fra le 4 carte del tavolo ci sono 3 o 4 re** (non è nel README) |
-| Chi inizia | l'umano nella prima mano, poi si alterna |
-| Presa | singola obbligatoria sulle combinazioni; combinazione a scelta del giocatore |
-| Scopa | tavolo svuotato, mai con l'ultima carta della mano; la carta resta scoperta sotto il mazzetto |
-| Fine mano | il resto del tavolo va a chi ha preso per ultimo |
-| Punti | scope, carte (>20), denari (>5), settebello, primiera; primiera 0 se manca un seme; parità senza punto |
-| Fine partita | almeno 11: vince chi è avanti e si torna al menu; in parità chiede "Do you wish to go on? (ESC = no)" (il README dice che si continua) |
+| Shuffle (105–118) | Fisher–Yates with the Z-machine's `random`; **reshuffles if there are 3 or 4 kings among the 4 table cards** (not in the README) |
+| Who starts | the human in the first hand, then alternating |
+| Capture | a single card is compulsory over combinations; the combination is the player's choice |
+| Scopa | table emptied, never with the last card of the hand; the card stays face up under the pile |
+| End of hand | what is left on the table goes to whoever captured last |
+| Points | scope, cards (>20), denari (>5), settebello, primiera; primiera 0 if a suit is missing; a tie gives no point |
+| End of game | at least 11: whoever is ahead wins and the game returns to the menu; on a tie it asks "Do you wish to go on? (ESC = no)" (the README says play goes on) |
 
-`lasttocap` (ultimo che ha preso) non è azzerato fra le mani: conterebbe solo
-in una mano senza prese, di fatto impossibile.
+`lasttocap` (who captured last) is not reset between hands: it would matter only
+in a hand with no captures, practically impossible.
 
-## Interfaccia
+## Interface
 
-Finestre V6, `@draw_picture` da Blorb, mazzo milanese disegnato a rettangoli
-(`HardPic`), mouse via `@read_mouse`, 640×480. Un clic sulla stessa carta scorre
-le combinazioni; OK conferma e accetta la mossa del computer. ESC due volte o
-"abort" riavviano. Tasto nascosto (codice 134): salta le conferme.
+V6 windows, `@draw_picture` from Blorb, Milanese deck drawn with rectangles
+(`HardPic`), mouse through `@read_mouse`, 640×480. A click on the same card steps
+through the combinations; OK confirms and accepts the computer's move. ESC twice
+or "abort" restart. Hidden key (code 134): skips the confirmations.
 
-## Algoritmico o di piattaforma
+## Algorithmic or platform
 
-| Da portare fedelmente | Da sostituire |
+| To be ported faithfully | To be replaced |
 |---|---|
-| codifica e ordine delle pile, `generate_moves`, `makemove`/`unmakemove`, `evaluate`, `evaltree`, `primescore`, `result`, mescolamento con la regola dei re | finestre, colori, pulsanti, mouse, Blorb, `HardPic`, `memmove`, output di testo nella finestra nascosta |
+| encoding and order of the piles, `generate_moves`, `makemove`/`unmakemove`, `evaluate`, `evaltree`, `primescore`, `result`, shuffle with the kings rule | windows, colours, buttons, mouse, Blorb, `HardPic`, `memmove`, text output in the hidden window |
 
-## Dipendenze di piattaforma
+## Platform dependencies
 
-- Compilatore: Inform 6 (originale 6.31).
-- Interprete: V6 con grafica; per i colori usa `EXT:13` e `EXT:29`
-  (Standard 1.1). Frotz SDL 2.54 si ferma su quest'ultimo.
-- Aritmetica a 16 bit con segno (conta per la probabilità dell'AI).
-- Generatore casuale dell'interprete: le sequenze originali non si riproducono
-  nel browser; per i test si inietta il mazzo.
-- Stato da salvare: mazzo, tavolo, due giocatori, `ply`, `lasttocap`. Il gioco
-  non ha salvataggio.
+- Compiler: Inform 6 (originally 6.31).
+- Interpreter: V6 with graphics; for colours it uses `EXT:13` and `EXT:29`
+  (Standard 1.1). Frotz SDL 2.54 stops on the latter.
+- Signed 16-bit arithmetic (it matters for the AI's probability).
+- The interpreter's random generator: the original sequences cannot be reproduced
+  in the browser; for tests the deck is injected.
+- State to save: deck, table, two players, `ply`, `lasttocap`. The game has no
+  save.
