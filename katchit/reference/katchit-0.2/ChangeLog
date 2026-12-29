@@ -1,0 +1,11 @@
+0.2 :2 april 1999
+-----------------
+Still no sound.
+Uses standard configuration files :
+just type './configure && make' to compile
+and 'make install' as root for installation.
+
+0.1 : 2 march 1999
+------------------
+Full featured version without sound.
+Uses non standard configuration

@@ -1,0 +1,5 @@
+#!/bin/sh
+PATH="$PATH:../"
+rm -f *.tga *.png *.ppm *.pbm
+x-povray $1.ini +UA -I$1.pov -O$1.png -display 0:0
+   

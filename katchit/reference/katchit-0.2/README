@@ -1,0 +1,32 @@
+/====================================/
+/                                    /
+/         K A T C H I T              /
+/                                    /
+/====================================/
+
+
+1. AUTHOR
+   ------
+
+Pascal GEORGES (p_george@club-internet.fr)
+
+2. THE GAME
+   --------
+
+The goal is to reach the penguin, avoiding the enemies spinning
+around.
+To move, use the keypad :
+        7 : to go up and left
+        2 : go down
+and so on.
+
+To put some land, water or a mine :
+        + or <SPACE> : toggle the target
+        use keypad to designate a place
+        use 0 or <insert> to put something
+        + or <SPACE> : toggle the target again (necessary to move again)
+
+3. SPECIAL THANKS
+    -------------
+Tests : François GEORGES
+

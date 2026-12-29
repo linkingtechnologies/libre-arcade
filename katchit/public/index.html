@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10201c">
+<title>Katchit — Libre Arcade</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="btn" href="../../index.html">Libre Arcade</a>
+  <h1>Katchit</h1>
+  <div class="tools">
+    <button class="btn" type="button" id="new" data-t="newGame">New game</button>
+    <button class="btn" type="button" id="options" data-t="options">Options</button>
+    <button class="btn" type="button" id="help" data-t="help">Help</button>
+    <button class="btn" type="button" id="sound" aria-pressed="true">🔊</button>
+    <button class="btn" type="button" id="lang">IT</button>
+  </div>
+</header>
+<main>
+  <div id="stage"><canvas id="board" width="480" height="416" tabindex="0" aria-label="Katchit"></canvas></div>
+  <div id="controls">
+    <div id="pad" aria-label="Move">
+      <button type="button" data-key="7">↖</button><button type="button" data-key="8">↑</button><button type="button" data-key="9">↗</button>
+      <button type="button" data-key="4">←</button><span></span><button type="button" data-key="6">→</button>
+      <button type="button" data-key="1">↙</button><button type="button" data-key="2">↓</button><button type="button" data-key="3">↘</button>
+    </div>
+    <div id="actions">
+      <button class="btn" type="button" data-key="target" data-t="target">Target</button>
+      <button class="btn" type="button" data-key="action"></button>
+      <button class="btn" type="button" data-key="do" data-t="act">Act</button>
+    </div>
+  </div>
+</main>
+<p id="status" class="sr-only" role="status"></p>
+
+<dialog id="message"><p></p><form method="dialog"><button class="btn" value="new" id="again" data-t="newGame" hidden>New game</button> <button class="btn" autofocus>OK</button></form></dialog>
+
+<dialog id="optionsPanel">
+  <h2 data-t="options">Options</h2>
+  <label><span data-t="difficulty">Difficulty</span><select id="difficulty"></select></label>
+  <label><span data-t="viewSize">View size</span><select id="view"></select></label>
+  <label><span data-t="boardSize">Board size</span><select id="size"></select></label>
+  <label><span data-t="animation">Animation</span><select id="speed"></select></label>
+  <p data-t="restarts">The first three start the level again.</p>
+  <form method="dialog"><button class="btn">OK</button></form>
+</dialog>
+
+<dialog id="helpPanel">
+  <h2 data-t="help">Help</h2>
+  <div id="helpText"></div>
+  <p data-t="about"></p>
+  <p><a href="CREDITS.md" data-t="credits">Credits</a> · <a href="LICENSE" data-t="licence">Licence</a></p>
+  <form method="dialog"><button class="btn">OK</button></form>
+</dialog>
+
+<script type="module" src="app.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

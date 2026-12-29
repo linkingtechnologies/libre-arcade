@@ -1,0 +1,21 @@
+Begin3
+Title:          Katchit 
+Version:        0.2
+Entered-date:   
+Description:    A KDE game using the QwSpriteField library.
+                The goal is to reach a penguin without being
+                caught by ennemies (more or less clever).
+                The player and the enemies play turn to turn
+                and there is no time limit : this is a kind of
+                reflexion / strategy game. The player may get
+                bonus that gives him special powers.
+                Sorry, no sound yet.
+Keywords:       KDE, X11, Qt, Game
+Author:         Pascal Georges <p_george@club-internet.fr> 
+Maintained-by:  Pascal Georges <p_george@club-internet.fr> 
+Primary-site:   http://perso.club-internet.fr/p_george  	        
+Home-page:      http://perso.club-internet.fr/p_george
+Original-site:  
+Platform:       Linux and other Unices, needs Qt and the KDE libs
+Copying-policy: GNU Public License
+End

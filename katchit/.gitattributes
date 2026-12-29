@@ -1,0 +1,4 @@
+reference/** -text
+LICENSE -text
+public/LICENSE -text
+test/fixtures/** text eol=lf

@@ -1,0 +1,23 @@
+{
+  "name": "katchit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Katchit (Pascal Georges, KDE, 1999): a turn-based chase for the penguin, ported to the browser and checked against the original rules.",
+  "engines": { "node": ">=20.15" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 8101",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs game 8101",
+    "art": "node tools/convert-art.mjs",
+    "test": "node --test test/*.test.js",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "eslint": "9.39.4",
+    "globals": "14.0.0"
+  },
+  "license": "GPL-2.0-or-later"
+}

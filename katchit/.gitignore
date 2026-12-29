@@ -1,0 +1,5 @@
+node_modules/
+/game/
+.claude/
+.DS_Store
+Thumbs.db
