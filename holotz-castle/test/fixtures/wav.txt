@@ -1,0 +1,11 @@
+HCBeginLevel.wav 22050 1 66368 d7a9e1c8
+HCCredits_Slow.wav 22050 1 2910920 3f63c03d
+HCCredits.wav 22050 1 1455704 27c83d16
+HCEndLevel.wav 22050 1 110288 a51de36b
+HCExitUnlocked.wav 22050 1 88328 ddeb7c0f
+HCGameOver.wav 22050 1 349408 197eef27
+HCMainTitle_Fast.wav 22050 1 705160 35169345
+HCMainTitle_Slow.wav 22050 1 2291160 983a4071
+HCMainTitle_UltraSlow.wav 22050 1 2355088 69cd43e5
+HCMainTitle.wav 22050 1 2822592 6e8f1403
+HCObjectAcquired.wav 22050 2 93696 c2c53150

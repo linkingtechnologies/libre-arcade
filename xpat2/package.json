@@ -1,6 +1,6 @@
 {
   "name": "xpat2",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "XPat2 (Heiko Eißfeldt e Michael Bischoff, 1993-2000): 16 solitari di carte, portati nel browser e confrontati con l'originale.",

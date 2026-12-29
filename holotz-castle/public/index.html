@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holotz's Castle</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000; color: #ddd; font: 14px system-ui, sans-serif; }
+    body { display: flex; flex-direction: column; align-items: center; }
+    header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center; padding: 6px; min-height: 28px; }
+    a { color: #9cf; }
+    button { font: inherit; }
+    main { position: relative; flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; container-type: size; }
+    /* The original 640x480 picture. main.mjs enlarges it by whole multiples; this fills spaces smaller than that. */
+    canvas { width: min(100cqw, 100cqh * 4 / 3); aspect-ratio: 4 / 3; image-rendering: pixelated; }
+    #message { position: absolute; bottom: 8%; background: #000c; border: 1px solid #567; padding: 8px 16px; }
+    #help { position: absolute; inset: 0; overflow: auto; background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px; text-align: center; }
+    #help[hidden], #message[hidden] { display: none; }
+    dt { color: #fc6; } dd { margin: 0 0 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../../index.html">Libre Arcade</a>
+    <strong>Holotz's Castle</strong>
+    <button id="open-help" type="button">How to play</button>
+  </header>
+  <main>
+    <canvas id="screen" width="640" height="480"></canvas>
+    <div id="message" role="status">Loading…</div>
+    <section id="help" hidden>
+      <h2>How to play</h2>
+      <p>Collect every object before the time runs out, then walk into the sparkling door.</p>
+      <p>In the menu: arrows choose, Enter opens, Esc goes back.</p>
+      <dl>
+        <dt>Left and right arrows</dt><dd>walk</dd>
+        <dt>Up and down arrows</dt><dd>climb ladders, slide down bars</dd>
+        <dt>Space</dt><dd>jump; in a story scene, hurry the balloon on</dd>
+        <dt>Enter</dt><dd>skip a story scene</dd>
+        <dt>P</dt><dd>pause</dd>
+        <dt>F1</dt><dd>the original's own help</dd>
+        <dt>Esc</dt><dd>back to the menu</dd>
+      </dl>
+      <p>Sound can be turned off in the game's menu, under Options.</p>
+      <p>Original game by Juan Carlos Seijo Pérez, GPL. Extra levels by Milan Babuškov.</p>
+      <button id="close-help" type="button">Back to the game</button>
+    </section>
+  </main>
+  <script type="module" src="src/main.mjs"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

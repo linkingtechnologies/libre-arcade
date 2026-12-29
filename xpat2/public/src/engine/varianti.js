@@ -689,4 +689,5 @@ export const VARIANTI = [
   Calculation, modCanfield, Michaels, Canfield, Royal, Bakers, Oonsoo, BlueMoon,
 ];
 
-export const regolaPerNome = (nome) => VARIANTI.find((v) => v.nome === nome || v.abbrev === nome);
+// Some games have no abbreviation: an empty name must not match them.
+export const regolaPerNome = (nome) => (nome ? VARIANTI.find((v) => v.nome === nome || v.abbrev === nome) : undefined);

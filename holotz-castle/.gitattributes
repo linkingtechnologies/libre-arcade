@@ -1,0 +1,4 @@
+# Original files are kept byte for byte.
+reference/** binary
+public/data/** binary
+test/fixtures/** binary
