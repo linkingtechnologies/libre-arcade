@@ -116,6 +116,8 @@ const base = {
     shot('cover-field.png', 0, 0, 1, 1, { box: [0, 465, 1000, 535], px: true })] },
   katchit: { authors: 'Pascal Georges', year: '1999', licence: 'GPL-2.0-or-later', bg: '#000', layers: [shot('01-in-play.png', .183, .123, .817, .935)] },
   // A patch of the lost board; above it, the face of a won game.
+  kwappen: { authors: 'Jens Schulz', year: '2004', licence: `GPL-2.0-or-later; nuova grafica ${GPL3o}`, title: 'KWappen', bg: '#10142e',
+    layers: [shot('05-mobile.png', .04, .535, .945, .955)] },
   xdemineur: { authors: 'Marc Baudoin', year: '1993–1999', licence: `HPND; port ${GPL3o}`, bg: '#b3b3b3', layers: [
     shot('03-lost.png', 30 / 1322, 160 / 864, 704 / 1322, 834 / 864, { box: [160, 240, 680, 680], px: true }),
     shot('02-won.png', 620 / 1322, 40 / 864, 700 / 1322, 120 / 864, { box: [350, 430, 300, 300], px: true })] },
@@ -123,6 +125,10 @@ const base = {
   'holotz-castle': { ...nt, authors: 'Juan Carlos Seijo Pérez', year: '2004–2009', licence: 'GPL-2.0-or-later', bg: '#000', layers: [
     shot('02-title.png', .07, .035, .93, .645, { box: [80, 15, 840, 448] }),
     shot('cover-field.png', .281, .292, .719, .708, { box: [196, 480, 608, 434], px: true })] },
+  // The original title above the board of a game.
+  'twin-distress': { ...nt, authors: 'Keith Frampton', year: '2003–2004', licence: 'GPL-2.0-or-later', bg: '#000', layers: [
+    art('twin-distress/public/graphics/title_big.png', { box: [30, 30, 940, 183], px: true }),
+    shot('01-in-play.png', 197 / 800, 97 / 600, 603 / 800, 503 / 600, { box: [160, 225, 680, 680], px: true })] },
 };
 
 module.exports = { ...base, ...require('./scenes.cjs')(base) };

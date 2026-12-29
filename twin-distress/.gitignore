@@ -1,0 +1,7 @@
+node_modules/
+/game/
+.claude/
+.DS_Store
+Thumbs.db
+evidence/
+tools/pixel-output/

@@ -1,0 +1,2 @@
+# Frozen originals: keep them byte for byte (reference/SHA256SUMS), whatever core.autocrlf says.
+reference/** -text

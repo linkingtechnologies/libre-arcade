@@ -1,0 +1,16 @@
+Begin3
+Title:          kwappen -- Some description
+Version:        1.1.5
+Entered-date:   
+Description:    
+Keywords:       KDE Qt
+Author:         Jens Schulz <jschulz-lcs@t-online.de>
+Maintained-by:  Jens Schulz <jschulz-lcs@t-online.de>
+Home-page:      
+Alternate-site: 
+Primary-site:   ftp://ftp.kde.org/pub/kde/unstable/apps/utils
+                xxxxxx  kwappen-1.1.5.tar.gz
+                xxx     kwappen-1.1.5.lsm
+Platform:       Linux. Needs KDE
+Copying-policy: GPL
+End

@@ -1,0 +1,22 @@
+{
+  "name": "twin-distress",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Twin Distress 1.1.0 (Keith Frampton, 2003-2004, C/SDL), ported to the browser and checked against the original code.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 8080",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs game 8080",
+    "compare": "node tools/compare.mjs",
+    "test": "node --test test/*.test.js",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "eslint": "9.39.4",
+    "globals": "14.0.0"
+  },
+  "license": "GPL-2.0-or-later"
+}

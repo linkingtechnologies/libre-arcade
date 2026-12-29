@@ -1,0 +1,54 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; }
+body {
+  display: flex; flex-direction: column; height: 100dvh; overflow: hidden;
+  background: #000; color: #e8e8e8; font: 15px/1.4 system-ui, sans-serif;
+}
+header { display: flex; align-items: center; gap: 12px; padding: 4px 10px; flex: none; }
+header h1 { font-size: 16px; margin: 0; flex: 1; text-align: center; }
+a { color: #7fd6ff; }
+button, select, input {
+  font: inherit; color: #e8e8e8; background: #222; border: 1px solid #555; border-radius: 4px; padding: 3px 10px;
+}
+button { cursor: pointer; }
+nav { display: flex; gap: 6px; }
+#stage {
+  flex: 1; min-height: 0; min-width: 0; display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+#screen { display: block; touch-action: none; user-select: none; -webkit-user-select: none; image-rendering: pixelated; }
+#error { position: absolute; padding: 16px; }
+#marks { flex: none; display: flex; justify-content: center; align-items: center; gap: 14px; padding: 6px; }
+#marks button { font-size: 24px; font-weight: bold; min-width: 96px; padding: 6px; }
+#marks button[aria-pressed="true"] { background: #e8e8e8; color: #000; border-color: #fff; }
+dialog {
+  background: #111; color: inherit; border: 1px solid #0c0; border-radius: 8px;
+  max-width: min(640px, 94vw); max-height: 90dvh; padding: 16px 20px;
+}
+dialog::backdrop { background: rgb(0 0 0 / 70%); }
+dialog h2 { margin-top: 0; }
+dt { font-weight: bold; color: #6f6; }
+dd { margin: 0 0 6px; }
+.tables { display: flex; flex-wrap: wrap; gap: 20px; }
+table { border-collapse: collapse; }
+td, th { padding: 1px 8px; text-align: left; }
+caption { color: #6f6; font-weight: bold; }
+
+/* a phone held sideways: the board gets the height, L and R go to the left */
+@media (max-height: 480px) and (orientation: landscape) {
+  header { padding: 1px 8px; font-size: 13px; }
+  header h1 { visibility: hidden; }
+  header button { padding: 0 8px; }
+  #marks { position: fixed; left: 4px; bottom: 6px; flex-direction: column; gap: 8px; padding: 0; }
+  #marks button { min-width: 72px; padding: 10px; }
+  #marks span { display: none; }
+}
+
+/* narrow screens: three buttons and the link need the room of the heading */
+@media (max-width: 460px) {
+  header { gap: 6px; }
+  header a { white-space: nowrap; }
+  header h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  header nav { margin-left: auto; }
+}

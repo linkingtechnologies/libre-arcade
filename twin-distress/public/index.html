@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Twin Distress by Keith Frampton (2003-2004): remove the blocks in pairs of the same colour before the time runs out. Ported to the browser.">
+<title>Twin Distress</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="../../index.html">Libre Arcade</a>
+  <h1>Twin Distress</h1>
+  <nav>
+    <button type="button" id="language" data-text="otherLanguage">Italiano</button>
+    <button type="button" id="symbols" title="Show a shape on each colour (Y)" data-text="symbolsButton">Symbols</button>
+    <button type="button" id="help" data-text="helpButton">Help</button>
+  </nav>
+</header>
+<main id="stage">
+  <canvas id="screen" width="800" height="600" tabindex="0" role="application" aria-label="Twin Distress game screen" data-label="screen"></canvas>
+  <p id="error" hidden></p>
+</main>
+<div id="marks" role="group" aria-label="Which mouse button a tap stands for" data-label="marksGroup" hidden>
+  <button type="button" data-button="L" aria-pressed="true">L</button>
+  <span data-text="tapCounts">a tap counts as</span>
+  <button type="button" data-button="R" aria-pressed="false">R</button>
+</div>
+
+<dialog id="help-dialog" aria-labelledby="help-title help-title-it">
+  <div data-help="en" lang="en">
+  <h2 id="help-title">How to play</h2>
+  <p>Remove all the blocks before the time runs out. Two blocks go at a time and must be of the same colour. The clock starts at your first click. After a level you get a point for every tick left, and every level gives less time.</p>
+  <h3>Skill levels</h3>
+  <dl>
+    <dt>Kids</dt><dd>Any two blocks of the same colour.</dd>
+    <dt>Easy</dt><dd>A path must join them, going up, down, left or right through empty cells, also around the outside of the board. It may turn three times. Blocks side by side can always be removed.</dd>
+    <dt>Normal</dt><dd>As Easy, with at most two turns.</dd>
+    <dt>Hard</dt><dd>As Normal. A wrong move costs a point and a tick and puts two removed blocks back; with nothing removed yet it costs three points and three ticks. Clicking an empty cell while a block is selected is also a wrong move.</dd>
+    <dt>Very Hard</dt><dd>As Hard, and the colours of the remaining blocks are shuffled every 15 to 20 seconds.</dd>
+    <dt>Insane</dt><dd>As Very Hard, and every block shows L or R: remove it with the left or the right mouse button. The two blocks of a pair may carry different letters. On a touch screen, choose L or R below the board before you tap. With the keyboard, Z is left and X is right.</dd>
+  </dl>
+  <p>With <b>gravity</b> on, the blocks above a removed one fall into its place.</p>
+  <h3>Bonus</h3>
+  <p>Pairs of one colour removed one after the other give 5, 10, 15 and 25 points; finishing all five pairs of a colour puts five ticks back on the clock, and each further full colour adds 10 more points. A level without a wrong move gives 50 points, then 60, 70 and so on.</p>
+  <p>You can unselect a block by clicking it again, at no cost. Some boards cannot be finished.</p>
+  <h3>Keys</h3>
+  <p>Arrows move a cursor, Enter, Space or Z selects (left button), X selects with the right button. P pause, N new game, Q or Esc quit, B block set, C corners, Y symbols, S sound, F full screen, H help, 0 to 9 change the L and R marks of a colour on Insane.</p>
+  <h3>Credits</h3>
+  <p>Twin Distress 1.1.0, copyright 2003-2004 Keith Frampton, GNU GPL version 2 or later. <a href="CREDITS.md">Credits and licence</a>. The sounds are new and the original music is not included.</p>
+  </div>
+  <div data-help="it" lang="it" hidden>
+  <h2 id="help-title-it">Come si gioca</h2>
+  <p>Togli tutti i blocchi prima che scada il tempo. I blocchi si tolgono due alla volta e devono essere dello stesso colore. Il tempo parte al primo clic. Finito un livello ricevi un punto per ogni tacca rimasta, e ogni livello concede meno tempo.</p>
+  <h3>Difficoltà</h3>
+  <dl>
+    <dt>Bambini</dt><dd>Due blocchi qualsiasi dello stesso colore.</dd>
+    <dt>Facile</dt><dd>Deve unirli un percorso in alto, in basso, a sinistra o a destra attraverso caselle vuote, anche all'esterno della griglia. Può svoltare tre volte. Due blocchi affiancati si possono sempre togliere.</dd>
+    <dt>Normale</dt><dd>Come Facile, con al massimo due svolte.</dd>
+    <dt>Difficile</dt><dd>Come Normale. Una mossa sbagliata costa un punto e una tacca e rimette due blocchi già tolti; se non ne hai ancora tolti costa tre punti e tre tacche. Anche cliccare una casella vuota con un blocco selezionato è una mossa sbagliata.</dd>
+    <dt>Estremo</dt><dd>Come Difficile, e i colori dei blocchi rimasti si rimescolano ogni 15-20 secondi.</dd>
+    <dt>Folle</dt><dd>Come Estremo, e ogni blocco mostra L o R: va tolto col tasto sinistro o destro del mouse. I due blocchi di una coppia possono avere lettere diverse. Su schermo tattile scegli L o R sotto la griglia prima di toccare. Da tastiera Z è il sinistro e X il destro.</dd>
+  </dl>
+  <p>Con la <b>gravità</b> attiva, i blocchi sopra quello tolto scendono al suo posto.</p>
+  <h3>Bonus</h3>
+  <p>Le coppie dello stesso colore tolte una dopo l'altra danno 5, 10, 15 e 25 punti; completare tutte e cinque le coppie di un colore restituisce cinque tacche, e ogni altro colore completato aggiunge 10 punti. Un livello senza mosse sbagliate dà 50 punti, poi 60, 70 e così via.</p>
+  <p>Puoi deselezionare un blocco cliccandolo di nuovo, senza penalità. Alcune griglie non si possono finire.</p>
+  <h3>Tasti</h3>
+  <p>Le frecce muovono un cursore; Invio, Spazio o Z selezionano (tasto sinistro), X col tasto destro. P pausa, N nuova partita, Q o Esc esci, B blocchi, C angoli, Y simboli, S audio, F schermo intero, H aiuto, da 0 a 9 cambiano le lettere L e R di un colore in Folle.</p>
+  <h3>Crediti</h3>
+  <p>Twin Distress 1.1.0, copyright 2003-2004 Keith Frampton, GNU GPL versione 2 o successiva. <a href="CREDITS.md">Crediti e licenza</a>. I suoni sono nuovi e la musica originale non è inclusa.</p>
+  </div>
+  <form method="dialog"><button data-text="close">Close</button></form>
+</dialog>
+
+<dialog id="scores-dialog" aria-labelledby="scores-title">
+  <h2 id="scores-title" data-text="scoresHeading">High Scores</h2>
+  <p>
+    <label><span data-text="skillField">Skill Level</span> <select id="score-skill">
+      <option value="0">Kids</option><option value="1">Easy</option><option value="2">Normal</option>
+      <option value="3">Hard</option><option value="4">Very Hard</option><option value="5">Insane</option>
+    </select></label>
+    <label><span data-text="gravityField">Gravity</span> <select id="score-gravity"><option value="0" data-text="off">Off</option><option value="1" data-text="on">On</option></select></label>
+  </p>
+  <div class="tables">
+    <table><caption data-text="bestScores">Best Scores</caption><thead><tr><th></th><th data-text="name">Name</th><th data-text="scoreColumn">Score</th><th data-text="levelColumn">Level</th></tr></thead><tbody id="best-scores"></tbody></table>
+    <table><caption data-text="bestTimes">Best Times</caption><thead><tr><th></th><th data-text="name">Name</th><th data-text="timeColumn">Time</th></tr></thead><tbody id="best-times"></tbody></table>
+  </div>
+  <form method="dialog"><button data-text="close">Close</button></form>
+</dialog>
+
+<dialog id="name-dialog" aria-labelledby="name-title">
+  <form method="dialog">
+    <h2 id="name-title" data-text="nameHeading">Player name</h2>
+    <input id="name" maxlength="20" autocomplete="off" aria-labelledby="name-title">
+    <button data-text="ok">OK</button>
+  </form>
+</dialog>
+
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

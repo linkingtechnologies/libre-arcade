@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KWappen</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg id="defs" aria-hidden="true" width="0" height="0"></svg>
+<header>
+  <a href="../../index.html">Libre Arcade</a>
+  <h1>KWappen</h1>
+  <nav>
+    <details class="menu">
+      <summary data-text="gameMenu"></summary>
+      <div>
+        <button type="button" id="new"><span data-text="newGame"></span><kbd>N</kbd></button>
+        <button type="button" id="records"><span data-text="showRecords"></span><kbd>H</kbd></button>
+        <button type="button" id="clear"><span data-text="clearRecords"></span></button>
+      </div>
+    </details>
+    <details class="menu">
+      <summary data-text="optionsMenu"></summary>
+      <div>
+        <button type="button" id="delay" role="menuitemcheckbox"><span data-text="autoShrink"></span><span class="check">✓</span></button>
+        <button type="button" id="save"><span data-text="saveOptions"></span></button>
+        <button type="button" id="heraldry"><span data-text="heraldry"></span></button>
+        <button type="button" id="background-1"><span data-text="background1"></span><kbd>F1</kbd></button>
+        <button type="button" id="background-2"><span data-text="background2"></span><kbd>F2</kbd></button>
+      </div>
+    </details>
+    <button type="button" id="help" data-text="help"></button>
+    <button type="button" id="language" data-text="language"></button>
+  </nav>
+</header>
+<main id="stage" data-background="1">
+  <div id="play">
+    <section id="side">
+      <p id="time"></p>
+      <div id="incoming">
+        <svg class="stone computer" viewBox="0 0 72 54" role="img"><use></use></svg>
+        <p id="target"></p>
+      </div>
+      <button type="button" id="swap"></button>
+      <p id="message" aria-live="polite"></p>
+    </section>
+    <div id="board-wrap">
+      <div id="arrows" aria-hidden="true"></div>
+      <div id="board" tabindex="0" role="grid"></div>
+      <div id="rotate"></div>
+    </div>
+  </div>
+</main>
+
+<dialog id="end-dialog" aria-labelledby="end-title">
+  <h2 id="end-title"></h2>
+  <p id="end-text"></p>
+  <form method="dialog"><button data-text="ok" autofocus></button></form>
+</dialog>
+<dialog id="name-dialog" aria-labelledby="name-title">
+  <form method="dialog">
+    <h2 id="name-title"></h2>
+    <p id="name-time"></p>
+    <p><label><span data-text="enterName"></span> <input id="name" maxlength="19" autocomplete="off" autofocus></label></p>
+    <button data-text="ok"></button>
+  </form>
+</dialog>
+<dialog id="records-dialog" aria-labelledby="records-title">
+  <h2 id="records-title" data-text="recordsTitle"></h2>
+  <ol id="table"></ol>
+  <form method="dialog"><button data-text="close" autofocus></button></form>
+</dialog>
+<dialog id="clear-dialog" aria-labelledby="clear-title">
+  <h2 id="clear-title" data-text="clearQuestion"></h2>
+  <p data-text="sure"></p>
+  <form method="dialog">
+    <button value="no" data-text="no" autofocus></button>
+    <button value="yes" data-text="yes"></button>
+  </form>
+</dialog>
+<dialog id="heraldry-dialog" aria-labelledby="heraldry-title">
+  <h2 id="heraldry-title" data-text="heraldry"></h2>
+  <ul id="arms"></ul>
+  <form method="dialog"><button data-text="close" autofocus></button></form>
+</dialog>
+<dialog id="help-dialog" aria-labelledby="help-title">
+  <h2 id="help-title" data-text="helpTitle"></h2>
+  <p data-text="goal"></p>
+  <p data-text="turn"></p>
+  <p data-text="shrink"></p>
+  <p data-text="ending"></p>
+  <p data-text="controls"></p>
+  <p data-text="keys"></p>
+  <p class="credits"><span data-text="credits"></span>
+    <a href="CREDITS.md" target="_blank" data-text="creditsLink"></a> · <a href="LICENSE" target="_blank" data-text="licenceLink"></a></p>
+  <form method="dialog"><button data-text="close" autofocus></button></form>
+</dialog>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
