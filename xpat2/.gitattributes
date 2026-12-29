@@ -1,0 +1,5 @@
+# I file di reference/ e le tracce di prova restano byte per byte.
+reference/** binary
+test/fixtures/** binary
+tools/*.sh text eol=lf
+LICENSE -text

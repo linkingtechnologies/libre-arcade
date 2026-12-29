@@ -93,6 +93,9 @@ export class Partita {
     if (r.nuovaPartita) r.nuovaPartita(this);
     else if (r.newgameBits & K.SEQUENTIAL) this.distribuisciInSequenza();
     else this.distribuisci();
+    // The original reads past its arrays when the rules ask for more cards than
+    // the pack holds (Royal Cotillion with many columns): refuse them instead.
+    if (this.ind.some((v, i) => i && v < this.ind[i - 1])) throw new Error('Not enough cards for these rules.');
   }
 
   // --- accesso ai mazzetti ---------------------------------------------------
@@ -694,7 +697,8 @@ export class Partita {
   }
 
   static carica(dati) {
-    if (!dati || dati.versione !== 1 || !Array.isArray(dati.mosse)) throw new Error('Salvataggio non valido.');
+    if (!dati || dati.versione !== 1 || !Array.isArray(dati.mosse)
+      || !Number.isSafeInteger(dati.seed) || !Number.isInteger(dati.puntatore)) throw new Error('Salvataggio non valido.');
     const p = new Partita(dati.gioco, { ...dati.opzioni, seed: dati.seed });
     if (!dati.mosse.every((m) => Number.isInteger(m) && m >= 0 && m <= 0xffffffff)) {
       throw new Error('Salvataggio non valido.');

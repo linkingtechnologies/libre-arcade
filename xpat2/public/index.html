@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Libre Arcade contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XPat2: sixteen solitaires</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23175c3a'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="../../index.html">← Libre Arcade</a>
+  <h1>XPat2</h1>
+  <button type="button" id="games"><b id="name"></b> ▾</button>
+  <span class="space"></span>
+  <button type="button" id="rules" data-text="rules">Rules</button>
+  <button type="button" id="settings" data-text="settings">Settings</button>
+  <button type="button" id="language">IT</button>
+</header>
+<p class="status"><span id="stats"></span> <strong id="message" role="status"></strong></p>
+<main id="board"></main>
+<div id="won" hidden><strong data-text="won">You won!</strong> <button type="button" id="wonNew" data-text="newGame">New</button></div>
+<footer>
+  <button type="button" id="new">✚ <span data-text="newGame">New</span></button>
+  <button type="button" id="restart">⟲ <span data-text="restart">Restart</span></button>
+  <button type="button" id="undo">↶ <span data-text="undo">Undo</span></button>
+  <button type="button" id="redo">↷ <span data-text="redo">Redo</span></button>
+  <button type="button" id="hint">☼ <span data-text="hint">Hint</span></button>
+  <button type="button" id="deal">▤ <span>Deal</span></button>
+  <button type="button" id="collect">⤒ <span data-text="collect">To stacks</span></button>
+  <button type="button" id="rotateUp" data-text="up">Rotate ↑</button>
+  <button type="button" id="rotateDown" data-text="down">Rotate ↓</button>
+</footer>
+<dialog id="dialog"></dialog>
+<script type="module" src="src/ui/app.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

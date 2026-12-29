@@ -1,0 +1,8 @@
+# Gli archivi originali restano solo in locale: contengono materiale dai diritti
+# non chiari (vedi docs/license-audit.md). La copia filtrata è quella pubblicabile.
+reference/originals/
+node_modules/
+/game/
+.claude/
+.DS_Store
+Thumbs.db

@@ -65,12 +65,14 @@ test('regole personalizzate solo dove il solitario le permette', () => {
   assert.equal(new Partita('fc', { seed: 1, tmps: 6 }).regole.numtmps, 6);
   assert.throws(() => new Partita('Spider', { seed: 1, param0: 3 }));
   assert.throws(() => new Partita('Nessuno'));
+  assert.throws(() => new Partita(null));
   assert.throws(() => new Partita('Klondike', { seed: -1 }));
 });
 
 test('un salvataggio non valido viene rifiutato', () => {
   const buono = new Partita('Klondike', { seed: 1 }).salva();
   assert.throws(() => Partita.carica(null));
+  assert.throws(() => Partita.carica({ versione: 1, gioco: 'Gypsy', mosse: [5] }));
   assert.throws(() => Partita.carica({ ...buono, versione: 2 }));
   assert.throws(() => Partita.carica({ ...buono, mosse: ['x'] }));
   assert.throws(() => Partita.carica({ ...buono, puntatore: 5 }));
