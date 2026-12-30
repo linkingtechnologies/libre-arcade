@@ -15,7 +15,11 @@ const SCORES_KEY = 'twin-distress.scores';
 
 const $ = (selector) => document.querySelector(selector);
 const canvas = $('#screen');
-const context = canvas.getContext('2d');
+const screenContext = canvas.getContext('2d');
+// Everything is drawn here at a whole multiple of the layout, where the bitmap
+// fonts and sprites keep even pixels, and then scaled smoothly to the window.
+const buffer = document.createElement('canvas');
+const context = buffer.getContext('2d');
 const stage = $('#stage');
 const sound = createSound();
 
@@ -77,7 +81,10 @@ function fit() {
   canvas.style.height = `${Math.floor(layout.h * scale)}px`;
   canvas.width = Math.round(layout.w * scale * ratio);
   canvas.height = Math.round(layout.h * scale * ratio);
-  context.setTransform(canvas.width / layout.w, 0, 0, canvas.height / layout.h, 0, 0);
+  const zoom = Math.max(1, Math.ceil(canvas.width / layout.w - 0.01));
+  buffer.width = layout.w * zoom;
+  buffer.height = layout.h * zoom;
+  context.setTransform(zoom, 0, 0, zoom, 0, 0);
   context.imageSmoothingEnabled = false;
 }
 
@@ -270,6 +277,11 @@ function toggleSound() {
 function openDialog(dialog) {
   if (screen === 'play' && !game.paused && game.levelStarted) togglePause();
   dialog.showModal();
+  // showModal() focuses the first link or button, which in a long dialog is at
+  // the bottom and scrolls there: start from the top instead
+  dialog.tabIndex = -1;
+  dialog.focus();
+  dialog.scrollTop = 0;
 }
 function showHelp() {
   openDialog($('#help-dialog'));
@@ -500,6 +512,8 @@ function frame(now) {
     }
   }
   draw(now);
+  screenContext.imageSmoothingQuality = 'high';
+  screenContext.drawImage(buffer, 0, 0, canvas.width, canvas.height);
   requestAnimationFrame(frame);
 }
 
@@ -637,6 +651,21 @@ $('#symbols').addEventListener('click', () => {
   saveOptions();
 });
 $('#help').addEventListener('click', showHelp);
+// a click or tap on the dimmed page around a dialog closes it; the name dialog
+// is left out, so that what is being typed is not lost by a stray click
+for (const dialog of [$('#help-dialog'), $('#scores-dialog')]) {
+  const outside = (event) => {
+    const box = dialog.getBoundingClientRect();
+    return event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom;
+  };
+  let pressed = false;
+  dialog.addEventListener('pointerdown', (event) => { pressed = event.target === dialog && outside(event); });
+  dialog.addEventListener('click', (event) => {
+    // both ends outside, so that dragging a text selection out does not close it
+    if (pressed && event.target === dialog && outside(event)) dialog.close();
+    pressed = false;
+  });
+}
 
 /** The words of the page itself; the canvas reads `t` at every frame. */
 function translate() {
