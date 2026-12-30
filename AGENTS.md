@@ -80,6 +80,9 @@ like a port.
   successor and, for a game to be ported, no existing browser version. Check
   all of these before recommending a candidate, not only the date of the last
   release. An exception is the maintainer's call.
+- Look for a browser version on GitHub, on the web and on itch.io, and search
+  itch.io directly (`https://itch.io/search?q=<name>`): a web search does not
+  show everything there.
 
 ## Bringing in a supplied port
 
