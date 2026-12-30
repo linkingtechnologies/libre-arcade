@@ -168,6 +168,7 @@ module.exports = base => {
     ...with_('grugnetto-go', [img('covers-tool/art/grugnetto-go.svg', all)], { showTitle: true }),
     ...with_('grugnettos-four', [img('covers-tool/art/grugnettos-four.svg', all)], { showTitle: true }),
     ...with_('klondike', [img('covers-tool/art/klondike.svg', all)], { showTitle: true }),
+    ...with_('grugnettos-tarot', [img('covers-tool/art/grugnettos-tarot.svg', all)], { showTitle: true }),
     ...with_('netrok', [img('covers-tool/art/netrok.svg', all)], { showTitle: false }),
     ...with_('oglbricks', [img('covers-tool/art/oglbricks.svg', all)], { showTitle: true }),
     ...with_('reversed', [img('covers-tool/art/reversed.svg', all)], { showTitle: true }),

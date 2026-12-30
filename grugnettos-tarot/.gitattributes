@@ -1,0 +1,6 @@
+reference/** -text
+tools/oracle/run.sh text eol=lf
+tools/oracle/policy text eol=lf
+tools/oracle/tnt/build.sh text eol=lf
+tools/studies/*/run.sh text eol=lf
+tools/studies/tarotux/policy text eol=lf

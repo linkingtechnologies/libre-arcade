@@ -23,6 +23,8 @@ const base = {
     layers: fan(['KS', 'KH', 'KC', 'KD'].map(c => `klondike/public/assets/decks/woodcut/${c}.svg`)) },
   briscola: { authors: 'BriscoLab', licence: `${GPL3}; mazzo CC BY-NC-SA 4.0 © The Trustees of the British Museum`, bg: '#1c4d35',
     layers: fan(['swords_king', 'coins_ace', 'coins_king', 'batons_king'].map(c => `briscola/public/assets/decks/viterbesi-murari-1900/${c}.png`)) },
+  'grugnettos-tarot': { authors: 'TaroTux, TarotClub, Tiny \'Nux Tarot', licence: GPL3o, bg: '#1c4d35',
+    layers: [] }, // drawn by art.mjs, placed by scenes.cjs
   scopa: { authors: 'Aldo Cumani', licence: `${GPL3o}; carte di pubblico dominio`, bg: '#008200',
     layers: fan([1, 17, 29, 31].map(n => `scopa/tools/cards/cover/${n}.webp`)) },
   glparchis: { authors: 'Mariano Muñoz (Turulomio)', licence: GPL3, bg: '#f2eee4', layers: [shot('04-later.png', .12, .07, .7, 1)] },

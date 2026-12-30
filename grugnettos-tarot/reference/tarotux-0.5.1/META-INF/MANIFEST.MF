@@ -1,0 +1,9 @@
+Manifest-Version: 0.5
+Sealed: true
+Created-By: 1.4.2 (Sun Microsystems Inc.)
+Main-Class: tarotux.TaroTux
+Bundle-Version: 0.5
+Bundle-Name: TaroTux
+Bundle-Vendor: Marie TONNELIER
+Bundle-Activator: tarotux.TaroTux
+

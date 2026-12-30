@@ -365,4 +365,58 @@ mkdirSync(new URL('covers-tool/art/', root), { recursive: true });
     block(36, 3, 1), '</g>',
   ].join(''), grad('night', [[0, '#000022'], [.3, '#0000bb'], [1, '#000022']]));
 }
+/* Grugnetto's Tarot: the three oudlers, with Grugnetto as the Excuse. A new drawing, not the game's cards. */
+{
+  const INK = '#1b1b22', CREAM = '#fbf6e6', GOLD = '#d4a93c', RED = '#d0342c', BLUE = '#2759a8', YELLOW = '#f0c330';
+  const line = (width) => `stroke="${INK}" stroke-width="${width}" stroke-linejoin="round"`;
+  const star = (x, y, outer, inner, points) => `<polygon fill="${GOLD}" ${line(4)} points="${range(points * 2).map((i) => {
+    const a = (i * Math.PI) / points - Math.PI / 2, d = i % 2 ? inner : outer;
+    return `${(x + d * Math.cos(a)).toFixed(1)},${(y + d * Math.sin(a)).toFixed(1)}`;
+  }).join(' ')}"/>`;
+  // A card centred on x,y, its mark in two opposite corners.
+  const card = (x, y, turn, w, h, mark, inside) => `<g transform="translate(${x} ${y}) rotate(${turn})" filter="url(#sh)">`
+    + rect(-w / 2, -h / 2, w, h, CREAM, `rx="24" ${line(7)}`)
+    + rect(-w / 2 + 18, -h / 2 + 18, w - 36, h - 36, 'none', `rx="14" stroke="${GOLD}" stroke-width="6"`)
+    + [0, 180].map((r) => `<g transform="rotate(${r})">${rect(-w / 2 + 26, -h / 2 + 26, 92, 76, CREAM)}`
+      + `<text x="${-w / 2 + 72}" y="${-h / 2 + 90}" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="66" fill="${INK}">${mark}</text></g>`).join('')
+    + `${inside}</g>`;
+
+  const leaves = range(34).map((i) => {
+    const a = (i / 34) * Math.PI * 2;
+    const turn = (Math.atan2(138 * Math.cos(a), -92 * Math.sin(a)) * 180) / Math.PI + (i % 2 ? 24 : -24);
+    return `<ellipse rx="24" ry="10" fill="${i % 2 ? '#2f7d46' : '#4a9a58'}" ${line(3)} transform="translate(${(92 * Math.cos(a)).toFixed(1)} ${(138 * Math.sin(a)).toFixed(1)}) rotate(${turn.toFixed(1)})"/>`;
+  }).join('');
+  const world = leaves + star(0, 0, 74, 34, 8) + circle(0, 0, 22, RED, line(4));
+
+  const wand = (colour, width) => `<line x1="-78" y1="118" x2="44" y2="-42" stroke="${colour}" stroke-width="${width}" stroke-linecap="round"/>`;
+  const juggler = wand(INK, 22) + wand('#8a5a2b', 12) + star(60, -64, 50, 20, 5)
+    + circle(-62, -78, 28, RED, line(5)) + circle(10, -140, 24, BLUE, line(5)) + circle(72, 56, 30, YELLOW, line(5));
+
+  const path = (d, fill, width = 6) => `<path d="${d}" fill="${fill}" ${line(width)}/>`;
+  const stroke = (d, width) => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${width}" stroke-linecap="round"/>`;
+  const bell = (x, y) => circle(x, y, 19, GOLD, line(5)) + circle(x, y + 7, 4, INK);
+  const cap = path('M-86 0 C-96 -70 -132 -86 -150 -22 C-150 -112 -84 -140 -30 -6 Z', RED)
+    + path('M86 0 C96 -70 132 -86 150 -22 C150 -112 84 -140 30 -6 Z', BLUE)
+    + path('M-44 -4 C-42 -92 -14 -142 40 -150 C6 -116 30 -76 44 -4 Z', YELLOW)
+    + bell(-150, -18) + bell(150, -18) + bell(44, -152)
+    + `<path d="M-92 -8 Q0 -30 92 -8 L88 26 Q0 6 -88 26 Z" fill="${INK}"/>`;
+  const pig = path('M-118 112 L-96 190 L-52 138 L-28 210 L0 146 L28 210 L52 138 L96 190 L118 112 Z', RED)
+    + [[-96, 192], [-28, 212], [28, 212], [96, 192]].map(([x, y]) => circle(x, y, 11, GOLD, line(4))).join('')
+    + path('M-104 -34 Q-176 -44 -156 36 Q-120 40 -86 16 Z', '#f08aa4')
+    + path('M104 -34 Q176 -44 156 36 Q120 40 86 16 Z', '#f08aa4')
+    + circle(0, 34, 118, '#f8adbf', line(7))
+    + circle(-44, -4, 15, INK) + circle(-39, -9, 5, '#fff') + stroke('M26 -2 Q44 -20 62 -2', 9)
+    + `<ellipse cx="0" cy="56" rx="62" ry="44" fill="#f08aa4" ${line(6)}/>`
+    + [-22, 22].map((x) => `<ellipse cx="${x}" cy="54" rx="11" ry="19" fill="#8c2f4b"/>`).join('')
+    + stroke('M-48 112 Q0 146 48 112', 8)
+    + `<g transform="translate(0 -74)">${cap}</g>`;
+
+  save('grugnettos-tarot', [
+    rect(0, 0, 1000, 1000, 'url(#felt)'),
+    card(245, 640, -15, 300, 500, '1', juggler),
+    card(755, 640, 15, 300, 500, '21', world),
+    card(500, 600, 0, 320, 540, '★', `<g transform="translate(0 -14) scale(.8)">${pig}</g>`),
+  ].join(''), '<radialGradient id="felt" cx=".5" cy=".62" r=".65"><stop offset="0" stop-color="#2d7a4c"/>'
+    + '<stop offset=".62" stop-color="#1c4d35"/><stop offset="1" stop-color="#123323"/></radialGradient>');
+}
 console.log('art written');

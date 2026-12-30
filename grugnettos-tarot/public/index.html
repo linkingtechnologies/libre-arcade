@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#163d25">
+  <title>Grugnetto's Tarot</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1><span aria-hidden="true">🐽</span><b>'s Tarot</b></h1>
+    <div id="score"></div>
+    <nav>
+      <a href="../../index.html">Libre Arcade</a>
+      <button type="button" id="language">EN</button>
+      <button type="button" id="open-help" aria-label="Help">?</button>
+      <button type="button" id="menu" aria-label="Menu">⚙</button>
+    </nav>
+  </header>
+  <section id="setup"></section>
+  <main id="table" hidden></main>
+  <dialog id="help">
+    <div class="help-text"></div>
+    <form method="dialog"><button class="go"></button></form>
+  </dialog>
+  <noscript><p>Grugnetto's Tarot needs JavaScript.</p></noscript>
+  <script type="module" src="src/ui/main.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
