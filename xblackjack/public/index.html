@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>xblackjack</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="../../index.html">Libre Arcade</a>
+  <h1>xblackjack</h1>
+  <button type="button" id="language" data-text="language"></button>
+</header>
+<main id="stage">
+  <div id="scaler">
+    <div id="window" class="wide">
+      <nav id="menu" class="raised">
+        <button type="button" id="new" data-text="newGame"></button>
+        <button type="button" id="help" data-text="help"></button>
+      </nav>
+      <dl id="counts">
+        <dt data-text="won"></dt><dd id="won"></dd><dd id="wonp"></dd>
+        <dt data-text="lost"></dt><dd id="lost"></dd><dd id="lostp"></dd>
+        <dt data-text="pushed"></dt><dd id="push"></dd><dd id="pushp"></dd>
+      </dl>
+      <div id="choices">
+        <button type="button" id="split" class="raised" data-text="split"></button>
+        <button type="button" id="double" class="raised" data-text="double"></button>
+        <button type="button" id="hit" class="raised" data-text="hit"></button>
+        <button type="button" id="stand" class="raised" data-text="stand"></button>
+      </div>
+      <div id="betting">
+        <input type="range" id="bet" min="1" step="1" aria-label="your bet">
+        <button type="button" id="place" class="raised"></button>
+        <span id="bet-label" data-text="yourBet"></span>
+        <p id="purse"><span data-text="youHave"></span> <span id="have"></span></p>
+      </div>
+      <canvas id="dealer" width="341" height="148" role="img"></canvas>
+      <p id="hint" aria-live="polite"></p>
+      <canvas id="player" width="341" height="149" role="img"></canvas>
+      <div id="auto">
+        <span data-text="autoplay"></span>
+        <input type="range" id="autoplay" min="50" max="2000" step="1" value="50"
+               aria-label="autoplay: bottom is off, higher is slower">
+      </div>
+      <button type="button" id="status" class="raised" aria-live="polite"></button>
+      <div id="prompt" class="raised" role="alertdialog" aria-labelledby="question" hidden>
+        <span id="question"></span>
+        <button type="button" id="yes" class="raised" data-text="yes"></button>
+        <button type="button" id="no" class="raised" data-text="no"></button>
+        <button type="button" id="why" class="raised" data-text="why"></button>
+        <button type="button" id="ok" class="raised" data-text="ok"></button>
+      </div>
+    </div>
+  </div>
+  <section id="strategy" class="raised" aria-labelledby="strategy-title" hidden>
+    <header>
+      <h2 id="strategy-title"></h2>
+      <button type="button" id="close-strategy" class="raised" aria-label="close the table">×</button>
+    </header>
+    <p id="strategy-index"></p>
+    <div id="cells"></div>
+  </section>
+</main>
+<dialog id="help-dialog">
+  <form method="dialog"><button class="raised close" data-text="close"></button></form>
+  <div data-lang="en">
+    <h2>How to play</h2>
+    <p>Beat the dealer: get closer to 21 than they do, without going over. Aces count 1 or 11, kings, queens and
+      jacks count 10, the other cards their number.</p>
+    <p>Set your bet with the slider and let go, or press “bet”. Then choose:</p>
+    <ul>
+      <li><b>hit</b>: take another card.</li>
+      <li><b>stand</b>: keep what you have.</li>
+      <li><b>double down</b>: double the bet and take one card only (with 10 or 11).</li>
+      <li><b>split</b>: turn a pair into two hands, each with its own bet.</li>
+    </ul>
+
+    <h2>The program helps you</h2>
+    <p>The <b>white frame</b> marks what it would do in your place. Press the <b>message bar</b> for a clue: it shows
+      why, with a table. In the table, green means do it (split, double down, take a card) and red means don’t. Press
+      again for the other tables.</p>
+
+    <h2>Counting the cards</h2>
+    <p>Cards already dealt tell you what is left. Add 1 for each 2, 3, 4, 5 or 6 you see; take away 1 for each 10,
+      jack, queen, king or ace; 7, 8 and 9 do not count.</p>
+    <p>The <b>index</b> in the middle of the table is that count, weighed against the cards you have not seen:
+      count × 100 ÷ cards not seen. The higher it is, the better for you: that is when to bet more.</p>
+
+    <h2>Autoplay</h2>
+    <p>Move the autoplay slider and watch the program play. At its start it is off; a little further it is fast,
+      further still slower. Pressing the message bar stops it.</p>
+
+    <details>
+      <summary>A simple strategy, without counting</summary>
+      <ul>
+        <li>Stand on 17 or more. With 16, stand against a 10 if you hold three cards or more.</li>
+        <li>Stand on 13 or more against a 2 or a 3, and on 12 or more against a 4, 5 or 6.</li>
+        <li>With an ace counted as 11: stand on 19, and on 18 except against a 9 or a 10.</li>
+        <li>Always double down with 11; with 10, except against a 10 or an ace.</li>
+        <li>Always split aces and eights; never tens or fives.</li>
+        <li>Split nines against 2 to 6, 8 and 9; sevens against 2 to 8; twos, threes and sixes against 2 to 7; fours
+          only against a 5.</li>
+      </ul>
+    </details>
+
+    <details class="rules">
+      <summary>The rules of this table</summary>
+      <ul>
+        <li>One deck, shuffled again when six cards or fewer are left.</li>
+        <li>The dealer takes cards up to 16, and also on a 17 that counts an ace as 11.</li>
+        <li>A blackjack (an ace and a 10 or a face) pays one and a half times the bet.</li>
+        <li>A pair can be split up to four hands. Split aces get one card each. After a split, a two-card 21 counts
+          as blackjack in the first hand only.</li>
+        <li class="insurance-rule">When the dealer shows an ace you can insure for half your bet. If the dealer has
+          blackjack, you get your money back.</li>
+        <li>A tie returns the bet. When less than 1 dollar is left, you start again with the first sum.</li>
+      </ul>
+    </details>
+
+    <p>Keys: <kbd>H</kbd> hit, <kbd>S</kbd> stand, <kbd>D</kbd> double down, <kbd>P</kbd> split, <kbd>C</kbd> clue,
+      <kbd>Y</kbd>/<kbd>N</kbd> insurance, arrows to change the bet, <kbd>Enter</kbd> for the framed button.</p>
+    <p class="about">xblackjack 2.2 by Kirk Erickson (1993), after Edward O. Thorp’s book “Beat the Dealer”. No real
+      money. <a href="CREDITS.md" target="_blank">Credits and licences</a> · <a href="LICENSE" target="_blank">GPL v3</a></p>
+  </div>
+  <div data-lang="it" lang="it" hidden>
+    <h2>Come si gioca</h2>
+    <p>Batti il banco: arriva più vicino a 21 di lui, senza superarlo. L’asso vale 1 o 11, re, donna e fante valgono
+      10, le altre carte il loro numero.</p>
+    <p>Scegli la puntata con il cursore e lascialo, oppure premi “punta”. Poi decidi:</p>
+    <ul>
+      <li><b>carta</b>: ne prendi un’altra.</li>
+      <li><b>stai</b>: ti tieni quello che hai.</li>
+      <li><b>raddoppia</b>: raddoppi la puntata e prendi una sola carta (con 10 o 11).</li>
+      <li><b>dividi</b>: da una coppia fai due mani, ognuna con la sua puntata.</li>
+    </ul>
+
+    <h2>Il programma ti aiuta</h2>
+    <p>La <b>cornice bianca</b> indica cosa farebbe al tuo posto. Premi la <b>barra dei messaggi</b> per un consiglio:
+      spiega il perché, con una tabella. Nella tabella il verde vuol dire fallo (dividi, raddoppia, chiedi carta) e il
+      rosso non farlo. Premi ancora per le altre tabelle.</p>
+
+    <h2>Contare le carte</h2>
+    <p>Le carte già uscite dicono cosa è rimasto. Aggiungi 1 per ogni 2, 3, 4, 5 o 6 che vedi; togli 1 per ogni 10,
+      fante, donna, re o asso; 7, 8 e 9 non contano.</p>
+    <p>L’<b>indice</b> al centro del tavolo è quel conteggio, rapportato alle carte che non hai ancora visto:
+      conteggio × 100 ÷ carte non viste. Più è alto, meglio è per te: è il momento di puntare di più.</p>
+
+    <h2>Gioco automatico</h2>
+    <p>Muovi il cursore del gioco automatico e guarda giocare il programma. All’inizio è spento; poco più avanti è
+      veloce, ancora più avanti è lento. Premere la barra dei messaggi lo ferma.</p>
+
+    <details>
+      <summary>Una strategia semplice, senza contare</summary>
+      <ul>
+        <li>Con 17 o più stai. Con 16 stai contro un 10 se hai almeno tre carte.</li>
+        <li>Da 13 in su stai contro un 2 o un 3, da 12 in su contro un 4, 5 o 6.</li>
+        <li>Con un asso che vale 11: stai con 19, e con 18 tranne contro un 9 o un 10.</li>
+        <li>Con 11 raddoppia sempre; con 10, tranne contro un 10 o un asso.</li>
+        <li>Dividi sempre assi e 8; mai i 10 e i 5.</li>
+        <li>Dividi i 9 contro 2–6, 8 e 9; i 7 contro 2–8; 2, 3 e 6 contro 2–7; i 4 solo contro un 5.</li>
+      </ul>
+    </details>
+
+    <details class="rules">
+      <summary>Le regole di questo tavolo</summary>
+      <ul>
+        <li>Un mazzo, rimescolato quando restano sei carte o meno.</li>
+        <li>Il banco prende carte fino a 16, e anche con un 17 in cui l’asso vale 11.</li>
+        <li>Un blackjack (asso e 10 o figura) paga una volta e mezza la puntata.</li>
+        <li>Una coppia si può dividere fino a quattro mani. Gli assi divisi ricevono una carta ciascuno. Dopo una
+          divisione, un 21 con due carte vale come blackjack solo nella prima mano.</li>
+        <li class="insurance-rule">Quando il banco mostra un asso puoi assicurarti con metà della puntata. Se il banco
+          ha blackjack, riprendi i tuoi soldi.</li>
+        <li>Il pari restituisce la puntata. Quando resta meno di 1 dollaro, ricominci con la somma iniziale.</li>
+      </ul>
+    </details>
+
+    <p>Tasti: <kbd>H</kbd> carta, <kbd>S</kbd> stai, <kbd>D</kbd> raddoppia, <kbd>P</kbd> dividi, <kbd>C</kbd>
+      consiglio, <kbd>Y</kbd>/<kbd>N</kbd> assicurazione sì o no, frecce per cambiare la puntata, <kbd>Invio</kbd> per
+      il pulsante con la cornice.</p>
+    <p class="about">xblackjack 2.2 di Kirk Erickson (1993), dal libro “Beat the Dealer” di Edward O. Thorp. Niente
+      soldi veri. <a href="CREDITS.md" target="_blank">Crediti e licenze</a> · <a href="LICENSE" target="_blank">GPL v3</a></p>
+  </div>
+  <form method="dialog"><button class="raised" data-text="close"></button></form>
+</dialog>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

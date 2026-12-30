@@ -1,0 +1,68 @@
+The changes the port makes to the rules' code (specs/port-map.md). Applied to
+the oracle's build copy only, so that both sides behave the same.
+
+Strategy.c: the original writes hint messages into char str[7] and omits the
+index from the 8,8 and 3,3 ones.
+
+Main.c: the original has room for four player hands but offers a fifth split
+when more than one deck is in play, which writes past its arrays. And with one
+unit left and a shuffle due, its shuffle dialog removes the hand it has just
+dealt. From a million units its balance overflows char str[10].
+
+--- a/Strategy.c
++++ b/Strategy.c
+@@ -405,7 +405,7 @@
+ 	int index;
+ {
+ 	Widget w;
+-	char str[7];
++	char str[80];
+ 	int i, j;
+ 	Pixel fg, bg;
+
+@@ -470,21 +470,21 @@
+
+ 	if ((name == EIGHT) && (up == TEN)) {
+ 		if (index < 24) {
+-		   sprintf(str, "Split, since %d is less than 24");
++		   sprintf(str, "Split, since %d is less than 24", index);
+ 		}
+ 		else {
+-		   sprintf(str, "Don't split, since %d is not less than 24");
++		   sprintf(str, "Don't split, since %d is not less than 24", index);
+ 		}
+ 		Msg(str);
+ 		return;
+ 	}
+ 	if ((name == THREE) && (up == EIGHT)) {
+ 		if (index > 6) {
+-		   sprintf(str, "Split, since %d is greater than 6");
++		   sprintf(str, "Split, since %d is greater than 6", index);
+ 		}
+ 		else if (index < -2) {
+-		   sprintf(str, "Split, since %d is less than -2");
++		   sprintf(str, "Split, since %d is less than -2", index);
+ 		}
+ 		else {
+-		   sprintf(str, "Don't split, since %d is between -2 and 6");
++		   sprintf(str, "Don't split, since %d is between -2 and 6", index);
+ 		}
+ 	}
+--- a/Main.c
++++ b/Main.c
+@@ -732,3 +732,3 @@
+ 	double delta;
+ {
+-	char str[10];
++	char str[32];
+@@ -1067,3 +1067,3 @@
+ 		if (c[current_hand][0]->name == c[current_hand][1]->name) {
+-			if (bankroll - bet[current_hand] >= 0) {
++			if (bankroll - bet[current_hand] >= 0 && next_hand < MAX_HANDS) {
+ 				choices |= SPLIT;
+@@ -1474,4 +1474,5 @@
+ 		scale_data.value = 1;
+ #endif
++		pickup_cards = False;
+ 		XtCallCallbacks(YourBetScale, XmNvalueChangedCallback,
+ 					(unsigned char *)&scale_data);

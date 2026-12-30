@@ -1,0 +1,23 @@
+Motif 2.3 calls the Table widget's resize method again from inside the resize
+request that the method itself makes. Do not request twice.
+
+--- a/Table.c
++++ b/Table.c
+@@ -1156,11 +1156,15 @@
+  */
+ {
+     TableWidget tw = (TableWidget) w;
++    static int requesting = 0;
+
+-    if ((tw->core.width < tw->table.vec_width) ||
+-	(tw->core.height < tw->table.vec_height)) {
++    if (!requesting &&
++	((tw->core.width < tw->table.vec_width) ||
++	 (tw->core.height < tw->table.vec_height))) {
++	requesting = 1;
+ 	TblRequestResize(tw);
++	requesting = 0;
+     }
+     if (tw->table.vec_state == INVALID) {
+ 	TblRecompVectors(tw);
+ 	tw->table.vec_state = MINIMUM;

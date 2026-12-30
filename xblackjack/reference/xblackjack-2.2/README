@@ -1,0 +1,71 @@
+
+Xblackjack is a MOTIF/OLIT based tool constructed to get you ready for the
+casino.  It was inspired by a book called "Beat the Dealer" by Edward O.
+Thorp, Ph.D. of UCLA.  A number of important statistics are maintained for
+display, and used by the program to implement Thorp's "Complete Point System"
+(high-low system).
+
+Beginners can learn a basic strategy which doesn't require counting.  The
+best strategy employs a simple card counting technique which can be used to
+distinguish favorable situations.  Avid players can learn to compute Thorp's
+high-low index, which takes the number of unseen cards into account.
+
+The index is used by the program to suggest a bet, indicate when you should
+buy insurance, and whether you should stand or hit, etc.  You can test the
+strategy using a slider to control "autoplay mode".  Pressing the message
+button below the playing area provides hints; the current count, index
+and strategy table are revealed.
+
+To build and run: 
+
+	vi Imakefile
+	  <indicate you want OLIT, if you don't want Motif>
+	  <identify non-standard install targets, if any>
+	xmkmf
+	make World
+	xrdb -merge XBlackjack.ad
+	xblackjack
+
+to install:
+
+	make install install.man
+
+Please direct comments, suggestions, and patches to kirke@sgi.com.
+
+Note, if you attempt the build under OPENWIN with X11R5 and get:
+
+	ld.so: Undefined symbol: _XtQString
+or
+	ld: Undefined symbol
+	   _XtQString
+	   _XtQFontStruct
+	   _XtQFont
+	   _XtQInt
+	   _XtQBoolean
+	   _XrmCompileResourceList
+	Compilation failed
+
+This is a release version problem.  These functions have had their names
+changed from R4 to R5.  If you see this error, you are probably using
+R5 for everything but Xol because the OLIT routines call these Xt
+routines.  You need to compile under R4 or wait untill Xol catches up
+to R5.
+
+In addition to incorporating the patches that appeared on export:
+
+	xblackjack-2.0.patch1
+	xblackjack-2.0.patch2
+
+this version includes some OLIT specific changes contributed by Guy
+Renard (grenard@elrond.stg.trw.com), which make the bet scale easier to
+use:  "Now a person can see what they are about to bet  before releasing
+the select button.  I think the deal button is still useful since There
+is still no way to simply click on the slider and get the default bet"
+(introduced in patch2).
+
+Most lint errors and warnings generated compiling under IRIX have been
+fixed in this version.
+
+Alain Brossard (brossard@siisun.epfl.ch) caught an XtAddCallback in
+AddCallbacks() that needed an additional NULL argument (client_data) to
+compile using gcc on a sun4.

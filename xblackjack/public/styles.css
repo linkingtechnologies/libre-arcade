@@ -1,0 +1,174 @@
+/* SPDX-FileCopyrightText: 2026 Libre Arcade contributors
+   SPDX-License-Identifier: GPL-3.0-or-later */
+
+/* The colours are the ones Motif derives from the original's #cc9500. */
+:root {
+  --panel: #cc9500;
+  --light: #e8cf8a;
+  --dark: #644900;
+  --trough: #ae7f00;
+  --table: #228b22;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; overflow: hidden; }
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  background: #1c1c1c;
+  color: #fff;
+  font-family: Helvetica, Arial, "Liberation Sans", sans-serif;
+  font-weight: bold;
+}
+
+body > header { display: flex; gap: 1em; align-items: center; padding: 6px 12px; }
+body > header a { color: var(--light); }
+body > header h1 { font-size: 1rem; }
+body > header button { margin-left: auto; padding: 2px 10px; font-size: 0.85rem; border: 2px solid;
+  border-color: var(--light) var(--dark) var(--dark) var(--light); }
+
+#stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px;
+  position: relative;
+}
+
+button, input { font: inherit; color: inherit; }
+button { background: var(--panel); cursor: pointer; touch-action: manipulation; }
+button:disabled { cursor: default; color: var(--dark); text-shadow: 1px 1px 0 var(--light); }
+.raised { background: var(--panel); border: 2px solid; border-color: var(--light) var(--dark) var(--dark) var(--light); }
+button.raised:active:not(:disabled) { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+/* The original marks its advice by putting the keyboard on the button. */
+.advised { outline: 2px solid #fff; outline-offset: 0; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 1px; }
+
+/* ------------------------------------------------------------- the window */
+
+#scaler { position: relative; flex: none; }
+#window {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  background: var(--panel);
+  font-size: 20px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#window > * { position: absolute; }
+/* One green table behind the two card areas and the hint, so that no seam shows
+   between them at fractional scales. */
+#window::before { content: ""; position: absolute; background: var(--table); }
+#window.wide::before { left: 154px; top: 43px; width: 341px; height: 323px; }
+#window.tall::before { left: 10px; top: 115px; width: 341px; height: 323px; }
+canvas { display: block; background: var(--table); }
+#window.crisp canvas { image-rendering: pixelated; }
+
+#menu { display: flex; justify-content: space-between; align-items: center; padding: 0 3px; }
+#menu button { border: 2px solid transparent; background: none; padding: 2px 9px; }
+
+#counts { display: grid; grid-template-columns: 90px 26px 1fr; grid-auto-rows: 26px; align-items: center;
+  font-size: 19px; }
+#counts dt { text-align: right; padding-right: 3px; }
+#counts dd { white-space: nowrap; }
+
+#choices { display: grid; gap: 4px; }
+
+#betting > * { position: absolute; }
+#betting input { appearance: none; height: 22px; background: var(--trough); border: 2px solid;
+  border-color: var(--dark) var(--light) var(--light) var(--dark); touch-action: none; }
+input[type="range"]::-webkit-slider-thumb { appearance: none; width: 30px; height: 18px; background: var(--panel);
+  border: 2px solid; border-color: var(--light) var(--dark) var(--dark) var(--light); }
+input[type="range"]::-moz-range-thumb { width: 26px; height: 14px; border-radius: 0; background: var(--panel);
+  border: 2px solid; border-color: var(--light) var(--dark) var(--dark) var(--light); }
+input:disabled { cursor: default; }
+#purse { white-space: pre; }
+
+#hint { background: var(--table); height: 26px; line-height: 26px; text-align: center; white-space: pre; }
+
+#auto { display: flex; flex-direction: column; align-items: center; }
+#auto span { font-size: 12px; }
+#auto input { appearance: none; background: var(--trough); border: 2px solid;
+  border-color: var(--dark) var(--light) var(--light) var(--dark); touch-action: none; }
+
+#status { white-space: pre-wrap; text-align: center; line-height: 1.1; padding: 0 4px; overflow: hidden; }
+
+#prompt { z-index: 2; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 6px;
+  box-shadow: 2px 3px 8px #0008; }
+#prompt #question { font-size: 16px; }
+#prompt button { min-width: 52px; height: 34px; padding: 0 8px; }
+
+/* The original's own arrangement: 520 pixels wide. */
+#window.wide { width: 520px; height: 409px; }
+.wide #menu { left: 3px; top: 3px; width: 514px; height: 40px; }
+.wide #counts { left: 3px; top: 43px; width: 151px; }
+.wide #choices { left: 5px; top: 123px; width: 147px; grid-auto-rows: 30px; }
+.wide #betting { left: 3px; top: 256px; width: 151px; height: 114px; }
+.wide #betting input { left: 3px; top: 2px; width: 145px; }
+.wide #place { left: 3px; top: 29px; width: 145px; height: 32px; }
+.wide #bet-label { left: 3px; top: 64px; font-size: 16px; }
+.wide #purse { left: 3px; top: 88px; font-size: 18px; }
+.wide #dealer { left: 154px; top: 43px; }
+.wide #hint { left: 154px; top: 191px; width: 341px; }
+.wide #player { left: 154px; top: 217px; }
+.wide #auto { left: 495px; top: 43px; width: 22px; height: 323px; }
+.wide #auto span { writing-mode: vertical-rl; transform: rotate(180deg); margin: 4px 0; }
+.wide #auto input { writing-mode: vertical-lr; direction: rtl; width: 20px; flex: 1; min-height: 0; }
+.wide #auto input::-webkit-slider-thumb { width: 16px; height: 30px; }
+.wide #status { left: 3px; top: 372px; width: 514px; height: 34px; }
+.wide #prompt { left: 154px; top: 184px; width: 341px; height: 40px; }
+
+/* Upright screens: the same parts stacked, with larger controls. */
+#window.tall { width: 361px; height: 690px; }
+.tall #menu { left: 3px; top: 3px; width: 355px; height: 40px; }
+.tall #counts { left: 3px; top: 45px; width: 170px; grid-auto-rows: 22px; font-size: 17px; }
+.tall #dealer { left: 10px; top: 115px; }
+.tall #hint { left: 10px; top: 263px; width: 341px; }
+.tall #player { left: 10px; top: 289px; }
+.tall #status { left: 3px; top: 442px; width: 355px; height: 46px; font-size: 17px; }
+.tall #choices { left: 5px; top: 494px; width: 351px; grid-template-columns: 1fr 1fr; grid-auto-rows: 50px; }
+.tall #betting { left: 0; top: 0; width: 0; height: 0; }
+.tall #betting input { left: 8px; top: 610px; width: 196px; height: 32px; }
+.tall #betting input::-webkit-slider-thumb { width: 40px; height: 28px; }
+.tall #place { left: 212px; top: 602px; width: 144px; height: 48px; }
+.tall #bet-label { display: none; }
+.tall #purse { left: 180px; top: 54px; width: 178px; font-size: 17px; }
+.tall #auto { left: 8px; top: 656px; width: 345px; height: 30px; flex-direction: row; gap: 8px; }
+.tall #auto span { font-size: 14px; }
+.tall #auto input { flex: 1; height: 24px; }
+.tall #auto input::-webkit-slider-thumb { width: 34px; height: 20px; }
+.tall #prompt { left: 10px; top: 256px; width: 341px; height: 40px; }
+
+/* ------------------------------------------------------ the hint tables */
+
+#strategy { flex: none; width: 352px; padding: 4px; font-size: 14px; transform-origin: 50% 50%; box-shadow: 0 4px 16px #000a; }
+#strategy.over { position: absolute; z-index: 3; }
+#strategy header { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+#strategy h2 { font-size: 14px; }
+#strategy header button { width: 32px; height: 28px; flex: none; }
+#strategy-index { text-align: center; white-space: pre; padding: 2px; }
+#cells { display: grid; grid-template-columns: 52px repeat(11, 1fr); grid-auto-rows: minmax(19px, auto); text-align: center; }
+#cells span { align-self: stretch; white-space: pre; line-height: 19px; overflow: hidden; }
+#cells span.marked { font-size: 12px; }
+#cells span.off { color: var(--dark); text-shadow: 1px 1px 0 var(--light); }
+
+/* ------------------------------------------------------------------ help */
+
+dialog { margin: auto; width: min(40rem, 94vw); max-height: 90dvh; padding: 1rem 1.2rem; background: #f7efd9;
+  color: #222; border: 4px solid var(--panel); font-weight: normal; line-height: 1.4; }
+dialog::backdrop { background: #000a; }
+dialog h2 { margin: 1rem 0 0.4rem; font-size: 1.1rem; }
+dialog p, dialog ul, dialog pre { margin: 0.5rem 0; }
+dialog ul { padding-left: 1.2rem; }
+dialog summary { margin: 1rem 0 0.4rem; font-size: 1.1rem; font-weight: bold; cursor: pointer; }
+dialog .about { font-size: 0.85rem; color: #555; }
+dialog button { padding: 0.4rem 1rem; color: #fff; font-weight: bold; }
+dialog .close { float: right; }
