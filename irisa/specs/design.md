@@ -70,3 +70,8 @@ size is `min(width, height)` of the free area, so nothing scrolls.
 - Level 1 (oracle): upstream's `store.js` run from `reference/` and compared after every action with the port: a winning line through all 20 levels (236 moves) and 39,000 random actions with 213 wins and 3,330 losses.
 - Level 1: exhaustive search shows each of the 20 levels is winnable.
 - Not compared with the oracle: the page itself (Vue render versus plain DOM). That is checked by `test/browser-session.test.mjs` in headless Chrome and by screenshots, not against the original page.
+
+## Image descriptions
+
+The images in `public/index.html` carry an `alt` for search engines. The decorative ones are hidden from screen
+readers with `aria-hidden`, so nothing is read twice.

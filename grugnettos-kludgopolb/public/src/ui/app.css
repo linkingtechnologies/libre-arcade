@@ -411,6 +411,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px s
 .board-background{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none;user-select:none;z-index:0}
 .board.layout-map{display:block!important;aspect-ratio:auto!important;min-width:0;max-width:none;max-height:none;padding:0!important;gap:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible}
 .board.layout-map .board-background{display:block}
+.board.layout-map .board-background[hidden]{display:none}
 .board.layout-map .center-panel{position:absolute;grid-row:auto;grid-column:auto;z-index:1;border-radius:38% 62% 44% 56% / 52% 40% 60% 48%;border:1px solid rgba(53,85,63,.12);box-shadow:0 10px 30px rgba(37,65,46,.08);background:linear-gradient(145deg,rgba(255,255,255,.94),rgba(247,252,248,.88)),url('../../assets/third_party/kenney/background_clouds.png');background-size:cover}
 .board.layout-map .space{position:absolute;z-index:3;box-sizing:border-box;border-radius:clamp(6px,.8vmin,11px);box-shadow:0 3px 9px rgba(39,61,45,.11);padding:3px 3px;gap:1px}
 .board.layout-map .space.active-player-space{z-index:5}

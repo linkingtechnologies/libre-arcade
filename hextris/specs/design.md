@@ -119,3 +119,8 @@ See [`CREDITS.md`](CREDITS.md) (in this same folder) for the full, current list 
 
 `public/index.html` carries an `<h1>` with the game's name, hidden from sight, so that screen readers and search
 engines find a heading. Nothing else in the page changes.
+
+## Image descriptions
+
+The images used as buttons in `public/index.html` carry an `alt` that says what each one does (Help, Pause or
+resume, Restart, Play again), for screen readers and search engines.

@@ -71,3 +71,8 @@ The Libre Arcade GoatCounter beacon is added (collection rule).
 ## Saved games
 
 "Continue game" keeps upstream's format (grid, colours, difficulty, destroyed groups). The elapsed-time clock restarts, as upstream.
+
+## Image descriptions
+
+The logo in `public/index.html` carries an `alt` for search engines and is hidden from screen readers with
+`aria-hidden`, because the title next to it already says the name.
