@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { deflateSync, inflateSync, crc32 } from 'node:zlib';
 import { tint, COLORS } from '../shariks/public/src/skin.js';
+import { readPalette, readPicture, readShapes } from '../overdose/public/src/formats.js';
 
 const root = new URL('../', import.meta.url);
 const read = p => readFileSync(new URL(p, root));
@@ -320,5 +321,48 @@ mkdirSync(new URL('covers-tool/art/', root), { recursive: true });
     sprite('penguin', 0, 4, 2), sprite('orange', 2, 1, 3), sprite('blue', 14, 6, 3), sprite('yellow', 6, 6, 5),
     sprite('bonus2', 0, 1, 5), sprite('target', 0, 3, 5), sprite('player', 0, 3, 6),
   ].join(''));
+}
+/* Overdose: the logo of its title picture over a row of its own blocks, set out
+   as one click leaves them: the four cells around the pointer, not the middle. */
+{
+  const A = 'overdose/public/assets/gfx/';
+  const rgba = ({ width, height, pixels }, palette, clear) => {
+    const out = new Uint8ClampedArray(width * height * 4);
+    pixels.forEach((c, i) => out.set([...palette[c], clear(i, c) ? 0 : 255], i * 4));
+    return 'data:image/png;base64,' + encodePng(width, height, out).toString('base64');
+  };
+  // The logo: what is left after taking away the blue that reaches the edges.
+  const title = readPicture(read(A + 'lastintro7'));
+  const colours = readPalette(read(A + 'lastintro7.pal'));
+  const { width: W, height: H } = title;
+  const blue = (i) => { const [r, g] = colours[title.pixels[i]]; return r === 0 && g === 0 && colours[title.pixels[i]][2] > 0; };
+  const outside = new Uint8Array(W * H);
+  const next = range(W * H).filter((i) => i % W === 0 || i % W === W - 1 || i < W || i >= W * (H - 1));
+  while (next.length) {
+    const i = next.pop();
+    if (i < 0 || i >= W * H || outside[i] || !blue(i)) continue;
+    outside[i] = 1;
+    next.push(i - W, i + W);
+    if (i % W) next.push(i - 1);
+    if (i % W < W - 1) next.push(i + 1);
+  }
+  const inside = range(W * H).filter((i) => !outside[i]);
+  const xs = inside.map((i) => i % W), ys = inside.map((i) => Math.floor(i / W));
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs) + 1, Math.min(...ys), Math.max(...ys) + 1];
+  const scale = 920 / (x1 - x0);
+  const logo = `<svg x="40" y="${280 - (y1 - y0) * scale / 2}" width="920" height="${(y1 - y0) * scale}" viewBox="${x0} ${y0} ${x1 - x0} ${y1 - y0}">`
+    + `<image href="${rgba(title, colours, (i) => outside[i])}" width="${W}" height="${H}" ${PX}/></svg>`;
+
+  const shapes = readShapes(read(A + 'blocks7.shp'));
+  const palette = readPalette(read(A + 'game.pal'));
+  const board = ['0003000', '3210123', '0003000'];
+  const size = 128, left = (1000 - 7 * size) / 2, top = 510;
+  const block = (n, x, y) => `<image href="${rgba(shapes[n], palette, () => false)}" x="${left + x * size}" y="${top + y * size}" width="${size}" height="${size}" ${PX}/>`;
+  save('overdose', [
+    rect(0, 0, 1000, 1000, 'url(#night)'), logo,
+    `<g filter="url(#sh)">${rect(left - 14, top - 14, 7 * size + 28, 3 * size + 28, '#000')}`,
+    ...board.flatMap((line, y) => [...line].map((c, x) => block(Number(c), x, y))),
+    block(36, 3, 1), '</g>',
+  ].join(''), grad('night', [[0, '#000022'], [.3, '#0000bb'], [1, '#000022']]));
 }
 console.log('art written');

@@ -8,6 +8,15 @@ const fan = (files) => files.map((src, i) => art(src, { box: [55 + i * 225, 340 
 const nt = { showTitle: false };
 
 const base = {
+  marryampic: { ...nt, authors: 'Marc Le Douarain', year: '2002–2009', licence: `GPL-2.0-or-later; nuovi mazzi ${GPL3o}`, title: 'Marryampic II', bg: '#320a50',
+    layers: [art('marryampic/screenshots/02-title.png', { crop: [.23, 0, .77, .085], box: [60, 90, 880, 185] }),
+      ...[['Animals', 0], ['Instruments', 1], ['Arcade', 4]].map(([deck, col], i) => art(`marryampic/public/cards/${deck}/cardpic.png`,
+      { crop: [col / 7, 0, (col + 1) / 7, 1 / 3], box: [55 + i * 305, 380 + Math.abs(i - 1) * 60, 280, 365], rotate: (i - 1) * 12, shadow: true }))] },
+  overdose: { ...nt, authors: 'Matthijs Hollemans', year: '1996', licence: `pubblico dominio; port ${GPL3o}`, bg: '#000022',
+    layers: [art('covers-tool/art/overdose.svg')] },
+  xblackjack: { authors: 'Kirk Erickson', year: '1993', licence: `X11; port ${GPL3o}`, bg: '#228b22',
+    layers: ['ace-spades', 'king-hearts', 'queen-clubs', 'jack-diamonds'].map((c, i) => art(`xblackjack/tools/cover/${c}.svg`,
+      { box: [26 + i * 240, 320 + Math.abs(i - 1.5) * 30, 228, 520], rotate: (i - 1.5) * 3, shadow: true })) },
   xpat2: { authors: 'Heiko Eißfeldt, Michael Bischoff', year: '1993–2000', licence: `${GPL3o}; mazzo CC0`, title: 'XPat2', bg: '#14543a',
     layers: fan(['S-K', 'H-Q', 'D-J', 'C-A'].map(c => `xpat2/public/assets/decks/letele/${c}.svg`)) },
   klondike: { authors: 'Libre Arcade', licence: `${GPL3o}; mazzo MIT / CC0`, title: "Grugnetto's Klondike", bg: '#1c4d35',
