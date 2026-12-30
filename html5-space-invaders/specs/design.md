@@ -87,3 +87,8 @@ html5-space-invaders ships under the **MIT license** — same permissive family 
 - **No CDN, no external calls at runtime, verified**: nothing in `game.js`/`styles.css`/upstream's own `index.html` ever references an external URL (confirmed by reading `game.js` directly — no `XMLHttpRequest`, `fetch`, or hardcoded `http(s)://` calls anywhere, aside from one comment linking to a reference doc, which is not a network call).
 - **No i18n of its own**: this game renders no HTML text at all — every UI element (menus, score, "game over", instructions) is drawn directly on the canvas by `game.js` itself. The Home tile's `html5spaceinvaders.title`/`html5spaceinvaders.mission` are entirely owned by the tile.
 - **One or two players, turn-based**: a feature of upstream itself (see its own `README.md`), not something added or altered here — the welcome scene's own on-canvas menu lets the player choose.
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

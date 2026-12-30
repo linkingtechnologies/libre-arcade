@@ -70,3 +70,8 @@ passages. The Italian build translates them consistently everywhere (they are al
 | English prose | unchanged | same | build diff |
 | Italian | new, separate layer; same graph and variables | added | Italian tests |
 | Runs in Chrome; the author says Safari problems | not tested in Safari | unknown | n/a |
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

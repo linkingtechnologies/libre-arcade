@@ -97,3 +97,8 @@ GoatCounter beacon.
 
 Level 3 (documented review): there is no original behaviour to diff against
 beyond the file itself, whose only edits are the two above and are test-checked. The timing values come from simulation (level 2 in spirit: computed, not observed), not from play-testing.
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

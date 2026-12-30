@@ -72,3 +72,8 @@ Level 3 of the collection's hierarchy, and a light one: no oracle exists for a g
 - Octocat Jump's missing license: decision (17 October 2026): publish as is, with the risk declared in the credits and the root README; no contact with the original author was made.
 - `jumpboost`, `overcharge`, `wait4urmom` and `menu2` have no named source upstream: decision: leave the honest note in `public/CREDITS.md`.
 - Whether the author is still reachable: the repository is archived, the Chrome Web Store page and the Game Jolt page were not checked.
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

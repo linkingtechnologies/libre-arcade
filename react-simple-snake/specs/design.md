@@ -65,3 +65,8 @@ react-simple-snake ships under the **MIT license** (`games/react-simple-snake/LI
 - **No CSS scoping fixes needed, unlike Hextris/2048**: react-simple-snake's own CSS (bundled into `vendor/react-simple-snake.esm.js`, injected into `<head>` at runtime via a `style-loader`-style helper also bundled in) is already fully scoped — every rule is `#GameBoard ...` or `#GameBoard #SomeChild ...`, never a bare `body`/`a`/`button`/`*`. Checked directly in the bundled source before deciding no `:where(#app)`-style rewrite was needed.
 - **No i18n of its own**: this game's UI (`HIGH-SCORE`, `SCORE`, `GAME OVER`, `Press Space to restart`) stays English-only, unmodified — same stance as Hextris's own vendored UI text (see `specs/hextris/design.md`). The Home tile's `reactsimplesnake.title`/`reactsimplesnake.mission` are owned by the tile, not borrowed from the game.
 - **No standalone-page language switcher, no fullscreen toggle, no touch controls** — unlike grugnetto-go's own `games/grugnetto-go/index.html`, this game has none of those features to expose either way; its standalone `index.html` is deliberately minimal (see that file's own comment).
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

@@ -60,3 +60,8 @@ calls other than GoatCounter); loaded in the browser pane with mobile
 emulation: touch controls selected by default, the gesture layer appears,
 the virtual controller is installed, audio context `running` after the first
 tap, and a drag changes the ship's speed. Not checked on a real phone.
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

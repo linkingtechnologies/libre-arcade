@@ -17,7 +17,7 @@ things within a frame, in how the keys are read, in the state that the original 
 <!--HASHES-->
 | File | The package's SHA-256 | Now |
 |---|---|---|
-| `public/index.html` | `20cc62642323765db6128d11d9d623c78e5b32b95463b2ca60d72480d3263c2a` | `f65d20d7ebe3581fb90716fb611242fc64c641fed9e5103a857e55416bec3c88` |
+| `public/index.html` | `20cc62642323765db6128d11d9d623c78e5b32b95463b2ca60d72480d3263c2a` | `be7b69da7b85bad14ae0b01ea7cd61e8267d3e0af5c4804b6f74ba6626f61576` |
 | `public/styles.css` | `3f0e96210ed9455899fac3fa373186d0978e7c18abc44dfd27a34a74ad454cfc` | unchanged |
 | `public/src/app.mjs` | `18ef260a01c49a99a4d5904e16113c5c922e8c987283a06e9ef7c2a9cbd9085f` | `e692ff093bb4dc19d0f91ad4c41e9803270e78b1c81e710d886388319ab0084c` |
 | `public/src/audio.mjs` | `e7f4cdf2abddf9836fe7b978fc30c67fdb61848fa15997a1b3a2c78efd2b7066` | `166a795c137fad42de9b15bdeca9d7710184ef00e112a058fb0f118be458bf44` |
@@ -80,6 +80,7 @@ are the package's, unchanged, and `tools/check-assets.mjs` compares the pictures
 ## What was added around the page
 
 - `public/index.html`: an empty icon link (the page asked for `/favicon.ico` and got a 404) and the collection's visit counter before `</body>`.
+- `public/index.html`: also a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
 - `public/src/app.mjs`: the guide mentions Escape (Italian and English).
 - `public/src/audio.mjs`: the first key or click of a visit unlocks the sound by starting the menu music, and the page waited for `play()` to answer, which it does only when the tune has started (the OGG of the menu is 1.2 MB): on a slow connection that key was lost for seconds, and in headless Chrome without an audio device it was lost for good. It no longer waits.
 - `public/data/levels.dat` (see above).

@@ -13,7 +13,7 @@ day), so the thermal model, the score and the door were changed, and the units w
 | `js/gameplay-state.js` | `426cd0198c6226f1f262da991b18f587fa5b32f35a8a2b2740f01e348130a4e3` | `f3d42f88039cd1bfdd6b43e65def96aa6d67d5522fe2edc317bd403461cf1aa6` | 19 |
 | `js/app.js` | `5ece119357d5e9d8b2b96f045a209994857e2a3f8bd287650978ba7c106e9609` | `f0cdf73b52c1483350de1f1c9827109b664fa83ee78bb2d5d751bf19ad0f6ffb` | 81 |
 | `js/ui-shell.js` | `1a4dffe82c2f56c71fc9cf085da63954b440112c737f631c6161277944918da8` | `909c39e5630d400481721dbb45b13e03e1da21bfcfe12801ed20d77bede0664a` | 22 |
-| `index.html` | `efe599da0c32c4c424c0a621e7527b50264abe9c7bafbadc519ab23707303ed4` | `3978ebb9799d5b338cb82b593071ee43d15576d76d80d5d60c10973a83a0e89a` | 2 |
+| `index.html` | `efe599da0c32c4c424c0a621e7527b50264abe9c7bafbadc519ab23707303ed4` | `f6f0797333075f0e604d2913d73f248c72d6146ddb21af44e9d9547e6fd28ae8` | 3 |
 
 By file:
 
@@ -29,6 +29,7 @@ By file:
 - `app.js`: the units (see below), the save key `...session.v3` (a save of the earlier model cannot be resumed), the result line "Core" without the asterisk; layout fixes: the market's three panels leave a right margin (widths 372, 248, 248) and an item name that does not fit takes two lines, the strip of owned items is drawn in the top bar beside the title (it sat over the header text on a phone and behind the controls in landscape), and the door's action button reads "Close" while the door is open (`doorActionLabel`); **the original's sounds**: `playSound`, `doorSound` and `syncMusic` play the twelve files of `public/sounds/` (the click for the buttons, the buzz for errors, the purchase, the ding for serving, the double beep for the alarm, the shop entrance when a game starts, the four oven-door sounds for peek and full open or close, *Turkey in the Straw* on the title, help, credits and result, *Waterford* in the market, nothing in the kitchen) in place of the package's synthesized beeps; the probe, save and light cues stay synthesized; the credits screen names the original's authors, the sounds' licence and the commit.
 - `ui-shell.js`: a `closeDoor` label ("Close", "Chiudi"), the credits text (authors, sounds' licence); the grades follow the final dialogue thresholds (1800, 1400, 1000), the controls line and the guide text mention `U` and 165 F (74 C).
 - `index.html`: an empty favicon link (the page asked the server for `favicon.ico` and got a 404) and the collection's visit counter before `</body>`.
+- `index.html`: also a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
 
 **Units (new, not in the original).** `app.js` keeps temperatures in Fahrenheit in the page, as the original shows them, and writes them in the chosen units: `fmtF` for a temperature, `fmtSet` for the oven's set point, `stepLabel`
 for the buttons. A button in the top bar and the `U` key switch between °F and °C, and the choice is saved with the language and the sound (`preferences.v1`). In Fahrenheit the oven moves by 25 F

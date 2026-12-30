@@ -54,3 +54,8 @@ html5-snake ships under the **MIT license** — same permissive family as react-
 - **No CDN, no external calls at runtime, verified**: the only external reference anywhere in the original repo was the removed IE/html5shiv `<script>` tag (see "Local modifications" above); nothing else in `game.js`/`page.css`/upstream's own `index.html` ever referenced an external URL.
 - **No i18n of its own**: this game renders no text at all beyond the score number drawn directly on the canvas (`context.fillText(game.score, ...)`) — there is nothing to translate even in principle. The Home tile's `html5snake.title`/`html5snake.mission` are entirely owned by the tile.
 - **Gameplay differs from react-simple-snake on purpose, not by integration accident**: this game ends on wall contact (`isCollision()` checks `x < 0 || x > canvas.width || y < 0 || y > canvas.height`, no wrap-around); react-simple-snake's own vendored logic wraps the snake around every edge instead. Both are faithful to their respective upstream projects' own original design — not something to "fix" into consistency with each other.
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

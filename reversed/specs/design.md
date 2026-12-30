@@ -221,3 +221,8 @@ The shell was checked in headless Chrome with the browser's real autoplay
 policy (title, play, language switch on a level and on the ending, New game,
 Music, the dialogs, and a phone-sized window). The replacement voice is
 compared by measurement (the table above), not by ear against upstream.
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.

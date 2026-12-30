@@ -78,3 +78,8 @@ html5-breakout ships under the **MIT license**, same permissive family as `react
 - **No CDN, no external calls at runtime, verified**: nothing in `game.js`/`styles.css`/upstream's own `index.html` ever references an external URL or any local asset file (confirmed by reading `game.js` directly — no `XMLHttpRequest`, `fetch`, hardcoded `http(s)://` calls, `new Image()`, or `.src` assignment of any kind, anywhere).
 - **No i18n of its own**: this game renders no HTML text at all — every UI element is drawn directly on the canvas by `game.js` itself. The Home tile's `html5breakout.title`/`html5breakout.mission` are entirely owned by the tile.
 - **One or two players, turn-based**: a feature of upstream itself (see its own `README.md`), not something added or altered here.
+
+## Search description
+
+`public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+Nothing else in the page changes.
