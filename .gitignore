@@ -6,6 +6,7 @@
 
 # Local drafts (articles and the like), not part of the collection
 /drafts/
+/submissions/
 
 # Per-game stories, kept out of the repository for now
 STORY.md
