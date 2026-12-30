@@ -5,9 +5,9 @@ Erickson. The play tables are Edward O. Thorp's "complete point-count system"
 (*Beat the Dealer*). The card pictures come from the Solitaire "Spider" by way
 of Donald R. Woods (Sun), David Lemke (NCD) and Heather Rose (Sun).
 
-The JavaScript in this folder is a translation of that program for Libre Arcade,
-GPL-3.0-or-later (see `LICENSE`). The original code and pictures keep their own
-notices, below.
+The [Libre Arcade project](https://github.com/linkingtechnologies/libre-arcade) ported the program to the browser: the JavaScript in this
+folder is its translation, GPL-3.0-or-later (see `LICENSE`). The original code
+and pictures keep their own notices, below.
 
 ## The original notice
 
@@ -45,4 +45,4 @@ and, under the same terms,
 
 ## The random numbers (`src/rand.js`)
 
-Written for Libre Arcade from the description of glibc's `rand()`; no glibc code.
+Written by the Libre Arcade project from the description of glibc's `rand()`; no glibc code.

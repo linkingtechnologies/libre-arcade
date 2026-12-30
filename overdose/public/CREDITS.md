@@ -6,8 +6,9 @@
 - Levels: Matthijs Hollemans, Robert Jan Veldhuizen, Milco Veljanoski and Arnold van Bezooijen.
 - The idea comes from "Inverso", in the book *Het Groot Grafisch Commodore Boek* by R. Baumann.
 
-The JavaScript in this folder is a translation of that program for Libre Arcade, GPL-3.0-or-later (see `LICENSE`). The original
-program, pictures, sounds and levels are public domain.
+Brought to the browser by Libre Arcade: the rules and screens in JavaScript are a translation of that program, the readers of its
+files, the player of the tune and the page are new. All of it is GPL-3.0-or-later (see `LICENSE`). The original program,
+pictures, sounds and levels are public domain.
 
 ## The author's declaration
 

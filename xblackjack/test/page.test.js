@@ -18,6 +18,7 @@ test('nothing else comes from outside', () => {
   for (const name of sources) {
     const text = readFileSync(new URL(name, root), 'utf8')
       .replace(/https:\/\/(grugnetto\.goatcounter\.com|gc\.zgo\.at)\S*/g, '')
+      .replaceAll('href="https://github.com/linkingtechnologies/libre-arcade"', '') // a link, not a resource
       .replace('http://www.w3.org/2000/svg', '');
     assert.doesNotMatch(text, /https?:\/\//, name);
   }
