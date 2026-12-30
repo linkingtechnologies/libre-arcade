@@ -1,0 +1,6 @@
+Just put your cardsets directories here...
+They will be automatically detected by Marryampic.
+
+If you haven't any, many cardsets are available at:
+http://membres.lycos.fr/mavati/marryampic2
+

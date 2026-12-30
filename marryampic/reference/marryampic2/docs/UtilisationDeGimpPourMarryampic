@@ -1,0 +1,24 @@
+Aide à l'utilisation de Gimp pour faire l'image principale du jeu de cartes
+(réunissant les différentes petites vignettes représentant toutes les paires)
+Marc Le Douarain
+27 décembre 2008
+
+* Faire une nouvelle image avec la résolution choisie.
+* Afficher la grille avec le pas souhaité (en mode croix aux intersections)
+
+Pour chaque vignette image à placer sur l'image principale:
+-----------------------------------------------------------
+(calculer la taille que chaque vignette devra avoir + tailles des espacements)
+* Ouvrir l'image
+* Si besoin, sélectionner uniquement la partie utile et créer une nouvelle image avec
+  (copier, puis "coller comme nouvelle image")
+* Redimensionner avec le menu "Image/Echelle et taille de l'image"en respectant les proportions (cadenas verouillé), il faut choisir une des deux valeurs en largeur ou hauteur pour que ça puisse rentrer avec la taille de vignette choisie.
+* Mettre l'image à la taille finale avec "Image/Taille du canevas", avec les deux valeurs exactement à la taille de vignette (cadenas déverrouillé cette fois). Le petit aperçu permet de pouvoir centrer l'image plus petite au milieu.
+* Menu "Image/Aplatir l'image".
+* Sélectionner tout, puis copier.
+* Retourner dans la fenêtre de l'image principale, et "coller".
+* Déplacer la vignette flottante aux coordonnés corrects (prise en compte de la taille des vignettes + des espacements entre)
+* Cliquer en dehors de la vignette flottante.
+
+* Sauver l'image principale au format png.
+

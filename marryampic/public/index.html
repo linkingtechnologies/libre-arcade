@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marryampic II, the memory game of sounds</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #14081f; color: #eee8f5; font: 15px/1.4 system-ui, sans-serif; }
+  body { display: flex; flex-direction: column; height: 100dvh; }
+  header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; padding: 6px 8px; }
+  header a { color: #c9b6ff; margin-right: auto; text-decoration: none; }
+  button { font: inherit; color: inherit; background: #32104f; border: 1px solid #6c48a0; border-radius: 6px; padding: 4px 12px; cursor: pointer; }
+  main { flex: 1; min-height: 0; display: flex; padding: 0 6px 6px; }
+  canvas { width: 100%; height: 100%; object-fit: contain; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  #typing { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; font-size: 16px; }
+  dialog { max-width: 34rem; background: #220b36; color: inherit; border: 1px solid #6c48a0; border-radius: 10px; }
+  dialog::backdrop { background: rgb(0 0 0 / 0.65); }
+  #error { color: #ff9c9c; text-align: center; margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../../index.html">&larr; Libre Arcade</a>
+  <button id="again" type="button">Hear again (Space)</button>
+  <button id="back" type="button">Back (Esc)</button>
+  <button id="how" type="button">How to play</button>
+</header>
+<p id="error" hidden></p>
+<main><canvas id="screen" width="640" height="480" aria-label="Marryampic II"></canvas></main>
+<input id="typing" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Player name">
+<dialog id="help">
+  <h2>How to play</h2>
+  <p>Every pair of cards has its own sound. Turn over two cards: if they match they are yours and you play again, otherwise the turn passes.</p>
+  <ul>
+    <li><b>Classic memory</b>: find any pair and hear its sound.</li>
+    <li><b>Keep sound-pair listened</b>: a sound plays first, and only that pair counts, until it is found.</li>
+    <li><b>Current sound-pair listened</b>: a new sound after every try.</li>
+  </ul>
+  <p>On the first screen click a line to change it: right click (or a long press) goes backwards. Click a player's name to type a new one, then press Enter. <b>Space</b> starts the test mode, which shows every card with its sound. <b>F</b> switches full screen.</p>
+  <p>While playing, <b>Space</b> plays the sound to find again and <b>Esc</b> goes back to the first screen.</p>
+  <p>Marryampic II is by Marc Le Douarain (2002-2009), free software under the GPL version 2 or later. The three card sets are new, made for this collection.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<script type="module" src="src/main.mjs"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

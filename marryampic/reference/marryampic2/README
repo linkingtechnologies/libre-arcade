@@ -1,0 +1,65 @@
+MARRYAMPIC II
+Copyright (C) 2002-2009 Marc Le Douarain
+http://membres.lycos.fr/mavati/marryampic2
+December 2002
+
+Version 0.8 (2st january 2009)
+------------------------------
+
+PLAYING:
+========
+
+MarryampicII is a card game where you must find pairs.
+There is 2 playing mode available (rule).
+In the "Classic memory rule", you find any pair, and when found, the sound associated
+to that pair is played.
+In the "Keep/Current sound pair rule", first a sound is played, then you must find the pair
+that match the sound that's played before (press SPACE to hear back that sound)
+The madness 'current' option is when you do not keep the same sound after each try ! Really hard...
+
+One to Four players can play in turn.
+
+A preview of the cards during X seconds is possible.
+
+
+CARDSETS:
+=========
+
+WARNING ! : no CardSet is included in this archive (only game motor engine), if you haven't any CardSets YOU MUST FIRST DOWNLOAD ONE for this game.
+After downloading, put the cardset in the "cards" directory (or /usr/share/games/marryampic2/cards/ if you have installed the game)
+You can donwload Cardsets on my web page at "http://membres.lycos.fr/mavati/marryampic2"
+All the old many MarryampicI cardsets can be used with MarryampicII.
+
+
+PLAYING/INSTALLATION:
+=====================
+
+In a console, type "make" to recompile the game. Tested here on a Linux Ubuntu.
+Type "./marryampic2" to start the game from the directory where the archive has been extracted.
+Type "make install" to install the game and to be able to launch it from anywhere and to allow it to find the datas and cardsets in "/usr/share/games/marryampic2/". The installation also copy the languages catalogs available (french for now) in /usr/share/locale/xxxxx/LC_MESSAGES/
+
+To have a fullscreen video mode use "-f" or "--fullscreen" as parameter, or press 'f' key during setup.
+
+
+MARRYAMPIC HISTORY / LICENCE:
+=============================
+
+Marryampic I was an Amiga game coded in Blitz Basic.
+Marryampic II requires the SDL library, SDL_image and SDL_mixer. It has been recoded from scratch.
+The cardsets done for Marryampic I can be used with this version.
+
+This game is released under the terms of GNU General Public License.
+
+
+DEVELOPPING OWN NEW CARDSETS:
+=============================
+
+If you want to make your own cardsets, take a look at the file MakingCardsets.txt in the docs directory.
+
+
+
+Have fun !
+
+
+
+

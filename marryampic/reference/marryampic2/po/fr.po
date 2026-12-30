@@ -1,0 +1,141 @@
+# French translations for marryampic package.
+# Copyright (C) 2008 THE marryampic'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the marryampic package.
+# Marc Le Douarain <marc.le-douarain@laposte.net>, 2008.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: marryampic 2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2008-12-31 21:30+0100\n"
+"PO-Revision-Date: 2008-12-31 21:34+0100\n"
+"Last-Translator: Marc Le Douarain\n"
+"Language-Team: French <traduc@traduc.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: marryampic2.cpp:129
+msgid "Players Nbr."
+msgstr "Nbr. joueurs"
+
+#: marryampic2.cpp:130
+msgid "Player Name"
+msgstr "Nom joueur"
+
+#: marryampic2.cpp:131
+msgid "Cardset"
+msgstr "Theme"
+
+#: marryampic2.cpp:166
+msgid "Rule : Keep sound-pair listened"
+msgstr "Regle : Conserver paire-son jouee"
+
+#: marryampic2.cpp:166
+msgid "Rule : Current sound-pair listened"
+msgstr "Regle : Paire-son actuellement jouee"
+
+#: marryampic2.cpp:166
+msgid "Rule : Classic memory"
+msgstr "Regle : Memory classique"
+
+#: marryampic2.cpp:169
+#, c-format
+msgid "Preview cards during %d %s"
+msgstr "Previsualiser cartes pendant %d %s"
+
+#: marryampic2.cpp:169
+msgid "sec"
+msgid_plural "secs"
+msgstr[0] "sec"
+msgstr[1] "secs"
+
+#: marryampic2.cpp:171
+msgid "Do not preview cards"
+msgstr "Ne pas previsualiser cartes"
+
+#: marryampic2.cpp:174
+msgid "Full Screen display"
+msgstr "Affichage plein ecran"
+
+#: marryampic2.cpp:174
+msgid "Window display"
+msgstr "Affichage fenetre"
+
+#: marryampic2.cpp:177
+#, c-format
+msgid "Play !"
+msgstr "Jouer !"
+
+#: marryampic2.cpp:255
+msgid "Player"
+msgstr "Joueur"
+
+#: marryampic2.cpp:280
+msgid "The game engine is distributed under the terms of the GPL v2"
+msgstr "Le moteur de jeu est distribue sous les termes de la GPL v2"
+
+#: marryampic2.cpp:281
+msgid "See http://membres.lycos.fr/mavati/marryampic2 for cardsets"
+msgstr "Voir http://membres.lycos.fr/mavati/marryampic2 pour des themes"
+
+#: marryampic2.cpp:282
+msgid "Do not forget to send me your new cardset,"
+msgstr "N'oubliez pas de m'envoyer votre theme de jeu de cartes,"
+
+#: marryampic2.cpp:283
+msgid "if you make one !"
+msgstr "si vous en faites un !"
+
+#: marryampic2.cpp:743
+msgid "Well done"
+msgstr "Bravo"
+
+#: marryampic2.cpp:748
+msgid "find the pair"
+msgstr "trouvez la paire"
+
+#: marryampic2.cpp:750
+msgid "find a pair"
+msgstr "trouvez une paire"
+
+#: marryampic2.cpp:906
+msgid "Displaying the game..."
+msgstr "Affichage du jeu..."
+
+#: marryampic2.cpp:908
+msgid "Displaying the preview..."
+msgstr "Affichage de la previsualistion..."
+
+#: marryampic2.cpp:963
+msgid "Listen !"
+msgstr "Ecoutez !"
+
+#: marryampic2.cpp:1096
+msgid "This is not the good sound-pair !!!"
+msgstr "Ce n'est pas la paire correspondant au son joue !!!"
+
+#: marryampic2.cpp:1098
+msgid "This is not a pair..."
+msgstr "Ce n'est pas une paire..."
+
+#: marryampic2.cpp:1227
+msgid "Click to see results..."
+msgstr "Cliquez pour voir les resultats..."
+
+#: marryampic2.cpp:1331
+msgid "RESULTS"
+msgstr "RESULTATS"
+
+#: marryampic2.cpp:1351
+msgid "Name"
+msgstr "Nom"
+
+#: marryampic2.cpp:1352
+msgid "Found"
+msgstr "Trouves"
+
+#: marryampic2.cpp:1353
+msgid "Attempts"
+msgstr "Essais"
