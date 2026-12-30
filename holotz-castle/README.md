@@ -2,9 +2,9 @@
 
 **[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/holotz-castle/public/index.html)**
 
-Juan Carlos Seijo Pérez's platform game (version 1.3.14, C++/SDL, GPL), being
-ported to the browser. It reads the author's own levels and sprites, and is
-checked against the original program frame by frame.
+Juan Carlos Seijo Pérez's platform game (version 1.3.14, C++/SDL, GPL), ported
+to the browser. It reads the author's own levels and sprites, and is checked
+against the original program frame by frame.
 
 The whole game plays: the introduction, the menu, the 45 numbered files (34
 levels and 11 story scenes), the two stories, the four difficulties, pause,
