@@ -10,3 +10,4 @@
 - Added `PROVENANCE.md`, `specs/port-map.md`, `SOFTWARE_ARCHAEOLOGY.md`, `STORY.md`, `AGENTS.md` and `reference/README.md`. Checked the "or later" grant directly in the preserved source headers (16 of 17 files under `src/`).
 - Recorded the archived upstream site as evidence (`PROVENANCE.md`): last change 2007-08-06, newest release 1.2.4, news text identical to the preserved `NEWS` apart from the obfuscated e-mail. Corrected `specs/port-map.md`: the original's release notes name nine languages, not four.
 - No change to the simulation, the AI, the presentation code or the historical reference files.
+- Added `public/LICENSE`, a copy of `LICENSE`: the link in the help panel pointed at a file that was not published.
