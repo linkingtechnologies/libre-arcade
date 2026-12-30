@@ -145,6 +145,21 @@ Pages base URL. Add this line for every new game before considering it done.
 - `package.json` + `scripts/serve.mjs` here are a **local preview
   convenience only** — not a build, not a shared dependency for any game.
 
+## Credit line (ported games)
+
+The last line of a ported game's in-game help says who brought it to the
+browser, in every language the game speaks:
+
+- English: "Ported to the browser by Libre Arcade."
+- Italian: "Portato nel browser da Libre Arcade."
+
+"Libre Arcade" links to `https://github.com/linkingtechnologies/libre-arcade`
+(`target="_blank" rel="noopener"`), and the game's `public/CREDITS.md`, where it
+has one, says the same with the same link. It comes on top of the original
+authors' credit and of the header link to the arcade, not instead of them. Add
+it to every new port before considering it done. If a game's tests forbid
+outside addresses, exempt just this link (see `xblackjack/test/page.test.js`).
+
 ## Analytics (GoatCounter)
 
 Every game's own `public/index.html` (or bare `index.html` for the games
