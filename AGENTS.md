@@ -166,6 +166,11 @@ its sound calls where possible. Say plainly what is and is not compared
 - `index.html` — the arcade landing page, one tile per game, linking to
   `<game>/public/index.html` (or `<game>/index.html` for the ones without a
   `public/` layer, e.g. `briscola/`).
+- The plain list of games inside `index.html` (what readers without JavaScript
+  see) and `sitemap.xml` are generated from the page's `GAMES` array. After
+  adding, renaming, moving or removing a game, or changing its description, run
+  `node scripts/static-list.mjs` from the repository root and commit both files.
+  Don't edit either by hand.
 
 ## "Play here" links (GitHub Pages)
 
@@ -222,7 +227,8 @@ interface may speak more languages.
 Before calling a new game ready:
 
 - `npm run check` passes.
-- The root `README.md` and `index.html` list it.
+- The root `README.md` and `index.html` list it, and
+  `node scripts/static-list.mjs` has been run.
 - `CHANGELOG.md` is reset for the first commit: it records the first release,
   not the development before it.
 - Per-milestone notes are merged into one document or removed. Provenance,

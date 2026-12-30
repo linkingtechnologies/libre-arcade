@@ -80,6 +80,7 @@
     font-size: clamp(2rem, 5vw, 2.7rem);
     letter-spacing: -0.02em;
   }
+  #categories > ul a { color: var(--accent); }
   header p.tagline {
     margin: 0 auto;
     max-width: 34rem;
@@ -298,7 +299,7 @@
       <button type="button" data-lang-btn="en">EN</button>
     </div>
     <h1>Libre Arcade</h1>
-    <p class="tagline" data-i18n="tagline"></p>
+    <p class="tagline" data-i18n="tagline">Video game archaeology, playable.</p>
   </header>
   <main>
     <div class="toolbar">
@@ -306,7 +307,106 @@
       <div class="filters" id="filters"></div>
       <span class="count" id="count"></span>
     </div>
-    <div id="categories"></div>
+    <div id="categories">
+      <!-- static-list:start, written by scripts/static-list.mjs -->
+      <h2>Card &amp; Board Games</h2>
+      <ul>
+        <li><a href="klondike/public/index.html">Grugnetto's Klondike</a>: Classic solitaire. Every deal is guaranteed winnable.</li>
+        <li><a href="briscola/public/index.html">Grugnetto's Briscola</a>: Play against AI opponents spanning two decades.</li>
+        <li><a href="grugnettos-tarot/public/index.html">Grugnetto's Tarot</a>: French tarot for four, against the computer players of three old free programs.</li>
+        <li><a href="grugnettos-five-pairs/public/index.html">Grugnetto's Five Pairs</a>: Five in a row or five pairs, against a 1990s opponent and two modern ones.</li>
+        <li><a href="scopa/public/index.html">Scopa</a>: Aldo Cumani's Italian card game, with its original opponent and three decks.</li>
+        <li><a href="glparchis/public/index.html">glParchis</a>: Race four pawns home against local human or CPU rivals.</li>
+        <li><a href="game-of-the-goose/public/index.html">Game of the Goose</a>: The classic dice race, with bridges, wells and geese.</li>
+        <li><a href="grugnettos-goose/public/index.html">Grugnetto's Goose</a>: The same classic, on two genuine historical boards.</li>
+        <li><a href="xblackjack/public/index.html">xblackjack</a>: The blackjack table that teaches card counting: the count, advice and strategy tables. Kirk Erickson’s X11 program, ported from its C code with its own cards.</li>
+        <li><a href="xpat2/public/index.html">XPat2</a>: Sixteen solitaires in one, from Spider to Free Cell: the Unix collection by Heiko Eißfeldt and Michael Bischoff, with the same numbered deals.</li>
+      </ul>
+      <h2>Puzzle</h2>
+      <ul>
+        <li><a href="netris/public/index.html">Netris</a>: An early Tetris-style falling-block game.</li>
+        <li><a href="same-game-gravity/public/index.html">Same Game Gravity</a>: Clear the groups of balls, turning gravity as you go.</li>
+        <li><a href="hextris/public/index.html">Hextris</a>: Fast-paced hexagonal block puzzle.</li>
+        <li><a href="54321/public/index.html">54321</a>: Five puzzles, one engine, up to four dimensions.</li>
+        <li><a href="donkey-bolonkey/public/index.html">Donkey Bolonkey</a>: Match donkeys before the crusher gets them.</li>
+        <li><a href="bubble-train/public/index.html">Bubble Train</a>: Shoot bubbles into a moving train before it reaches the end.</li>
+        <li><a href="disk-field/public/index.html">Disk Field</a>: Rotate the force field to steer the disk into the target: 17 physics levels.</li>
+        <li><a href="100-square-challenge/public/index.html">100-Square Challenge</a>: Fill the grid from 1 to 100 by moving like a chess knight.</li>
+        <li><a href="libre-jigsaw/public/index.html">Libre Jigsaw</a>: A photo jigsaw with square or hexagonal pieces and neighbour-to-neighbour snapping.</li>
+        <li><a href="sliding-tile-puzzle/public/index.html">Sliding Tile Puzzle</a>: Slide tiles to rebuild the photograph, on 3x3, 4x4 or 5x5 grids.</li>
+        <li><a href="spinning-tile-puzzle/public/index.html">Spinning Tile Puzzle</a>: Spin trios of hexagonal tiles around six vertices to rebuild the photo.</li>
+        <li><a href="oglbricks/public/index.html">OGLBricks</a>: Falling blocks with 27 pieces and a field you size yourself, from 10 to 50 cells.</li>
+        <li><a href="memonix-mosaic/public/index.html">Memonix: Mosaic</a>: Memorize the colorful mosaic, then rebuild it before time runs out.</li>
+        <li><a href="memonix-builder/public/index.html">Memonix: Builder</a>: Memorize the little house, then rebuild it piece by piece before time runs out.</li>
+        <li><a href="memonix-pair/public/index.html">Memonix: Pair</a>: Find the matching card pairs: on hard, one mistake undoes everything.</li>
+        <li><a href="5ud0ku/public/index.html">5ud0ku</a>: A Sudoku that makes its own single-solution puzzles, in three levels or from your own grids.</li>
+        <li><a href="concentration-room/public/index.html">Concentration Room</a>: A 72-card memory game for the NES: story, solitaire, two players and a CPU that forgets on purpose.</li>
+        <li><a href="lan-master/public/index.html">Lan Master</a>: Turn the cable pieces until every computer is in one network before the time runs out: fifty levels for the NES.</li>
+        <li><a href="the-lost-path/public/index.html">The Lost Path</a>: A new maze every run and a timer that will not wait: find the blue dot before time runs out.</li>
+        <li><a href="trapped/public/index.html">Trapped</a>: An interactive horror story: find two keys while the killer changes rooms.</li>
+        <li><a href="irisa/public/index.html">Irisa</a>: Get the purple circle to the green pentagon while red stars chase you one step at a time: walls, teleporters and clocks that freeze them.</li>
+        <li><a href="caph/public/index.html">Caph</a>: Draw on the paper: every stroke becomes a solid, a rope or a wire that falls and swings. Make the red object touch the green one, over twenty-five levels.</li>
+        <li><a href="katchit/public/index.html">Katchit</a>: Reach the penguin turn by turn while the enemies close in: flood, fill and mine the squares to stop them. Pascal Georges’s KDE game, ported from its C++ code.</li>
+        <li><a href="xdemineur/public/index.html">XDémineur</a>: A hundred mines and a face: the minesweeper Marc Baudoin wrote for Unix, ported from its C code with its own icons.</li>
+        <li><a href="overdose/public/index.html">Overdose</a>: A click changes the four cells around it, never the one you touch: 50 levels within par. Matthijs Hollemans’s Amiga puzzle, ported from its source with the original pictures, sounds and tune.</li>
+        <li><a href="marryampic/public/index.html">Marryampic II</a>: The memory game of sounds: listen and find the right pair. Marc Le Douarain’s SDL game, ported from its C++ code with three new card sets.</li>
+        <li><a href="kwappen/public/index.html">KWappen</a>: Move heraldic stones among four columns and clear them before they pile up. Jens Schulz’s KDE game, ported from its C++ code with invented coats of arms.</li>
+        <li><a href="twin-distress/public/index.html">Twin Distress</a>: Remove blocks of the same colour in pairs before the time runs out, joining them with a clear path. Keith Frampton’s SDL game, ported from its C code with its own graphics.</li>
+      </ul>
+      <h2>Arcade Classics</h2>
+      <ul>
+        <li><a href="hexgl/public/index.html">HexGL</a>: Futuristic 3D racing with an anti-gravity ship, with touch gestures on phones.</li>
+        <li><a href="asteroids-infinity/public/index.html">Asteroids Infinity</a>: Fly on inertia through the asteroids, with the elastic camera trailing behind you.</li>
+        <li><a href="psypong3d/public/index.html">PSY PONG 3D</a>: Psychedelic 3D table tennis, one or two players.</li>
+        <li><a href="nova-pinball/public/index.html">Nova Pinball</a>: Historical pinball: make the star go nova through the full mission chain.</li>
+        <li><a href="mechanical-night-pinball/public/index.html">Mechanical Night Pinball</a>: A pinball table rebuilt through software archaeology, physics calibrated against Box2D.</li>
+        <li><a href="comet-pinball/public/index.html">Comet Pinball</a>: A 2013 Java pinball table rebuilt for the browser, physics measured against the original.</li>
+        <li><a href="wok/public/index.html">Wok</a>: Catch falling balls, throw them back for combos.</li>
+        <li><a href="don-ceferino/public/index.html">Don Ceferino Hazaña</a>: Pop bouncing balls across 30 gaucho-themed levels.</li>
+        <li><a href="yanoid/public/index.html">Yanoid</a>: Yet Another arkaNOID — eleven contest stages.</li>
+        <li><a href="njam/public/index.html">Njam</a>: A maze chase game with power-ups and duels.</li>
+        <li><a href="shariks/public/index.html">Shariks</a>: Tie the little balls to you and turn them all your colour. Up to four on one keyboard.</li>
+        <li><a href="html5-breakout/public/index.html">Breakout</a>: Smash every brick, one or two players.</li>
+        <li><a href="html5-space-invaders/public/index.html">Space Invaders</a>: Defend against the alien invasion.</li>
+        <li><a href="html5-snake/public/index.html">Snake</a>: The unforgiving version — one wrong move ends it.</li>
+        <li><a href="react-simple-snake/public/index.html">Snake (No Walls)</a>: A gentler Snake that wraps around the edges.</li>
+        <li><a href="bomber/public/index.html">Bomber</a>: One plane, one bomb at a time: level the city to land.</li>
+        <li><a href="lawn-mower/public/index.html">Lawn Mower</a>: Cut all the grass before the fuel runs out: ten lawns, with flowers, stones and fuel cans.</li>
+        <li><a href="ant-eater/public/index.html">Ant-Eater</a>: You are an ant: dig up to the surface, bring four lumps of sugar home and escape the anteaters.</li>
+        <li><a href="zooming-secretary/public/index.html">Zooming Secretary</a>: Memorize the topic at the right filing cabinet, then reach the ringing phone before too many calls are missed.</li>
+        <li><a href="ri-li/public/index.html">Ri-li</a>: Drive a wooden toy train that never stops: choose the way at the junctions and collect every wagon, over fifty levels.</li>
+        <li><a href="raging-gardens/public/index.html">Raging Gardens</a>: A hungry ninja rabbit pulls carrots for three minutes while a horde of rivals closes in: push them away or fool them with a totem.</li>
+        <li><a href="asylum/public/index.html">Asylum</a>: A little man walks, jumps and shoots through the rooms of a mind: the Ego, the Psyche and the Id, full of aliens, bombs and weapons to pick up. A 1994 Acorn game, ported here from its own code; the sound is a reconstruction.</li>
+        <li><a href="bird-strike/public/index.html">Bird Strike</a>: Shoot down the biplanes diving at your gun: every pigeon they disturb puts a note on the stave. Andrew Frigaard’s BBC Micro game, ported here from its own code.</li>
+        <li><a href="sea-chase/public/index.html">Sea Chase</a>: Command a submarine: collect eleven treasures among mines, depth charges and drones, then fire the missile into the ship.</li>
+        <li><a href="xonix-jahu/public/index.html">Xonix-Jahu</a>: Draw lines into the field of bouncing balls and claim more than three quarters of it. Jan Hubicka’s XONIX for Linux, ported here from its own code.</li>
+      </ul>
+      <h2>Platformers</h2>
+      <ul>
+        <li><a href="heal-em-all/public/index.html">Heal'em All</a>: You don't kill the zombies, you cure them. Find the key and the healing gun and get out of the graveyard.</li>
+        <li><a href="netrok/public/index.html">Netrok</a>: Run, jump and explore 20 original levels.</li>
+        <li><a href="grugnetto-go/public/index.html">Grugnetto Go!</a>: A brand-new platformer starring Grugnetto.</li>
+        <li><a href="elemental-one/public/index.html">Elemental One</a>: You only get one element: use it to clear the way to the star.</li>
+        <li><a href="strider/public/index.html">Strider</a>: Climb a moon base with a double jump and a rifle that aims for you.</li>
+        <li><a href="reversed/public/index.html">Reversed</a>: An ASCII person runs on his own: all you can do is flip gravity.</li>
+        <li><a href="onoff/public/index.html">ONOFF</a>: Switch between a light world and a dark one: only the platforms and spikes of the world you are in exist. Get him to the star over twenty-five levels, or draw your own.</li>
+        <li><a href="holotz-castle/public/index.html">Holotz's Castle</a>: Two characters lost in a castle: collect everything before the time runs out. Juan Carlos Seijo Pérez’s platformer, with its story and its music.</li>
+      </ul>
+      <h2>Strategy</h2>
+      <ul>
+        <li><a href="naval-battle/public/index.html">Grugnetto's Naval Battle</a>: Sink the enemy fleet before it sinks yours.</li>
+        <li><a href="grugnettos-four/public/index.html">Grugnetto's Four</a>: Line up four discs against 23 historical intelligences, in six levels.</li>
+        <li><a href="xo-world/public/index.html">XO World</a>: Line up five X before the computer does, on a 10×10 board.</li>
+        <li><a href="milcity/public/index.html">MilCity</a>: Build your city, make energy and weapons, then shoot at your opponent’s city as in Battleship.</li>
+        <li><a href="for-science/public/index.html">For Science!</a>: Match tiles, arm attacks, destroy the rival lab.</li>
+        <li><a href="terramancers/public/index.html">Terramancers</a>: Claim territory in real time, Reversi-style.</li>
+        <li><a href="highmoon/public/index.html">HighMoon</a>: A space artillery duel: planets bend your shots, storms push them away.</li>
+        <li><a href="grugnettos-kludgopolb/public/index.html">Grugnetto's KludgopolB</a>: Buy places on four islands, trade with opponents of very different temperaments and be the last one standing.</li>
+        <li><a href="turkey-cooking-simulator/public/index.html">Turkey Cooking Simulator</a>: Cook the turkey without leaving the middle raw: heat travels from the skin to the core, and the probe is the only way to know.</li>
+        <li><a href="graph-game/public/index.html">Graph Game</a>: Join two points of a network one link at a time, or cut them apart: Shannon’s switching game, against the computer or a friend.</li>
+      </ul>
+      <!-- static-list:end -->
+    </div>
     <p class="no-results" id="noResults" hidden data-i18n="noResults"></p>
   </main>
   <footer>
