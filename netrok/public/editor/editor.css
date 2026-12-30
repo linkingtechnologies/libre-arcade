@@ -52,3 +52,5 @@ kbd { display:inline-block; background:#292c32; border:1px solid #62666e; border
 .languageChoice { display:flex; align-items:center; gap:7px; color:#b9bdc4; font-size:.78rem; margin-left:auto; }
 .languageChoice select { min-height:38px; padding:4px 7px; }
 @media (max-width:560px){ .languageChoice{margin-left:0;} }
+/* The page heading is for screen readers and search engines; the header already shows the name. */
+.pageName{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

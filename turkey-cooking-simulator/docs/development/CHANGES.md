@@ -13,7 +13,7 @@ day), so the thermal model, the score and the door were changed, and the units w
 | `js/gameplay-state.js` | `426cd0198c6226f1f262da991b18f587fa5b32f35a8a2b2740f01e348130a4e3` | `f3d42f88039cd1bfdd6b43e65def96aa6d67d5522fe2edc317bd403461cf1aa6` | 19 |
 | `js/app.js` | `5ece119357d5e9d8b2b96f045a209994857e2a3f8bd287650978ba7c106e9609` | `f0cdf73b52c1483350de1f1c9827109b664fa83ee78bb2d5d751bf19ad0f6ffb` | 81 |
 | `js/ui-shell.js` | `1a4dffe82c2f56c71fc9cf085da63954b440112c737f631c6161277944918da8` | `909c39e5630d400481721dbb45b13e03e1da21bfcfe12801ed20d77bede0664a` | 22 |
-| `index.html` | `efe599da0c32c4c424c0a621e7527b50264abe9c7bafbadc519ab23707303ed4` | `f6f0797333075f0e604d2913d73f248c72d6146ddb21af44e9d9547e6fd28ae8` | 3 |
+| `index.html` | `efe599da0c32c4c424c0a621e7527b50264abe9c7bafbadc519ab23707303ed4` | `40942546fda983c50f6ec62c39e3c906479c59c7f1f9353829272560df0cf961` | 4 |
 
 By file:
 
@@ -30,6 +30,7 @@ By file:
 - `ui-shell.js`: a `closeDoor` label ("Close", "Chiudi"), the credits text (authors, sounds' licence); the grades follow the final dialogue thresholds (1800, 1400, 1000), the controls line and the guide text mention `U` and 165 F (74 C).
 - `index.html`: an empty favicon link (the page asked the server for `favicon.ico` and got a 404) and the collection's visit counter before `</body>`.
 - `index.html`: also a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
+- `index.html`: also an `<h1>` with the game's name, hidden from sight, so that screen readers and search engines find a heading.
 
 **Units (new, not in the original).** `app.js` keeps temperatures in Fahrenheit in the page, as the original shows them, and writes them in the chosen units: `fmtF` for a temperature, `fmtSet` for the oven's set point, `stepLabel`
 for the buttons. A button in the top bar and the `U` key switch between °F and °C, and the choice is saved with the language and the sound (`preferences.v1`). In Fahrenheit the oven moves by 25 F

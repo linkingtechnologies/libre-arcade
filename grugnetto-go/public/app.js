@@ -39,6 +39,8 @@ import * as progress from "./progress.js?v=3";
 import * as settings from "./settings.js?v=1";
 
 const root = document.getElementById("app");
+// The page ships a hidden heading for search engines; each screen brings its own.
+root.replaceChildren();
 
 const t = (key, ...args) => {
   let s = window.I18N?.[key] ?? key;

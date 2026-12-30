@@ -102,3 +102,8 @@ beyond the file itself, whose only edits are the two above and are test-checked.
 
 `public/index.html` carries a `<meta name="description">` with the text the arcade page uses for the game, so that search results have something to show.
 Nothing else in the page changes.
+
+## Page heading
+
+`public/index.html` carries an `<h1>` with the game's name, hidden from sight, so that screen readers and search
+engines find a heading. Nothing else in the page changes.

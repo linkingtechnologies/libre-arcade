@@ -539,3 +539,8 @@ checks the context's state, not audible sound.
 - `original/editor.html`, the standalone editor page, stays as published
   (its G key and help text do not match the in-game editor; see
   `docs/m0/LEVEL-EDITOR-AUDIT.md`).
+
+## Page heading
+
+`public/index.html` carries an `<h1>` with the game's name, hidden from sight, so that screen readers and search
+engines find a heading. Nothing else in the page changes.

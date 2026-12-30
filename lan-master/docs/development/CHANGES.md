@@ -16,7 +16,7 @@ in four places where the page had something wrong.
 
 | File | The package's SHA-256 | Now |
 |---|---|---|
-| `public/index.html` | `b9e0d7ff113a2b4ec3441f3db8e8ebc00ccf41c35aaeba0889d09d2bf0285ef0` | `cdc0d81cb5f0f7c89896fa28b8a6c82d7f97dc84386a5564003a3e200b54f44e` |
+| `public/index.html` | `b9e0d7ff113a2b4ec3441f3db8e8ebc00ccf41c35aaeba0889d09d2bf0285ef0` | `72c943beaae730fb59d506314647211969150c7de408b34b7d37738e64b47ce0` |
 | `public/src/app.js` | `edb42e45d467018f10169d44736b49000677df65719377808fcfc3462efc8287` | `01e6da072c76d19a23c39995a99381974f8c8a4b16a71c40a15b970e0a1c5166` |
 | `public/src/audio-data.js` | `f31812de74d3ba1dd6051868abb41814b48737d883a771452c4b2190fda3d31a` | unchanged |
 | `public/src/core.js` | `692ff052b915e02d8fddafdf73cfdc3ac0e6db7b5dc9bc67645292540d14f9f4` | `ca0d46d80a3e855dff2c6956677f1c8ef51cf5a69f8a78f9bd17ea50b86e499f` |
@@ -86,3 +86,7 @@ These are the order of events within a frame and the number of frames in each wa
 
 `tools/` (the machine, the oracle, the bot), `test/`, `specs/`, `reference/`, and the documents of the folder. The package's own `docs/development/package/tests/witnesses/` (a solved board for each level, named in its checksum list) were not
 among the files the first copy kept; they are there now, because the oracle's bot and `test/rom-routines.test.mjs` use them (the ROM's own trace says that each connects every computer).
+
+## Page heading
+
+`index.html`: also an `<h1>` with the game's name, hidden from sight, so that screen readers and search engines find a heading.
