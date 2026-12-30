@@ -2,6 +2,8 @@
 
 **[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/)** · **[💬 Feedback](https://github.com/linkingtechnologies/libre-arcade/issues)**
 
+The principles of the collection are in [`MANIFESTO.md`](MANIFESTO.md).
+
 A collection of software-archaeology restorations: old, abandoned open-source
 games and algorithms recovered, ported to the browser, and benchmarked or
 certified against their original behavior. Each entry below is an independent,
@@ -252,7 +254,7 @@ in-game Credits screen and `public/LICENSE.txt`, not above.
 ## License
 
 This collection's own code and documentation — everything at this root level
-(this `README.md`, `AGENTS.md`, `SOFTWARE_ARCHAEOLOGY.md`, `index.html`,
+(this `README.md`, `AGENTS.md`, `MANIFESTO.md`, `SOFTWARE_ARCHAEOLOGY.md`, `index.html`,
 `package.json`, `scripts/`) plus every game's own new/ported code — is
 licensed **GNU GPL v3** (see [`LICENSE`](LICENSE); a few individual game
 folders declare `GPL-3.0-or-later` or `GPL-3.0-only` specifically — check

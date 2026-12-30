@@ -4,7 +4,8 @@ Collection-wide conventions. Each game's own `AGENTS.md` (where present, e.g.
 `briscola/AGENTS.md`) governs that game's internals; this file governs
 everything that should stay consistent *across* games. Read
 [`SOFTWARE_ARCHAEOLOGY.md`](SOFTWARE_ARCHAEOLOGY.md) for the philosophy
-behind these rules, not just the rules themselves.
+behind these rules, not just the rules themselves, and
+[`MANIFESTO.md`](MANIFESTO.md) for the short list of principles.
 
 ## Every game is a fully independent folder
 
@@ -73,6 +74,32 @@ Don't blend these. A restored game that needed one small fix documents that
 fix in `specs/design.md`; it doesn't grow a `reference/` folder to look more
 like a port.
 
+## Choosing a game
+
+- Propose only truly abandoned games: no author remake, no maintained fork or
+  successor and, for a game to be ported, no existing browser version. Check
+  all of these before recommending a candidate, not only the date of the last
+  release. An exception is the maintainer's call.
+
+## Bringing in a supplied port
+
+- When a restoration package already has a JavaScript port, that port is what is
+  being restored: verify it, don't rewrite it. Copy it into `public/` byte for
+  byte, compare it with the original, and change only what the comparison or the
+  rules of this collection require.
+- Record each changed file: the SHA-256 of the supplied version and why it
+  changed. Keep the package's own documents unmodified.
+- Ask the maintainer before rewriting any of it.
+
+## Looking like the original
+
+- When the original had a title screen or opening panel, the port shows it at
+  start, with the original lettering or art, and the cover draws on it. Look
+  through the original's image resources and startup code before designing a
+  start page or a cover.
+- Keep the original's art and sound wherever the licence allows. Check the
+  licence first.
+
 ## Licensing discipline
 
 - `LICENSE` at each game's root carries the **full license text**, not a
@@ -116,6 +143,11 @@ like a port.
 Record which level applies in `specs/port-map.md` or equivalent. Don't imply
 oracle-level confidence when the real evidence is level 3.
 
+A state oracle says nothing about drawing. When the original can run, also
+compare what the port draws with what the original draws, pixel by pixel, and
+its sound calls where possible. Say plainly what is and is not compared
+(pictures, sound, timing).
+
 ## Root-level files (this collection, not any one game)
 
 - `README.md` — the index: every game, every original source, shared
@@ -123,6 +155,8 @@ oracle-level confidence when the real evidence is level 3.
   covering this collection's own root-level code and every game's own new/
   ported code) versus each game's vendored third-party files, which keep
   their original license and are not relicensed by it.
+- `MANIFESTO.md` — the collection's principles in one page, in plain words.
+  This file holds the working rules and wins where the two differ.
 - `LICENSE` — full GPL v3 text for this collection's own root-level files.
   Not a claim that every file in every game folder is GPL — check that
   game's own `LICENSE`/`THIRD_PARTY_NOTICES.md` for its vendored material.
@@ -159,6 +193,44 @@ has one, says the same with the same link. It comes on top of the original
 authors' credit and of the header link to the arcade, not instead of them. Add
 it to every new port before considering it done. If a game's tests forbid
 outside addresses, exempt just this link (see `xblackjack/test/page.test.js`).
+
+## The game page
+
+For every new game; older games that differ are not reworked unless the
+maintainer asks.
+
+- The page fits the window with no vertical scrollbar, on desktop and phone
+  sizes. Measure it, don't assume it.
+- Instructions and credits are on a screen of their own (a help dialog), not
+  under the game. The page has a visible link to Libre Arcade.
+- The page speaks to a player, not to a programmer: no milestone names, no
+  technology names in our own titles, no verification claims. How a port was
+  verified belongs in its `README.md`, `specs/` and credits documents.
+- The game has the usual menu, instructions, credits and an English/Italian
+  switch. Game names are not translated.
+- It plays with keyboard, mouse and touch. If one of these is missing, the
+  game's `README.md` says so.
+
+## Project language
+
+Everything written into the repository is in English: code, comments, documents
+and reports, even when the request is written in another language. A game's
+interface may speak more languages.
+
+## Ready to commit
+
+Before calling a new game ready:
+
+- `npm run check` passes.
+- The root `README.md` and `index.html` list it.
+- `CHANGELOG.md` is reset for the first commit: it records the first release,
+  not the development before it.
+- Per-milestone notes are merged into one document or removed. Provenance,
+  licence and verification records stay.
+- Temporary files, downloads and stray builds are gone.
+
+The maintainer commits. Don't commit or push unless asked: finish by proposing
+the `git add` lines.
 
 ## Analytics (GoatCounter)
 
