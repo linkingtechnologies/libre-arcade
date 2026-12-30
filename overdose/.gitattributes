@@ -1,0 +1,5 @@
+reference/** -text
+tools/original/*.sh text eol=lf
+
+# The original files, byte for byte.
+public/assets/** -text

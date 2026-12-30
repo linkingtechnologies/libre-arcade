@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Overdose</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="../../index.html">Libre Arcade</a>
+  <h1>Overdose</h1>
+  <button type="button" id="help">Help</button>
+  <button type="button" id="language">Italiano</button>
+</header>
+<main id="stage">
+  <canvas id="screen" width="320" height="212" role="img" aria-label="Overdose game screen"></canvas>
+  <button type="button" id="start" hidden></button>
+  <p id="error" role="alert" hidden>The game could not be loaded.</p>
+</main>
+<dialog id="help-dialog">
+  <form method="dialog"><button aria-label="close">×</button></form>
+  <div data-lang="en">
+    <h2>How to play</h2>
+    <p>Make the big board equal to the small one. A click on a cell changes the four cells around it, not the cell
+      itself: an empty cell gets a block, a block changes colour and then goes.</p>
+    <p>You pass a level only within <b>par</b>, the number of moves allowed. Points: 500, 100 for each move under par,
+      and a bonus for the time left on the yellow bar. Time never ends the game.</p>
+    <p>After each level you get its <b>password</b>. Type it on the password screen to start there, or press the arrow
+      to start at level 1.</p>
+    <h2>The five buttons</h2>
+    <ul>
+      <li>Window: full screen, where the browser allows it.</li>
+      <li>Notes: sound on or off.</li>
+      <li>Zzz: pause.</li>
+      <li>Sad face: start the level again.</li>
+      <li>Arrow: leave the game. A good score goes into the Hall of Shame.</li>
+    </ul>
+    <p class="about">Overdose 1.00 (1996). Game, code and music by Matthijs Hollemans (Fantasy Freaks); levels by
+      Robert Jan Veldhuizen, Milco Veljanoski and Arnold van Bezooijen. Given to the public domain.
+      <a href="CREDITS.md" target="_blank">Credits and licences</a> · <a href="LICENSE" target="_blank">GPL v3</a></p>
+  </div>
+  <div data-lang="it" lang="it" hidden>
+    <h2>Come si gioca</h2>
+    <p>Rendi il tabellone grande uguale a quello piccolo. Un clic su una casella cambia le quattro caselle intorno, non
+      la casella stessa: in una vuota compare un blocco, un blocco cambia colore e poi sparisce.</p>
+    <p>Superi un livello solo entro il <b>par</b>, il numero di mosse concesso. Punti: 500, 100 per ogni mossa sotto il
+      par, più un premio per il tempo rimasto sulla barra gialla. Il tempo non fa mai finire la partita.</p>
+    <p>Dopo ogni livello ricevi la sua <b>password</b>. Scrivila nella schermata della password per ripartire da lì,
+      oppure premi la freccia per cominciare dal livello 1. Le scritte del gioco sono in inglese, come nell’originale.</p>
+    <h2>I cinque pulsanti</h2>
+    <ul>
+      <li>Finestra: schermo intero, dove il browser lo permette.</li>
+      <li>Note: suono acceso o spento.</li>
+      <li>Zzz: pausa.</li>
+      <li>Faccia triste: ricomincia il livello.</li>
+      <li>Freccia: lascia la partita. Un buon punteggio entra nella Hall of Shame.</li>
+    </ul>
+    <p class="about">Overdose 1.00 (1996). Gioco, programma e musica di Matthijs Hollemans (Fantasy Freaks); livelli di
+      Robert Jan Veldhuizen, Milco Veljanoski e Arnold van Bezooijen. Donato al pubblico dominio.
+      <a href="CREDITS.md" target="_blank">Crediti e licenze</a> · <a href="LICENSE" target="_blank">GPL v3</a></p>
+  </div>
+</dialog>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

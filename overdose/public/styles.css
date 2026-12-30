@@ -1,0 +1,125 @@
+/* SPDX-FileCopyrightText: 2026 Libre Arcade contributors */
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+/* The page is the window: a header and the game in the rest, never a scrollbar. */
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow: hidden;
+  background: #100400;
+  color: #f0c8a0;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px max(12px, env(safe-area-inset-right)) 6px max(12px, env(safe-area-inset-left));
+}
+
+h1 {
+  flex: 1;
+  font-size: 18px;
+  text-align: center;
+}
+
+a {
+  color: #66eeee;
+}
+
+button {
+  border: 1px solid #a0602c;
+  border-radius: 4px;
+  padding: 4px 10px;
+  background: #3a1400;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+#stage {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: env(safe-area-inset-bottom);
+}
+
+canvas {
+  position: absolute;
+  display: block;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+#start {
+  position: absolute;
+  inset: auto auto 8%;
+  padding: 10px 24px;
+}
+
+#start[hidden],
+#error[hidden] {
+  display: none;
+}
+
+#error {
+  position: absolute;
+}
+
+dialog {
+  max-width: min(560px, 94vw);
+  max-height: 90dvh;
+  margin: auto;
+  border: 2px solid #a0602c;
+  border-radius: 8px;
+  padding: 16px 20px 20px;
+  background: #230a00;
+  color: inherit;
+  overflow: auto;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 70%);
+}
+
+dialog form {
+  float: right;
+}
+
+h2 {
+  margin: 12px 0 6px;
+  font-size: 17px;
+}
+
+p {
+  margin-bottom: 8px;
+}
+
+ul {
+  margin: 0 0 8px 20px;
+}
+
+.about {
+  margin-top: 14px;
+  font-size: 13px;
+  opacity: 0.8;
+}

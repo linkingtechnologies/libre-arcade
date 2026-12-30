@@ -1,0 +1,221 @@
+[
+ {
+  "scenario": "random",
+  "steps": "click 0.4\nsleep 2\nhome\ngoto 235 142\nclick\nsleep 0.3\ngoto 211 162\nclick\nsleep 0.3\ngoto 187 162\nclick\nsleep 0.3\ngoto 115 162\nclick\nsleep 0.3\ngoto 187 122\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 163 142\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 8 190\nsleep 1\nshot typed-L18\ngoto 235 182\nclick\nsleep 2\nhome\ngoto 8 198\nsleep 2\nshot L18-start\ngoto 110 74\nclick\ngoto 98 98\nclick\ngoto 146 74\nclick\ngoto 138 90\nclick\ngoto 81 141\nclick\ngoto 90 127\nclick\ngoto 88 97\nclick\ngoto 122 161\nclick\ngoto 65 129\nclick\ngoto 49 58\nclick\ngoto 162 74\nclick\ngoto 8 198\nsleep 2\nshot L18-part1\ngoto 66 127\nclick\ngoto 66 106\nclick\ngoto 130 66\nclick\ngoto 89 92\nclick\ngoto 97 154\nclick\ngoto 65 113\nclick\ngoto 82 106\nclick\ngoto 106 55\nclick\ngoto 61 122\nclick\ngoto 49 58\nclick\ngoto 162 74\nclick\ngoto 8 198\nsleep 2\nshot L18-part2\ngoto 276 131\nclick\nsleep 2\ngoto 8 198\nsleep 2\nshot L18-restart\ngoto 295 131\nclick\nsleep 2\nclick 0.4\nsleep 2\ngoto 187 122\nclick\nsleep 0.3\ngoto 187 142\nclick\nsleep 0.3\ngoto 187 142\nclick\nsleep 0.3\ngoto 115 122\nclick\nsleep 0.3\ngoto 163 162\nclick\nsleep 0.3\ngoto 115 142\nclick\nsleep 0.3\ngoto 235 142\nclick\nsleep 0.3\ngoto 235 122\nclick\nsleep 0.3\ngoto 8 190\nsleep 1\nshot typed-L26\ngoto 235 182\nclick\nsleep 2\nhome\ngoto 8 198\nsleep 2\nshot L26-start\ngoto 161 161\nclick\ngoto 66 130\nclick\ngoto 157 65\nclick\ngoto 114 115\nclick\ngoto 97 52\nclick\ngoto 113 90\nclick\ngoto 146 58\nclick\ngoto 84 117\nclick\ngoto 104 138\nclick\ngoto 49 58\nclick\ngoto 162 74\nclick\ngoto 8 198\nsleep 2\nshot L26-part1\ngoto 65 58\nclick\ngoto 138 106\nclick\ngoto 97 66\nclick\ngoto 81 108\nclick\ngoto 92 138\nclick\ngoto 50 161\nclick\ngoto 58 113\nclick\ngoto 161 73\nclick\ngoto 122 122\nclick\ngoto 49 58\nclick\ngoto 162 74\nclick\ngoto 8 198\nsleep 2\nshot L26-part2\ngoto 295 131\nclick\nsleep 2\nclick 0.4\nsleep 2\ngoto 91 162\nclick\nsleep 0.3\ngoto 235 162\nclick\nsleep 0.3\ngoto 163 162\nclick\nsleep 0.3\ngoto 187 122\nclick\nsleep 0.3\ngoto 211 162\nclick\nsleep 0.3\ngoto 91 142\nclick\nsleep 0.3\ngoto 187 122\nclick\nsleep 0.3\ngoto 91 162\nclick\nsleep 0.3\ngoto 8 190\nsleep 1\nshot typed-L46\ngoto 235 182\nclick\nsleep 2\nhome\ngoto 8 198\nsleep 2\nshot L46-start\ngoto 168 119\nclick\ngoto 82 140\nclick\ngoto 164 154\nclick\ngoto 51 49\nclick\ngoto 42 82\nclick\ngoto 48 49\nclick\ngoto 150 146\nclick\ngoto 111 154\nclick\ngoto 48 122\nclick\ngoto 33 42\nclick\ngoto 178 58\nclick\ngoto 8 198\nsleep 2\nshot L46-part1\ngoto 145 81\nclick\ngoto 154 130\nclick\ngoto 58 122\nclick\ngoto 170 154\nclick\ngoto 81 129\nclick\ngoto 82 104\nclick\ngoto 161 154\nclick\ngoto 138 98\nclick\ngoto 177 161\nclick\ngoto 33 42\nclick\ngoto 178 58\nclick\ngoto 8 198\nsleep 2\nshot L46-part2\ngoto 295 131\nclick\nsleep 2\nclick 0.4\nsleep 2\ngoto 163 162\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 187 182\nclick\nsleep 0.3\ngoto 163 182\nclick\nsleep 0.3\ngoto 115 162\nclick\nsleep 0.3\ngoto 163 162\nclick\nsleep 0.3\ngoto 187 122\nclick\nsleep 0.3\ngoto 211 162\nclick\nsleep 0.3\ngoto 8 190\nsleep 1\nshot typed-L21\ngoto 235 182\nclick\nsleep 2\nhome\ngoto 8 198\nsleep 2\nshot L21-start\ngoto 66 170\nclick\ngoto 105 154\nclick\ngoto 73 163\nclick\ngoto 49 73\nclick\ngoto 193 58\nclick\ngoto 186 33\nclick\ngoto 114 90\nclick\ngoto 146 146\nclick\ngoto 178 177\nclick\ngoto 17 26\nclick\ngoto 194 42\nclick\ngoto 8 198\nsleep 2\nshot L21-part1\ngoto 129 113\nclick\ngoto 53 162\nclick\ngoto 66 82\nclick\ngoto 170 130\nclick\ngoto 65 106\nclick\ngoto 97 65\nclick\ngoto 130 138\nclick\ngoto 177 172\nclick\ngoto 58 161\nclick\ngoto 17 26\nclick\ngoto 194 42\nclick\ngoto 8 198\nsleep 2\nshot L21-part2\n",
+  "patch": [],
+  "shots": [
+   {
+    "name": "typed-L18",
+    "sha256": "e47743ab0bebbc43ff530ba040d513f4a5552152ef7f0154ac5dd78b01326e97"
+   },
+   {
+    "name": "L18-start",
+    "sha256": "878242ce1c82435bacf1e4465a75123110a5f845cf046a59d1294b21fd925938"
+   },
+   {
+    "name": "L18-part1",
+    "sha256": "ad3fadc133821be66eed2ae4b1ddb8cb886fb527fe1632de3d1c550ebe93686c"
+   },
+   {
+    "name": "L18-part2",
+    "sha256": "68800bcc7dcb345557627d41e6fea2ffddd5ead0fa18f1b7db8d42b48579a5c7"
+   },
+   {
+    "name": "L18-restart",
+    "sha256": "878242ce1c82435bacf1e4465a75123110a5f845cf046a59d1294b21fd925938"
+   },
+   {
+    "name": "typed-L26",
+    "sha256": "d01e3cdab649274ced143e419ed1407a4d00cb63f51002ddb04b9a9b78c52738"
+   },
+   {
+    "name": "L26-start",
+    "sha256": "aa17131c89973d7a0ff058f94aa6f2fcff67a143748dbfeb9969ed7b606287d9"
+   },
+   {
+    "name": "L26-part1",
+    "sha256": "20669f45ccfe83451ffce986000a0df39655e8ad9f4845a6988209ab33f47635"
+   },
+   {
+    "name": "L26-part2",
+    "sha256": "a434b7616821a6d69628b29545dfe6a3bdaca4ce0cf31527c847267edc554924"
+   },
+   {
+    "name": "typed-L46",
+    "sha256": "cd608a21bc8a810eda07e84aece79016e107c4cb0e2376cf96925f2f72f3e58c"
+   },
+   {
+    "name": "L46-start",
+    "sha256": "d219ca8ff974ff5953d2feead2ed75b668897cc29ddc452c72a1bdab0b54ea6e"
+   },
+   {
+    "name": "L46-part1",
+    "sha256": "f88a0fc889b2ac6880c9bcd5187638a9eed16d2417b8ebd4bbe7cc6afeaa1685"
+   },
+   {
+    "name": "L46-part2",
+    "sha256": "29348df1dedf60083c5f3b2dbf8d1d2c27bb1b3198c930c8f576955958a5c19e"
+   },
+   {
+    "name": "typed-L21",
+    "sha256": "942514853f54b677d70b73e1ebcde149ded1b7ca7192c4870a2741632a01b6e3"
+   },
+   {
+    "name": "L21-start",
+    "sha256": "0859c0787621b04e25d8f42c4590b72c6b853ffc0209ae571f13c661fb6269b3"
+   },
+   {
+    "name": "L21-part1",
+    "sha256": "4d2700ef5d8282cef91e0b751cb0b18fed58176041c1a11789ec57edf86ada9e"
+   },
+   {
+    "name": "L21-part2",
+    "sha256": "ac40cb5179483ac7defea7a1714ff5d13e8c1087442e2d1b10fd867167298550"
+   }
+  ]
+ },
+ {
+  "scenario": "solve",
+  "steps": "click 0.4\nsleep 2\nhome\ngoto 187 122\nclick\nsleep 0.3\ngoto 187 122\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 235 142\nclick\nsleep 0.3\ngoto 163 122\nclick\nsleep 0.3\ngoto 115 142\nclick\nsleep 0.3\ngoto 139 122\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 8 190\nsleep 1\nshot typed-L15\ngoto 235 182\nclick\nsleep 2\nhome\ngoto 8 198\nsleep 2\nshot solve-start\ngoto 106 90\nclick\ngoto 122 106\nclick\ngoto 122 106\nclick\nsleep 7\nshot passed\nclick\nsleep 3\ngoto 295 131\nclick\nsleep 3\nshot name-entry\ngoto 91 122\nclick\nsleep 0.3\ngoto 115 122\nclick\nsleep 0.3\ngoto 235 182\nclick\nsleep 2\nsleep 11\nshot hall-of-shame\n",
+  "patch": [],
+  "shots": [
+   {
+    "name": "typed-L15",
+    "sha256": "0d35b69d7040df7e4a55e21b070767f614c5dd8e5916692122611bed39357e11"
+   },
+   {
+    "name": "solve-start",
+    "sha256": "fc33b6caf7e77b604eb598208274b4bb7dbac6a23629b028413f7e9569e28f02"
+   },
+   {
+    "name": "passed",
+    "sha256": "61206f7eb5a07cb19e028ffdf1f23a6bc69718fa0159336ffc6b903d97addd0a"
+   },
+   {
+    "name": "name-entry",
+    "sha256": "c11a6bd7979458cda71c939091e53c13c816aeeb34f51b0a08b9e8566b452f3b"
+   },
+   {
+    "name": "hall-of-shame",
+    "sha256": "19883154cb6a96341715852b17a83193846820ef44805ded3f4e8fddb05fb701"
+   }
+  ]
+ },
+ {
+  "scenario": "bombs",
+  "steps": "click 0.4\nsleep 2\nhome\ngoto 211 162\nclick\nsleep 0.3\ngoto 187 122\nclick\nsleep 0.3\ngoto 187 162\nclick\nsleep 0.3\ngoto 211 162\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 91 122\nclick\nsleep 0.3\ngoto 8 190\nsleep 1\nshot typed-L1\ngoto 235 182\nclick\nsleep 2\nhome\ngoto 8 198\nsleep 2\nshot bomb-start\ngoto 90 90\nclick\ngoto 8 198\nsleep 2\nshot bomb-one\ngoto 122 90\nclick\ngoto 8 198\nsleep 2\nshot bomb-chain\ngoto 90 74\nclick\ngoto 8 198\nsleep 2\nshot bomb-after\ngoto 295 131\nclick\nsleep 2\nclick 0.4\nsleep 2\ngoto 211 162\nclick\nsleep 0.3\ngoto 187 122\nclick\nsleep 0.3\ngoto 187 162\nclick\nsleep 0.3\ngoto 211 162\nclick\nsleep 0.3\ngoto 115 122\nclick\nsleep 0.3\ngoto 115 122\nclick\nsleep 0.3\ngoto 115 122\nclick\nsleep 0.3\ngoto 115 122\nclick\nsleep 0.3\ngoto 8 190\nsleep 1\nshot typed-L2\ngoto 235 182\nclick\nsleep 2\nhome\nsleep 6\nshot bomb-ignored\n",
+  "patch": [
+   {
+    "code": "TESTAAAA",
+    "cols": 7,
+    "rows": 7,
+    "time": 60,
+    "par": 40,
+    "bombs": 0,
+    "colours": 2,
+    "source": [
+     "0000000",
+     "0091000",
+     "0001000",
+     "1000900",
+     "0000090",
+     "0000009",
+     "1100000"
+    ],
+    "target": [
+     "1111111",
+     "0000000",
+     "0000000",
+     "0000000",
+     "0000000",
+     "0000000",
+     "0000000"
+    ]
+   },
+   {
+    "code": "TESTBBBB",
+    "cols": 3,
+    "rows": 3,
+    "time": 60,
+    "par": 40,
+    "bombs": 0,
+    "colours": 2,
+    "source": [
+     "900",
+     "000",
+     "000"
+    ],
+    "target": [
+     "100",
+     "000",
+     "000"
+    ]
+   }
+  ],
+  "shots": [
+   {
+    "name": "typed-L1",
+    "sha256": "d853d5dc349681d0f8e94724697933181b72aec4f015d13fc24f3d2b84e3c7b9"
+   },
+   {
+    "name": "bomb-start",
+    "sha256": "6de63a509eea3d855c98b79e626a5760690bad7ec2f9531ce4b74ac9d60dabee"
+   },
+   {
+    "name": "bomb-one",
+    "sha256": "3b9b87b15104a439cc44642d359883b859a4655e302f52c3ceb88351df7c0480"
+   },
+   {
+    "name": "bomb-chain",
+    "sha256": "582bd63172af0dc4e62541dc9228ad34c2d27719cc013c18661add5585ea2478"
+   },
+   {
+    "name": "bomb-after",
+    "sha256": "6cefe75527809c468eb61b2c995c4cff3df968e3b2df2f180d88ebbd511ce957"
+   },
+   {
+    "name": "typed-L2",
+    "sha256": "ffff1d6f4daf573986daa3351daf71782dc5b0b9e7a1a4e284346cb54b835a01"
+   },
+   {
+    "name": "bomb-ignored",
+    "sha256": "d41b3ecf4cfbed0c3d5a8aaf6c2ff44ecae982f329f28688b0615fe175cad1b6"
+   }
+  ]
+ },
+ {
+  "scenario": "screens",
+  "steps": "shot title\nsleep 10\nshot shame\nclick 0.4\nsleep 2\nhome\ngoto 115 162\nsleep 1\nshot hover-letter\ngoto 235 182\nclick\nsleep 2\ngoto 100 106\nsleep 1\nshot hover-cell\ngoto 238 131\nsleep 1\nshot hover-button\nclick\nsleep 1\ngoto 257 131\nclick\nsleep 1\nshot paused\nclick\nsleep 1\ngoto 90 90\nclick\ngoto 90 90\nclick\ngoto 90 90\nclick\ngoto 90 90\nclick\ngoto 90 106\nclick\ngoto 122 106\nclick\nsleep 4\nshot above-par\n",
+  "patch": [],
+  "shots": [
+   {
+    "name": "title",
+    "sha256": "f24d60076a61669664b282ba433bad21fd9f4e0ac43fdcb8e651330970131574"
+   },
+   {
+    "name": "shame",
+    "sha256": "b0c5592d7d451100f759046d9b2f3bed8135840347c9389a8d16813bbb018393"
+   },
+   {
+    "name": "hover-letter",
+    "sha256": "9eff2c45c4f4340803afceec5ab34721e2dc12769a5d1e2ee218569754ad5cb4"
+   },
+   {
+    "name": "hover-cell",
+    "sha256": "e8266405261c5a0edc2ceb20b94adcc2225d6fb7dfedff761ed1e5deab6a66f0"
+   },
+   {
+    "name": "hover-button",
+    "sha256": "5fe4a6ba2caba9af1a47c3f2c75b7ef2a73623e1735db9aa5b971ad5d9261b2d"
+   },
+   {
+    "name": "paused",
+    "sha256": "5e2dc70edaed6ebe3889552f184291a86b812b67eaa427423dcb0b45ddd530fe"
+   },
+   {
+    "name": "above-par",
+    "sha256": "fd1c46b0f4600e66963fa0c43ad4c01fcaa5e57fa01c67d912dd7eab12370234"
+   }
+  ]
+ }
+]
