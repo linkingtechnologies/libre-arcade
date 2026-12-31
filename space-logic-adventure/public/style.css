@@ -1,0 +1,207 @@
+/* SPDX-FileCopyrightText: 2026 Libre Arcade contributors
+   SPDX-License-Identifier: GPL-3.0-or-later */
+
+* { box-sizing: border-box; }
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background: #141c22;
+  color: #e8eef2;
+  font: 15px/1.45 system-ui, sans-serif;
+}
+
+a { color: #32c8ff; }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 6px 10px;
+  border-bottom: 1px solid #3a4c59;
+}
+
+h1 {
+  margin: 0;
+  color: #32c8ff;
+  font-size: 1.2rem;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+button {
+  padding: 4px 10px;
+  border: 1px solid #3a4c59;
+  border-radius: 6px;
+  background: #1f2b34;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover { border-color: #32c8ff; }
+
+:focus-visible { outline: 2px solid #32c8ff; outline-offset: 1px; }
+
+[data-choose][aria-pressed="true"] { border-color: #32c8ff; color: #32c8ff; }
+
+#sound[aria-pressed="false"] { color: #78858e; text-decoration: line-through; }
+
+main {
+  display: grid;
+  flex: 1;
+  grid-template: "stage stage" minmax(0, 1fr) "turn move" auto / 1fr 1fr;
+  min-height: 0;
+}
+
+#stage {
+  position: relative;
+  grid-area: stage;
+  min-height: 0;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  touch-action: manipulation;
+}
+
+canvas:focus { outline: none; }
+
+#loading {
+  position: absolute;
+  inset: 45% 0 auto;
+  margin: 0;
+  text-align: center;
+}
+
+.pad {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px 10px;
+}
+
+#turn { grid-area: turn; justify-content: flex-end; }
+#move { grid-area: move; justify-content: flex-start; }
+
+body:not([data-screen="level"]) .pad { visibility: hidden; }
+
+.pad button {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 56px;
+  padding: 0;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pad button.small { width: 40px; }
+.pad button:active { background: #32c8ff; color: #10171c; }
+
+.pad svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.4;
+}
+
+/* A narrow phone: smaller letters in the bar, and the buttons come closer. */
+@media (max-width: 400px) {
+  .pad { gap: 6px; padding-inline: 4px; }
+  .pad button { width: 54px; }
+  .pad button.small { width: 36px; }
+
+  header { font-size: 13px; }
+  h1 { font-size: 1rem; }
+}
+
+/* A phone on its side: the buttons go beside the game, under the thumbs. */
+@media (orientation: landscape) and (max-height: 560px) {
+  main { grid-template: "turn stage move" minmax(0, 1fr) / auto minmax(0, 1fr) auto; }
+  .pad { flex-direction: column; justify-content: flex-end; padding: 6px 10px 12px; }
+  header { padding-block: 2px; }
+
+  /* Forward above back, the menu out of the way at the top. */
+  #move [data-key="Up"] { order: 1; }
+  #move [data-key="Down"] { order: 2; }
+}
+
+dialog {
+  max-width: min(36rem, calc(100vw - 24px));
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: 16px 20px;
+  border: 1px solid #32c8ff;
+  border-radius: 10px;
+  background: #1a242c;
+  color: inherit;
+}
+
+dialog::backdrop { background: rgb(0 0 0 / 60%); }
+
+h2, h3 { margin: 14px 0 6px; color: #32c8ff; font-size: 1.05rem; }
+h2 { font-size: 1.2rem; }
+article h2:first-child { margin-top: 0; }
+p { margin: 8px 0; }
+
+kbd {
+  padding: 0 5px;
+  border: 1px solid #4a5d6b;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+#code label { display: block; margin-bottom: 8px; }
+
+#code input {
+  width: 16rem;
+  max-width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #3a4c59;
+  border-radius: 6px;
+  background: #10171c;
+  color: inherit;
+  font: 1.1rem ui-monospace, monospace;
+  text-transform: uppercase;
+}
+
+#code-wrong { color: #ff9696; }
+
+html[lang="en"] [lang="it"],
+html[lang="it"] [lang="en"] {
+  display: none;
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Space Logic Adventure: a space puzzle game</title>
+  <meta name="description" content="Guide an astronaut to the ship across tiles that vanish behind you. An isometric puzzle of seven levels by Jakub Młokosiewicz, playable in the browser.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-screen="menu">
+  <header>
+    <a href="../../index.html">Libre Arcade</a>
+    <h1>Space Logic Adventure</h1>
+    <nav>
+      <button type="button" id="sound" data-label="sound" aria-pressed="true"><span aria-hidden="true">♪</span></button>
+      <button type="button" data-choose="en" aria-label="English">EN</button>
+      <button type="button" data-choose="it" aria-label="Italiano">IT</button>
+      <button type="button" id="help-open" data-text="help">Help &amp; credits</button>
+    </nav>
+  </header>
+  <main>
+    <div id="stage">
+      <canvas id="screen" width="860" height="700" data-label="board" role="application" tabindex="0"></canvas>
+      <p id="loading" data-text="loading">Loading…</p>
+    </div>
+    <div class="pad" id="turn">
+      <button type="button" data-key="Left" data-label="left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 4 9l5 5M4 9h10a6 6 0 0 1 6 6v5"/></svg></button>
+      <button type="button" data-key="Right" data-label="right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4 5 5-5 5m5-5H10a6 6 0 0 0-6 6v5"/></svg></button>
+    </div>
+    <div class="pad" id="move">
+      <button type="button" data-key="Down" data-label="down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></button>
+      <button type="button" data-key="Up" data-label="up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+      <button type="button" data-key="Escape" data-label="menu" class="small"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+    </div>
+  </main>
+
+  <dialog id="code" aria-labelledby="code-title">
+    <form id="code-form">
+      <label id="code-title" for="code-input"><span lang="en">Level code</span><span lang="it">Codice del livello</span></label>
+      <input id="code-input" type="text" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false">
+      <p id="code-wrong" role="alert" hidden><span lang="en">No level has this code.</span><span lang="it">Nessun livello ha questo codice.</span></p>
+      <p class="buttons">
+        <button type="button" id="code-cancel"><span lang="en">Cancel</span><span lang="it">Annulla</span></button>
+        <button type="submit"><span lang="en">Go</span><span lang="it">Vai</span></button>
+      </p>
+    </form>
+  </dialog>
+
+  <dialog id="help" aria-label="Help">
+    <article lang="en">
+      <h2>How to play</h2>
+      <p>Bring the astronaut to the ship. A tile starts to vanish as soon as you step on it, and you have one second to leave it: if it goes while you are on it, you are lost. You can cross it again only while it is still there.</p>
+      <ul>
+        <li><strong>Yellow</strong> tiles can be stepped on more than once; they turn grey when one step is left.</li>
+        <li><strong>Red</strong> tiles, behind their fences, cannot be entered until a <strong>light blue</strong> tile opens them.</li>
+        <li><strong>Violet</strong> tiles send you somewhere else.</li>
+      </ul>
+      <p>The astronaut turns on the spot and walks forward or backward, the way they face.</p>
+      <h3>Controls</h3>
+      <p><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> turn, <kbd>↑</kbd> <kbd>↓</kbd> or <kbd>W</kbd> <kbd>S</kbd> walk, <kbd>Enter</kbd> or <kbd>Space</kbd> starts, <kbd>Esc</kbd> goes back to the menu. With a mouse or a finger, use the buttons under the game and tap the menu.</p>
+      <p>Every level shows its code. Choose <em>enter level code</em> in the menu to start from that level again.</p>
+      <h3>Credits</h3>
+      <p>Space Logic Adventure: idea, code and levels by <a href="https://github.com/hckr/space-logic-adventure" target="_blank" rel="noopener">Jakub Młokosiewicz</a>, 2017 (<a href="licenses/MIT-space-logic-adventure.txt">MIT licence</a>). <a href="CREDITS.md" target="_blank" rel="noopener">Full credits and licence</a>.</p>
+      <p>Graphics from Kenney's <em>Space Kit</em> (<a href="licenses/Kenney-Space-Kit.txt">CC0</a>), adapted by the author.</p>
+      <p>Music and sound effects by <a href="https://freesound.org/people/LittleRobotSoundFactory/" target="_blank" rel="noopener">LittleRobotSoundFactory</a> and <a href="https://freesound.org/people/landlucky/" target="_blank" rel="noopener">landlucky</a>, adapted by the author (<a href="licenses/CC-BY-3.0.txt">CC BY 3.0</a>).</p>
+      <p>Font VT323 by Peter Hull (<a href="licenses/OFL-VT323.txt">SIL Open Font License</a>).</p>
+      <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+    </article>
+    <article lang="it">
+      <h2>Come si gioca</h2>
+      <p>Porta l'astronauta alla navicella. Una casella comincia a sparire appena ci metti piede e hai un secondo per lasciarla: se svanisce mentre ci sei sopra, hai perso. Puoi riattraversarla solo finché c'è ancora.</p>
+      <ul>
+        <li>Sulle caselle <strong>gialle</strong> si può passare più volte; diventano grigie quando resta un solo passo.</li>
+        <li>Nelle caselle <strong>rosse</strong>, dietro le loro staccionate, non si entra finché una casella <strong>azzurra</strong> non le apre.</li>
+        <li>Le caselle <strong>viola</strong> ti spediscono altrove.</li>
+      </ul>
+      <p>L'astronauta gira sul posto e cammina avanti o indietro, secondo dove guarda.</p>
+      <h3>Comandi</h3>
+      <p><kbd>←</kbd> <kbd>→</kbd> oppure <kbd>A</kbd> <kbd>D</kbd> per girare, <kbd>↑</kbd> <kbd>↓</kbd> oppure <kbd>W</kbd> <kbd>S</kbd> per camminare, <kbd>Invio</kbd> o <kbd>Spazio</kbd> per iniziare, <kbd>Esc</kbd> per tornare al menu. Con il mouse o con il dito, usa i pulsanti sotto il gioco e tocca il menu.</p>
+      <p>Ogni livello mostra il suo codice. Scegli <em>codice livello</em> nel menu per ripartire da lì.</p>
+      <h3>Crediti</h3>
+      <p>Space Logic Adventure: idea, programma e livelli di <a href="https://github.com/hckr/space-logic-adventure" target="_blank" rel="noopener">Jakub Młokosiewicz</a>, 2017 (<a href="licenses/MIT-space-logic-adventure.txt">licenza MIT</a>). <a href="CREDITS.md" target="_blank" rel="noopener">Crediti completi e licenza</a>.</p>
+      <p>Grafica dallo <em>Space Kit</em> di Kenney (<a href="licenses/Kenney-Space-Kit.txt">CC0</a>), adattata dall'autore.</p>
+      <p>Musica ed effetti di <a href="https://freesound.org/people/LittleRobotSoundFactory/" target="_blank" rel="noopener">LittleRobotSoundFactory</a> e <a href="https://freesound.org/people/landlucky/" target="_blank" rel="noopener">landlucky</a>, adattati dall'autore (<a href="licenses/CC-BY-3.0.txt">CC BY 3.0</a>).</p>
+      <p>Carattere VT323 di Peter Hull (<a href="licenses/OFL-VT323.txt">SIL Open Font License</a>).</p>
+      <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+    </article>
+    <p class="buttons"><button type="button" id="help-close" data-text="close">Close</button></p>
+  </dialog>
+
+  <script type="module" src="src/main.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- A new drawing for this port: an astronaut on a tile of the way. -->
+  <rect width="64" height="64" rx="10" fill="#1f2d36"/>
+  <path d="M32 33 59 45 32 58 5 45Z" fill="#8d9aa3"/>
+  <path d="M5 45 32 58 59 45v4L32 62 5 49Z" fill="#e8663f"/>
+  <path d="M24 29h16v13l-4 3v5h-3v-6h-2v6h-3v-5l-4-3Z" fill="#c04fb0"/>
+  <rect x="23" y="10" width="18" height="18" rx="6" fill="#e58bd8"/>
+  <rect x="29" y="15" width="12" height="8" rx="3" fill="#32c8ff"/>
+</svg>

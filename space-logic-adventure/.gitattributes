@@ -1,0 +1,3 @@
+reference/** -text
+public/data/** -text
+tools/oracle/* text eol=lf
