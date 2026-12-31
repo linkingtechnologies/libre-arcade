@@ -1,0 +1,42 @@
+static: $(OBJ_A)
+
+dynamic: $(OBJ_SO)
+
+$(OBJ_A): $(OBJS)
+	ar rcs $(OBJ_A) $(OBJS)
+
+$(OBJ_SO): $(OBJS)
+	$(CC) -shared -Wl,-soname,$(OBJ_SO) -o $(OBJ_SO) $(LDLIBS)\
+		$(LDFLAGS) $(INC) $(CPPFLAGS) $(CFLAGS) $(OBJS)
+
+aiminimax.o: aiminimax.c aiminimax.h
+	$(CC) -fpic -c -o aiminimax.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		aiminimax.c
+
+aiminimaxt.o: aiminimaxt.c aiminimaxt.h
+	$(CC) -fpic -c -o aiminimaxt.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		aiminimaxt.c
+
+algorithm.o: algorithm.c algorithm.h
+	$(CC) -fpic -c -o algorithm.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		algorithm.c
+
+config.o: config.c config.h
+	$(CC) -fpic -c -o config.o $(INC) $(CPPFLAGS) $(CFLAGS) config.c
+
+$(HDR): $(HDRS) $(COREDIR)/$(CORE_H)
+	cat $(HDR_LICENSE)				> $(HDR)
+	printf '%s\n%s\n'\
+		'#ifndef HNEFATAFL_AIM'\
+		'#define HNEFATAFL_AIM'			>> $(HDR)
+	cat	$(COREDIR)/hnefatafl.h\
+		| grep '^#define HNEFATAFL_ZHASH'\
+		&& printf '%s' $(CPPFLAGS)\
+			| grep 'HNEFATAFL_AIM_ZHASH'\
+			&& printf '#define HNEFATAFL_AIM_ZHASH\n'\
+							>> $(HDR)\
+			|| true\
+		|| true
+	printf '#endif\n\n'				>> $(HDR)
+	$(HDR_DCOMMENT) $(HDRS)				>> $(HDR)
+

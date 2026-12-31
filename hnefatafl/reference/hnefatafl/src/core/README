@@ -1,0 +1,78 @@
+Svenska
+=======
+
+
+
+Kompilering
+-----------
+*	`make dynamic` bygger:
+	-	`libhnefatafl.so`
+*	`make static` (förval) bygger:
+	-	`libhnefatafl.a`
+
+
+
+Hashtabell
+----------
+För att kompilera med hashtabellen måste man ändra följande i
+`makefile`:
+
+1.	`CPPFLAGS` måste innehålla `HNEFATAFL_ZHASH`.
+2.	`OBJS` måste innehålla:
+	-	`zhash/zhash.o zhash/zhasht.o`
+3.	`HDRS` måste innehålla (i stället för raden med `gamet.h`;
+	observera att ordningen inte får ändras):
+	-	`gamet.h zhash/zhasht.h zhash/zhash.h`
+
+Observera att `hnefatafl.h` måste byggas igen om man ändrar `CPPFLAGS`
+så att hashtabellen inkluderas.
+
+### Kända fel ###
+*	Hashtabellen gör datorspelaren långsammare av okänd anledning.
+*	Hashtabellen känner inte till `forbid_repeat`-regeln. Den vet
+	alltså inte om en position är förbjuden på grund av repetition
+	när den lagrar positionen i minnet. Därför blir det ibland så
+	att en position som lagras i minnet och tas fram senare leder
+	till att datorspelaren gör annorlunda drag.
+
+
+
+English
+=======
+
+
+
+Compiling
+---------
+*	`make dynamic` builds:
+	-	`libhnefatafl.so`
+*	`make static` (default) builds:
+	-	`libhnefatafl.a`
+
+
+
+Hashing
+-------
+If you want to compile with hashing, you have to change the following
+things in `makefile`:
+
+1.	`CPPFLAGS` must contain `HNEFATAFL_ZHASH`.
+2.	`OBJS` must contain:
+	-	`zhash/zhash.o zhash/zhasht.o`
+3.	`HDRS` must contain (instead of the line with `gamet.h`; note
+	that the order matters):
+	-	`gamet.h zhash/zhasht.h zhash/zhash.h`
+
+Note that `hnefatafl.h` must be rebuilt if you change the `CPPFLAGS` to
+include the hash table.
+
+### Known bugs ###
+*	The hash table makes the computer player slower for unknown
+	reasons.
+*	The hash table is not aware of the `forbid_repeat` rule. Thus it
+	doesn't know if a position is forbidden because of repetition
+	when storing positions in memory. Therefore it sometimes happens
+	that a position, which is stored in memory as a hash and
+	retreived later, causes the computer player to make different
+	moves.
+

@@ -1,0 +1,42 @@
+Svenska
+=======
+
+
+
+Kompilering
+-----------
+*	`make dynamic` bygger med dynamisk länkning.
+*	`make static` bygger med statisk länkning (förval).
+
+Programmet kan byggas med eller utan datorspelare samt stöd för X. Båda
+finns med som förval.
+
+*	Med datorspelare, utan X:
+	`make LDLIBS_X="" CPPFLAGS=-DHNEFATAFL_UI_AIM`
+*	Utan datorspelare, med X:
+	`make CPPFLAGS=-DHNEFATAFL_UI_XLIB`
+*	Utan datorspelare, utan X:
+	`make LDLIBS_X="" CPPFLAGS=""`
+
+
+
+English
+=======
+
+
+
+Compiling
+---------
+*	`make dynamic` builds with dynamic linking.
+*	`make static` builds with static linking (default).
+
+The program can be built with or without the computer player and X
+support. Both are enabled by default.
+
+*	With computer player, without X:
+	`make LDLIBS_X="" CPPFLAGS=-DHNEFATAFL_UI_AIM`
+*	Without computer player, with X:
+	`make CPPFLAGS=-DHNEFATAFL_UI_XLIB`
+*	Without computer player, without X:
+	`make LDLIBS_X="" CPPFLAGS=""`
+

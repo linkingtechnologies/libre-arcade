@@ -1,0 +1,10 @@
+2014-08-16
+----------
+*	Fixed a possible bug in `gleipnir_lines`.
+*	The makefiles and helper scripts are now compatible with the
+	[Heirloom tools](http://heirloom.sourceforge.net).
+
+2014-06-17
+----------
+Initial version.
+

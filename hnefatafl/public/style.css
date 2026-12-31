@@ -1,0 +1,142 @@
+/* SPDX-FileCopyrightText: 2026 Libre Arcade contributors
+   SPDX-License-Identifier: GPL-3.0-or-later */
+
+:root {
+  color-scheme: dark;
+  --ground: #17120b;
+  --panel: #2a2114;
+  --wood: #8e5900;
+  --ink: #f1e7d3;
+  --soft: #c2b496;
+  --line: #5a4726;
+  --accent: #f0b445;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ground);
+  color: var(--ink);
+  font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+a { color: var(--accent); }
+
+button, select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+button:disabled, select:disabled { opacity: 0.45; cursor: default; }
+button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.top h1 { margin: 0; font-size: 1.2rem; }
+.top nav { display: flex; gap: 6px; }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 12px;
+  padding: 8px 10px 4px;
+}
+
+.controls label { display: flex; align-items: center; gap: 5px; }
+.controls .wide select { max-width: min(78vw, 24rem); }
+
+.stone { width: 16px; height: 16px; border-radius: 50%; box-shadow: 0 0 0 1px var(--soft); }
+
+#about {
+  margin: 0 auto;
+  max-width: 46rem;
+  padding: 0 10px;
+  text-align: center;
+  color: var(--soft);
+  font-size: 0.85rem;
+}
+
+#status { margin: 2px 10px 6px; text-align: center; font-weight: 600; min-height: 1.4em; }
+#status.over { color: var(--accent); font-size: 1.1rem; }
+
+#play { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+#stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 0 8px 8px;
+  overflow: hidden;
+}
+
+#frame { max-width: 100%; }
+
+#board {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--wood);
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: pointer;
+}
+
+.bar { height: 4px; background: #000; }
+#progress { height: 100%; width: 0; background: #f00; }
+
+dialog {
+  max-width: min(40rem, 94vw);
+  max-height: 90vh;
+  overflow: auto;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+dialog::backdrop { background: rgb(0 0 0 / 65%); }
+dialog h2 { margin-top: 0; }
+dialog li { margin-bottom: 4px; }
+
+@media (max-width: 520px) {
+  body { font-size: 13px; }
+  .controls { gap: 5px 8px; padding-top: 5px; }
+  #about { font-size: 0.8rem; }
+}
+
+/* A phone held sideways: the controls beside the board, not above it. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .top { padding-block: 2px; }
+  #play { flex-direction: row; }
+  #side { width: clamp(13rem, 36vw, 20rem); overflow-y: auto; }
+  .controls { padding-top: 6px; }
+  .controls .wide select { max-width: 11rem; }
+  #stage { align-items: center; margin-block: 4px; }
+}

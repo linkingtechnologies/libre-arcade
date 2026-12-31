@@ -1,0 +1,50 @@
+# Based on a reconstruction by an unknown author
+# (`http://www.personal.psu.edu/wxk116/roma/petteia.html` -- dead link,
+# use the Wayback Machine at `http://www.archive.org`).
+id		asd_petteia_v1_3
+name		Petteia
+ui_theme	50
+
+width	8
+height	8
+
+pieces \
+2 2 2 2 2 2 2 2 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+1 1 1 1 1 1 1 1
+
+squares \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1
+
+forbid_repeat
+
+# Player 1
+piece bit 1
+piece 1 capt_edge
+piece 1 captures	2
+piece 1 custodial
+piece 1 occupies	1
+piece 1 owner		0
+
+# Player 2
+piece bit 2
+piece 2 capt_edge
+piece 2 captures	1
+piece 2 custodial
+piece 2 occupies	1
+piece 2 owner		1
+
+# Ordinary
+square bit 1

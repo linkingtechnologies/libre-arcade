@@ -1,0 +1,26 @@
+all: static
+
+clean:
+	rm -f $(OBJS)
+
+mrproper: clean
+	rm -f $(OBJ_A) $(OBJ_SO) $(BIN)
+
+clang:
+	$(CLANG) $(CLANGFLAGS) $(CC) -c -g -std=c99 -O0 $(INC)\
+		$(CPPFLAGS) $(SRCS)
+
+cppcheck:
+	$(CPPCHECK) $(CPPCHECKFLAGS) $(INC) $(SRCS)
+
+gcc:
+	$(MAKE) dynamic CC="$(GCC)" CFLAGS="$(GCCFLAGS)"
+
+lint:
+	$(LINT) $(LINTFLAGS) $(INC) $(CPPFLAGS) -systemdirs $(SYSPATH)\
+		$(SRCS)
+
+.PHONY: all clean mrproper clean-dist dist\
+	dynamic static\
+	clang cppcheck gcc lint valgrind valgrind_l valgrind_z
+

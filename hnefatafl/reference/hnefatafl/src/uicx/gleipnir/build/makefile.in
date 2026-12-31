@@ -1,0 +1,58 @@
+all: static
+
+dynamic: deps-dynamic $(OBJ_SO)
+
+static: deps-static $(OBJ_A)
+
+deps-dynamic:
+	for DEP in $(DEPS);\
+	do\
+		(\
+			cd $$DEP;\
+			$(MAKE) dynamic;\
+		);\
+	done
+
+deps-static:
+	for DEP in $(DEPS);\
+	do\
+		(\
+			cd $$DEP;\
+			$(MAKE) static;\
+		);\
+	done
+
+$(OBJ_SO): $(OBJS)
+	$(CC) -shared -Wl,-soname,$(OBJ_SO) -o $(OBJ_SO) $(INC)\
+		$(LDLIBS) $(LDFLAGS) $(CPPFLAGS) $(CFLAGS) $(OBJS)
+
+$(OBJ_A): $(OBJS)
+	ar rcs $(OBJ_A) $(OBJS)
+
+$(PRGNAM).o: $(PRGNAM).c
+	$(CC) -fpic -c -o $(PRGNAM).o $(INC) $(LDLIBS) $(LDFLAGS)\
+		$(CPPFLAGS) $(CFLAGS) $(PRGNAM).c
+
+clean:
+	rm -f $(OBJS)
+
+mrproper: clean
+	rm -f $(OBJ_A) $(OBJ_SO) $(BIN)
+
+clang:
+	$(CLANG) $(CLANGFLAGS) $(CC) -g -std=c99 -O0 -c $(INC) *.c
+
+cppcheck:
+	$(CPPCHECK) $(CPPCHECKFLAGS) $(INC) *.c
+
+gcc:
+	$(MAKE) CC="$(GCC)" CFLAGS="$(GCCFLAGS)"
+
+lint:
+	$(LINT) $(LINTFLAGS) $(INC) -systemdirs "$(LINTSYSTEMDIRS)" *.c
+
+.PHONY: all clean mrproper\
+	dynamic static\
+	deps-dynamic deps-static\
+	clang cppcheck gcc lint valgrind
+

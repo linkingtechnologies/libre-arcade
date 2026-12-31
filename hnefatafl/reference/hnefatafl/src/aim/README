@@ -1,0 +1,56 @@
+Svenska
+=======
+
+
+
+Kompilering
+-----------
+*	`make dynamic` bygger:
+	-	`libhnefatafl_aim.so`
+*	`make static` (förval) bygger:
+	-	`libhnefatafl_aim.a`
+
+
+
+Hashtabell
+----------
+För att kompilera med hashtabellen måste man ändra följande i
+`makefile`:
+
+1.	`CPPFLAGS` måste innehålla `HNEFATAFL_AIM_ZHASH`.
+
+Se även `../core/README` för mer information om hashabellen. Även här
+måste `hnefatafl_aim.h` byggas om efter att ha ställt in ovanstående.
+
+### Utveckling ###
+`srand()` måste anropas innan hashtabellen används.
+
+
+
+English
+=======
+
+
+
+Compiling
+---------
+*	`make dynamic` builds:
+	-	`libhnefatafl.so`
+*	`make static` (default) builds:
+	-	`libhnefatafl.a`
+
+
+
+Hashing
+-------
+If you want to compile with hashing, you have to change the following
+things in `makefile`:
+
+1.	`CPPFLAGS` must contain `HNEFATAFL_AIM_ZHASH`.
+
+Also see `../core/README` for more information about hashing. You have
+to rebuild `hnefatafl_aim.h` here too after setting the above.
+
+### Development ###
+`srand()` must be called before the hash table is used.
+

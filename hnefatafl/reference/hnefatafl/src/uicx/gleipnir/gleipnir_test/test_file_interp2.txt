@@ -1,0 +1,5 @@
+key1 value1
+ key2	value2 text	 text 	text   		text	
+ key3 	 value3 text	 text 	\
+			text   		text#COMMENT
+key4	"\"   value4   text         text   \""##COMMENT

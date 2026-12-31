@@ -1,0 +1,60 @@
+# Based on Damian Walker's reconstruction.
+id		asd_latrunculi_v1_3
+name		Ludus Latrunculorum
+ui_theme	50
+
+width	8
+height	8
+
+pieces \
+2 2 2 2 2 2 2 2 \
+0 0 0 0 8 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 0 \
+0 0 0 4 0 0 0 0 \
+1 1 1 1 1 1 1 1
+
+squares \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1
+
+forbid_repeat
+
+# Player 1 soldier
+piece bit 1
+piece 1 capt_edge
+piece 1 captures	2
+piece 1 custodial
+piece 1 occupies	1
+piece 1 owner		0
+
+# Player 2 soldier
+piece bit 2
+piece 2 capt_edge
+piece 2 captures	1
+piece 2 custodial
+piece 2 occupies	1
+piece 2 owner		1
+
+# Player 1 king
+piece bit 4
+piece 4 captures	2
+piece 4 occupies	1
+piece 4 owner		0
+
+# Player 2 king
+piece bit 8
+piece 8 captures	1
+piece 8 occupies	1
+piece 8 owner		1
+
+# Ordinary
+square bit 1

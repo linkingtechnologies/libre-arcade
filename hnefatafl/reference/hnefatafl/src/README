@@ -1,0 +1,20 @@
+Svenska
+=======
+*	`make dynamic` bygger allt med dynamisk länkning.
+*	`make static` bygger allt med statisk länkning (förval).
+
+För att bara bygga `core` och `aim`:
+
+	make SUBDIRS="core aim"
+
+
+
+English
+=======
+*	`make dynamic` builds everything with dynamic linking.
+*	`make static` builds everything with static linking (default).
+
+To only build `core` and `aim`:
+
+	make SUBDIRS="core aim"
+

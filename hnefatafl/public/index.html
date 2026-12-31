@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hnefatafl: the Norse board game</title>
+<meta name="description" content="Hnefatafl, the Norse board game, in the browser: eighteen rule sets from 7×7 to 19×19, against the computer or between two players.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="../../index.html" data-say="arcade">Libre Arcade</a>
+  <h1>Hnefatafl</h1>
+  <nav>
+    <button type="button" data-choose="en" aria-label="English">EN</button>
+    <button type="button" data-choose="it" aria-label="Italiano">IT</button>
+    <button type="button" id="open-help" data-say="help">Help &amp; credits</button>
+  </nav>
+</header>
+
+<div id="play">
+<div id="side">
+<div class="controls">
+  <label class="wide"><span data-say="variant">Game</span> <select id="variant"></select></label>
+  <label><img class="stone" src="pictures/50/p001.png" alt=""><span data-say="white">White</span> <select id="white"></select></label>
+  <label><img class="stone" src="pictures/50/p002.png" alt=""><span data-say="black">Black</span> <select id="black"></select></label>
+  <label><span data-say="level">Level</span> <select id="level"></select></label>
+  <button type="button" id="new-game" data-say="newGame">New game</button>
+  <button type="button" id="undo" data-say="undo">Undo</button>
+</div>
+<p id="about"></p>
+<p id="status" role="status"></p>
+</div>
+
+<main id="stage">
+  <div id="frame">
+    <canvas id="board" tabindex="0" role="img"></canvas>
+    <div class="bar"><div id="progress"></div></div>
+  </div>
+  <noscript><p>Hnefatafl needs JavaScript.</p></noscript>
+</main>
+</div>
+
+<dialog id="help">
+  <div data-language="en">
+    <h2>How to play</h2>
+    <p>Hnefatafl is a board game of the Norse, played here in eighteen ways. In most of them the white side has a king in the middle of the board with defenders around him, and the black side, more numerous, attacks from the edges.</p>
+    <p>Every piece moves in a straight line along a row or a column, as far as the way is free. Some squares are kept for the king. A piece is usually captured when an enemy moves so that it is caught between two enemies, or between an enemy and one of the marked squares. Moving between two enemies of your own accord is safe.</p>
+    <p>A player who cannot move on their turn loses. Endlessly repeating the same two moves is not allowed. The line above the board says what changes in the game you chose: who begins, where the king must go and how he is taken.</p>
+    <h3>Controls</h3>
+    <ul>
+      <li>Click or tap one of your pieces, then the square it should go to.</li>
+      <li>Right button, or press and hold, on one of your pieces: it marks where that piece can go.</li>
+      <li>Keys: arrows move over the board, <b>Enter</b> chooses, <b>M</b> marks the moves, <b>U</b> or <b>Backspace</b> undoes, <b>N</b> starts again, <b>Esc</b> lets go.</li>
+      <li>Each side can be played by you or by the computer. Choose yourself for both to play with a friend, or the computer for both to watch it.</li>
+      <li>The higher the level, the longer the computer thinks, most of all on the large boards. The red line under the board shows how far it has got.</li>
+    </ul>
+    <h3>Credits</h3>
+    <p>Hnefatafl, copyright © 2013-2014 Alexander Söderlund (Sweden) and Alexander Dolgunin (Russia), © 2014 Damian Walker (United Kingdom): the rules, the computer player and the pictures of the pieces. The reconstructed rule sets and the rule expertise are Damian Walker’s. <a href="CREDITS.md" target="_blank" rel="noopener">Full credits and licence</a>.</p>
+    <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <div data-language="it" hidden>
+    <h2>Come si gioca</h2>
+    <p>Hnefatafl è un gioco da tavoliere dei popoli norreni, qui in diciotto versioni. Nella maggior parte il bianco ha un re al centro del tavoliere con i difensori intorno, e il nero, più numeroso, attacca dai bordi.</p>
+    <p>Ogni pezzo si muove in linea retta lungo una riga o una colonna, finché la strada è libera. Alcune caselle sono riservate al re. Di solito un pezzo è catturato quando un nemico muove in modo da chiuderlo fra due nemici, o fra un nemico e una delle caselle segnate. Entrare di propria iniziativa fra due nemici non costa nulla.</p>
+    <p>Chi non può muovere al proprio turno perde. Non si possono ripetere all'infinito le stesse due mosse. La riga sopra il tavoliere dice che cosa cambia nel gioco scelto: chi comincia, dove deve andare il re e come si prende.</p>
+    <h3>Comandi</h3>
+    <ul>
+      <li>Clicca o tocca un tuo pezzo, poi la casella di arrivo.</li>
+      <li>Tasto destro, o tieni premuto, su un tuo pezzo: segna dove può andare.</li>
+      <li>Tasti: le frecce si spostano sul tavoliere, <b>Invio</b> sceglie, <b>M</b> segna le mosse, <b>U</b> o <b>Backspace</b> annulla, <b>N</b> ricomincia, <b>Esc</b> lascia il pezzo.</li>
+      <li>Ogni parte può essere tua o del computer. Scegli te per entrambe per giocare con un amico, o il computer per entrambe per guardarlo.</li>
+      <li>Più alto è il livello, più a lungo pensa il computer, soprattutto sui tavolieri grandi. La linea rossa sotto il tavoliere mostra a che punto è.</li>
+    </ul>
+    <h3>Crediti</h3>
+    <p>Hnefatafl, copyright © 2013-2014 Alexander Söderlund (Svezia) e Alexander Dolgunin (Russia), © 2014 Damian Walker (Regno Unito): le regole, il giocatore del computer e le figure dei pezzi. Le regole ricostruite e la consulenza sul gioco sono di Damian Walker. <a href="CREDITS.md" target="_blank" rel="noopener">Crediti completi e licenza</a>.</p>
+    <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <button type="button" id="close-help" data-say="close">Close</button>
+</dialog>
+
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

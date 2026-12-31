@@ -1,0 +1,106 @@
+static: $(OBJ_A)
+
+dynamic: $(OBJ_SO)
+
+$(OBJ_A): $(OBJS)
+	ar rcs $(OBJ_A) $(OBJS)
+
+$(OBJ_SO): $(OBJS)
+	$(CC) -shared -Wl,-soname,$(OBJ_SO) -o $(OBJ_SO) $(LDLIBS)\
+		$(LDFLAGS) $(INC) $(CPPFLAGS) $(CFLAGS) $(OBJS)
+
+board.o: board.c board.h
+	$(CC) -fpic -c -o board.o $(INC) $(CPPFLAGS) $(CFLAGS) board.c
+
+boardt.o: boardt.c boardt.h
+	$(CC) -fpic -c -o boardt.o $(INC) $(CPPFLAGS) $(CFLAGS) boardt.c
+
+config.o: config.c config.h
+	$(CC) -fpic -c -o config.o $(INC) $(CPPFLAGS) $(CFLAGS) config.c
+
+func.o: func.c func.h
+	$(CC) -fpic -c -o func.o $(INC) $(CPPFLAGS) $(CFLAGS) func.c
+
+game.o: game.c game.h
+	$(CC) -fpic -c -o game.o $(INC) $(CPPFLAGS) $(CFLAGS) game.c
+
+gameutil.o: gameutil.c gameutil.h
+	$(CC) -fpic -c -o gameutil.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		gameutil.c
+
+line.o: line.c line.h
+	$(CC) -fpic -c -o line.o $(INC) $(CPPFLAGS) $(CFLAGS) line.c
+
+linet.o: linet.c linet.h
+	$(CC) -fpic -c -o linet.o $(INC) $(CPPFLAGS) $(CFLAGS) linet.c
+
+listm.o: listm.c listm.h
+	$(CC) -fpic -c -o listm.o $(INC) $(CPPFLAGS) $(CFLAGS) listm.c
+
+listmh.o: listmh.c listmh.h
+	$(CC) -fpic -c -o listmh.o $(INC) $(CPPFLAGS) $(CFLAGS) listmh.c
+
+listmht.o: listmht.c listmht.h
+	$(CC) -fpic -c -o listmht.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		listmht.c
+
+movet.o: movet.c movet.h
+	$(CC) -fpic -c -o movet.o $(INC) $(CPPFLAGS) $(CFLAGS) movet.c
+
+num.o: num.c num.h
+	$(CC) -fpic -c -o num.o $(INC) $(CPPFLAGS) $(CFLAGS) num.c
+
+numt.o: numt.c numt.h
+	$(CC) -fpic -c -o numt.o $(INC) $(CPPFLAGS) $(CFLAGS) numt.c
+
+player.o: player.c player.h
+	$(CC) -fpic -c -o player.o $(INC) $(CPPFLAGS) $(CFLAGS) player.c
+
+playert.o: playert.c playert.h
+	$(CC) -fpic -c -o playert.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		playert.c
+
+rread.o: rread.c rread.h
+	$(CC) -fpic -c -o rread.o $(INC) $(CPPFLAGS) $(CFLAGS) rread.c
+
+rreadt.o: rreadt.c rreadt.h
+	$(CC) -fpic -c -o rreadt.o $(INC) $(CPPFLAGS) $(CFLAGS) rreadt.c
+
+ruleset.o: ruleset.c ruleset.h
+	$(CC) -fpic -c -o ruleset.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		ruleset.c
+
+rvalid.o: rvalid.c rvalid.h
+	$(CC) -fpic -c -o rvalid.o $(INC) $(CPPFLAGS) $(CFLAGS) rvalid.c
+
+type_piece.o: type_piece.c type_piece.h
+	$(CC) -fpic -c -o type_piece.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		type_piece.c
+
+type_square.o: type_square.c type_square.h
+	$(CC) -fpic -c -o type_square.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		type_square.c
+
+types.o: types.c types.h
+	$(CC) -fpic -c -o types.o $(INC) $(CPPFLAGS) $(CFLAGS) types.c
+
+zhash/zhash.o: zhash/zhash.c zhash/zhash.h
+	$(CC) -fpic -c -o zhash/zhash.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		zhash/zhash.c
+
+zhash/zhasht.o: zhash/zhasht.c zhash/zhasht.h
+	$(CC) -fpic -c -o zhash/zhasht.o $(INC) $(CPPFLAGS) $(CFLAGS)\
+		zhash/zhasht.c
+
+$(HDR): $(HDRS)
+	cat $(HDR_LICENSE)				> $(HDR)
+	printf '%s\n%s\n%s\n%s\n%s\n'\
+		'#ifndef HNEFATAFL_CORE'\
+		'#define HNEFATAFL_CORE'		>> $(HDR)
+	printf '%s' $(CPPFLAGS)\
+		| grep "HNEFATAFL_ZHASH"\
+		&& printf '#define HNEFATAFL_ZHASH\n'	>> $(HDR)\
+		|| true
+	printf '#endif\n\n'				>> $(HDR)
+	$(HDR_DCOMMENT) $(HDRS)				>> $(HDR)
+

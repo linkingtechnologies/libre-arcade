@@ -1,0 +1,99 @@
+Svenska
+=======
+> Derefter började Asarne frukta, att de icke åter skulle få ulfven
+> bunden. Då sände Allfader en yngling vid namn Skirner, Freys sändebud,
+> till några dvergar i Svartalfhem och lät forfärdiga en fjetter vid
+> namn Gleipner. Den var gjord af sexslags ämnen: af kattstegens dån,
+> qvinnoskägg, bergrötter, björnsenor, fiskande och fågelspott.
+>
+> ― Gylfes gäckande
+
+> Eftir þat óttuðust æsirnar, at þeir myndi eigi fá bundit úlfinn. Þá
+> sendi Alfǫðr þann, er Skírnir er nefndr, sendimaðr Freys, ofan í
+> Svartálfaheim til dverga nǫkkurra ok lét gera fjǫtur þann, er Gleipnir
+> heitir. Hann var gerr af sex hlutum: af dyn kattarins ok af skeggi
+> konunnar ok af rótum bjargsins ok af sinum bjarnarins ok af anda
+> fisksins ok af fugls hráka.
+>
+> ― Gylfaginning
+
+
+
+Make
+----
+Alla makefiler fungerar med:
+
+*	GNU Make (gmake)
+*	BSD Make (pmake)
+
+
+
+Kompilering av statiskt länkade objektfiler
+-------------------------------------------
+1.	`make`
+	-	`CC`
+	-	`CFLAGS`
+	-	`CPPFLAGS`
+
+
+
+Installation av dynamiskt länkat programbibliotek
+-------------------------------------------------
+1.	`make dynamic`
+	-	`CC`
+	-	`CFLAGS`
+	-	`CPPFLAGS`
+2.	`make install`
+	-	`DESTDIR`
+	-	`PREFIX`
+	-	`INCDIR`
+	-	`LIBDIR`
+	-	`MANDIR`
+
+
+
+English
+=======
+> After that the Æsir feared that they would never be able to get the
+> Wolf bound. Then Allfather sent him who is called Skírnir, Freyr's
+> messenger, down into the region of the Black Elves, to certain
+> dwarves, and caused to be made the fetter named Gleipnir. It was made
+> of six things: the noise a cat makes in foot-fall, the beard of a
+> woman, the roots of a rock, the sinews of a bear, the breath of a
+> fish, and the spittle of a bird.
+>
+> ― Tricking of Gylfi
+
+
+
+Make
+----
+All makefiles are compatible with:
+
+*	GNU Make (gmake)
+*	BSD Make (pmake)
+
+
+
+Compiling the statically linked object files
+--------------------------------------------
+1.	`make`
+	-	`CC`
+	-	`CFLAGS`
+	-	`CPPFLAGS`
+
+
+
+Installing the dynamically linked library
+-----------------------------------------
+1.	`make dynamic`
+	-	`CC`
+	-	`CFLAGS`
+	-	`CPPFLAGS`
+2.	`make install`
+	-	`DESTDIR`
+	-	`PREFIX`
+	-	`INCDIR`
+	-	`LIBDIR`
+	-	`MANDIR`
+

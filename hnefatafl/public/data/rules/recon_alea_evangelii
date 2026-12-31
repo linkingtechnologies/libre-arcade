@@ -1,0 +1,115 @@
+#
+# Hnefatafl 140117
+# Alea evangelii, as given in Reconstructing Hnefatafl by Damian Walker
+#
+# Rule set by Damian Walker
+# Created: 10-Feb-2014
+#
+
+# ID
+id recon_alea_v1_2
+name Alea Evangelii
+ui_theme 20
+
+# Board dimensions
+width 19
+height 19
+
+# Piece layout at the start of the game
+pieces \
+0 0 2 0 0 2 0 0 0 0 0 0 0 2 0 0 2 0 0 \
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 \
+2 0 0 0 0 2 0 0 0 0 0 0 0 2 0 0 0 0 2 \
+0 0 0 0 0 0 0 2 0 2 0 2 0 0 0 0 0 0 0 \
+0 0 0 0 0 0 2 0 1 0 1 0 2 0 0 0 0 0 0 \
+2 0 2 0 0 2 0 0 0 0 0 0 0 2 0 0 2 0 2 \
+0 0 0 0 2 0 0 0 0 1 0 0 0 0 2 0 0 0 0 \
+0 0 0 2 0 0 0 0 1 0 1 0 0 0 0 2 0 0 0 \
+0 0 0 0 1 0 0 1 0 1 0 1 0 0 1 0 0 0 0 \
+0 0 0 2 0 0 1 0 1 4 1 0 1 0 0 2 0 0 0 \
+0 0 0 0 1 0 0 1 0 1 0 1 0 0 1 0 0 0 0 \
+0 0 0 2 0 0 0 0 1 0 1 0 0 0 0 2 0 0 0 \
+0 0 0 0 2 0 0 0 0 1 0 0 0 0 2 0 0 0 0 \
+2 0 2 0 0 2 0 0 0 0 0 0 0 2 0 0 2 0 2 \
+0 0 0 0 0 0 2 0 1 0 1 0 2 0 0 0 0 0 0 \
+0 0 0 0 0 0 0 2 0 2 0 2 0 0 0 0 0 0 0 \
+2 0 0 0 0 2 0 0 0 0 0 0 0 2 0 0 0 0 2 \
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 \
+0 0 2 0 0 2 0 0 0 0 0 0 0 2 0 0 2 0 0
+
+# Board layout at the start of the game
+squares \
+2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 \
+2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 8 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 8 4 8 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 8 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 \
+2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 \
+2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2
+
+# Rules against drawishness
+forbid_repeat
+
+#
+# Capabilities of the pieces
+#
+
+# Defender
+piece bit 1
+piece 1 captures 2
+piece 1 custodial
+piece 1 occupies 9
+piece 1 owner  1
+
+# Attacker
+piece bit 2
+piece 2 captures 5
+piece 2 custodial
+piece 2 occupies 9
+piece 2 owner  0
+
+# King
+piece bit 4
+piece 4 capt_loss
+piece 4 capt_sides 2
+piece 4 captures 2
+piece 4 escape
+piece 4 occupies 15
+piece 4 owner  1
+
+#
+# Properties of the board squares
+#
+
+# Ordinary
+square bit 1
+
+# Corner
+square bit 2
+square 2 captures 7
+square 2 escape
+
+# Castle
+square bit 4
+square 4 ui_bit 2
+square 4 captures 7
+square 4 capt_sides 4
+square 4 capt_sides_pieces 4
+
+# Beside the castle
+square bit 8
+square 8 ui_bit 1
+square 8 capt_sides 4
+square 8 capt_sides_pieces 4

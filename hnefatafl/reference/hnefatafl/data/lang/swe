@@ -1,0 +1,139 @@
+cmd_game_invalid	Ingen regelfil har lästs in
+cmd_game_load_id	Varning: ID överensstämmer ej i öppnat parti
+cmd_game_load_miss	\"e\" kräver ett filargument
+cmd_game_over		Partiet är slut
+cmd_game_save_miss	\"w\" kräver ett filargument
+cmd_game_undo_num	Ogiltigt antal drag att ta tillbaka
+cmd_game_undo_start	Det finns inga drag att ta tillbaka
+cmd_lang_malf		Ogiltig språkfil
+cmd_lang_miss		\"l\" kräver ett språkfilsargument
+cmd_move_coord		Ogiltig brädeskoordinat
+cmd_move_illegal	Ogiltigt drag
+cmd_player_aim_depth	Ogiltigt sökdjup för datorspelare
+cmd_player_aim_mem	Ogiltigt minne för datorspelare
+cmd_player_index	Ogiltig spelare för \"p\"
+cmd_player_type		Okänd typ av spelare för \"p\"
+cmd_restrict		Kommandot får ej köras från en RC-fil
+cmd_rules_loadhint	Ingen regelfil inläst; prova \"r <fil>\" eller\
+			\"h r\" för hjälp
+cmd_rules_miss		\"r\" kräver ett regelfilsargument
+cmd_suppress		Ignorerat (överskuggat av startargument eller\
+			miljövariabel)
+cmd_unk			Okänt kommando, skriv \"h\" för hjälp
+cmd_xlib_comp		Stöd för XLib har inte kompilerats in
+help_cli_copy		Skriv ut upphovsrätt och garanti
+help_cli_envvar0	Skriv ut de miljövariabler som används av\
+			programmet
+help_cli_envvar1	Skriv ut miljövariabel <v>
+help_cli_game_load	Öppna sparat parti från fil <f>
+help_cli_game_new	Påbörja nytt parti
+help_cli_game_save	Spara pågående parti till fil <f>
+help_cli_game_undo0	Ta tillbaka 1 drag av spelaren och datorspelaren
+help_cli_game_undo1	Ta tillbaka <n> drag
+help_cli_help0		Skriv kortfattad hjälp om alla kommandon
+help_cli_help1		Skriv utförlig hjälp om kommando <c>
+help_cli_lang		Läs in språkfil <f>
+help_cli_move0		Skriv ut brädet, visa senaste draget
+help_cli_move2		Skriv ut brädet och möjliga drag av pjäsen på\
+			<x>,<y>
+help_cli_move4		Flytta <x1>,<y1> till <x2>,<y2>
+help_cli_path0		Skriv ut alla sökvägar som används av programmet
+help_cli_path1		Ställ in sökväg till <p>
+help_cli_player0	Skriv ut alla spelare
+help_cli_player1	Skriv ut spelare <i>
+help_cli_player2	Ställ in spelare <i> till typ <t> med argument\
+			<xyz>
+help_cli_player2_h	Människa
+help_cli_player2_m	Minimax
+help_cli_player2_m_x	Halvdrags sökdjup
+help_cli_player2_m_y	Hashtabell minne
+help_cli_player2_m_z	Kollisionslistor minne
+help_cli_print		Skriv ut brädet utan dragmarkörer
+help_cli_quit		Avsluta programmet
+help_cli_rules		Läs in regelfil <f>
+help_cli_version	Skriv ut version
+help_cli_xlib0		Kör XLib-gränssnitt med förvalt tema
+help_cli_xlib1		Kör XLib-gränssnitt med tema <t>
+help_xlib_move		Ställ in visning av sista drag, eller flytta\
+			som i kommandotolken
+help_xlib_print		Rita om X-fönstret
+help_xlib_rules		Läs in regelfil <1> med tema <2>
+help_xlib_theme		Välj tema <1>
+help_xlib_force		Tvinga datorspelaren att göra ett drag
+help_xlib_xlib		Stäng x-fönstret
+xlib_font_charset_miss	Teckenuppsättning saknas
+xlib_font_fallback	Kunde ej skapa typsnittsuppsättning, använder\
+			Latin-1
+xlib_font_fallback_locale	Lokal ställdes in men\
+				typsnittsuppsättning misslyckades;\
+				prova ställa in LC_ALL till C om detta\
+				orsakar problem
+xlib_themes_not_found	Filen \"xlib/themes\" saknas eller är tom
+fr_1		Kunde ej allokera minne
+fr_2		Kunde ej återskapa parti från draghistorik
+fr_3		Ogiltig fil med sparat parti
+fr_4		Ogiltigt argument
+fr_5		Ogiltigt tillstånd
+fr_6		Kunde ej stänga fil
+fr_7		Kunde ej öppna fil
+fr_8		Kunde ej läsa från fil
+fr_9		Kunde ej skriva till fil
+fr_10		Kunde ej läsa från stdin
+fr_11		Kunde ej skriva ut text
+fr_12		Matematikfel
+fr_13		Pekare är NULL
+fr_14		Annat fel (förmodligen XLib)
+rread_1		Dubblettargument
+rread_2		Överflödigt argument
+rread_3		Argument saknas
+rread_4		Okänt argument
+rread_5		Höjd eller bredd påträffades efter pieces eller squares
+rread_6		För få eller för många bitar i pieces eller squares
+rread_7		Nummer är inte en enskild bit
+rread_8		Nummer är för högt eller för lågt
+rread_9		Påträffade pieces eller squares före width eller height
+rread_10	Kunde ej omvandla text till nummer
+rread_11	Dubblettdefinition av pjästyp eller ruttyp
+rread_12	Ogiltig deklarationsordning av pjästyper eller ruttyper
+rread_13	För många pjästyper eller ruttyper
+rread_14	Hänvisning till odefinierad pjästyp eller ruttyp
+rvalid_1	Påträffade flera bitar när 0 eller en enskild bit\
+		förväntades
+rvalid_2	Ogiltig brädesstorlek
+rvalid_3	Någon pjäs har dbl_trap, men ingen pjäs har\
+		dbl_trap_capt
+rvalid_4	Alla pjäser med dbl_trap har dbl_trap_compl
+rvalid_5	dbl_trap definierad utan dbl_trap_squares
+rvalid_6	dbl_trap_* definierad utan dbl_trap
+rvalid_7	En pjäs eller ruta (men ej båda) har escape
+rvalid_8	\"id\" saknas i regelfil
+rvalid_9	\"name\" saknas i regelfil
+rvalid_10	Pjäsmatris saknas
+rvalid_11	Rutmatris saknas
+rvalid_12	En spelare har inga pjäser på brädet
+rvalid_13	En pjäs fångar en egen pjäs
+rvalid_14	En pjäs med capt_sides < 2 har custodial
+rvalid_15	En pjäs med capt_sides < 2 har capt_edge
+rvalid_16	En pjäs som kan fly börjar på en ruta med escape
+rvalid_17	En pjäs hänvisar till en ruta som den ej kan stå på
+rvalid_18	En pjäs börjar på en ruta som den ej kan stå på
+rvalid_19	Ogiltig owner
+rvalid_20	capt_sides är ogiltig för någon pjästyp
+rvalid_21	Hänvisning till odefinierad pjästyp
+rvalid_22	En definierad pjäs finns inte i pieces-matrisen
+rvalid_23	capt_sides är ogiltig för någon ruttyp
+rvalid_24	En pjäs kan inte stå på en ruta som omdefinierar\
+		capt_sides
+rvalid_25	En ruta har capt_sides men capt_sides_pieces är tom
+rvalid_26	Hänvisning till odefinierad ruttyp
+rvalid_27	En definierad ruta finns inte i squares-matrisen
+frx_1		X kunde inte skapa färger
+frx_2		X kunde inte öppna display (är X igång?)
+frx_3		X kunde inte förfråga reservtypsnitt
+frx_4		X kunde inte ställa in inmatningskontext
+frx_5		X kunde inte hitta någon inmatningsstil som stöds
+frx_6		X kunde inte öppna inmatningsmetod
+frx_7		X kunde inte hämta värden för inmatningsmetod
+frx_8		X kunde inte omvandla text till textegenskap
+frx_9		X kunde inte hämta fönsterattribut
+frx_10		X kunde inte läsa XPM-fil

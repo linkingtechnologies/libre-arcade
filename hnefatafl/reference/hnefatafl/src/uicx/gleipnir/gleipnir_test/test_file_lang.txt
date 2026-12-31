@@ -1,0 +1,21 @@
+
+
+
+
+
+key1 value1
+
+					
+
+
+ key2 value2 text text 
+ 	 key3 	 	 value3 	text  text  text 	   
+	key4	value4		text		text\
+		text			text			
+" key5 " " "
+key6 "value6\ttext\t text\ntext\ntext"\
+	text text
+key7\tkey7 value7 text... 
+
+
+

@@ -1,0 +1,6 @@
+*	Drop XPM library dependency by using XLib functions to load XPM
+	files, if possible. Must support color and transparency.
+	-	`XLoadImage()`
+*	Maybe drop Gleipnir dependency in uicx and use simpler line
+	reading code.
+
