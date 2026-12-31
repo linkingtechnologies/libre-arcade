@@ -1,0 +1,9 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=nPush
+Comment=A logic game similar to Sokoban
+Exec=npush
+Icon=npush
+Terminal=true
+Type=Application
+Categories=Game;

@@ -1,0 +1,99 @@
+/* SPDX-FileCopyrightText: 2026 Libre Arcade contributors
+   SPDX-License-Identifier: GPL-3.0-or-later */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; overflow: hidden; }
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  background: #15151c;
+  color: #eee;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+header { display: flex; flex-wrap: wrap; gap: 4px 0.8em; align-items: center; padding: 6px 10px; font-size: 0.9rem; }
+header a { color: #ffb347; }
+header h1 { font-size: 1.05rem; }
+header .tools { display: flex; gap: 6px; margin-left: auto; }
+
+button { font: inherit; color: #fff; background: #32324a; border: 1px solid #5a5a80; border-radius: 6px; cursor: pointer; }
+header button, dialog button { padding: 3px 10px; }
+:focus-visible { outline: 3px solid #ffa500; outline-offset: 1px; }
+
+/* upright: the screen on top, the two groups of buttons under the thumbs */
+main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-areas: "screen screen" "arrows actions";
+}
+
+#window { grid-area: screen; position: relative; min-height: 0; min-width: 0; background: #000; }
+#screen { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: pointer; }
+
+.pad { display: grid; gap: 6px; align-content: end; min-height: 0; }
+#arrows {
+  grid-area: arrows;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas: ". up ." "left down right";
+}
+#actions { grid-area: actions; grid-template-columns: 1fr 1fr; }
+[data-action="up"] { grid-area: up; }
+[data-action="down"] { grid-area: down; }
+[data-action="left"] { grid-area: left; }
+[data-action="right"] { grid-area: right; }
+.pad button {
+  min-height: 46px;
+  overflow: hidden;
+  font-size: 0.9rem;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+#arrows button { font-size: 1.3rem; }
+.pad button:active { background: #ffa500; color: #000; }
+
+/* sideways: the buttons at the two sides of the screen */
+@media (orientation: landscape) {
+  main {
+    grid-template-columns: minmax(110px, 180px) minmax(0, 1fr) minmax(90px, 130px);
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-areas: "arrows screen actions";
+  }
+  .pad { align-content: center; }
+  #actions { grid-template-columns: 1fr; }
+}
+
+@media (orientation: landscape) and (max-height: 420px) {
+  header { padding: 3px 10px; }
+  main { padding: 4px 6px; gap: 6px; }
+  .pad { gap: 4px; }
+  .pad button { min-height: 44px; }
+}
+
+dialog {
+  margin: auto;
+  width: min(40rem, 94vw);
+  max-height: 90dvh;
+  padding: 1rem 1.2rem;
+  background: #f3f1ea;
+  color: #222;
+  border: 3px solid #ffa500;
+  border-radius: 8px;
+  line-height: 1.45;
+}
+dialog::backdrop { background: #000a; }
+dialog h2 { margin: 1rem 0 0.4rem; font-size: 1.1rem; }
+dialog p, dialog ul { margin: 0.5rem 0; }
+dialog ul { padding-left: 1.2rem; }
+dialog a { color: #8a4b00; }
+dialog .close { float: right; }
+kbd { padding: 0 0.3em; border: 1px solid #999; border-radius: 4px; background: #fff; }

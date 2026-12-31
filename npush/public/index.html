@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>nPush</title>
+<meta name="description" content="nPush: Collect the gold, push the rocks, blow them up with dynamite and reach the exit. David Richmond’s puzzle for the text terminal, ported from its C++ code with its nineteen levels.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="../../index.html">Libre Arcade</a>
+  <h1>nPush</h1>
+  <div class="tools">
+    <button type="button" id="help" data-text="help"></button>
+    <button type="button" id="language" data-text="language"></button>
+  </div>
+</header>
+<main>
+  <div id="window"><canvas id="screen" role="img" data-label="screen"></canvas></div>
+  <div class="pad" id="arrows">
+    <button type="button" data-action="up" data-label="up">▲</button>
+    <button type="button" data-action="left" data-label="left">◀</button>
+    <button type="button" data-action="down" data-label="down">▼</button>
+    <button type="button" data-action="right" data-label="right">▶</button>
+  </div>
+  <div class="pad" id="actions">
+    <button type="button" data-action="undo" data-text="undo"></button>
+    <button type="button" data-action="switch" data-text="switch"></button>
+    <button type="button" data-action="quit" data-text="quit"></button>
+    <button type="button" data-action="ok" data-text="ok"></button>
+  </div>
+</main>
+
+<dialog id="help-dialog">
+  <form method="dialog"><button class="close" data-text="close"></button></form>
+  <div data-lang="en">
+    <h2>How to play</h2>
+    <p>Collect all the gold <kbd>$</kbd>, then walk into the exit <kbd>x</kbd>. You are the <kbd>@</kbd>.</p>
+    <ul>
+      <li><kbd>#</kbd> is a wall. It never moves and nothing destroys it.</li>
+      <li><kbd>O</kbd> is a rock. Push it, one at a time, onto an empty place. It cannot go onto gold or the exit.</li>
+      <li><kbd>h</kbd> is dynamite. Push it onto an empty place to move it, or against a rock or another dynamite to
+        destroy that: the dynamite is used up.</li>
+      <li>Some levels have two or three players. Move them in turn: they block each other.</li>
+    </ul>
+
+    <h2>Keys</h2>
+    <ul>
+      <li>Arrows: move and push.</li>
+      <li><kbd>Tab</kbd> or <b>Switch</b>: the next player.</li>
+      <li><kbd>u</kbd> or <b>Undo</b>: take a move back, as many times as you like. Hold it to start again.</li>
+      <li><kbd>q</kbd> or <b>Leave level</b>: back to the main menu.</li>
+      <li><kbd>Enter</kbd> or <b>OK</b>: choose in a menu and close a message.</li>
+    </ul>
+    <p>The keys can be changed under <b>Configure controls</b> in the main menu, until the page is closed.</p>
+
+    <h2>Mouse and touch</h2>
+    <p>Hold the mouse button, or your finger, on an empty place: dots show the shortest way there. Let go and the
+      player is there. A walk can be undone like any move. In the menus, click or tap a line.</p>
+
+    <h2>Credits</h2>
+    <p>nPush is by David Richmond, 2008, with patches by Jamie McCloskey and David Baker. Levels by David Richmond,
+      Artur “Zear” Rojek and Dopefish7590. It is free software under the GNU General Public License.
+      <a href="CREDITS.md" target="_blank">Credits and licences</a>.</p>
+    <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank"
+      rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <div data-lang="it" lang="it" hidden>
+    <h2>Come si gioca</h2>
+    <p>Raccogli tutto l’oro <kbd>$</kbd>, poi entra nell’uscita <kbd>x</kbd>. Tu sei la <kbd>@</kbd>.</p>
+    <ul>
+      <li><kbd>#</kbd> è un muro. Non si sposta e niente lo distrugge.</li>
+      <li><kbd>O</kbd> è un masso. Spingilo, uno alla volta, su un posto vuoto. Non può andare sull’oro né
+        sull’uscita.</li>
+      <li><kbd>h</kbd> è dinamite. Spingila su un posto vuoto per spostarla, oppure contro un masso o un’altra
+        dinamite per distruggerli: la dinamite si consuma.</li>
+      <li>Alcuni livelli hanno due o tre giocatori. Muovili a turno: si intralciano a vicenda.</li>
+    </ul>
+
+    <h2>Tasti</h2>
+    <ul>
+      <li>Frecce: muovi e spingi.</li>
+      <li><kbd>Tab</kbd> o <b>Cambia</b>: il giocatore successivo.</li>
+      <li><kbd>u</kbd> o <b>Annulla</b>: torna indietro di una mossa, quante volte vuoi. Tienilo premuto per
+        ricominciare.</li>
+      <li><kbd>q</kbd> o <b>Lascia</b>: torna al menu principale.</li>
+      <li><kbd>Invio</kbd> o <b>OK</b>: sceglie nel menu e chiude un messaggio.</li>
+    </ul>
+    <p>I tasti si cambiano in <b>Configura i comandi</b> nel menu principale, finché non chiudi la pagina.</p>
+
+    <h2>Mouse e tocco</h2>
+    <p>Tieni premuto il mouse, o il dito, su un posto vuoto: i punti mostrano la strada più breve. Lascia e il
+      giocatore è arrivato. Anche questo spostamento si annulla. Nei menu, clicca o tocca una riga.</p>
+
+    <h2>Crediti</h2>
+    <p>nPush è di David Richmond, 2008, con correzioni di Jamie McCloskey e David Baker. Livelli di David Richmond,
+      Artur “Zear” Rojek e Dopefish7590. È software libero con licenza GNU General Public License.
+      <a href="CREDITS.md" target="_blank">Crediti e licenze</a>.</p>
+    <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank"
+      rel="noopener">Libre Arcade</a>.</p>
+  </div>
+</dialog>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

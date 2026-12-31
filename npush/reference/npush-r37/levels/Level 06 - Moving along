@@ -1,0 +1,21 @@
+;Level 6 - Moving along
+
+ #######################
+ #                     #
+ # @ ################  #   ,Tips:
+ #   ################  #
+ ####################  #   ;Hold the left mouse button to quickly go
+ #    O O O$ ########  #   ;to any reachable place on the screen
+ #O    O O O ####      #
+ #$O    O O O####      #   ,When you press the button down,
+ #O O    O O ####  #####   ,it will show the shortest path
+ #$O O    O O####  #####
+ #O O O    O ####  #####   ,When you release the button,
+ # x O O    O####      #   ,the player will go there
+ ########  ######      #
+ #         ##########  #
+ #         ##########  #
+ #   ################  #
+ #                     #
+ #                     #
+ #######################

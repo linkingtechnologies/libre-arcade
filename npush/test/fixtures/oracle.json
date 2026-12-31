@@ -1,0 +1,450 @@
+[
+ {
+  "name": "menus",
+  "levels": "real",
+  "keys": "D D D D U U U U E U U U D D D D D D D D D D D D D D D D D D D D D U U U U U U U U U U U U U U U U U x T L R P7,6 V7,6 U E D E D D D D D D D D U U U U U U U U U E D D E",
+  "screens": 82,
+  "sha256": "9d603254ed0d0a982f2f08a3cc606901dabe636bb2fd26527d007dc87e8111d8"
+ },
+ {
+  "name": "controls",
+  "levels": "real",
+  "keys": "D E E h D E l D E k D E j D E t D E z D E x D E U E h j k l L l l h k t z u x x E E h h z z x D E D D D D D D D E",
+  "screens": 58,
+  "sha256": "cba8a33ed3014a764f6b4e7c0e22d369be1b5371b8f3393c17b944eb4c766e1a"
+ },
+ {
+  "name": "complete-1",
+  "levels": "real",
+  "keys": "E E L L L L L U U R R R R R R R R R R D D D D L L L L L L L L L L R R R R R D u x E L L u q E E q",
+  "screens": 50,
+  "sha256": "0f7bba8013e5474370c00391e779bd161efbce2706ad9cd3c47d8da8718062d7"
+ },
+ {
+  "name": "blocked-exit",
+  "levels": "real",
+  "keys": "E E D D D u u u u q",
+  "screens": 11,
+  "sha256": "bb4a7d4a92f1bb75232b63a57f3ef701c2baf559e792685747d646612d156671"
+ },
+ {
+  "name": "complete-test",
+  "levels": "test",
+  "keys": "E D D D D E R R R R u E R R q E U U E",
+  "screens": 20,
+  "sha256": "0b7af0e0bd0ddb528340f19cd1b088e2059a31ccd895c77094585d2d7be3bc27"
+ },
+ {
+  "name": "nobody",
+  "levels": "test",
+  "keys": "E E u q E E E E",
+  "screens": 9,
+  "sha256": "e7f72a4156da4a779b6a16d6f101de2b1bae29a5000aef88110b11ae3feca8c3"
+ },
+ {
+  "name": "walk-1-1",
+  "levels": "real",
+  "keys": "E E u T L D U L U U R R U L D R U U L P11,10 D V9,12 R D R u D U D L T U U T R U u L T R U D U R R L P2,2 V7,11 D D L R P1,6 V8,72 u U D D L L D L u U R D L D L U T L R R L L U R R D D L L T R R U L R D L D L L P3,6 V2,2 L L D L E P7,12 V10,7 u L E U P3,35 V12,2 U D L L P5,10 V5,32 u D U U u U D P7,27 V9,6 D D D R T P12,2 V2,2 D U P8,39 V3,29 R L L R D P5,26 V10,5 R D D u D P10,11 V3,34 L T U R P1,9 V6,48 R T R R L D u u D P9,6 R V12,2 L D P1,18 V2,2 U U D L R L L L D U P10,3 V6,40 E D D D R D R T D R D U P7,2 V2,2 R R D T U U D E U L L R D L P5,2 V11,10 D D D L U D P6,61 V8,67 R R U D D D R P9,15 V7,2 P3,6 u V7,23 R R D u U R R R u U D U R U U u R D L D L U R L P9,15 V1,4 D D L U R D L P7,6 V11,2 U L U P6,11 V6,13 u P11,8 V12,2 U L L L L D U U P9,12 V12,2 L u T u U R R R R R U u T L u P10,7 V10,4 R R U U R u u P5,12 V6,9 U L R u T L U D D U U L u P1,11 L V9,13 u R R D D L P1,25 V5,33 u D U D R L u R T L D L D U U R E U U L R T T D D D D U L u u E L D R L L u L P6,19 V3,19 P5,25 R V7,13 E D U u R L R D U R R T U P10,14 V8,46 U D D R R R D R U D U L D L R u u D D U D U U P9,5 V11,12 D U U R L E R U R L D T P10,3 V5,2 P5,27 V7,14 P4,17 V8,66 L E R R P6,15 V8,48 E R D u R u U E P12,2 V10,7 U U L L R R D D P6,44 V12,2 R L U R U L D P7,22 V12,2 U D U R R L E R R P10,9 V12,2 U U U U u u D P6,41 U V3,6 L P10,7 V8,70 P4,10 V6,9 P3,5 V11,8 P1,17 L V10,17",
+  "screens": 505,
+  "sha256": "2583431405966c63c2f3ac893b29cd77a328fb252cfbd6f1884665ae97c1b48d"
+ },
+ {
+  "name": "walk-1-2",
+  "levels": "real",
+  "keys": "E E P11,15 U V2,2 u D u L R u R D D U U D R P7,16 V12,2 T u R R P4,17 D V12,2 L U R D T L R U D P2,2 V10,7 u R R R u L T P2,2 V1,6 u P3,20 V12,2 T R L D R D U R D L L T R U L L D U L R u u P12,2 V2,2 L U L E R D U u D R D T R P6,52 V1,11 u R E R L U P12,2 V12,2 D L D D U u R D D L R R R D L U T D L P8,19 V8,39 D T u D U L D D L R L u U R L D R U R U L P6,26 V1,24 U U R R U u L D L R P1,16 V3,34 L L P8,40 V1,13 L P5,18 V6,53 L U U U U R L u R u D R U P3,17 V7,15 D L T D P6,62 V9,13 U R R T U D D L E R D D P9,8 R V2,2 U P10,8 V1,2 L T T R P11,4 V5,18 R R D D L L P9,17 V12,2 D D L D R L u L L E D U E u R U R L L D D R U L L u T U u R R L U u L U R D U U D L P6,57 L V2,2 D U L R u D D U D E D R R L T T R D u U D P3,37 V10,5 R D u D L R L P5,9 V1,2 D L R P8,6 U V4,8 P6,47 V3,3 P1,14 V4,17 P10,16 D V3,10 U U U u T D u D R L D P12,2 L V1,19 D L E D D D R D R P5,3 V8,76 D L T U u u R R D R D P12,2 R V5,25 R R U U u U D E P10,15 V2,2 R U R P8,68 V9,9 L T P8,28 V5,19 P10,12 V8,16 u D E L L T D D R u P12,2 V12,2 R R R D R L R L D u u R D L D L U P4,14 V11,6 L L D T P2,2 V1,6 R u u D L L L T L U D L D u L R L U L L u D T E D D u U R D E D D U u R U D U R u T U L D U L T R P5,18 V1,11 R R L D u U P3,33 V9,2 P11,6 V12,2 D U U L D D u U L R E L L u L U u U R D U D R u P10,17 V11,14 u D L D U P1,21 V9,17 P2,2 D V9,13 D D D D D",
+  "screens": 503,
+  "sha256": "eaf450ab79b60cba6f3c6cd1135977bb052997b11eab7251f19c20227b747ae3"
+ },
+ {
+  "name": "walk-2-1",
+  "levels": "real",
+  "keys": "E D E R D P6,13 V6,63 U L P11,11 V6,44 R T D U R T L U L P4,5 V2,2 u u L U P1,6 V4,12 D R u L D R U U L L P4,8 V4,8 R U R P5,15 V7,47 L R U U R U R R R U P11,5 V10,13 P9,21 U V2,2 u u R u D T U L U R E R L D P7,12 V11,5 D D U R D P6,22 U V2,2 E L D R P8,20 V10,2 U u P10,10 L V2,2 D E U U u U L T L D P7,47 V3,6 D U T D L u R U R L E P6,11 V2,2 L U u L R P10,9 D V8,3 L U U L D U U U L U R u U D D D E L R L R D U P6,33 L V4,7 D U L L P11,6 V7,15 L R P3,24 V9,15 D L U L D R U T D L R T R R u L L P1,7 D V8,2 R D L L U D L D U R D E u L D P11,11 V8,17 D D U D D D P2,2 V6,57 U D R D L L D T u E R D R D R U U L L R D L u U L D L U u L U u u D U u L D D U U L R D D L R P4,12 V10,11 P4,5 L V1,15 U R R R D R L R T U T U R D u R U U R U L D u L D D L U R D L L U U U L U D L D R P11,17 V10,10 T L L L L P9,55 u V11,7 L u E L D T P4,10 V4,9 U D U R L U P2,2 V11,2 L R R U U u R R L D R U R U L U R u u R U L L P4,11 R V4,13 P9,41 V1,8 L L P1,6 V7,10 R D U D R E D R u u P5,7 V1,10 L T U R R T U u U U D P4,15 V8,2 U L L U L D R L L R U R u D U R L U D P10,17 V3,25 L D R D D U U u U R T P2,2 u V9,7 D D E D R U D u T L u P10,8 V7,57 D T P7,11 V7,19 U U U P9,16 V10,7 U U R T L u L L P3,7 V9,74 P4,3 V1,2 U R P10,12 V1,17 U L L P10,13 U V11,5 P10,8 V5,12 D T L u u L R D P7,50 V9,75 P11,4 L V2,2 D D D L L R L U R U L D L D D U D U R R P6,61 R V11,9 D",
+  "screens": 504,
+  "sha256": "bef13e309f26018f6ac7ce2ba398b5b634cb0e879b010ec29b5980a75907b2e3"
+ },
+ {
+  "name": "walk-2-2",
+  "levels": "real",
+  "keys": "E D E u L T D u L L D u R L L D u L L U D R T U D L L U U P11,16 V2,2 u U T U D L D U D u D u u L R L R D P5,8 D V11,12 D D E L T L u U L R R D u R u R D L R u D R U R D R R R E R E D D E R U R L P6,52 V2,2 U U P2,2 V1,3 L R L L L D P5,30 U V8,16 U D D D u U D U u D R P11,2 V1,4 D D u R D u U P6,59 V8,26 R P2,2 V10,14 U D U L D u D E R U R R L T D R T D U u D P9,37 D V11,11 L u L T u L D R R D P5,30 V1,13 R P5,19 V3,6 u R U U U L u L u U U R U u U P9,38 V7,27 D L u U R U D L L L U U D R D U E L R U E L L T P7,36 u V9,18 U P2,2 V5,21 L U D D R U P4,17 u V11,14 D P8,11 V7,19 D U R U U P9,65 V8,14 L D R U R P1,14 L V9,34 T D P3,7 V6,44 L T u L U L R u L P8,31 V6,31 R U u U R U U U E R L u U R U L L R P11,13 V4,2 L E U u D D D D U L L E L D P6,20 u V8,26 L D E L R R E L U P8,3 V8,32 R L D R E R R L U U u P7,20 V3,2 D T D D R P7,29 V11,4 U R D L D P7,14 V8,9 D D U R R E D L E T P7,21 V4,17 L u R u L L P4,3 V9,11 U U U u L L R R L R R R D R D P2,2 V4,11 P1,8 V7,50 P10,17 L V4,3 R D R D u R D D T D R U L u U R U L D L D P1,5 U V7,57 D D L R R R u R P3,26 V6,49 P8,17 V8,6 D D R D U L P10,3 V2,2 T U D T L L u P5,6 V9,58 R U L P7,24 V3,7 U U R u T U L D R U T U U U T U L R u R u D U u U L U U U U R L L L P2,2 V7,42 L R R D L R L u L R U R R R L u D L L D u D P1,16 u V10,8 P6,23 R V10,2 u L R E P2,2 R V9,74",
+  "screens": 505,
+  "sha256": "f64a399737ee5b9d4cbd51ea140eceab227c069e330229027e0505e3ead2fdfb"
+ },
+ {
+  "name": "walk-3-1",
+  "levels": "real",
+  "keys": "E D D E T u U D E L U U U U R L L L T D U u L R T T D L R L D U P1,5 V11,13 L U D P11,12 V2,2 D u D U R D L D L T E L P7,56 U V11,8 L U T L U L P3,29 R V7,56 U U D D L D R L R u L P11,7 V10,20 L D P11,17 V2,2 D L L L U D R P6,4 R V7,50 L U U T u U R D U U D L D T R L D U u D u L P11,15 V9,2 R D R R T P4,16 R V1,8 U L R R D P3,19 V1,18 D P2,2 D V8,2 T T U R D u R R P9,53 V3,27 u D u u P7,20 V1,7 D L L U E U U U D P6,57 V7,58 L L D E U u D u u U U R L P1,13 V5,30 D R D U L U u D R P4,7 V3,12 U D E U L L R D L u P3,5 V3,8 P5,24 D V9,44 u P5,20 V1,10 R L u R U D D D R u D L u L L L D R E D P11,10 D V3,18 R P5,3 V6,44 R L P11,14 V11,17 P7,4 V1,11 L U P7,32 V10,66 u P6,42 V2,2 P10,4 V9,22 R U D u U U U L U D u P6,15 V2,2 R u U T L L L L D u u U U R u L D T D D R U D U R L U u D D D U R E P1,6 V5,14 U u L D P10,26 V5,25 U L U R D R U L L P2,2 V9,50 L R E L L L R R u E R D U D R L R L L P9,41 V9,47 E L R U u D L U U D P1,4 V3,11 u P2,2 V11,16 u L D R L E U L D u L R R u L U D U u P5,26 V8,17 D u D D P7,17 D V6,60 P8,4 V9,53 P3,19 V9,7 D R P2,2 V9,8 U R u D L P1,14 V6,49 D U D U U U D L u D R U U E E R U R E R U D U T R T R L P5,29 R V5,26 R T D U L R P1,13 V5,30 R T U E L u R D U u D R P3,29 V3,6 U U P10,8 V5,28 L R L R R R P7,13 V8,24 R L R D D P2,2 V6,27 R D P10,73 V2,2 U U U P1,2 V2,2 R L D D D R D U D T L E L P9,6 D V3,17 L L D L U T P9,52 V9,33 R U L P1,17 V7,45 P6,16 V4,12 L U",
+  "screens": 505,
+  "sha256": "152486bfd81f6b030890d59f287231fc125c2e9cc15ef6850982e61ecc25cf35"
+ },
+ {
+  "name": "walk-3-2",
+  "levels": "real",
+  "keys": "E D D E E R P9,11 V10,63 U R U U U L U R U U E R L u D U U R D u U P3,19 V1,10 P3,23 V3,15 U L U D u D P9,5 V5,8 L U L L L u L D D D L R P10,56 u V11,11 T R R R u U R L U L D P8,19 V4,13 R U u T R U U U P4,13 V10,60 R U L U D D P3,5 V5,2 D D R R P9,9 V3,12 L L R R T R U R U U P8,25 V1,10 U U R U L L R U U u L U U D L R U U L u L U R L E L L R U R T D u T R L T R L R R L R D u D D u P1,4 V6,14 R L P2,2 V10,75 D D u D P3,23 L V3,13 P7,32 V8,15 D R D D D D u T R E u u D L D U P2,2 V10,28 L L u R L D R P6,30 V10,49 D L T R R U T R R R D R D P7,6 V3,14 P5,23 V7,49 R R D U E D R P4,5 V5,12 P7,55 V1,18 R U u L U T R R R U L R R L R u R R u R R R D L P3,17 L V11,4 R R D D R D U L D P7,52 V10,69 T D U R L D R u D L L D P1,10 L V9,2 U R R U L D P7,4 V8,10 L L L u L R D T R D U D u L U P3,17 V10,10 R L L L u D U R R L D u L R L D u R U R R E U D D L L D L L P1,19 V2,2 u D P5,2 V7,33 D E R P7,29 V3,26 R R D D P3,17 V4,6 U U D D L P7,44 V8,8 R D U P10,27 V6,56 R P5,4 V5,20 L D P3,4 D V9,2 u L R u P1,13 V7,2 L U U E P10,31 V6,51 U u L U R P6,12 V2,2 D U L T U D D U D R P7,37 V5,32 U L L D u L R u R R u D R D L R P4,15 V11,9 U P6,39 U V6,3 R R L P7,33 V2,2 U L T L L D U U U U U E R D R L P7,16 V3,23 U D P10,36 V4,7 E R L U D U D R P7,6 V11,12 U D R P7,38 V4,17 D T P3,6 V5,13 R R U U P9,6 V1,16 D L U R U R P1,2 V8,4 L D D U U L u R P6,19 u V4,17 U D u D E R T D P8,18 V7,40 R P8,15 V11,16",
+  "screens": 506,
+  "sha256": "3600f497ee0fbdb07dd92a85c59e5f6c312913b87ef40dbc3ac32330bee642e9"
+ },
+ {
+  "name": "walk-4-1",
+  "levels": "real",
+  "keys": "E D D D E u D D R D L R P7,5 V4,3 P5,63 V6,6 R u E P7,11 V3,20 L L R U R L u L L U D P3,14 V1,6 R D R L D R T U P6,59 V2,2 E E U P4,5 V8,2 u R E D u R T U L U D u R L L U U D D u L L T U U D E T P3,10 L V7,11 D L U D P6,30 V4,5 R R u U U u D R U L P7,7 V1,22 L u u R u D R L U R R U P6,22 V8,11 U U U L U P4,7 R V5,47 R L U L P7,8 V8,9 L u U R P1,18 V7,8 L L U U D R D U L R u U D L E L L D U U u L R u L P5,60 V5,15 R U D u E E u P3,7 V7,8 P2,2 V6,30 R u U P1,26 V8,11 R L u L U L R u L U R D R T U P3,4 u V6,60 U L u u P4,4 L V2,2 R R u R U R U U U D R P1,6 L V8,6 D U P5,35 V1,21 u U L R D D D P2,2 V5,54 T L T U u D P4,4 u V7,2 L D L D U R L U u L R R L R D E D D U U u P1,19 V7,10 E D D P4,3 L V4,9 R U T D U L D L R U D D U D U U U D L D U U R L L E U R L D T D U U U u E L R T R L R P4,11 V1,11 P8,5 V3,8 R D R U P1,22 V8,9 D U U L T D L L U U D R U L R E R u R R u L D D U u u U R R L L U D R R u U U U P1,7 V6,15 D R L D D P2,2 V3,15 U D U P4,8 V3,7 u L D L P3,8 V2,2 U R u U R P8,5 V8,2 P2,2 V7,2 U L L L U u P8,5 V1,9 L U D U L U U T R E R L L L D P4,10 V4,4 R R D L R L u L T P3,18 V8,9 L U T D L L R T L u U R D L D u L U L R R P3,8 V1,18 R R D D L u D R T T U L R D L P6,74 u V7,7 U D U U R U R T P1,8 V6,8 P7,3 V5,63 D u T R R u L E L T U L U R D U U D L D P5,31 V7,11 D R D U P2,2 V2,2 D",
+  "screens": 506,
+  "sha256": "867b826931be70828b1b191102e8d8982d51e800f511d967c646b54d50e54c30"
+ },
+ {
+  "name": "walk-4-2",
+  "levels": "real",
+  "keys": "E D D D E P3,2 V5,63 L u L L R P5,2 V2,2 L R u D L T D P2,2 V3,8 P3,14 V3,17 L L L U T T D L E R R R P2,2 V2,2 R P8,11 V3,17 D u D D U P1,20 V5,25 L u R P5,24 L V2,2 u R P8,3 V5,18 U R P6,9 V7,7 R D D u T T D U U E R L U D R P1,23 R V7,10 P7,4 V8,10 R U D U U U P8,2 u V8,9 R L R R R D R D L R D P4,4 V5,36 R R D U E T L L R R D D u D R U L R L u U L D L D D U P6,47 V2,2 R L u R R P2,2 V4,2 U u P3,2 V5,45 D D R D T D D D P4,6 V8,4 D U u L L U L D L L P2,2 U V5,27 U U R R U L P6,51 V3,6 E U P1,26 V3,20 L R D R u u U D U u R u T P1,26 V5,24 T L P3,9 V1,3 R U P7,7 V7,5 D P3,7 V2,2 D u R U R R R E D D L P3,5 U V7,3 U E u D T U D P7,6 U V3,19 P8,3 V7,2 P5,45 V8,6 U P7,7 V3,7 D R P4,8 V6,18 R D L D L L u U D U U R U E P5,71 D V2,2 D R u U D P4,5 V1,11 R u E u U u P1,16 V1,19 U U U P7,5 V7,11 U R L D u R D U D D U D R L T P4,3 u V7,10 L D E L R R P6,55 D V6,41 T P6,64 R V8,6 D R P5,58 V2,2 R R T L R L L L P4,10 V7,7 u D L L U D u U U D u D R L D R U U P6,9 V3,14 D D D R D R U u R D P1,2 V3,10 D R R u P7,11 V2,2 D u P1,17 L V7,11 u D L U D U P2,2 V5,61 L U D P6,44 V4,5 R R U D D D R U L T R U D D T R R D U u P5,60 V4,7 U D T T R u u U u R D L D T U R U L D E L D P2,2 V2,2 R P6,22 V2,2 U U U L U D u D U u L R U D L L D L D P2,2 V1,10 u T L u U D D P4,7 V8,9 U R L U P7,9 V2,2 L P8,11 V1,22 U R P5,3 V7,2 P7,3 V1,18 R U E U R D R U L L U P3,9 V8,10 E P5,12 V2,2 L R R U R D U u U U D R U U P8,6 V6,14",
+  "screens": 506,
+  "sha256": "9bf6d1a150746e4f6dc8efb7d646aff9d9fe123337ae8fea6c8b68bbab40b73c"
+ },
+ {
+  "name": "walk-5-1",
+  "levels": "real",
+  "keys": "E D D D D E E D L L E T E U U U D L R L P2,2 V6,15 U D P1,24 U V1,23 D E L U D U P10,3 V11,9 U L u D D R L u R D R P5,9 V7,4 L u U U D U L D P11,11 V7,13 T U P5,13 V7,14 P11,2 V4,11 u U u u L R D u L L u U D P1,14 V11,7 D R L U P1,22 V4,10 D U R U U u T L U R U U R P2,2 V1,17 U U R D D U R P8,8 V1,22 E T L E L U D L D T P1,20 V5,12 U u L L D L D D D u R P11,6 V6,14 D P2,2 V5,2 D E E R L U L D u T P2,2 U V7,2 U T R U U P5,13 V5,10 L P4,8 V1,14 T R u P9,9 V11,4 L E U L U L R T P5,9 V2,2 u U D R T D u T D R T D R U U P3,4 V9,54 P11,14 V3,14 U U L u P6,3 V3,10 R U P3,12 V6,20 U L D R u L U L E R L R R R D R L R u R P7,9 V7,9 T R R L T D R L U D D R R R D P6,2 V2,2 P7,7 V3,13 P3,9 V1,23 D D U D U U U T P11,2 V1,23 u P9,55 V10,8 u u P10,4 V4,6 R u R u u U P5,2 V11,12 L u R U L L D U L P4,15 V8,37 D P11,13 V3,12 L u R D U U L P3,3 V7,13 P11,4 V6,19 T R U L R E E u U P2,2 V5,4 D D u L R P11,7 V1,14 R R R D L U U U U U R D D R L u L P11,13 V10,4 R L u P7,8 V7,4 D P2,2 D V1,23 T L D U u R L L D E P7,9 L V11,13 L R T L L T L L E R U R D P11,5 R V10,14 U U U U R P7,3 V5,4 D R T T L R R D P10,3 D V3,3 L R u U R L U D D L L D L u U R D L u u L U L D R u P9,53 V8,14 E L U L U E L U U T U L R D L D L L L R P3,12 V8,20 D L U u L D D R P2,2 V9,25 R U D T R L U u T L D P11,5 V7,12 P10,3 V1,12 U T D D P5,12 V8,7 u P3,3 L V8,30 P1,14 V6,8 D D U L L D U T u L R R P11,7 V5,15 u u T R u P9,10 U V7,8 P7,7 V7,7 R P7,7 V1,15 P7,13 U V6,14",
+  "screens": 508,
+  "sha256": "7fcb505a53e08cd7868548c88b63078f572b1f14196174f580ad739ad2839440"
+ },
+ {
+  "name": "walk-5-2",
+  "levels": "real",
+  "keys": "E D D D D E U u U L R u U L L L L L P6,25 V11,3 D P1,9 V9,19 R D P4,3 V2,2 L D T U L U P9,7 V4,12 P8,21 V1,21 D U U R D D U R U D L L L U U D P3,10 V3,6 P4,2 V9,38 U L u L D L P1,3 V2,2 L R L D D U u R U P10,5 V10,13 L U L P1,9 V5,6 P5,5 V1,18 U P6,9 R V6,16 P1,10 U V3,8 u U L T U D D U U L D D R R U U L L L R R U u U R U U U D P5,8 V5,4 R U L L R P3,7 V1,23 u U U D L R U U L L U L u L L L U L D T L P3,14 V11,9 D R L T E P6,5 V10,7 D U R R L U U R L R U D D D P1,7 V7,4 L U R D u u u R U D D U P1,11 L V10,11 R L U D u U R L L L u R P7,15 V10,5 D U R T P3,12 V6,13 R U L L D U T R D L R T u R u U u R R u D u U L P4,7 V6,5 D D D L L R E R L R T T R U L R T U D P2,2 V7,3 L L P10,5 V9,41 R E U P10,12 V9,23 R D D R L D T D P4,7 V11,9 L D L L L U L D L L D u P8,22 V6,22 U R T R R L D L R E T U u E L L R u U P3,14 V8,18 D L R U u U U R P9,32 V5,8 D u U R R L D D P4,15 V1,19 u P7,15 u V11,5 R R u P11,3 V7,2 E u P5,3 V9,53 T R u u L D L P8,58 U V3,3 R L L T u R P6,2 V5,3 E P6,4 V2,2 R U L u u D L E L T L u U D U U u D L U U D L u T L P3,2 V6,25 R R R R L U U L D P2,2 u V6,22 D L T U R L D U L R L R D U R D P11,11 V11,2 L R D U T D L R R R D D L U L D R P4,8 D V3,14 R R L P5,6 V3,4 L u E U R L L D P1,7 V2,2 U U D L T R L D E D U D D P7,4 V6,6 R L U D U D u R u P9,41 R V4,9 D P5,7 L V11,7 u U D D T L L P11,8 V1,22 U u L D P3,5 V4,15 U R R",
+  "screens": 507,
+  "sha256": "7015d69b022994fd927c6f91a8fdc099fe8a3c7589b79b0da642a2fc408f704b"
+ },
+ {
+  "name": "walk-6-1",
+  "levels": "real",
+  "keys": "E D D D D D E u T E L D R R D U P14,34 V15,17 u U D U R U U U L U P18,3 V8,10 R U L D u L D D L U R D T D L u U U L T P5,4 V6,19 U L R L U L L L L D U U U P21,9 V7,32 U u U R P11,22 V5,9 R U D L P6,23 V20,11 U R U U D R R P13,38 V4,21 U P20,21 V10,57 U R D R U L L U L P4,13 V13,41 R P8,24 V13,24 P15,25 V14,13 U R u D R L R L L D P5,8 V12,6 P21,21 V14,13 D L U u D D T R U U L L U L D R L P20,2 u V5,29 P2,2 V12,22 R L U D T T D R P8,45 V5,12 D u R L u P6,6 D V11,44 R P7,19 V9,11 D R P10,34 R V17,19 U L D L R U D D u D U R R P10,29 V17,18 D R U U L R P8,48 V4,16 T U D U U U R L R R U L L D U u P6,25 V21,4 R D R U U T R D D R D P2,2 u V18,25 T U U D R U L R u P14,25 V3,16 D L P3,25 V17,14 D T E P2,2 V10,56 L U D R R U P14,6 V6,17 T R u D R D U L D D L P7,58 V17,11 L L L U u U P17,24 V11,10 D P11,44 V18,10 U R R U L D R U P15,14 V21,16 L U L u u U R D u P15,3 V20,16 U U T R U u L L L E u R U L P14,32 V4,7 P18,19 V10,38 T L P12,24 U V17,5 L U D u L L R u u u L L u D L D u L U L u T R L L U P3,4 V5,8 D L L U U U D D L D R L R D U D u L P4,5 u V11,25 P6,6 V5,22 D R U L L R U D L L P19,14 V19,12 U R D U U T U R U u D P17,3 V4,25 D U D D P11,56 V17,21 u R P2,2 V16,16 R D U L R R T R R D D T L R L U R U P6,15 V1,10 u P18,8 V7,68 P1,3 V6,11 U L R u P7,48 L V3,6 D T U U D E D R L D R U U D u L U P17,15 V2,2 T D R U D R T U L U u D R L L U U E U U L L R D u D U u U D D E P19,16 V4,17 R u P4,5 V8,33 R P5,5 R V11,18 R D D u L L L L",
+  "screens": 508,
+  "sha256": "4114b10d8e8b3d21872f43857bfae1bf141689de77a96472999ee2bc333e8225"
+ },
+ {
+  "name": "walk-6-2",
+  "levels": "real",
+  "keys": "E D D D D D E P6,15 V17,7 T T P13,45 V20,6 T T P15,14 V21,12 L T U D U R R L D D u P5,11 U V5,22 P20,24 V8,13 R R u D D L L D L L L U u u U u L U T P20,7 V17,21 L u u u T R P10,39 V16,11 L P5,24 V10,23 U D D L D R u L T D U D P2,2 V9,13 P9,8 V13,52 E D L P7,21 V9,22 D R R u D L L P18,22 V7,4 P1,12 V20,7 u U L u u R U u P15,20 V20,7 R u T U D D U D R L D P8,8 V5,24 L P15,10 V3,11 L R u D D R D P21,6 V13,32 U R U D L R R P19,21 V12,12 L L R U R L T L L U D L D U P4,4 V17,17 L E L D U D u D P4,6 V8,55 D R P4,23 L V4,23 R D U L U D R R D R u U D P20,10 V10,46 R U u P13,47 V1,18 U D D D E U R R L R L D D U u E L T R U L L L P7,7 V7,7 R R D u L U R R U E L R u T D U R P4,6 u V20,14 U E R L U L L D D L U R E U D L L T U L P13,43 V11,54 D R u R L T D P10,58 V17,11 T D U U U R D P13,7 V10,49 u R T U u R R U D L D u U L R R u U D P4,22 V13,56 D R U R U L U R D R U T L D D T U P16,18 V9,13 D D L P15,13 L V16,13 D P15,14 V5,22 L T R U U R U u U U R R D L U U D u D D D T u L L U R P15,21 V3,8 U u U R L u U R L U D U D u L R D P21,19 V4,5 L U U u L T P11,57 V20,11 D D R R U L U R D L D R P17,15 V4,15 D U u U U D L D u R U U L P6,12 V19,5 E R U D P1,8 V19,18 P19,8 R V3,21 R T u P5,3 V6,25 D R E P6,8 V19,7 P14,49 V21,10 L R D D T E D P7,24 V5,10 P9,3 V14,2 u P6,13 V12,13 P19,9 V6,5 U u P6,7 V21,8 R R L R u R P17,20 V15,20 U E D L U P17,7 V3,6 U T D D R D T D D D R u u U D P18,16 V21,12 T P14,13 U V12,21 U T P21,3 V1,3 u U U R R u R L D L R U U U E",
+  "screens": 508,
+  "sha256": "4751e73228549e55c36a22b8e0f3e70361a0f370ab2963320405c632b6f3513c"
+ },
+ {
+  "name": "walk-7-1",
+  "levels": "real",
+  "keys": "E D D D D D D E u R L U T E P2,2 V2,2 R u U U u R P1,9 V7,8 P11,3 V5,8 R U P7,10 V8,59 D U U L D D R R U U L L P7,14 V9,21 T R U P8,55 V2,2 T L R L L D P7,10 U V1,4 P4,5 V8,28 U E U U D L R U u U T L U T R L L u L R u D u u D U R L U u P7,14 V2,2 P7,4 V2,2 U R R u U T U P4,10 V9,5 P9,7 V4,9 D R u R U T U R D L D u U D D U D U U U D L u D R U U L R U R L D R P2,2 V9,39 u R L R E R L R R R P10,14 V8,56 L R D R U u L R D D E U L L R R T U U D R P1,7 V3,9 L R R R U u D D U D T D P6,21 V11,3 R u D R u U U P5,4 V12,4 R P10,7 V8,66 T U P7,3 V10,5 L R L u U R L D R P9,15 V3,2 L u L U R L L D R u P3,14 V10,5 U U u E L L U L P8,5 U V4,6 T U D L R P5,12 V5,13 T R L L L D P12,6 V8,63 R u D D T R P7,15 V7,12 L P9,15 V4,12 U D u T L L P2,2 V10,4 u R D L D L U P11,6 V12,11 D L U U T R T L U D D T U U T L P4,4 V6,4 D L L u P1,11 V6,22 U R U R L L u L L P7,4 V11,13 R R R P8,13 V7,8 U U u U u U U U L U R u U P6,23 V6,9 R D U u R D P9,45 V12,3 P8,63 V10,10 L R D U u P10,7 V4,7 T D D R D L E u L U R U D L R R L R L L L R U R L L E L U T U U U D L R u L u L D U E D u P7,12 V2,2 R P3,13 R V2,2 U D R D L L D D R L P3,3 U V5,11 T D P12,14 V7,11 U u L U E L D L U R U T E R L R u R u D P1,7 V2,2 R D D T L L L P3,15 V4,9 P8,37 u V5,12 U R R U u u U P4,12 V10,2 U L U u u U U T P8,64 V11,6 L L D u D T U R D T u L U U U L U u R D P9,19 V3,13 T U D L L D P7,3 U V10,14 U",
+  "screens": 509,
+  "sha256": "7c4a31ff0724fbc4ddca02dc60f62cc6682ca53c1f247b7097a24b585e9f5d6e"
+ },
+ {
+  "name": "walk-7-2",
+  "levels": "real",
+  "keys": "E D D D D D D E P10,8 V1,7 E D u U E R R T D L T U u U P10,14 U V10,5 U R R L u P6,21 V2,2 U D D D R U L T R P1,4 V3,11 R R D R L U E R D R u U T L D U R D L D L U R L U L L D D L U R D L L U U U L U D L D R E u R U D u P3,12 V2,2 P10,5 V2,2 U R D u P10,12 U V5,11 R U P2,2 V12,3 L P9,14 V2,2 U L R R P9,26 V2,2 U U U P7,11 R V7,3 P5,10 V7,8 R D R U u L D D R R u P12,2 R V6,6 L R R u P4,7 V2,2 U P5,3 V11,15 R U U R U L T T R P5,13 V2,2 L u U D L R U P9,38 V3,6 U L P2,2 V3,10 L R U R L P4,2 V4,15 D R L R R L R D P1,5 V10,3 P7,10 V10,10 R E u R U u R u D P8,42 V12,2 u D T R D L P10,5 V9,37 D P2,2 V10,10 R R P4,7 V3,4 u U U R P11,2 V8,9 L L u E U D U U U R L R P12,5 V11,2 L D U L R T P7,13 V6,21 P4,2 V1,4 u R D D T E D R D L P3,5 V2,2 D R U L R L u U L P6,21 V11,15 D E L R D D L R u U D u P11,9 V1,14 U U U R D D R u U L D D L u P1,6 V2,2 R u L U u U R U P11,15 L V1,14 R L L E R U P11,2 V10,11 U U u U U L L P4,3 U V4,3 D U D L R U U R U R R R P1,5 V12,12 R P8,34 V4,3 D D P10,14 V10,12 R U R R R L D L L R D D E L U u P11,4 V10,10 U E L u R P2,2 V3,12 u R R D D L L U P9,9 V1,9 T R D L E L u u D U D U T L E U R L L T T P6,2 V7,4 T D R R R R P8,51 D V9,2 P11,2 V6,20 D U U P6,2 L V6,10 T D D D R P10,7 V3,7 P2,2 V1,15 R L P2,2 V3,8 P3,5 V2,2 P9,38 V8,51 R P8,51 V10,5 T D L P12,6 L V5,5 u U D L u R R E T P3,12 V11,11 D U L R D L L U D L D U R D P4,4 V7,9 R u U D D L U U R L U u R U u R D U L u D u u R L L U U",
+  "screens": 509,
+  "sha256": "8fc7f1340ba8a80eed6ab75d845d72ed7a50c3ec96c007c2e41d311b84ca5322"
+ },
+ {
+  "name": "walk-8-1",
+  "levels": "real",
+  "keys": "E D D D D D D D E P10,6 R V10,8 D U R T L D u P3,6 V3,10 D T T L P12,3 V16,14 D D R P2,2 V1,19 L U P4,2 V16,8 P3,4 D V8,10 u P4,7 V14,2 L R E L T L L D U U u L D U R D R L D u D T U D D U D D T L T u u R u D P4,6 V6,9 L P1,21 u V12,8 L L U u T D T U L P3,7 V9,6 L P13,4 R V1,19 L U u L U P10,17 V7,16 D R R T U U T D P12,12 V6,7 E R U D D P12,4 V16,9 R P11,16 U V16,17 D R L R L D U R E P1,11 V2,2 U T R E E T D P5,4 V6,6 D P14,14 V16,8 U D E U T P15,3 V15,12 D P16,9 V14,16 L u R u U P15,5 V11,8 L D U T D L R P11,3 L V10,15 D u R R u U R L U L P14,6 V2,2 R E U u P13,13 V12,16 U U L U L R U L U u D R U L L U L u P4,7 V16,3 L T D L U D R P9,11 V9,14 T T U D T L L D L u L L P12,11 V8,17 U L R D D T R U u u L L U L D R P7,8 V1,12 u D L D U R T D R L R R L R D E D T R u U P14,4 V4,3 U P2,2 V14,3 P4,9 V4,6 P8,12 V15,14 U L D T D R D D D D U R R T D L u D P16,4 D V13,9 L L P7,9 V7,10 U u D U R D P3,6 U V8,10 U L L D U L R T L P8,17 V8,3 U u L R E D u R D R D P3,8 R V1,15 D P7,11 V1,20 L U u R R P16,12 V7,9 R R L u U R P8,16 V16,17 U D R R U D L R R D D P12,16 V3,10 L D P10,8 V14,4 L D P3,7 V15,14 U L D L L D L E L U U R R U L D R U U L L L P5,6 V12,3 U R P6,12 V6,6 L P12,17 U V1,20 E U u L L L D P8,13 V16,3 R R D L R L D U u T T R R u U D P10,16 D V11,6 D D U R D L D u P7,13 V3,9 R R L L u U L u D u P13,15 u V6,4 U U E L R D P15,16 U V15,7 u L R D L L D T R L L u P3,10 V16,7 U D P12,9 V1,30 R R L U U P7,15 V16,5 U E U u P9,2 V6,4 R L",
+  "screens": 510,
+  "sha256": "239b0a28dd0d46b7fafc5430db7d7157beb5ab658c0e16729b74f22e71840a8b"
+ },
+ {
+  "name": "walk-8-2",
+  "levels": "real",
+  "keys": "E D D D D D D D E R L D L R E L L L U P3,6 V6,7 R u U T P10,6 V15,17 U U R U R u u R U D u P5,5 V8,12 u D D D D D u U L U R L U D D L L D L L L U L u D u P15,15 V11,7 R P4,8 L V7,3 u R R D D L P15,11 V12,8 P13,12 V11,8 L D R L R D T R P14,4 V5,15 D u R L L T L L T U L L R U D L L U P5,4 V15,15 P8,13 V9,15 U D P15,13 V5,11 T L D P13,6 L V8,15 P14,5 V6,15 D P12,15 V4,6 P6,2 L V7,15 E u U L u L R R P4,2 V8,8 u L R L U R u R D u P8,18 V8,5 R L L L R U R L T u D U U P13,18 V14,12 D L P4,5 L V7,8 T D U D D L U U R L U D U D R D U u L D D R L L U P1,15 V1,11 R R u R D L U D U D D D L U D D U D R R U D D D R U L L L L P11,5 V16,6 R P10,15 V15,16 R P12,12 V13,12 L T P16,2 U V5,8 R D L D L U T U P3,6 V7,2 U R P6,2 V13,4 R U T u L L P3,5 V3,9 D R D U L T R U T L L L L D U U U P16,15 V15,2 U D D R U D P13,5 U V3,5 L u D U L R R U U P8,3 V4,2 U L U L R E L U R D R E U L D D T u R U U L L L u U D R U u U P6,18 V1,6 R E U U R P5,12 V9,2 R U U U L R D D P10,6 V5,8 E L L U L P6,18 V15,8 L T L D E L R R R P6,18 U V3,4 D R L u D U R R u P13,4 V9,11 L U D D R R T R P4,6 u V3,7 U L D L R U D D U D U u R P16,15 R V13,17 P9,12 U V16,2 P11,16 V3,9 P12,3 V8,11 R u U U U R L R R U L L D U L R L P4,5 V10,15 L P1,16 V4,3 P6,4 V13,16 D R D L u D D D L L E L R L R R R U L R R L R D T R L L P5,11 V6,18 E P5,11 V14,17 E R R D D R D U L D D L R u P6,5 V7,5 L D R U R P9,5 V14,8 U L U U R R E R P7,12 V12,8",
+  "screens": 510,
+  "sha256": "5ff956594cf8cf5ae474ec714ed1250c0510abdd257aaac13eaf584768f395bf"
+ },
+ {
+  "name": "walk-9-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D E P4,6 D V1,20 U P7,15 V2,2 L R R U U R P9,15 V11,16 P3,3 V5,18 R U L P5,11 V2,2 U U T L u D R R U u R P2,2 u V11,7 R U E U R U U E u D R U P9,18 D V5,6 U U R R P2,2 V11,6 u D P2,2 V4,14 D u L u P7,17 V7,6 L L u L P4,11 V6,16 L P4,5 V8,16 D R L P8,14 V12,8 P4,9 V12,10 R T U P5,2 V9,17 L U D D R R u u P6,17 V1,22 D U L D L R U D D U T T U U u R L U D R U u L E R U E L R U D U u R D L L u u R L R E u R D R D L u P10,19 V12,6 T u L u R T D u P5,6 V12,10 R u T D T u D L L P8,11 V12,5 R U L D u L u D U D U u T R L L U D R R E U U U U R P2,2 V12,2 L D P2,2 V6,10 P10,20 V11,4 P9,7 V3,11 u U L T u E P5,11 V2,2 E U R L L P6,6 V9,8 L D P7,3 D V5,18 u U L T L R U R D P1,23 V9,13 P4,2 D V5,15 U R L L L D R T R E R R D L R L P2,2 V8,17 T R u L U D D u L P12,3 L V2,2 L U u L T D P3,17 V7,16 R R L L P5,10 V7,2 D P6,4 V6,7 U U U D E R u P10,10 D V7,12 L u E R D L T P8,5 V7,2 L L D D R U L u P8,18 V1,5 P4,7 V7,4 U U L u u U U U L U P4,3 V1,19 T D D R D U D D u U u u D u D D U L L P10,2 V3,15 L R R R D D T L R L u R U R D P12,10 V4,18 R T L L L R U R L u L L U D E U U P2,2 U V4,7 L D E D U P10,20 V6,2 U U R u R D R P1,13 V12,14 D L L D D T R D R D R U u R R R U u L U D U D D T P4,2 U V4,8 T L u D R u D u D D u u R U L u R U u u D u R T P6,9 V9,12 U P12,2 V10,20 E P3,13 V4,7 D P9,3 V11,11 T R P5,6 V5,11 T L P9,6 V1,14 D u D D U u P2,2 U V11,6 L T U L u E P10,14 V10,3 T E T P8,2 D V1,21 L L",
+  "screens": 511,
+  "sha256": "bd1b1285b3b7b51f31f4a16ea4b5d4c9385218110fa79ddd307d4970e5fb7053"
+ },
+ {
+  "name": "walk-9-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D E L D D D D D L R U T R L P5,2 V10,12 L T R D D U T U L U P2,2 V5,14 L R P8,9 V7,7 T T R R D D T D u U U U T L R D L D L L L R P10,16 V1,6 D L T L u D P3,3 V4,6 U P10,11 V8,16 R R P4,4 V5,9 U L D U U U L U R T T R L D P5,17 V2,2 L R D U R u L D D U T R D U L R R D D D T D L U L D R U R D u R R L R L L L R U P4,16 R V11,20 L U E U U u U u L R L T D R u U u D D U D D D R D u U D u R D L L D D u R D R P6,6 V2,2 U L L R D L U D U D P2,2 V8,16 u u D D U D R R U u U L P12,4 V9,15 L R U D D R R D R L U R P8,9 V4,9 U R U U U L U T D E U R T L U P3,11 V5,9 D P7,6 V9,7 u U P10,20 D V11,20 U L U P10,19 R V10,18 L R L U L P3,2 U V11,2 u P1,15 R V1,14 R L P10,5 V10,11 R R R R R U D L D u U u U R U U D R R L P2,2 V1,4 P4,18 V5,3 U E D T R U L L U L u R U U L L L T U E U P4,10 V4,4 D R u D R U U R U L E U R R D L P9,6 V6,8 P7,3 V2,2 U L P3,4 V9,6 D R L L R U R L P8,6 L V4,11 u R u P9,8 V12,19 L D R D D U U D R L T R U D D D R R P1,4 V2,2 T L D L R U P10,19 V10,20 D U P9,11 u V2,2 U u U U R L L L L P11,10 L V1,21 u u U R D L L R R P7,2 V3,17 R u L R T u R D P4,15 V9,16 L R D D u U L P11,16 V7,3 D D E D R u T L R L R R E D L D D U u R D u R L E P12,15 U V2,2 R U D L R R D D R P6,7 V2,2 D D L R L D L L P11,11 R V7,18 R T L E D U L u L P7,16 V4,11 R L D L R T L L L U P11,7 V2,2 R D U D u T R U U",
+  "screens": 511,
+  "sha256": "f2ee2f9825c1a4e71f4d8d5b6eae9d91c021f1b142d5cc1ee323f1c84bf7d038"
+ },
+ {
+  "name": "walk-10-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D E E D R P13,2 V10,16 U L L E P5,11 V7,18 U L D L P12,20 V9,44 R R L R L P3,3 V2,2 U L R P9,8 V4,10 R U T L P7,11 V9,15 D E L U R R U D U R U U P7,16 V9,22 R U u U R E L E L L D D P5,18 V9,21 D L L U P8,34 R V1,2 D R P8,11 V2,2 P3,15 V13,2 T L L D E u u U U P12,5 U V2,2 D D U R P4,13 V13,2 R u L U L D U P10,10 V4,6 u E U R U U u D u E E L R U L T R T D U P2,2 V12,17 D R R u R R D D L U D R T D U D R L R L T U R U P12,8 V2,2 U P13,2 U V7,9 U D u D D D U L L P13,2 V13,2 L L P7,18 V1,3 L D U R L U D U D P12,3 V2,2 R D D U U D R u u E R U D P10,19 u V4,16 R P3,4 u V5,4 P5,15 V10,20 R u D D U D U u R R L U P2,2 V8,44 U L R U R L D R D T T R D L L u R U E R R R D R P10,12 V8,3 D E L U L R D D R D R D E u L T D D P8,37 V4,4 u R L R R R U L R R L R D D L R R T D P5,14 R V3,4 U u u U R D D R L P11,2 V6,11 P5,5 V10,4 D U E L L U E U R U P9,5 V8,18 L P11,8 D V12,17 E U u E D u L R U u u U P1,16 V10,19 D R L P2,2 V8,28 L u E U U U R u P13,2 V10,16 D T U L R R D L R L D U L U R u R E D D L L D L T U R D L D L U L D R D L U U L P6,19 V11,7 D T U U u U L R D P5,13 u V12,14 D U D u L L D L P2,2 V4,3 L u R U L L R U D L L U E U L D U T U U D L D U u L D U L R L P9,21 V5,7 R D R P12,17 V2,2 R P6,23 V11,6 P11,11 V7,2 D D R D L P10,17 V3,10 R U D L R R L P8,32 V4,10 L R U R L L D U U U U U D L R L L L T U U D D E U u D D E U P3,11 V6,11 R D",
+  "screens": 512,
+  "sha256": "4bb65fe8c0dd2e19451e8fb198d4230d9897cf4f1e120a9da37bc814d61d1390"
+ },
+ {
+  "name": "walk-10-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D E U U D D P4,5 V4,3 D u u D R E D u P2,2 V1,16 L T D R u L L P10,16 U V1,14 T R R u R D T D U L T P11,3 V1,13 L U T R u P9,41 V9,47 R u U U L R D D L R P13,2 V13,2 R R D u U R u P10,5 R V10,14 L R L D U T L P7,6 u V2,2 U R T L E L L D D L U T R U D L L T P6,6 V7,12 P3,8 U V5,10 E L R U D L L D L D P1,2 V10,17 P2,2 V6,19 D U R R R R R U P9,46 V6,7 u U L P9,9 V9,14 U T P8,26 V6,8 D P5,13 V6,21 U L U P13,2 V1,13 P12,15 D V6,15 T L U L u U L L L R P10,13 V6,29 D U D T u L R P2,2 D V10,5 U L T U R R D u L T U D u D D D U L L U R u u L L U L D P9,28 u V10,16 R E U P10,5 V5,3 R L D P4,11 U V4,17 L T D R L P10,2 V4,5 R R T R R E U D U L D L R P10,15 V2,2 U T U R R T D P9,4 D V7,10 U U L R u L L R U D U T u U R L E R E u T L L D U L R T E T R D R U U P13,2 V1,7 U U u R D L L u D D P4,2 V7,3 L U R T R R U L R T U P13,2 D V13,2 E L L u R D P11,4 D V7,11 L R R D D R P12,11 U V6,19 D P5,15 V8,22 T D P1,23 V6,16 U L D u U L D U T R L L P1,17 V7,5 u D R U P6,6 V2,2 L U L R U R D U D L R U u u E T U R R R U D U R R L D D P10,15 L V9,7 U L P2,2 V9,46 U D D u E L D L L L U L U T L U L D P2,2 V2,2 U P6,25 D V1,3 T u L L U U U D D P10,17 V4,14 L P2,2 u V1,5 D L L D P1,11 V4,11 D L L L U D R R u D L L U u U L D u P9,32 V10,15 D L D U D D P13,2 V8,45 U P13,2 V4,6 D R L D D U L L u U L R R u R u u D D L U L u U E U R D R R T u R L P13,2 V10,15 U P4,20 V6,11 u",
+  "screens": 512,
+  "sha256": "6ea397a1a50ae803d56c6b71edfde320ea73fddfb78889608b664d2081d2ee93"
+ },
+ {
+  "name": "walk-11-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D E P6,3 V6,18 R R L P5,13 D V7,5 L D U L U R L U P8,11 V1,6 L u P6,11 V8,11 R D P8,9 V8,5 T U L R R P12,8 u V6,12 u R D E P6,18 V12,20 T u R U u D L D R u L P6,18 D V10,18 u L L D L U U D u P2,2 u V8,6 D R R R P4,7 R V13,2 U L U P1,6 D V13,2 L U u D P13,2 V11,14 D u P12,7 V5,12 R u P9,10 R V1,28 R u D P13,2 V7,11 D U D L u T T D D u D u L R P2,2 V3,13 E R D R R R u P1,9 V12,9 L R T L R D E D U U u L D U R D R L D R U u E D D P7,18 V6,2 D R D R U D R D P12,6 u V13,2 R R D T P7,13 V9,18 D u L L R D L P8,10 U V11,10 L P7,2 V11,4 R R L T T L D D U U L R D D P8,5 V12,12 D D u E R D P12,18 V3,9 R R U D E R P3,12 V5,10 T P10,2 U V4,13 L U R L U L L D u D T U P12,3 V5,14 L U U U L U D u D U L R L U P8,2 R V13,2 L D u U U R D L U D T R R R R R U u P4,9 V6,13 U L R R U U R U U U u T P1,7 V11,15 U L U D D P9,13 L V5,10 U L E u L R u L L L R R U T U R U U U D R P6,3 V6,17 U L L R U U u L U P7,12 V5,2 R U u T L P7,20 V1,31 D R P11,12 L V1,32 T R L u U R u P6,4 V8,13 R R E L D P4,20 V8,11 U P5,13 V4,20 L U D D R R R D R T P4,17 V11,13 D L T R U D D U u U R R R u L D U U R L T R U R P1,31 V2,2 D U P1,31 V4,5 L u P5,9 V4,9 u P12,5 V7,20 R D L R P4,18 V7,17 U E R D D R D R D L u P10,2 R V7,14 P8,7 V13,2 R L P1,25 V12,5 U L u D E u u P12,10 L V2,2 L P12,6 V11,18 R u U U U U U R u u u P9,6 u V9,16 P7,9 V3,7 T P2,2 V11,5 L L P9,5 U V8,13 u L L D L U R L L u P3,4 V9,18 D P7,13 V11,19 L L L E u L R U R D U D L P2,2 V10,20 P3,19 V4,10 u",
+  "screens": 513,
+  "sha256": "aa4e7f3866e12c18b5c1999ef37662e7ef9f1c0a8e8ad1e597c4981ad66c13c6"
+ },
+ {
+  "name": "walk-11-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D E L R P5,16 V10,14 T u R u P11,3 V13,2 L P4,20 V5,15 L R P10,4 V7,2 D P9,6 V7,15 D R U P13,2 V12,2 R R R L D D D U T P2,2 V12,17 u L U D L D E u R D P8,6 D V7,2 D U D D P6,3 V1,25 R u R D R u D T R D L L D D P5,5 V10,12 P3,15 V5,8 D R R R U u L U D U D u U R P8,20 U V7,13 U u L P5,12 V7,17 u P10,13 L V4,17 P6,12 V3,12 U D D R R P11,10 V1,16 U R R U T L R P6,6 V7,2 u L U R u T U R U L D U u D D u D T R D L L U U U L U D L D R L E L U L L L L D U U u u R D L U D D R U D U E U D L D T P6,8 R V10,4 U U D R R L D R T L R P7,2 V5,18 D T R U L L T T L U L R R T L T L U P6,20 V8,6 R T D R L u R U U R U P11,5 L V6,11 E U P6,11 V5,8 D D D D D U T L U L E P4,19 V9,8 U L D u L R R R T U D T R R L P9,17 V4,8 R R L T D R L U E u D P11,17 V3,17 D R U D U L D E D P9,7 V2,2 D D U R R P7,4 V10,2 D R U U E L L L u P13,2 u V1,20 U u R D L L R R L R u D U L R L R D R L U L R T u D R u L P8,19 V10,8 D D E D u L R P8,5 V12,5 P10,17 U V12,18 L P6,18 V3,18 R D D L R R R D L u U D T u R R D D R E L P13,2 V13,2 T L R L D L L L U P12,11 V13,2 L D L U R u U T D R u E E D R P3,13 R V4,19 U L L R D R u D U D L R E T U R U R R R U D U P5,7 V6,18 D P13,2 u V6,2 D P9,9 V1,20 R L u L D T L L D L L L U L P2,2 L V5,13 L D R D L U U L U u D L L U T R E D P2,2 V10,2 R L R D U E D L L E u L U U D L L L U D R R R R P4,4 U V6,3 L U",
+  "screens": 513,
+  "sha256": "e84a6b4c0b4ddf8c39f9f426f508df4a1a9b42c24ad7baebf0e79016f3428b76"
+ },
+ {
+  "name": "walk-12-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D E R U U L L L R E D R U u U D E u L R L u U R T D P10,8 V4,14 R u U L R D D D D D U L L U R P5,4 V11,9 U L D L D P6,4 V3,13 U D U D R P6,11 V8,2 T R R L U U R L P9,2 V2,2 P9,4 V3,2 u P11,11 D V9,14 u L D L R U D u D D U E u R R L u D U U T U u E R U P3,4 V6,4 R u u U R D L L R R L R R R D R P3,8 V10,5 D R U P7,14 V10,9 D U U L L R R u U U u L T U T L U R U L D T L u D U D U R R P11,14 u V7,11 D L U T P2,2 V9,8 R E P7,5 V9,7 L D P8,13 V9,7 D U D U R T P3,10 V11,8 D L P7,9 V7,13 u u R L L E R U L P9,3 V8,5 U L L L u L R D R L U D U T R P9,13 V9,14 E R L E R U u R U L R R D P3,14 V6,6 D u R U T E R R E D D u L R D u T U R T L U D L T P1,13 V3,14 D L E U R R D D u u T P5,4 V2,2 U P5,8 V4,12 L D L T P1,9 U V7,3 u U P1,3 R V11,7 u L u L L L E L L R U D L L U U u L D U P4,13 U V8,8 L D U T P6,7 V7,14 L R L R D U R P6,5 V9,7 P3,10 V4,3 D U L P9,13 V3,3 u R D P7,5 V11,10 T u D R P1,21 L V10,4 R T R R L D D D U u E T L L T T U U U U U D u E R L T u u R T U E D D T U u D D R D R U u R D U L U D R R E L U U D D R R P8,5 D V1,22 u U u P8,7 V9,2 D P1,6 V6,4 D U D R P6,4 V6,8 D u R D P5,9 V5,7 U E L D R R D U R R P7,5 V3,7 L R L D u P6,8 V10,10 R u L T P8,11 V4,10 D u L D E D u u E R u u L L U U P9,6 D V11,8 R D U L R L u D E P4,13 V5,13 D U U U R T L D D U P9,5 V8,7 T P11,9 V3,11 P1,6 V3,5 U L E R U U",
+  "screens": 514,
+  "sha256": "c5d0ec46cb48cd3992806ec1f87655cd2118e8eae32c3b32baded103a4cdcc2c"
+ },
+ {
+  "name": "walk-12-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D E D P6,13 V9,14 D P10,12 V6,4 U R R R u L u D u U R P3,12 V7,4 L L R U D U U P6,7 V3,2 T R R u L L D U u R P2,2 V3,7 D E u U u L R D P8,11 u V2,2 L u u R P7,4 V4,6 L L R L U R U u P11,2 V7,9 R R L R T P10,12 V3,12 L U D P9,7 V9,10 D L E U R D D P1,3 V9,11 D D R P11,9 V1,18 u L L L U L D P6,11 V2,2 L u L U U R P8,12 V11,12 D u u U u u L L L P3,13 V4,6 U R D U P6,8 V10,10 U u U U R L u R u u D u P10,3 V2,2 R u D D D P3,13 V9,4 U R E L U D P10,4 V10,8 D L L u R D L D L U L u R R u L U U L U L U D D R R U L u L T L D L P9,9 V7,12 D L L D L U U D T D R P11,12 V10,8 R U D L E L T U L U u U U U L U T D P10,2 V7,4 P11,7 V1,12 U D D U D R L P2,2 U V3,10 R D P6,4 V6,9 E R R R D P10,2 V6,8 L u U R U D L R P3,13 V11,6 L L L R U R L L D E U D L D U R D E u L D R T U D D T U D D T u R D R U u P2,2 V10,2 u P10,8 V9,3 R P11,12 V1,24 P4,5 V4,8 R P2,2 V4,8 U D T u L D L U R U R R P9,2 V10,2 u R T P10,6 V1,20 u P2,2 V2,2 L L L L D R R D U R R R D R L R P9,3 V5,5 R P10,6 R V5,5 U R U P4,3 V7,13 U R D D U u D L L U U U L U D L P10,6 V6,10 R P7,4 u V5,12 L T L u U U U R E L u U P9,4 V1,17 u u u u U R L U L D U L R R T U T R u T U U L u U T R T L U R D R E P6,4 V6,5 D R R U U E P8,3 V8,3 U D P6,5 L V9,8 D R T P9,13 V10,4 U R U L L R P1,4 V7,5 L R D D D D D U u L P11,6 V4,8 R T L U L D L T R R R T U T L R R L P8,14 D V6,14 P3,14 V8,2 D R P8,3 V7,11 T D D D R u",
+  "screens": 514,
+  "sha256": "fb7043f7d45382b9452af2756eddec469be278d7b5a5fb9b9f502c2e8488d7b0"
+ },
+ {
+  "name": "walk-13-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D E P14,27 V1,18 D U T P10,15 L V14,29 U D D U T U R R R L U D R U U P7,12 V11,12 P20,26 V16,7 R D U R D L L R R L R R u u D R D L R T R L u u L T R D P17,31 V14,18 P3,3 V15,17 D D T P6,8 V11,6 L R P19,23 V17,31 R U L u D U D u D D L T L U u D L U U U U T P20,31 V10,25 R u L u P19,11 L V10,29 u R P19,25 V17,8 u L D R E u R T P3,4 V18,26 U R L L E R U L T D L R U U U P19,14 V15,7 D R u D U D L R U U E E T R L L L D R U L R R D L R L D U L U R u R L D u L P3,5 V10,16 L L U L U u L U L D R u L L U R R D D E D P18,24 V1,12 U u D u D L D L L L P16,19 V9,18 L D L u L L D D R U T P6,40 V4,37 P12,31 V3,5 L U U E P5,3 R V18,24 U T D L D T R P11,3 u V13,3 D U D D U D R L D u L L P16,20 V6,46 T D L P4,22 V10,25 D P6,27 V15,22 L D R P1,16 V10,3 u E R R R L D D D U L R D L u U T P18,30 L V10,22 D L R u L D R U P1,17 V6,23 P9,16 V9,31 D R D T U D R P6,59 V3,4 T D u R R E L P17,31 V20,3 D R T P3,5 V17,19 L U D U D D D L T E u R P15,30 L V15,17 R u U U L P20,9 V13,27 L R U T L D R T T D U R R R P14,12 U V11,10 R P1,16 V17,2 u D L P6,30 R V17,3 U L T L L P18,13 V6,24 U R D L L U P1,6 V5,36 u D R u D R L R E U L L L L D U U U R D L U D P6,61 V20,2 D U R L T u L P2,2 V14,16 R R U T D E U U u D R U R U L U P20,9 V14,13 U u L D D R R U U L L P15,14 R V12,29 E R D U D R u D R U P13,31 V19,24 L u U R R E U T U u D D P18,13 V5,33 U u P15,18 V1,9 D R u L U P15,10 V8,4 u T U u R D R L R u R L D R D",
+  "screens": 515,
+  "sha256": "064e9522a576ad41766b3211974b4042936c91160f10db8158ded192d233cd20"
+ },
+ {
+  "name": "walk-13-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D E R P18,20 V11,10 U D R U R u D R E D R U U R U L P11,8 V8,18 u D L E R u D L P8,13 R V17,4 P11,30 V5,46 R L T P11,20 V9,31 u T R P15,15 V9,23 R D R L R R L R P18,5 D V4,35 u L U U R L R T D T D D P12,3 D V13,30 P6,46 V20,26 D L R U D D U D U u R R L U D R U U L R U P16,10 V4,12 u E D P1,18 V1,4 L P7,5 V4,18 L R R u U P19,31 V14,22 R P10,19 V16,12 T U R R D U T D R D L L P13,5 V14,19 R U L R T R U P19,21 V13,20 P10,23 D V13,12 R D D L P4,22 V9,15 D L U U u L u P5,5 V10,11 u R D U L D D L R L D L L L U L E R U L D U L U U P4,27 V8,16 L D R U U L L L U L R U R D U D L R U U R T R L L L P10,31 V1,9 u R L D D D D D L P8,20 u V8,5 L U D D E L R D D U R D L D L U L T R R L L U P12,4 V5,49 D P19,5 V14,28 U U D E R D L P10,22 V12,16 L R u U P5,14 V10,22 R L L D P10,22 L V9,26 D R u U D P3,5 V15,6 T U L D U U u U D L D U u L D u R u R u D P14,25 V13,13 R L D D U L L D U P2,2 V20,21 R R P2,2 U V3,4 R L U R P9,13 V10,30 R T R P12,13 V11,15 D D U T R P15,11 V3,3 U U U P1,17 V1,7 L R L L T R U U D D E U u D D R P6,19 V17,4 D E T D u E L D D E R P6,12 V13,7 E u u u P5,19 V4,44 R D L P5,28 V11,10 D T U u L U u P8,17 V9,21 L D D U P5,15 V2,2 P18,12 u V19,22 P15,26 V14,4 P14,15 V8,29 D U R R P20,23 V1,16 L R L D U R D L D E U R U L D T T U P8,13 V15,21 U R U D L L L U U D R D U L T R T T D L L D L D D T u L u E L D D T D u R R R P4,37 L V14,2 L D U L R R T U D R R L D u U L R U L U D D U P5,20 V15,9 T L U",
+  "screens": 515,
+  "sha256": "1900a018da4bfce532a4310052d9f714c301981ecce4cd9481afd1e89fb77936"
+ },
+ {
+  "name": "walk-14-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D E P2,2 V12,18 U R P15,30 V5,38 D P17,37 L V14,31 R U T U R u D P5,39 V4,14 P4,3 V4,14 D P9,17 V15,30 D P9,34 V8,14 U R P2,2 V3,16 L L R U P6,46 D V10,17 D L L R P7,7 V16,9 u T u U P18,5 V3,8 P1,9 V15,25 u U U R R D U U L P8,23 R V4,20 U u u D R U L R L R R R U L R R L u U T D L R R E D P15,32 V18,18 D L R R D D R P19,28 u V1,3 u D L P12,2 V13,7 L L u D u u U u L L D L U R L L D R R L u R U U L L L T L R D R L U D u T L P17,14 u V13,37 U R P3,16 V1,12 D u U L R R D u u R L D P8,37 V18,2 R L P13,28 V6,12 u T L P11,3 D V10,2 R D P18,2 V19,20 U E L P7,35 V3,12 E P17,10 V4,20 P17,19 V15,30 D D u U U D D L D R L R D U D U U u u U R L L D T L u U L L R U D u u L U U L U u P16,15 V16,34 L U R U R T D u P4,13 V12,13 T D D U T u P4,11 L V13,17 T U L L P11,2 V9,3 L R R R D D L E T P7,20 V6,36 U R D P6,34 V9,29 R u P15,31 V17,4 P19,10 V2,2 P18,31 V7,21 U U U P8,31 U V9,21 D R L D u D U D D L U U P15,19 V5,22 u R U u R D P17,28 V14,10 D R R D R D R U P5,37 D V1,3 U U D U L D T D E P9,32 V9,9 R L R u R R U T U L u R U P5,44 R V7,42 u P14,11 V18,21 R D U R R R D R L R L P13,6 V7,44 D T R U u U P18,22 V6,36 L L D D L U R E U D P7,39 V11,4 U U D R P12,35 V2,2 R u U D L L u L D u D E U u R L D D U P4,5 V17,13 u U R u D u L D U L T P15,17 R V6,30 u T U U U P10,13 V14,20 R P12,28 V5,26 D u R U L L P7,27 V3,14 L R R D D P15,37 V2,2 T E P6,33 V19,18 U u L R L L D L D U U R T u P4,18 V11,22 P17,3 V17,4 u P11,18 V5,46 L L T u E D R L E U L D L u u P4,9 V9,4 U T u U D R L D",
+  "screens": 516,
+  "sha256": "48b6986db11ab97fca6e091f029f66c0ee18a85269ec8499def7457f4f781027"
+ },
+ {
+  "name": "walk-14-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D E L U D D L L P16,27 V4,16 L U L U D P16,26 V13,28 P12,13 V1,10 P1,12 V15,25 R D u U D E U U U D D L D R L E L L R P9,22 V3,20 D T u U U D P18,15 D V5,30 u E L R P12,5 V9,28 L U P2,2 V13,14 R D u U u P13,30 V14,15 U D D D u L R L R D U T R L D D U L L D u L R R D P13,17 V4,5 D L R P17,3 V14,17 U D T T R R L R L L L R U R L L D U U P5,8 V13,10 P12,25 V10,25 L L u R u P8,6 V6,8 L U U R L U D T U D R D L L D D R L L U U D D R P2,2 V9,22 P12,28 V6,55 T P2,2 V6,16 D L E R R T U D R R U D T P6,32 V13,11 D T L T U D P10,27 V14,21 E D U R R R D R L P5,37 V3,11 U R D L D L U R L U L L D D L U R D L L U U E U U P19,3 V7,49 U P5,24 V19,4 U L T L D T D P17,35 D V9,12 R L D D u E R R R R E T U D L T D U L R R U U R U T L P17,24 V3,18 T R U L U D u R T u L L U L U L R R P14,20 V19,24 T E P16,30 V18,6 R U U u L R P14,10 V17,31 u U L L u R R D P18,8 V4,10 D L R P4,15 V17,4 L U L T L P5,32 V16,10 P8,10 V16,16 D U P13,13 V15,34 P1,18 V12,27 R L T D U R u U P15,22 V11,21 L U D D R P12,7 U V10,21 U L T U T D u u D R D P13,31 V9,15 U P9,10 V8,37 L U u U U R L L E u L u L D R D T U E D L L R R L R P19,15 V1,7 R E L R P18,19 D V7,61 U R R D U U L u D L T D u U D R E u u L U R U L D L D D U D U R R L L U D u L T U D L R R D P15,15 R V7,37 u L D D L T U D T L P4,20 V4,14 P8,18 V16,8 L D L P12,36 V9,24 L u R U P19,8 u V15,20 R T L L L U L R U R D P7,50 U V15,4 U U U P9,22 V16,20 L L D u U R P7,37 V5,11 D D E u P9,27 V12,17",
+  "screens": 517,
+  "sha256": "97836f735d4b949a9c64e72b92572c6fe82c7de032e533325ea5f4491e97b2cc"
+ },
+ {
+  "name": "walk-15-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D E L P2,2 V9,23 D L D L U R L E D U U R D D U R U u u L u U u U U D u L D R L R U D L L D L D P6,2 V1,28 R u L U D P10,18 V10,2 P2,2 V8,5 L T P3,8 V8,3 T L P8,13 u V5,44 D R P4,10 V11,20 R U R P11,21 V9,13 u D D U U E u D D R R U E R T L L R R U R u u P7,7 U V6,10 D R T L D L D U P1,9 V13,23 D L U U D L T D D U L L U R L L L P11,12 V3,18 P9,25 U V1,13 R u U P12,16 V6,9 R L P4,15 V13,25 D U T U U R T U T P5,47 V8,6 P4,41 V6,25 U L U R u D L u R D D P2,2 V8,20 E U T R T L D U U R L L u P1,4 V5,40 T U D u U R D L L E R U E R R u U L P2,2 V9,8 u P8,21 V11,4 U R R D U U L T D L L U T D L L R L P11,23 V12,12 u R U L R P4,46 V2,2 D D P13,22 V9,17 T E D L U U U P11,5 L V4,3 D R D U u D D u L R L D T u L L U L D L L D L U R T U R R U L D u P3,15 V7,14 U U u U L P4,7 u V4,32 U u D L R U T P3,2 V13,9 L P1,25 D V10,4 U R R L D D D D D P11,20 V5,38 R R R L P6,3 V7,16 R D D U R D E U D L U L P4,17 V14,5 L T U L T D D L L u R u P9,9 U V14,15 P12,4 V10,10 L L L P14,23 L V3,8 R U R L P13,24 V3,17 R U L P9,19 V2,2 D L L U E U P13,20 U V9,2 U T L T L P14,17 D V4,12 T D T L P10,4 V8,18 D U R D P4,35 V14,15 L R D P13,13 V14,15 T R R u D R P6,22 V13,25 L P7,19 U V11,19 D R R u L R L L u D U L R P8,15 V4,4 U D L D U P6,8 V8,10 L P10,20 V6,25 U D D U D D D R E D U D R u D L u U D R R D R D R U U L L R D L U T T U D D D L P13,25 V4,31 U u u u D D E T U L u R U L T R U D D u P4,21 V14,6 U",
+  "screens": 517,
+  "sha256": "c07e23fe3c1e4b6600919e557260b40de6f3649e526ae7cc9b21c8346e4ebf63"
+ },
+ {
+  "name": "walk-15-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D E U R D U D u L U U U U R P1,5 D V7,24 D U R R L D D P8,10 V5,33 L R P1,18 V14,13 R L D L L u P6,19 V10,3 L T D u U D u U L u R R L L u U u P2,2 V13,9 L u D R R u D D L D R L R D U D U U R u u R L L u L L L U D R u u R R R L U U L D U U U L U u D E R L D U L u u P5,27 R V8,26 D R L D P8,22 V3,38 L D T T D L R R R P6,25 V2,2 U L P6,18 V10,25 R D R R T L P14,26 R V3,8 P14,19 V1,12 T L T u P12,3 V9,21 U U U D P11,26 V8,17 L P7,10 V1,22 D D L P1,23 V4,29 L U T R U u P2,2 V2,2 L U D u R L L T u U D D R R P10,17 V12,5 D U P5,22 R V3,21 D L U u R u U D u P4,49 V9,26 u D D P2,2 V14,21 P5,47 V5,42 L D T P6,19 V12,6 L U R R U D U E P5,44 V11,17 R D L u U E U R L U P9,15 V7,23 D L U R D L L U T L U U D R P8,7 V12,23 R L U L P3,15 V14,8 T D D D P3,5 V6,14 D P10,24 V2,2 R R P6,9 V10,19 D T E P4,43 V11,2 U P8,24 V7,11 E R U U U L U L R U u U T D P2,2 V11,13 L D T L U L R T L P5,21 V13,2 R u R U R P5,43 R V3,6 R L L D L u L L P14,10 V2,2 T L U U D L R U T U L L U R L L L u u L P6,18 V11,24 U R L U D P11,2 V12,12 L D R D E R L U U R E U u U D D u R D R U P14,25 V8,9 D E D T U D D u D U T U U D L u D R U U P3,32 V1,2 R L D R D U P6,17 V12,10 L R u U P1,29 V2,2 U L R P7,11 V14,23 R L T T L R D D R D R D E R D P6,9 V12,9 L R L U u u U L D E L P12,18 V7,20 u U R R L L U D R P14,8 V3,17 u U U R D D u D U L D D L R u D U E L P7,21 V4,44 D L L D L T L P1,4 V7,15 R T R L P4,21 V3,13 U U",
+  "screens": 517,
+  "sha256": "5af9f9aad6736e99f7fe1cb729b5e90223f8678411e027e1fd446056023564f9"
+ },
+ {
+  "name": "walk-16-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D E U T U R D L D L U R L U L T U R D E P19,16 u V23,4 D L P6,40 V7,54 P19,34 V19,65 D U L u R U D L L D L D D D L u D P21,47 V14,63 u R R R R R P17,42 V21,40 T D P12,5 V23,47 R U u D u P13,31 V17,18 L U L R U L P8,55 V19,27 U T L L P2,2 V3,20 P18,22 V7,65 D D L U P20,60 V16,20 R U T R L R T U U P13,66 V22,38 L R U U U L R P16,33 V14,11 D D P5,66 V9,26 U u D R L L R U R L u U R L P8,11 V15,16 P21,51 u V23,15 D U R R u U D R L U T U T u P9,31 V18,33 R U L U R D L D u U D P2,2 L V2,2 P2,2 V7,33 L P3,46 V6,47 U P21,44 V19,45 u L P20,10 V19,28 E D U R P21,55 V15,36 R R L E L P18,61 V21,10 E P14,24 L V15,17 R L U L R D D R D R D L L U U D R E R L E L R R R U L T D U D U R R L u R R D L U U U U U E P15,21 U V1,27 L D P12,25 U V6,16 R L D L L L U P11,28 u V15,50 L D u U R L L D P10,34 V6,12 D L u U L L L U T R D R L U D U L U U U T T P5,49 V23,48 L T D U R P14,33 V14,11 D D T T T D u u P7,20 V3,32 L U D D L P19,37 V18,2 L L u D L D L U L u R R u P3,33 R V23,35 R T L P1,6 V9,35 R R T D E R u u L D L L L R D L L u U R L L D E L L U D R u U D P7,29 L V11,6 U L D U U U T D L D P8,5 V17,45 D R D U E R D U R D R u D P12,32 u V13,45 U L P1,10 V2,2 D D R D P1,22 V3,33 P17,23 V20,46 D L R T E L R L L L R U R L L u L U D L D P13,15 V15,13 R L D R U P10,33 V10,33 U D D P16,48 V16,65 R U T R P2,2 V19,10 U D R R T u R D R U U u R R U U P9,40 V14,50 D L u D L U D T P1,6 U V21,35 R U D D D R P22,55 V22,32 L u D D R R D R L U R R U D E",
+  "screens": 518,
+  "sha256": "541c82f990b781765ed7b7b2b0039949321c8f720f0a77a0efa06a10f3adc5f6"
+ },
+ {
+  "name": "walk-16-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D E L L T R U L D R P9,55 V1,8 L L U T R u U P16,50 V22,38 u P21,58 V22,34 U E R u P13,25 V8,14 L D T P12,62 V18,27 u R u D D P14,40 V12,24 R U R R R u T T D P4,19 V7,35 u D U R D L D L U T L u R D L U U P9,39 u V17,33 L L U u R U L R D u R L R E P7,32 D V11,20 U R U R L L D D R U E D R u U u R R L u E U L D U U E U D L P20,60 V9,7 T T D R D U D D U T P2,2 V18,53 R L L u L P3,47 V8,27 T E R R R D D L u R L T P18,21 V6,27 D R P11,59 V17,23 L P13,20 U V13,27 U u R D L L U D L D U R D R L D R P1,6 V9,11 T L U U P19,41 V2,2 u P2,2 V13,15 P23,25 R V6,54 U D R u L L U P12,13 V12,5 T u R P18,23 V15,38 D U P14,48 V5,36 U R U R R u U D R u u T T T P15,21 L V15,21 P18,7 V23,32 L u D u D R R P1,17 V17,39 R T R T R u P13,51 u V11,15 U R T U R U U R U L u L T U P16,7 V10,41 U R u L P1,18 V1,8 U L U D L D P22,46 V18,65 U D L L T L D U u D L R L D T D u R R R u U R E D L u P2,2 V20,48 R R E U T R U U U L E U u R P7,38 V20,52 P4,24 V12,56 u L u P19,10 R V5,54 L E U L L L R R U R P22,25 V15,53 R L P9,41 V10,50 T R U P18,16 V4,8 U U U P12,32 V1,3 D D u U U u P10,18 V12,14 R L L T L R U R L u U R L u R u U D u E L D u U u D T L U U R L T E U D D D T D R U D u R T D L R U D D U D U U U D L D U U R L L L L L R U u u U P1,13 V7,39 L E R R P11,4 V6,51 R D R P3,33 V3,23 u R L U L R P21,53 V3,46 P13,26 V19,63 L P13,61 u V1,5 L L R L T L u u T L D P10,30 V9,59 u L R u u D L R R T D R P10,48 V19,57 L R R D D R D U u",
+  "screens": 518,
+  "sha256": "23af4959609d6281a9d9858bfdc3c1dd71cb1bfa4a08556b965e1e5ac96b12b2"
+ },
+ {
+  "name": "walk-17-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D D E R R P2,33 V10,11 u U D U R R T R u P5,6 V7,57 R U D L T U R P20,27 V16,6 T P20,39 V10,11 u R D U D U R L D E L D E T L D L U R T U R R U L P3,43 V12,30 U P19,23 D V12,6 L R D R L U D U L U U E R T R L L u E D R U L P1,19 V20,21 L R T D L R U R R R L D P14,17 U V18,13 L L L U L U P17,23 V10,49 L u R D L U U L U L u T D D R u U D P10,51 V9,17 P5,51 V16,16 D U D U u L P4,22 V10,18 U D L L L U D R R P1,41 V11,19 L u U L U R D U U u U R U R T D D R D U E R D U R D u P17,26 V11,12 u R D U L P4,20 V19,10 D T D D L U L D R U T D u R P10,36 V23,19 L D E L u u u L R D u D P17,43 V14,20 u D U P22,4 V11,52 L u P1,9 V9,19 D P8,8 D V23,31 D D R D R P6,71 V8,12 D T L U D R R D R D u D D P21,27 U V7,41 D L u U L u P13,15 V2,10 L U D D U P16,26 V22,41 T U U L R D D L u L L L D u R T D u L U u R D R P17,27 V8,30 D u U L U R U P20,7 V20,19 L D U T D D L U R D L L P21,25 U V5,14 E U D T u D R L P3,47 V12,53 u T L T L D U U U R D L U P20,9 V7,5 U T R R U D L E D U L R R U U u R R L D E U L P10,7 R V16,32 R D R U L L U L U L R R u L L R R U P15,38 V14,42 P23,18 V23,6 R L L u R U L L R U u D L T T U D L R U U L L U L D P5,24 V8,4 T L D L D U R T D R u U D T L R D P11,2 D V9,32 P5,37 V17,30 L U u U D D D T D E U P9,49 V16,36 E D L R U D D U D U U P10,23 u V16,25 D P16,15 V10,2 P13,36 D V5,53 u L D u E D U R D L T R R U L L D u D P2,35 V9,5 P10,39 L V9,40 T U R u D D",
+  "screens": 519,
+  "sha256": "e19f0c93b5a626a8a79c43e5963ff00ad22d9d0d20e66e8d60d9ab4d6be2bc43"
+ },
+ {
+  "name": "walk-17-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D D E D L D L u E L T E D P18,7 V21,7 L U U D L u R U T D R R u u R R L U U P19,11 R V17,42 U U D L D T R L D U T D U D E D U R u L D E L L R D U T u R R P3,27 u V12,31 P11,39 V14,44 L D R U u D L R R L R L L L R U T P18,20 R V17,11 U E D L D P18,23 V10,51 R L D R U U P20,14 D V2,7 u D D R D P19,50 V2,49 u D U L U u D P16,18 V12,41 U T R U u R R R U U D u D U D D D L T R P22,30 V17,51 L D D U u D u R D D L E L L P2,8 V22,12 R D P6,59 V5,17 R D R L R L T U U L U R U P14,16 D V8,51 U u U u D D L P22,3 U V12,2 u L U U U T U D R D U L E R U D L L u P17,15 V5,30 U U E R L D D U R R R R R T L U L P14,35 V20,3 R R u U D E U U U L U L R U L U D D U U L D D R R U U P19,35 U V21,47 U D T T U R U P22,43 V23,29 P1,44 V5,13 R P20,2 V18,52 R U U P2,6 V9,46 D D D D T T U P21,35 V22,34 u u P21,48 V10,41 U L T R L R R R D u D U P4,65 V14,14 D u U R R T U E P11,30 V12,46 R P10,3 V17,42 P9,30 V16,33 U T u U u P12,12 V15,19 R U D D T D U R R R L T D U U R u L R U P17,38 V3,35 R D u u R u R L P11,26 V18,26 L L P3,53 V16,9 R L P23,23 V21,4 L U L R u D U U L P22,18 V8,10 P12,52 V8,4 L L P22,20 V22,47 R u R R P5,46 D V4,31 U D U R R L u R R D L U U U U U R D D R L P3,52 V8,49 P21,36 V19,35 T P16,28 V15,16 L U L D L L D L T u R L L D T U L T D L R U E L L U L R P12,21 V15,9 U D L u U U U U R u R R U D E U L R P23,13 V22,52 R L D u R U T R L U D u L P10,17 V22,32 D U T U L U D L U L R R L L P7,34 V4,65",
+  "screens": 520,
+  "sha256": "4e481a703a9e39adc232d597d38fdbea638848c41bb37d800c4d76c50f75155c"
+ },
+ {
+  "name": "walk-18-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D D D E D L U D T R R R u u u R L U L D U L R R U U R U U U L U L u U L u U D D P1,34 V15,40 D D R R U U L L L T u R U R D U D R u D R U P13,2 V15,54 L L R U U U L T u T D L R U u U L L U R u R L L R U R L u P9,15 V16,24 u E u L u P10,27 V3,2 D R D P6,11 U V13,66 U R L R U D D D R u R U D U E D L D E U D D U u U R R R u P7,36 U V9,33 U U L P16,36 V11,27 P3,2 V17,25 u u U R T R L R u R L R u D U L R P11,6 R V10,5 P8,20 V1,8 R R D P9,59 V18,26 L R E u D D D P7,29 V5,2 L P17,38 V4,10 L D T L R R L R D D L R R R D L U U U E u U R D D R T U T D u D L P16,22 V2,15 L L L U P15,20 D V11,42 P19,33 V7,46 L U U u P2,29 V1,18 T D T P15,20 V1,2 P13,35 V3,2 L R D R L T u E u U L U U U U E u P3,2 V20,14 D R P5,2 V4,53 E D D D T L D U L U R P15,55 V11,3 D T P11,24 V6,21 D U R D L D L U L D R D L U P17,17 V12,38 L U D D T U P9,38 V15,21 P19,33 V7,13 L R D U D P13,12 u V8,37 L U U D L L L U P14,44 V20,41 R R u L U U L U u P9,9 V13,64 u P2,40 V20,47 U D T u P14,44 V7,49 u L u E D U R D P12,38 U V11,32 L L D U D L R P4,3 V10,45 P14,3 V3,2 L T U R U D P15,31 V8,33 L R L L L u U L P12,41 V19,12 L P17,54 V13,30 D U R D R L u u R U u D D u U D D D T U D P13,3 R V16,61 D T u L u D R P4,48 V15,69 D R P13,47 V8,42 u R P9,35 D V2,46 u L D u D P14,25 V9,48 D D U P18,14 L V16,61 E D D D R U L L L P15,63 D V2,7 R D R P11,67 V20,5 R P1,3 V11,36 T L D U P16,50 V17,74 D L U R L U P3,2 V9,73 T u L T P1,8 V2,26 T L U P9,56 V1,10 U D L D R L R U P10,32 V19,28 D L",
+  "screens": 520,
+  "sha256": "c6f5861567483305694f623fa3b7deb013d4c8dbddd98e73f51eb26f420a3fb9"
+ },
+ {
+  "name": "walk-18-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D D D E R D D L U L D R U R D P12,6 V4,69 u R L L L P20,50 V3,2 L L D U U U U u T D u D R L D R u U D D L U T D D u U T R U D u D U L U D R R D R P18,10 L V13,75 R E L R D T D u u L D u T U R U R R L P16,55 V20,39 D U U L R D T u u L L E T L P14,20 V20,37 D U R R T R U D P13,24 V7,22 P1,7 V8,44 u L D L U R E L D u L E R D D U R U D L L E U L T D R D U L R P3,2 u V7,48 L D L D D D E u u D E P14,70 U V9,55 R U u R P16,11 L V10,48 L D U P19,44 V20,29 U P1,6 V20,18 U U L u U P4,5 V17,58 P9,38 V6,19 P20,42 V13,67 L U L U E U U L L L R R U P20,18 V16,40 D R T D R U P13,27 V15,44 P3,2 V5,2 U u D E L R D D D D D P13,33 U V15,20 u R L L L P17,19 V9,17 L D U R L U D U D R L E D E T R u U u u T P17,17 V3,2 T T U u u D D E E R U L P9,74 V3,2 L D T U D D U T P5,2 V17,23 R P15,46 L V2,2 U R L L L L L R U D U T P8,50 V12,35 P3,2 V8,49 E L L D U L R L R D P16,51 V5,2 L R P6,49 D V4,58 L L R u u D D D L L R L U T R R R U E D D P1,30 u V5,2 D P19,38 V15,59 R D L U U U U U R D D R L P10,48 V14,28 R D u u D P13,53 U V11,40 P9,27 V17,37 P15,52 V19,49 P11,62 V11,45 L L D R P12,50 D V18,49 U U L L L P9,48 u V12,11 R L U D U L E U U R T R L L L D R T R u R R D L R u P6,15 V1,47 u U R L U D D L L D L L L U L T P18,15 u V9,68 L u R P2,28 V7,40 E R E T D D L L U U U D T R P6,9 V8,27 L L u U D u L u R P5,2 V5,2 L D T u R U L L R T R R R u U P9,6 V19,8 T P5,2 V17,72 L U R U E D D u P13,63 V10,51 L P12,25 V13,10",
+  "screens": 520,
+  "sha256": "72a1043082520116fab06dbd67b6f1e275215bc421f6b8d017a11055b97f79d8"
+ },
+ {
+  "name": "walk-19-1",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D D D D E U D U U U R L R R u L R P13,7 L V4,8 P5,33 V13,17 E D R U U R T P13,15 V2,2 D R D L u P9,2 D V16,3 P4,10 V2,2 R T R U L D L E R P9,6 U V6,10 R R L L U D R R U D L P7,14 V11,11 D R D P2,2 V9,15 D L R L T U R L D R T D L L D L U E P9,4 V7,13 R U u L D L R U P11,16 D V3,26 L R P5,14 u V17,6 u D L R u U U P19,2 V2,2 L L D R U L E L D D P19,2 V11,15 L R P19,2 V7,5 u T L u D L u R D P19,2 V5,17 E L P8,3 V12,8 U L R R L P17,6 V15,9 R P6,16 V3,4 L U U U D D L D R u L L L P10,7 V8,12 T R U R L L D P9,4 V3,26 L L R P8,13 V7,16 L U U L U P16,2 V10,6 E L U R U R L D P9,17 V17,17 L P6,15 V10,2 R P2,2 V3,25 L T L L P6,10 V17,3 u R D D D P2,2 V11,4 R L U u U R D R R u L R u P4,22 U V17,13 T L R D L L U D L P3,10 V2,2 D R L D P4,14 V4,7 u D L U U R L U D U D u R D L T U D R R D P12,2 V6,9 P2,2 R V18,11 R U U D U L u D D P17,17 V19,2 D E L R L P12,17 V8,10 U L T R U L L L L L D R R T R L U R P19,2 V7,7 U R U U u R D L D P11,14 V1,21 u L D U U R u L U R D L P15,12 V1,22 U L U D L P18,4 V11,12 R u U L E L D T D U P9,11 V10,9 D L U D D R U P15,9 V19,2 L P16,8 V16,11 U u U R u U U P1,25 V5,18 U L U L R U L U D u u U U L D E L U P5,39 V7,13 D D L U D u R D U D R u D R U u u P6,12 V8,4 P6,14 V6,10 U P15,16 u V16,10 D L P14,3 V13,14 L L P14,14 V6,15 R P10,16 D V15,16 D L D E T R P14,15 V6,7 E R R L R P9,5 R V14,11 U T U U R L R U P6,5 V8,11 R R U L U R D L D E U D D T D U T P2,2 V9,3 u U D T U R T L R U R L D u D U u R D",
+  "screens": 521,
+  "sha256": "f7d02f93cba060f428c053af3937dc9394cecee49d0090192b9a50347335e187"
+ },
+ {
+  "name": "walk-19-2",
+  "levels": "real",
+  "keys": "E D D D D D D D D D D D D D D D D D D E L U D D P3,11 V14,5 P4,16 V11,2 D U L D L R U D D U D P6,17 V5,19 D L E D R U P8,4 V17,17 U R T P8,3 L V18,9 T U U R P14,8 V2,2 U L L D U L P11,3 V2,2 D R L U L R D D u E D R D L L U U T L L R L u L R R P4,22 V11,8 R P1,10 V19,2 D D L T L T u D R R u U U U U R u D R T L D u D D L R L D P12,13 U V4,8 R U u P7,10 V12,15 L U R L L D R R L D L P2,2 V1,6 U P5,11 V19,2 E P5,5 V4,16 U D u L U U U U u R R R U D u U u R T R D L u T L D U L T R R E P5,20 V4,20 L L E u u D U R D L D L P5,12 V6,11 R D P15,4 L V17,13 R D D T D D P12,2 V19,2 L P9,12 V12,4 D L L L u P1,19 V16,2 R U R L L T P8,11 V4,29 U D R E u R P19,2 V2,2 U T L U R u U P3,6 R V17,12 D U D u u D R D U D D P5,8 V17,9 L u R T U L L D U D u R P16,13 D V13,7 D L U L u U R P9,17 V18,4 R R L T L D u L R U R L L D U U U U U D L R L L L D U D D L U U R L U D T U D R D L L D P3,21 V2,2 u P12,6 V1,5 U U u R R U U D E u L D L P19,2 V18,2 R R L R T R R u U P7,3 U V15,13 U L L E U D u D R R D U R R R D R L R L P7,2 V5,36 D L E P9,16 V7,13 U L D U U u D L P4,22 V10,3 E D T P10,4 V19,2 L U D L D P9,8 V4,12 U D P19,2 V5,8 u D U U U R D L P7,11 V4,25 u R R P10,10 u V2,2 U P7,15 V4,17 L R R U P1,11 U V11,17 L D P9,6 V18,5 U L U R D R U L L U L T E L R R D D L U E U R D U E U U D u L L D L D U P8,13 V3,5 T P16,4 V4,35 D D D E P8,3 V18,6 L T U T D R T L U L D L T P16,14 V15,9 D E D U D R L D R",
+  "screens": 521,
+  "sha256": "dfdd5c50107ae5ff22e311f5b77b111bb9c8a0cb34f471f33431dcbb39be06e7"
+ },
+ {
+  "name": "test-1-1",
+  "levels": "test",
+  "keys": "E D E D D D D T U L T L U R u R L P3,6 D V1,5 L D U R P7,4 U V2,11 R R P3,7 u V6,2 D P6,5 V3,10 D R E L T D D R R R D R U D E R P6,12 V7,12 u T P6,11 V6,2 D U R R R L U D R U U L R U E L R U D U U P5,4 V3,11 R R T T L L u R D R D L R D R U U E R D D R D R D u R P6,7 V1,7 L L u u L U R T R E D u L R R u D U R R L L U D R P4,10 R V2,6 P1,5 U V4,6 D R D U P7,4 V6,9 L R T P2,2 D V8,10 P7,5 V8,3 D L L D P3,6 D V4,6 u P7,5 U V8,7 T L D P3,3 u V5,4 L T L E E R D R L U D U P7,9 V5,12 U U R L L L P2,9 V1,4 P7,2 V7,11 u D D D D L u L U R L U D D E P3,7 V2,2 D P1,4 V1,7 L u D L U L u R P2,10 V7,9 U L U P7,7 V3,11 D P4,2 V5,2 L u L D P4,10 V7,2 D U P6,7 V3,2 R P5,12 u V3,9 D L T R U T D R u U D L P7,10 V5,4 L U R D U U D L D U D E D T R D P5,7 V8,11 U u R D R T D U P7,8 V2,12 U D P3,12 U V8,8 D R D L R L U E U",
+  "screens": 304,
+  "sha256": "d7bfc3debc7de5c3388568f2eebd233e598c06969a03b163859ac8fa00b244a7"
+ },
+ {
+  "name": "test-1-2",
+  "levels": "test",
+  "keys": "E D E U D P6,3 V5,10 U L u L T L D P7,10 V6,8 u D U U R U R T U P2,3 V6,4 L U u L R U D L L U U L U R D U U u U R P5,5 V2,6 D P5,9 V6,10 L R D P1,5 V4,11 R T D U L u D U L u L R P8,3 U V2,9 D L R L u R U T P2,12 V4,11 T R R P3,6 V7,3 D T U R T D L L U D P3,2 V1,6 R D R L D R U U u D L U U R L U D u u D P8,3 V2,5 L U D u R E D R u U P2,4 V1,5 R u R D u D T D U D D D u U P8,5 V6,2 R u R R U D D P6,2 U V5,6 L T L L L D R R D U R T R u D R L R T U U U P7,7 D V4,2 L U R u L D U U R D D E R D L L U E L U U D R D U L R L U L L L L D u D D L u P6,5 D V5,12 U R E U D U E U T P5,6 V2,8 U P7,6 V4,6 U P1,7 V8,3 U P1,3 V8,7 L R u L U R D R U L L U L U L R R D P2,4 V4,7 u U R D U D R L R u U u D L D U P5,2 V1,3 D L u R D D D D D u T P3,6 V1,4 u D T E E T",
+  "screens": 304,
+  "sha256": "0906b684e8fb5fcc149499716944ba89e9f24f463975f8fcfba11f9d9ebf574d"
+ },
+ {
+  "name": "test-1-3",
+  "levels": "test",
+  "keys": "E D E R u L D E D U D D L P5,7 V6,2 u R P2,8 u V1,3 u R D E E L D D R L L T D R U U L T R U U D U L P6,12 V6,5 R U R P4,7 V5,10 L D D U U L P8,3 V5,9 L R U D P6,9 V8,11 P2,7 V1,4 U R R U D U R P1,5 V5,7 L U R T P3,11 V8,10 L P1,3 V1,4 D D L U R D L L P1,4 V3,10 T u U D u D T R L E L P5,3 V3,3 L L D U U U R P6,5 R V5,2 U R R E P2,9 V4,3 L U L D U L R R U U R U U u D R U u P8,8 V3,4 U E u P2,6 L V5,10 P7,11 V6,6 U T T R R D D L U D R T D U D R L u R P1,4 V2,5 U u U P5,5 V1,7 T U L P8,4 V2,5 P2,2 V5,8 u L u T U L D R L L R U R L u U R L U u P3,7 L V4,11 L D P4,4 V8,11 U U D R E L T P6,6 R V4,4 D P8,9 L V1,6 E U R D P3,10 D V4,9 D D U D U U E R P7,6 V2,10 R U U L u L L L u P2,8 V2,10 U R T u L L R R E L L D P1,3 V8,12 P3,4 V4,6 R E P5,12 V3,3 R D U u D R D L L U U D R U L R T R E R R U L R R L R u R",
+  "screens": 304,
+  "sha256": "f541a243e62184f27b26855213ed714136f4a01926744f467854ee16ad32381f"
+ },
+ {
+  "name": "test-1-4",
+  "levels": "test",
+  "keys": "E D E L R L U R P5,6 V6,3 R R L R L L u u R U R L L T L U D L D P5,7 V3,11 R L D R u U D D L U U R L U D U E D R D L L D D R L L U U D D R R R u D L U D U D D D P7,5 V8,2 P6,8 V4,12 P8,3 V6,4 D D D T D D L T E U D D R R D R L U R R U D u R L D U R D L D L U P4,5 V3,4 L L D u D D U R U P2,5 V1,6 L U U T D u P6,9 V4,3 R L E D L L D L P6,8 L V2,12 R D L U u U P8,4 V1,3 R T R P3,4 R V7,2 D D E R R U P1,5 V8,8 U U L P1,2 V8,10 U P3,3 V4,6 u R U L P7,12 V6,9 E R U U L P3,10 V3,5 T P2,10 V4,2 R U U U u R u u L P2,3 V5,12 U U R T P1,5 V7,3 P8,5 V2,4 D D D U L L U R L L L U L D P3,7 V8,5 R L u R L R R L R D U P8,11 u V7,4 E U R L R u T D D D R R u U D U P7,5 V3,9 R U D T u U D U U U D L D u R T R L L L L L u T U D P5,4 V4,6 R L R R U E R R P8,5 V3,3 D L R D R U U",
+  "screens": 304,
+  "sha256": "ac7148c4b6ff360d82fc170d0376427d03fa06d119cc4425e40ffa6ba2ba6d0d"
+ },
+ {
+  "name": "test-2-1",
+  "levels": "test",
+  "keys": "E D D E R P7,9 V3,34 R T D U R D L D L U R L U L L D D L U R D P5,13 V1,6 T u U L T T P7,5 V6,3 R L R U D L P4,2 V5,16 D D T T P1,7 R V1,4 U D D R U D U R L U u T u D P7,10 u V7,3 U U R U U U u T U L u U P3,13 V4,3 D R U L L P2,3 u V1,7 P3,12 V7,4 u D L U u U R D U D R L R E U U u L D U U R R D u L R D D D E U U P4,6 V7,6 u E D R L L R T u u L D U R L U D U P2,7 V4,2 D R D D U U D R P2,8 V3,33 D R R u R u R U D U L D L R T D D D T P1,6 V1,2 U D L D U U R L L L L P7,4 R V2,5 D U u u D L L R u U u R R u U L R L R P4,5 u V1,2 u L E R u D R u L T D P2,7 V1,4 U u L L R L U R E R R U L R R E D U R R L L U D R R U D L R R D D R T P2,8 V2,7 D u L R L D L L L u R P1,3 V2,2 P4,3 L V4,6 u T L T R R U P5,6 V3,16 E u U u P6,10 V6,4 L T u D R P1,5 V1,5",
+  "screens": 305,
+  "sha256": "e267b258c82c18975d46431c1e80d1c02715ef9124c9b54dfffc787501a1e7bb"
+ },
+ {
+  "name": "test-2-2",
+  "levels": "test",
+  "keys": "E D D E R U D L P6,6 V7,6 L U P5,14 V5,36 P6,2 V3,30 D U P1,4 V5,5 R P7,11 u V2,5 D U R D u D D U L u D u u L R R D u R u P2,11 V5,6 T E L T R U R u P4,3 V2,7 L R u D D D U L R u L D u P6,4 V1,6 P6,8 u V2,4 R L L L D U u D D U D D D R D R T D R D u L L D P4,5 V1,6 L U P6,7 V6,5 R R R U T L U D T D L P7,5 V2,2 E u u u L E D R R U D T L R P2,2 V7,4 R u L L D R P5,3 V4,6 u U T R D T D U P6,10 V2,10 U P5,13 U V6,5 L U R L u D U U R P5,10 V3,21 R T L L U U U u u U D L u U L R P5,2 V1,2 L L u P2,9 V1,7 u U R D P7,7 V5,7 D R u R R T R L U L D U L R R U P4,7 V6,10 U U L U P2,7 V5,8 L T R D R T U u P6,11 V4,10 U L u U L L u P7,7 V6,3 R U T P6,6 V3,9 u D R U U P4,2 V7,4 L R P6,9 V4,4 L R D T P6,7 V1,6 U L L P4,10 V3,22 u L L U L P3,32 V7,7 U E R u U D P7,11 U V3,13 R P6,7 V6,5 R P7,10 V7,4 R L u D D R R R D R u L U E L D L",
+  "screens": 305,
+  "sha256": "7e829aba23c097e735549731e2c3459572b3451fdd73d4d2e5e3bee7e77de43c"
+ },
+ {
+  "name": "test-2-3",
+  "levels": "test",
+  "keys": "E D D E T P7,3 V7,10 L L R U E D L P2,5 V1,5 L R U U L L U L P3,3 u V3,16 U P5,24 L V5,36 u U R P1,3 V1,7 U D R L D R D D P5,6 V1,3 u R L R U D D P2,5 V2,11 U L U R D L D R D u D U T U R R R L u D U U T U L R U R L D R D U R D L L R R L R P4,9 V4,11 R D L P1,5 R V2,8 U L R u D U U L L R E T D D D L L R u R L P1,6 V2,11 U P3,12 V6,3 E D U R R T R P6,10 V1,7 u R U D L R R D D P1,5 V5,36 L P3,7 V4,4 R u D U u L L U L D L L D L U R L E u D R R P3,6 V5,26 R U U T L E L R D P7,7 V2,8 D U L u U U R U R R u L D R U L R P3,21 V2,2 P3,17 L V4,2 R U P5,37 D V4,2 D D u L R D D U R D L D P4,4 V1,4 D R D P3,13 V4,6 L U L U D D E U U D D L D R L R D U D U u L D u P1,4 V7,10 D D R U T D R R R R P2,2 V7,4 u L U R D U U u U R U R L u D R D E L R D U P1,7 V3,15 R P6,8 V3,11 D U T P7,9 V4,9",
+  "screens": 305,
+  "sha256": "bb821ea58b9a13b1fa3f85254dd1d351b2e5870f13bbd0a07be99bc68578da17"
+ },
+ {
+  "name": "test-2-4",
+  "levels": "test",
+  "keys": "E D D E T D R U u L U R U u R U L R P5,10 V3,30 T u D L u L U u D L U U U U u R D D R D P3,18 V7,11 D L R L D L L L U L P3,8 V2,6 D L U R L T R R U L P4,3 V2,6 U P7,4 L V6,10 P3,25 V1,5 T R D P2,3 V6,2 u U u T U P7,6 V1,4 L L D R U L T L D D D D D L R U R E L U D D u u T R D D P5,10 V4,11 L D L P7,6 D V5,31 R u L U U P6,7 V1,4 U D D R R U L R D T R L u L L R D L L D L U U P7,7 V6,6 E U L L R U u R P3,17 V3,12 u L U R D U P3,7 U V1,5 U T u L D U L R u T u D U D R P1,3 V1,3 U L T D u U E R R u P2,7 V7,3 P1,3 V1,6 P3,27 u V4,5 U u D P5,3 V7,11 T R P4,7 U V5,3 E U P5,7 V5,10 D U U U u D U u T D R L D R U U D D U D D D R D u U D R D U L U D R R P7,10 V6,11 R P5,15 V1,4 u E R D L P6,6 V4,8 D D E R U R R L R L D D E D D D P4,7 L V1,4 R U T L D P1,3 V2,11 P5,6 V6,11 R D P6,3 V4,3 E U U u R D",
+  "screens": 305,
+  "sha256": "01c701c7b914a519d086b304dc81da16353758e871a5ecde0d39c5d5e188c515"
+ },
+ {
+  "name": "test-3-1",
+  "levels": "test",
+  "keys": "E D D D E L u R D R U U R P10,7 V9,3 U L L R R D D D L L R P4,3 V2,6 U L u U L u D U D U R u L R P9,2 u V15,5 R U D L R T R D D R L D D D P18,4 V11,6 D U R L D R u D L L D L U R L L D R u L D R E P12,6 V4,6 u L U L R U P23,4 U V19,3 u T P11,9 V2,5 T R T E P15,8 V3,7 u D R U E R L T D L T D D L E P1,25 V22,9 P22,5 V23,7 D E L R D T L L P16,7 V22,2 D L U L R R L L U R R D u U E P10,3 V10,2 U P14,8 V12,4 D R L u T D E u D U U R U R L L D D R U L L R P21,9 R V16,5 L E U L U R D U u L U R T u R u D D R D U D D P19,6 V9,4 L P15,9 V23,6 L L P15,6 V18,7 L R R R P15,5 u V10,8 R L U R u R D R R R T R L P10,7 V8,5 U R L u L P21,2 V21,7 L P23,6 V8,4 P21,9 V11,8 D R U U P18,3 V1,23 D D E L E D R U u R D U u L D u R R D R D R U U T R R U P16,4 V22,2 L D L P4,6 R V12,6 D D U D P6,4 V22,2 D E T P13,5 V20,2 L L L T D P5,33 V22,9",
+  "screens": 307,
+  "sha256": "1788261b6b2cb9d7d3b6396998b55c471a4bd3bcebf74db0c96b89c3470f10fe"
+ },
+ {
+  "name": "test-3-2",
+  "levels": "test",
+  "keys": "E D D D E D R u L P1,28 V6,4 R D D L L U U U D P10,9 L V19,4 D u P21,8 V13,6 D U U P11,7 u V20,2 U D P14,3 V20,8 U E L R u T D L L U U L U R D U E u D L u U R L D U L R P6,5 L V18,6 D P1,3 L V10,9 P23,6 L V20,8 D U D L u D D D P4,5 V11,8 R L P11,9 V18,2 D L R R L R L L P1,33 V1,9 R L L D U u P17,2 V18,3 U R D P19,4 V15,3 R U U D D U D D D R D P20,2 V11,3 R D L P21,2 R V4,8 P12,4 V23,5 D R U U L L R u U D U P8,6 V5,40 U P23,4 V1,17 u D U D R T D U U L u R u D L R U D D R T R D P7,5 V8,5 R P16,2 V6,2 R L D U R u U P4,4 V1,21 u R L U L L u u D L U R D L L U U U u P12,6 D V17,8 D R P15,9 V9,2 T u L P4,6 V4,5 u P16,7 V9,5 R P19,4 V17,2 D D R u R R R U D L D D P1,26 V23,9 U U D R R L D P12,6 V2,8 U L P3,4 R V12,7 u U L L U L U L R R D D P13,9 V4,5 R U R U U U D T L T U R U L L R U U u L U U D u D P6,5 U V17,4 L U T R P14,9 V21,4 U L D L P20,5 u V22,9",
+  "screens": 307,
+  "sha256": "e0f7503957436b30f1efbd2127b15d577259fe90054f1ef36ef8f3bb50ac9b7e"
+ },
+ {
+  "name": "test-3-3",
+  "levels": "test",
+  "keys": "E D D D E U U L U L U D D R P20,2 D V23,3 L D T D P20,5 V8,4 P12,3 U V3,2 P11,7 V2,6 L P7,6 V20,3 u E U L L P17,9 U V10,9 P23,4 V3,4 U L T R T P1,19 u V8,3 L D U D D D R D U D D P6,7 V9,2 P16,9 V20,3 U L P22,7 V5,54 P13,5 V20,9 R R D D L U L D R U R P9,7 D V15,9 L R T E L L R U P10,9 V14,8 D E U D u U U D L R P23,8 R V7,3 P3,5 V17,3 D U D D D R u P9,2 u V10,3 R D E L U D R R D R D T D D R T L u U U D U T U u L U T L U D D U D R R U D P22,4 V5,43 U L L L L L D R R D U R R u R U D U R U U U L U R u L U E U L D T L D u D D U R U T L U U u T L u D R u u U L R L U L L L L D U P3,2 V8,2 D L U D D u R E P18,5 V16,9 L P19,4 V22,7 U T U R U U T R U U U L U L E P21,2 V8,8 R D R U L L U P14,5 V14,8 P11,2 V23,7 P9,8 L V22,9 U R D U D P21,6 V21,9 L L u R U L L R U U U L R D D D D P4,3 V23,8 L U P2,8 V10,4 L U L D L D",
+  "screens": 306,
+  "sha256": "1957740e4d92c3497bfa5b59493ea9b25b479601a3a78ffbc6b6764484be6ec6"
+ },
+ {
+  "name": "test-3-4",
+  "levels": "test",
+  "keys": "E D D D E u L R R D D D u R U L R L u U L D L D u R L R D D L R R R D L u U D L T U R D D R L T L D D E D U D u P2,6 V17,4 u R U R U L T L U R L L D R R L D L P15,6 V10,6 U L L u u D R u D U P5,72 V10,9 u U T R T R L u R u T P21,5 V23,5 R L P4,6 V2,5 D P9,7 V16,5 U R R R L D L L R D D u P22,5 V10,8 U P1,7 D V7,2 D u P4,4 V13,4 T P7,6 V7,5 L U P18,4 R V18,2 U D D L D u u L P16,8 L V4,5 P6,2 V17,8 P11,2 V15,2 U T D D u L U D R R P23,7 V23,5 L U P4,8 R V18,5 D U U D L D U D u D U E D U D D U D R L D D U L L D T L R R D P9,2 V21,5 D P17,2 R V7,3 R U T D L R R u P5,47 D V12,4 L R T L R D L L U T U U U P14,9 V23,9 L T D R U U D D U D T R P9,5 V8,8 U T u u R D L L D P19,5 V13,4 L u D R U u R R R U P9,8 V15,2 u U D D u R U R R u U D R P8,2 V14,3 T L R u U L L L L L P6,7 V9,5 D U R R P12,5 V18,9",
+  "screens": 306,
+  "sha256": "833dbbb35fedc2562e0b5a1547fb773926801f9647a2e65c6d8f731c13bbd301"
+ },
+ {
+  "name": "test-4-1",
+  "levels": "test",
+  "keys": "E D D D D E U T R U T D D U D U R T E L L U D R R T U u L R R D u D R P3,6 V3,3 D R u R u D U R L D R U R U u D L U P4,6 R V3,9 R U L D R U u U P1,2 u V3,2 L R u P4,9 V2,2 E D L R U U R T R L L L D R P1,5 V4,5 R D u P2,9 V3,3 L R U R R R L P2,7 V3,8 E u u L T T L P1,3 U V1,5 L U P3,8 V4,5 D L U U L P1,5 V2,2 D D R R U P3,3 R V2,3 R L R P2,8 V4,3 U U R u L U U P2,7 V2,8 L U u L R U u R R L U T L U T U u u U L U P4,3 V1,7 L D u R D P1,4 V4,3 U u R P2,8 V2,9 L L R D U u D L R R R D D P3,8 V4,4 D R U R D R R R R L E L L R U u P4,8 V3,4 T U U U U u U R P2,9 V3,8 D R u U D D T U P2,6 V4,7 E U D E U D R D L L D D R P3,3 u V1,3 u D D R R P4,5 V2,2 u u U L D P3,3 V2,5 U R P4,3 L V4,7 R R P1,2 L V2,4 u R P1,7 V3,4 T U u L D R R D U R R P4,5 V1,3 L R L D U P4,4 V1,4 D u T U u U T",
+  "screens": 307,
+  "sha256": "7a7af04522b89af2aeaf75fb0c78c09fab0e079a5721197bf3594949c837d5fd"
+ },
+ {
+  "name": "test-4-2",
+  "levels": "test",
+  "keys": "E D D D D E T U P4,7 u V2,9 D U P3,3 V2,7 L R L u T L E u L U L D L L P2,3 V1,4 R L L u R U L P2,3 V3,2 U L L T L L R T U R P2,2 V2,7 L R U P1,6 V1,2 P4,8 U V4,8 D R u E L R R P2,3 L V4,7 D L E L U R L U D D L L D L L T R T L U D L U L R R L L U R R D T U P2,4 V1,3 P4,2 V2,8 T L T u R P3,4 V3,3 U D U U R U R L P3,7 V3,3 R U u P2,8 V4,9 R P4,4 V3,4 U U L D U T U U D L u U P4,7 U V2,3 R D U D E D U P4,9 V3,9 R L L R E D U P2,5 V4,9 R R u R D P3,2 D V3,3 R U R D u P4,9 V4,4 R L L u D U E R T D L L U D L D U R u P4,5 V3,4 L P2,6 U V2,3 D U D T R L U D P1,6 V2,5 P2,7 D V3,8 D P2,5 u V3,3 R D R U U L L P4,2 V1,6 P1,6 V3,2 D D T R U R R L R L u R u U U P3,3 V4,3 D L R U u L P2,5 V4,9 u T U R R R D R L R L P2,2 V1,5 u T L D L U R L U L L D D P3,7 V1,3 D T D L L L T L U D L D R E R E U D L",
+  "screens": 307,
+  "sha256": "e2bfb69d2259dbcf3762c02e278286c723c199013127b1ed01f4c81ff5d40cbc"
+ },
+ {
+  "name": "test-4-3",
+  "levels": "test",
+  "keys": "E D D D D E T u R P3,8 V2,3 U R u u L U P1,5 V3,4 P4,7 u V2,5 T D R R U L T U L u L D R D P2,3 U V2,7 u R R R L U u U E P1,3 V3,4 u L L L R u u P2,7 V1,4 u D L P3,5 V4,9 L R R u U u R D L R D R U u L R D P2,6 R V2,8 L R u L U P1,5 V3,5 U L R L R R R U L R R u P2,9 V2,9 R E P4,4 V1,7 P2,5 V4,6 T T U U P1,3 V2,7 D u T L D D T D L R L D L E L D R U R U L u L U P4,6 V1,2 D R T L D u L R U U U P3,2 V3,9 D R L U D U T R u U U U T R u L L D R U P3,5 V3,9 u D D u L D U L U u T L U D D L L D L T U R D L D P3,4 V1,2 u R R L L U R R u L U P2,4 V1,3 R u D D L D R L R u u U D U U R U R L L D D T E U L L R P1,3 V4,4 T L U U P3,6 V4,6 U U P3,3 V3,9 U R u D D R D U u R u U u R D R R P3,6 V3,9 D P1,4 V2,5 u R T P2,9 V2,5 D L T P3,4 V1,7 U R u L R R E R L D P2,4 V4,6 L P4,8 L V3,7",
+  "screens": 307,
+  "sha256": "5b70cf1ab6113d6e5205b22a12b92486f54ac80ab213b1482e760b2737127c5b"
+ },
+ {
+  "name": "test-4-4",
+  "levels": "test",
+  "keys": "E D D D D E u P3,6 V3,8 U u u P1,3 V2,8 u E R L R L L L R U R L P3,8 U V1,6 D E U P1,2 V4,4 P4,9 V3,8 P3,9 V1,2 D u D U D D D R T u R U D R D L L D u P4,5 V3,7 R D R U U u R R P1,3 V3,7 U L D u u U R U R u u T U P2,8 V2,9 U D D D R u D L R U P2,4 V2,9 R D R P3,5 V4,5 R U D U R U U U L U R P1,2 V1,7 U L D T L P2,9 V2,8 U P4,5 V1,4 L U U u U u U D T D U L R P3,6 V2,4 L L L E D D D L R L D D U R R R R T R L U E D P2,6 U V1,7 R U U T P4,6 V1,2 D R U R P1,4 u V1,2 D D T U L L P1,7 V4,6 P3,2 V1,5 D D L U D R U R T D P4,2 V2,5 L E U R U L L R U u T U L R D D D D u U L L U L D u L L u R E D P3,8 V4,2 R u D R L R R L R u R E R R L U U u L U D D u D D T E R E U D U L D P3,3 V4,6 D u D D U R R R u u P1,3 V1,5 T R L u P4,4 V3,5 u R U D U P1,3 V2,5 L R R P1,6 V4,8 D P1,3 D V4,3 L R",
+  "screens": 231,
+  "sha256": "75fe78067fd2d29605dfec8de312ae20a7666c53d482b1502471992019b83155"
+ },
+ {
+  "name": "test-5-1",
+  "levels": "test",
+  "keys": "E D D D D D E R D D D P4,5 V3,2 R L U T U R D R R R R L D T u D U L R P2,6 V2,2 U T P1,2 V2,6 D L P4,7 D V3,7 R u U D D L U U R L U D P1,3 V2,3 P2,7 D V3,2 D D R E D R P2,4 u V1,5 R R R u P2,4 V2,6 D U P2,4 V1,2 P3,2 V4,5 D U T L D D U U L R D D E T R U D D R u R D P1,6 V1,5 R D u D U T P3,4 V1,3 R D L D L P1,3 V1,2 U L T U R D T U R D L L U U U L U D L D R L P4,4 V1,6 L E L L D U P1,4 V3,5 P2,6 V2,4 D P2,3 V4,4 D U T E L U L D U u P1,5 V4,4 U D R R L D u U T u u P1,6 V3,2 u D D U U L D D R R U U L u D L U D R U R u u U U u P4,3 D V3,2 R U L T P1,6 V1,3 D E L R D D D D D U L L T L D P4,6 V3,6 u L P2,5 V3,7 u E R P3,5 V4,3 T R R L R D U R R L U P1,4 V3,4 E P2,4 V2,7 R R P2,3 V1,4 D U L D L R U D D U P2,4 u V1,5 R P3,2 V2,3 R T R L u R U R L D R D U R D L P3,5 V4,5 L R R R D P4,5 u V3,7 P2,3 V4,6",
+  "screens": 146,
+  "sha256": "d0915873068495ebd85b5a31609675e76ae7214d02d4b3f46288883e0d6a3ba6"
+ },
+ {
+  "name": "test-5-2",
+  "levels": "test",
+  "keys": "E D D D D D E L P3,5 V1,6 D D P3,6 V2,6 R L U P2,7 V1,5 R D U L P1,2 u V4,3 L L U U D D R R R U U D u D U D D D u U R R L u D R R U E U L R D D L R U D D R P4,3 V2,3 L U R R U D P1,3 R V1,4 U R D L P2,4 V1,6 R P3,4 V2,6 L T u D L U R D L u L E U U u U P2,5 V3,7 U L R L U L P3,6 R V3,4 D u U U P4,5 V3,2 U u U u R U D U R L U L D U L R u U U D R R L D R U R U L P1,4 U V2,5 U U L D T T R u L R u L L L u U D R T D U T U U D R U U R u D U T R U U U L R P2,3 V3,5 D D U T L T U R L L L u T T P1,2 V3,6 R R u P3,3 V4,7 U u R L R P2,3 D V4,7 U U P2,2 U V3,6 R U D D D R P4,7 V1,5 P1,5 V3,3 L D R D D D D u T R R R L E D U U R L P3,7 V1,4 L R U D U U U T L L R R L R R R D R E u L R D E L u T L E u D D R D R D L P3,3 V2,2 u P3,7 V1,3 L U R u R R U P3,3 V2,3",
+  "screens": 250,
+  "sha256": "0febc4d5d0eedc1527066f7fae6049911f213ecaf51ea0a44652bd9b9f661b12"
+ },
+ {
+  "name": "test-5-3",
+  "levels": "test",
+  "keys": "E D D D D D E u T L L L R D u U R T L P1,5 V3,5 u E L P3,2 V3,3 R R R u L L u T U L U R D T U L P1,4 D V1,5 T T D D u P3,5 V1,3 R D U R T P3,3 V4,3 U L L u u U D L R R R D D T L R L U R U D L E R R u R u D E L P4,4 u V4,5 D L L U D L D U P4,4 V4,3 L P2,4 V2,2 E T D D T U U R T R D u U D R D U u L D u R E L L U U D P2,4 V3,7 R U U P2,4 V2,4 T u u D E P4,6 V1,6 R L P4,3 L V2,3 u U u E L T R U L E P4,6 V3,5 D u R R u P4,4 V4,2 R R P1,2 V3,4 P4,4 V2,2 U u D E R U U R U P3,2 V3,4 u D D P3,3 V1,3 D u u L E u u L U U D R D U L T P4,4 V1,2 L L D L P2,6 V1,5 T R D u D D P1,6 V4,7 R R R U D L T D U L R R U U u P4,6 V1,4 D P4,4 V3,5 U L U u T D R P1,2 R V3,3 D P4,2 V3,4 U L T D P3,7 V4,7 E R D U D R L R P3,6 V1,6 L D U u u R R D L U U D L T u U U L L U L D R E L u R U R L R R",
+  "screens": 308,
+  "sha256": "9626d574e0f193584f0e976c37fb4e71c35125e123d1e92f2ee20cb53c7e8864"
+ },
+ {
+  "name": "test-5-4",
+  "levels": "test",
+  "keys": "E D D D D D E T P4,5 V3,5 R L u E R L R T R D D P1,2 V1,2 u T L T R u D T P2,3 V4,7 R U L U u P3,3 V3,2 u P4,4 V2,7 P2,4 V2,6 R u U D L D P1,2 V1,3 L L L L L T D R P2,6 V1,6 D L P3,7 V4,3 L u L D U P3,7 V2,2 R P2,7 V4,2 T U P4,5 V2,5 U P1,4 V4,6 R R P2,6 L V2,5 P4,2 V4,2 R T R U L u U u D D U u R P2,7 V4,4 R P4,4 R V2,7 R U P2,4 V1,2 u R D D R L E L P2,5 V4,6 R L P2,4 V4,4 L U u P1,6 R V1,2 D L U R T U R R U L D R U U L L L U L P4,5 V4,5 D U P2,4 u V4,2 U U T U R R R U D U R P4,7 V4,5 u L R L D U L E P4,7 V3,3 L D L L R P2,6 V3,4 P4,6 V3,4 E D P3,6 D V3,3 R D E L u U E R D D L L U U U D D L D R L u T D u R D L L D L U U u D T L u U T D R R R R R L U U L D P1,3 V1,2 L U R U R L D T P4,6 V4,4 D D U D R L D D E L u L D P1,3 V4,6 u P2,7 V4,3 R D L R L U u P1,6 V2,7 R R E P3,3 V3,6 L L R U R L L u L U T U P1,4 V1,2 L",
+  "screens": 308,
+  "sha256": "29c8ffed498df8890cdd10000ede53698bbff5f06f12de3ee5fb16072872074b"
+ }
+]
