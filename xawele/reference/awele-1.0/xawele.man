@@ -1,0 +1,39 @@
+.TH XAWELE 6 "December 1995"
+.SH NAME
+xawele - a strategy game for X
+.SH SYNOPSIS
+.B xawele or awelewish -f xawele
+
+.SH DESCRIPTION
+The game of \fBAwele\fP is a popular african game, also known as "Sungo"
+or "Ubao". It is made of a wooden board with 12 holes containing
+some kind of stones. The aim is to capture as many stones as 
+possible. There exist varieties of rules. I implemented the one
+I know, which is one of the most popular (in Ivory Coast at least).
+
+xawele is a Tcl/Tk script, with some routines written in C. The
+interpreter is awelewish.
+
+There is no command line options. 
+
+.SH PLAYING
+Select your opponent's level using the "level" menu. Rules are explained
+in english (select rules in the "misc" menu) and in french (select regles).
+Button 1 on a non empty square plays this square; button 2 shows where the 
+last stone is dropped if you choose this square. You have the possibility
+to undo one move.
+
+.SH FILES
+xawele - the Tcl/Tk script
+
+awelewish  - the interpreter
+
+.SH AUTHOR
+Jean-Paul Berroir (jean-paul.berroir@inria.fr)
+
+.SH COPYRIGHT
+Copyright (c) 1995 Jean-Paul Berroir
+
+\fBxawele\fP is free software; you can redistribute it and/or modify it
+under the terms of the GNU General Public License.
+

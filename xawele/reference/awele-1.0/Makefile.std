@@ -1,0 +1,18 @@
+# select an ANSI-C compiler
+CC= cc
+CFLAGS= -O2
+
+# adjust libs and includes location to your system
+#LIBS= -L/usr/local/lib -ltk -ltcl -lX11 -lm
+LIBS= -ltk4.0 -ltcl7.4 -lX11 -lm
+INC= -I/usr/local/include
+
+# .o generation
+.c.o:; $(CC) $(CFLAGS) $(INC) -c $*.c -o $*.o
+
+SRC =  tkAppInit.c awelewish.c alphabeta.c  move.c util.c
+OBJ = $(SRC:.c=.o)
+PROGRAM = awelewish
+
+awele: $(OBJ)
+	$(CC) $(CFLAGS) -o $(PROGRAM) $(OBJ) $(LIBS)

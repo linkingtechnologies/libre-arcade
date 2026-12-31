@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xawele: an awele (mancala) game</title>
+<meta name="description" content="Xawele, Jean-Paul Berroir's awele from 1995, in the browser: the African mancala game against a computer with six levels.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="../../index.html" data-say="arcade">Libre Arcade</a>
+  <h1>Xawele</h1>
+  <nav>
+    <button type="button" data-choose="en" aria-label="English">EN</button>
+    <button type="button" data-choose="it" aria-label="Italiano">IT</button>
+    <button type="button" id="open-help" data-say="help">Help &amp; credits</button>
+  </nav>
+</header>
+
+<main id="stage">
+  <section id="window">
+    <div class="title-bar">AWELE</div>
+    <div class="menubar">
+      <div class="menu">
+        <button type="button" data-menu="misc" data-say="misc" aria-haspopup="true" aria-expanded="false">Misc</button>
+        <ul id="menu-misc" hidden>
+          <li><button type="button" data-new="1" data-say="newYou">New game (you start)</button></li>
+          <li><button type="button" data-new="2" data-say="newMe">New game (I start)</button></li>
+          <li><button type="button" data-rules="rules" data-say="rules">Rules</button></li>
+          <li><button type="button" data-rules="french" data-say="french">Regles</button></li>
+        </ul>
+      </div>
+      <div class="menu">
+        <button type="button" data-menu="level" data-say="level" aria-haspopup="true" aria-expanded="false">Level</button>
+        <ul id="menu-level" hidden></ul>
+      </div>
+    </div>
+    <div class="status">
+      <span class="count"><span data-say="yourCaptures">Your captures: </span><b id="pris1">0</b></span>
+      <span class="count"><span data-say="myCaptures">My captures: </span><b id="pris2">0</b></span>
+      <span id="status" aria-live="polite"></span>
+      <button type="button" id="undo" data-say="undo">UNDO</button>
+      <span class="level"><span data-say="levelLabel">Level: </span><b id="level"></b></span>
+    </div>
+    <canvas id="board" width="670" height="230" tabindex="0" role="img"></canvas>
+  </section>
+  <p id="result" role="status"></p>
+  <noscript><p>Xawele needs JavaScript.</p></noscript>
+</main>
+
+<dialog id="rules">
+  <h2 id="rules-title"></h2>
+  <p id="rules-text"></p>
+  <button type="button" id="close-rules">OK</button>
+</dialog>
+
+<dialog id="help">
+  <div data-language="en">
+    <h2>How to play</h2>
+    <p>Awele is a mancala game. Your holes are the bottom row. Choose one that is not empty: its seeds are dropped one by one in the following holes, counter clockwise, skipping the hole they came from.</p>
+    <p>If the last seed falls in one of the computer's holes and that hole now holds 2 or 3, you capture them, and so on in the holes before it. The computer does the same.</p>
+    <p>When a player is left without seeds in their row, that player captures all that remain and the game ends. A game can also go round for ever without captures: then start a new one.</p>
+    <h3>Controls</h3>
+    <ul>
+      <li>Click or tap one of your holes to play it.</li>
+      <li>Middle or right button, or press and hold, on any hole: it flashes where its last seed would fall.</li>
+      <li>Keys <b>1</b>–<b>6</b> play your holes from the left, with <b>Shift</b> they show the last seed. <b>U</b> or <b>Backspace</b> undoes one move.</li>
+      <li>As in the original, choosing a level starts again from the first position: the board shows it at your next move.</li>
+    </ul>
+    <h3>Credits</h3>
+    <p>Xawele (AWELE 1.0), copyright © 1995 Jean-Paul Berroir: the board, the rules and the computer player. <a href="CREDITS.md">Full credits and licence</a>. The line that says who won is an addition.</p>
+    <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <div data-language="it" hidden>
+    <h2>Come si gioca</h2>
+    <p>L'awele è un gioco di semina (mancala). Le tue buche sono la fila in basso. Scegline una non vuota: i suoi semi cadono uno per volta nelle buche seguenti, in senso antiorario, saltando quella di partenza.</p>
+    <p>Se l'ultimo seme cade in una buca del computer e la buca ora ne contiene 2 o 3, li catturi, e così nelle buche precedenti. Il computer fa lo stesso.</p>
+    <p>Quando un giocatore resta senza semi nella sua fila, cattura tutti quelli rimasti e la partita finisce. Una partita può anche girare all'infinito senza catture: in quel caso iniziane una nuova.</p>
+    <h3>Comandi</h3>
+    <ul>
+      <li>Clicca o tocca una delle tue buche per giocarla.</li>
+      <li>Tasto centrale o destro, o tieni premuto, su una buca qualsiasi: lampeggia dove cadrebbe il suo ultimo seme.</li>
+      <li>I tasti <b>1</b>–<b>6</b> giocano le tue buche da sinistra, con <b>Maiusc</b> mostrano l'ultimo seme. <b>U</b> o <b>Backspace</b> annulla una mossa.</li>
+      <li>Come nell'originale, scegliere un livello fa ripartire dalla posizione iniziale: il tavoliere la mostra alla tua mossa successiva.</li>
+    </ul>
+    <h3>Crediti</h3>
+    <p>Xawele (AWELE 1.0), copyright © 1995 Jean-Paul Berroir: il tavoliere, le regole e il giocatore del computer. <a href="CREDITS.md">Crediti completi e licenza</a>. La riga che dice chi ha vinto è un'aggiunta.</p>
+    <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <button type="button" id="close-help" data-say="close">Close</button>
+</dialog>
+
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

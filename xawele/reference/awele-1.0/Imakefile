@@ -1,0 +1,41 @@
+XCOMM Imakefile - AWELE version 1.0
+
+
+XCOMM install directory
+    AWELE_DIR		= /user/berroir/src/awele/install
+XCOMM tcl/tk script
+    AWELE_SCRIPT	= xawele
+XCOMM libs, includes
+XCOMM TK_LIB AND TK_INCLUDE stand for tk and tcl
+    TK_LIB		= -L/usr/local/lib -ltk -ltcl
+XCOMM    TK_LIB		= -L/usr/local/lib -ltk4.0 -ltcl7.4
+    TK_INCLUDE 		= -I/usr/local/include
+    DEFINES = $(TK_INCLUDE) 
+    LOCAL_LIBRARIES = $(TK_LIB) -lX11 -lm
+XCOMM ANSI-C compiler
+    CC = gcc
+
+XCOMM Please don't change anything below this point 
+
+    DEPLIBS = $(DEPXLIB)
+
+    SRCS1 = 	tkAppInit.c awelewish.c alphabeta.c move.c util.c
+    OBJS1 = 	tkAppInit.o awelewish.o alphabeta.o move.o util.o
+
+    PROGRAMS = awelewish
+
+all::	$(PROGRAMS)
+
+ComplexProgramTarget_1($(PROGRAMS), $(LOCAL_LIBRARIES), )
+
+install:: $(PROGRAMS) $(AWELE_SCRIPT)
+	@echo "AWELE directory is " $(AWELE_DIR) 
+	@:
+	@echo "Creating directory " $(AWELE_DIR)
+	@if [ ! -d $(AWELE_DIR) ]; then mkdir $(AWELE_DIR); fi
+	@:
+	@$(INSTALL) -c -s $(INSTBINFLAGS) $(PROGRAMS) $(AWELE_DIR)
+	@$(INSTALL) -c $(INSTBINFLAGS) $(AWELE_SCRIPT) $(AWELE_DIR)
+	@:
+
+XCOMM End of the AWELE Imakefile 

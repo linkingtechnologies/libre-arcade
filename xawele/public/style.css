@@ -1,0 +1,62 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #2b1a10;
+  color: #fff;
+  font: 14px system-ui, sans-serif;
+}
+[hidden] { display: none !important; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; padding: 6px 10px; }
+.top a { color: #fff; }
+.top h1 { margin: 0; font-size: 18px; }
+.top nav { display: flex; gap: 4px; }
+.top nav button { font: inherit; padding: 4px 8px; border: 1px solid #98fb98; border-radius: 4px; background: transparent; color: #fff; cursor: pointer; }
+.top nav button[aria-pressed='true'] { background: #98fb98; color: #000; }
+
+#stage { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px; overflow: hidden; }
+
+/* The original's window: Tk's chocolate, sienna and palegreen. Its width follows the board (set by main.js). */
+#window { width: 670px; max-width: 100%; background: #d2691e; box-shadow: 0 4px 18px #0008; font: bold 13px Helvetica, Arial, sans-serif; color: #98fb98; }
+.title-bar { padding: 3px 8px; background: #fff; color: #000; font: 12px 'Segoe UI', system-ui, sans-serif; }
+.menubar { display: flex; border-bottom: 1px solid #7a3b10; background: #d2691e; color: #000; }
+.menu { position: relative; }
+.menubar button { font: inherit; border: 0; background: transparent; color: #000; padding: 5px 10px; cursor: pointer; text-align: left; white-space: nowrap; }
+.menu ul { position: absolute; z-index: 2; top: 100%; left: 0; margin: 0; padding: 2px; list-style: none; background: #d2691e; border: 2px outset #e58a46; }
+.menu ul button { display: block; width: 100%; }
+.menubar button:hover, .menubar button:focus-visible { background: #e07b2f; }
+
+.status { display: flex; flex-wrap: wrap; align-items: stretch; background: #a0522d; }
+.status > * { display: flex; align-items: center; padding: 2px 5px; }
+.status .count, .status .level { white-space: pre; }
+#status { flex: 1; justify-content: center; min-width: 8em; background: #d2691e; border: 1px inset #e58a46; }
+#undo { font: inherit; color: #98fb98; background: #a0522d; border: 2px outset #c4764a; cursor: pointer; padding: 2px 10px; }
+#undo:active { border-style: inset; background: #d2691e; }
+
+#board { display: block; width: 100%; height: auto; touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: pointer; }
+#board.watch { cursor: wait; }
+
+#result { margin: 8px 0 0; min-height: 1.4em; font-size: 16px; font-weight: bold; text-align: center; color: #98fb98; }
+
+dialog { max-width: min(34rem, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; border: 2px solid #98fb98; border-radius: 6px; padding: 14px 18px; }
+dialog::backdrop { background: #0009; }
+dialog h2 { margin: 0 0 8px; font-size: 18px; }
+dialog h3 { margin: 12px 0 4px; font-size: 15px; }
+dialog button { font: inherit; padding: 6px 16px; cursor: pointer; }
+#help { background: #fff; color: #000; }
+/* The script's rules windows. */
+#rules { background: #a0522d; color: #98fb98; font: bold 13px/1.35 Helvetica, Arial, sans-serif; }
+#rules-text { white-space: pre-line; }
+#close-rules { display: block; width: 100%; font: bold 13px Helvetica, Arial, sans-serif; color: #98fb98; background: #a0522d; border: 2px outset #c4764a; }
+
+@media (max-width: 560px) {
+  #window { font-size: 12px; }
+  #status { order: 5; flex-basis: 100%; }
+  #undo { margin-left: auto; }
+}
