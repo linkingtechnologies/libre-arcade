@@ -13,3 +13,10 @@ dialog{max-width:min(680px,calc(100vw - 20px));max-height:calc(100dvh - 20px);ov
 @media (max-width:759px){.screen{width:min(100%,calc((100dvh - 190px)*4/3))}.toolbar button{min-width:0;flex:1}}
 @media (max-width:620px){.shell{padding:5px}header{padding:2px 0 5px}header span{display:none}.headerActions button{padding:.35rem .48rem;font-size:.82rem}.toolbar{margin-top:4px}.touchWrap{gap:3px}.dpad button{min-width:42px;min-height:32px}.editorBrowserTools button{font-size:.78rem;padding:.35rem .5rem}}
 @media (max-height:620px){header strong{font-size:1.05rem}.screen{width:min(100%,calc((100dvh - 145px)*4/3))}.toolbar{margin-top:3px}.toolbar button{padding:.3rem .5rem}.dpad b{font-size:.6rem;line-height:.7rem}.dpad button{min-height:22px;min-width:34px;margin:1px;padding:.05rem .35rem}}
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 600px) {
+  header { position: relative; }
+  header > div:first-child { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .headerActions { margin-left: auto; }
+}
