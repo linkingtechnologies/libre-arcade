@@ -57,14 +57,14 @@ original with an executable oracle or a benchmark:
 
 - [`klondike/SOFTWARE_ARCHAEOLOGY.md`](klondike/SOFTWARE_ARCHAEOLOGY.md)
 - [`briscola/SOFTWARE_ARCHAEOLOGY.md`](briscola/SOFTWARE_ARCHAEOLOGY.md)
-- [`netris/SOFTWARE_ARCHAEOLOGY.md`](netris/SOFTWARE_ARCHAEOLOGY.md)
+- [`grugnettos-falling-blocks/SOFTWARE_ARCHAEOLOGY.md`](grugnettos-falling-blocks/SOFTWARE_ARCHAEOLOGY.md)
 - `netrok/` — see [`netrok/reference/README.md`](netrok/reference/README.md) and
   [`netrok/reference/source/netrok-0.95/RECOVERY_NOTES.md`](netrok/reference/source/netrok-0.95/RECOVERY_NOTES.md)
 - `njam/` — see [`njam/README.md`](njam/README.md) and
   [`njam/reference/PROVENANCE.md`](njam/reference/PROVENANCE.md)
 - `naval-battle/` — see [`naval-battle/README.md`](naval-battle/README.md)'s
   "Software archaeology" section and [`naval-battle/specs/provenance.md`](naval-battle/specs/provenance.md)
-- [`netris/SOFTWARE_ARCHAEOLOGY.md`](netris/SOFTWARE_ARCHAEOLOGY.md)
+- [`grugnettos-falling-blocks/SOFTWARE_ARCHAEOLOGY.md`](grugnettos-falling-blocks/SOFTWARE_ARCHAEOLOGY.md)
 - [`for-science/SOFTWARE_ARCHAEOLOGY.md`](for-science/SOFTWARE_ARCHAEOLOGY.md)
 - [`54321/SOFTWARE_ARCHAEOLOGY.md`](54321/SOFTWARE_ARCHAEOLOGY.md)
 - [`donkey-bolonkey/SOFTWARE_ARCHAEOLOGY.md`](donkey-bolonkey/SOFTWARE_ARCHAEOLOGY.md)

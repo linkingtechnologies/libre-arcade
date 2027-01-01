@@ -5,6 +5,17 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { deflateSync, inflateSync, crc32 } from 'node:zlib';
 import { tint, COLORS } from '../shariks/public/src/skin.js';
 import { readPalette, readPicture, readShapes } from '../overdose/public/src/formats.js';
+import { LOGO as npushLogo } from '../npush/public/src/assets.js';
+import xrotCourses from '../xrot/public/src/courses.js';
+import xrotPixmaps from '../xrot/public/src/pixmaps.js';
+import { decode as xrotDecode } from '../xrot/public/src/pictures.js';
+import { buildCourse as xrotCourse, wallPictures as xrotWalls } from '../xrot/public/src/engine.js';
+import { Server as SenkenServer } from '../senken/public/src/rules/server.js';
+import { GameMap as SenkenMap } from '../senken/public/src/rules/map.js';
+import { drawMap as senkenDraw } from '../senken/public/src/view/draw.js';
+import { Pictures as SenkenPictures } from '../senken/public/src/view/pictures.js';
+import { Frame as SenkenFrame } from '../senken/public/src/view/raster.js';
+import { Screen as SenkenScreen } from '../senken/public/src/view/screen.js';
 
 const root = new URL('../', import.meta.url);
 const read = p => readFileSync(new URL(p, root));
@@ -418,5 +429,330 @@ mkdirSync(new URL('covers-tool/art/', root), { recursive: true });
     card(500, 600, 0, 320, 540, '★', `<g transform="translate(0 -14) scale(.8)">${pig}</g>`),
   ].join(''), '<radialGradient id="felt" cx=".5" cy=".62" r=".65"><stop offset="0" stop-color="#2d7a4c"/>'
     + '<stop offset=".62" stop-color="#1c4d35"/><stop offset="1" stop-color="#123323"/></radialGradient>');
+}
+/* XRot: a corner of course 1, turned, with the ball and the original title plate, on the new Mars background.
+   The pictures are the game's, doubled twice with Scale2x so that they do not look grainy. */
+{
+  // EPX / Scale2x; -1 is no colour
+  const scale2x = (px, w, h) => {
+    const out = new Int32Array(w * h * 4);
+    const at = (x, y) => px[Math.max(0, Math.min(h - 1, y)) * w + Math.max(0, Math.min(w - 1, x))];
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        const p = at(x, y), a = at(x, y - 1), b = at(x + 1, y), c = at(x - 1, y), d = at(x, y + 1);
+        const e = [c === a && c !== d && a !== b ? a : p, a === b && a !== c && b !== d ? b : p,
+          d === c && d !== b && c !== a ? c : p, b === d && b !== a && d !== c ? d : p];
+        e.forEach((v, i) => { out[(2 * y + (i >> 1)) * w * 2 + 2 * x + (i & 1)] = v; });
+      }
+    }
+    return out;
+  };
+  const picture = (px, w, h) => {
+    const rgba = new Uint8Array(w * h * 64);
+    scale2x(scale2x(px, w, h), w * 2, h * 2).forEach((v, i) => {
+      if (v >= 0) rgba.set([v >> 16, (v >> 8) & 255, v & 255, 255], i * 4);
+    });
+    return uri('.png', encodePng(w * 4, h * 4, rgba));
+  };
+  const image = (href, x, y, w, h, extra = '') => `<image href="${href}" x="${x}" y="${y}" width="${w}" height="${h}" ${extra}/>`;
+
+  const pictures = Object.fromEntries(Object.entries(xrotPixmaps).map(([name, p]) => [name, xrotDecode(p)]));
+  const map = xrotCourse(xrotCourses, xrotWalls(pictures), 1, () => 0);
+  const SIDE = 230; // around the start of the course, at 100,100
+  const corner = new Int32Array(SIDE * SIDE).fill(-1);
+  for (let y = 0; y < SIDE; y++) {
+    for (let x = 0; x < SIDE; x++) {
+      const mx = 100 - SIDE / 2 + x, my = 100 - SIDE / 2 + y;
+      if (mx >= 0 && my >= 0 && map[my * 1024 + mx]) corner[y * SIDE + x] = map[my * 1024 + mx];
+    }
+  }
+  const title = Int32Array.from(pictures.title.px, (v) => v || -1);
+
+  save('xrot', image(uri('xrot/tools/backgrounds/mars.jpg'), 0, 0, 1000, 1000, 'preserveAspectRatio="xMidYMid slice"')
+    + `<g transform="translate(500 620) rotate(24)" filter="url(#sh)">${image(picture(corner, SIDE, SIDE), -575, -575, 1150, 1150)}</g>`
+    // the ball's outline is cut round: 16 pixels are too few for it at this size
+    + `<g filter="url(#sh)"><g clip-path="url(#ball)">${image(picture(Int32Array.from(pictures.ball.px), 16, 16), 440, 560, 120, 120)}</g></g>`
+    + image(picture(title, 200, 100), 110, 40, 780, 390, 'filter="url(#sh)"'),
+    '<clipPath id="ball"><circle cx="500" cy="620" r="56"/></clipPath>');
+}
+/* nPush: the drawing of the original title screen, character by character, in the brown of a text console. */
+{
+  const indent = Math.min(...npushLogo.map((l) => l.search(/\S/)));
+  const esc = (c) => (c === '&' ? '&amp;' : c === '<' ? '&lt;' : c === '>' ? '&gt;' : c);
+  save('npush', rect(0, 0, 1000, 1000, '#000') + npushLogo.map((line, i) => [...line.slice(indent)].map((c, x) => (c === ' ' ? ''
+    : `<text x="${42 + x * 14}" y="${290 + i * 32}" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="27" fill="#d48a26">${esc(c)}</text>`)).join('')).join(''));
+}
+/* SourGumdropK: a small Kakuro of our own, drawn in the colours of the program, and the sweet of its name, redrawn
+   large from the program's icon. */
+{
+  const TEAL = '#99cccc';
+  const INK = '#14141c';
+  const text = (x, y, size, body, fill = INK) =>
+    `<text x="${x}" y="${y}" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-weight="bold" font-size="${size}" fill="${fill}">${body}</text>`;
+  const bevel = (x, y, s, fill) =>
+    rect(x, y, s, s, fill) +
+    `<path d="M${x} ${y + s} V${y} H${x + s} L${x + s - 6} ${y + 6} H${x + 6} V${y + s - 6} Z" fill="#fff" opacity=".75"/>` +
+    `<path d="M${x + s} ${y} V${y + s} H${x} L${x + 6} ${y + s - 6} H${x + s - 6} V${y + 6} Z" fill="#000" opacity=".35"/>`;
+  const clue = (x, y, s, down, across) =>
+    bevel(x, y, s, TEAL) +
+    (down || across ? `<path d="M${x + 6} ${y + 6} L${x + s - 6} ${y + s - 6}" stroke="#4d8080" stroke-width="4"/>` : '') +
+    (down ? text(x + s * 0.3, y + s * 0.8, s * 0.26, down) : '') +
+    (across ? text(x + s * 0.7, y + s * 0.38, s * 0.26, across) : '');
+  const answer = (x, y, s, d) => bevel(x, y, s, '#fff') + text(x + s / 2, y + s * 0.72, s * 0.62, d);
+  const pad = (x, y, s, shown, marked = {}) =>
+    bevel(x, y, s, '#fff') +
+    range(9)
+      .map((i) => {
+        const d = i + 1;
+        const cx = x + s * (0.2 + 0.3 * (i % 3));
+        const cy = y + s * (0.2 + 0.3 * Math.floor(i / 3));
+        if (!shown.includes(d)) return '';
+        return (marked[d] ? rect(cx - s * 0.12, cy - s * 0.12, s * 0.24, s * 0.24, marked[d]) : '') + text(cx, cy + s * 0.07, s * 0.22, d);
+      })
+      .join('');
+
+  // 5 by 5, a small puzzle of our own: every strip adds up and repeats no digit
+  const board = (x0, y0, s) => {
+    const at = (c, r) => [x0 + c * s, y0 + r * s, s];
+    return [
+      clue(...at(0, 0)), clue(...at(1, 0), 16), clue(...at(2, 0), 25), clue(...at(3, 0)), clue(...at(4, 0)),
+      clue(...at(0, 1), 0, 16), answer(...at(1, 1), 7), answer(...at(2, 1), 9), clue(...at(3, 1), 6), clue(...at(4, 1), 8),
+      clue(...at(0, 2), 0, 19), answer(...at(1, 2), 9), pad(...at(2, 2), [5, 7, 8], { 7: '#ff0000' }), answer(...at(3, 2), 1), answer(...at(4, 2), 2),
+      clue(...at(0, 3)), clue(...at(1, 3), 0, 17), pad(...at(2, 3), [6, 8, 9], { 8: '#ffc0cb' }), answer(...at(3, 3), 3), answer(...at(4, 3), 6),
+      clue(...at(0, 4)), clue(...at(1, 4), 0, 3), pad(...at(2, 4), [1, 2]), pad(...at(3, 4), [1, 2]), clue(...at(4, 4)),
+    ].join('');
+  };
+
+  const gumdrop = (cx, base, w) => {
+    const h = w * 0.92;
+    const dome = `M${cx - w / 2} ${base} C${cx - w / 2} ${base - h * 0.55} ${cx - w * 0.34} ${base - h} ${cx} ${base - h} C${cx + w * 0.34} ${base - h} ${cx + w / 2} ${base - h * 0.55} ${cx + w / 2} ${base} C${cx + w * 0.3} ${base + h * 0.14} ${cx - w * 0.3} ${base + h * 0.14} ${cx - w / 2} ${base} Z`;
+    let seed = 7;
+    const next = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+    const sugar = range(230)
+      .map(() => circle(cx - w / 2 + next() * w, base - h + next() * h * 1.1, 2.5 + next() * 4.5, '#fff', `opacity="${(0.25 + next() * 0.65).toFixed(2)}"`))
+      .join('');
+    return (
+      `<g filter="url(#sh)"><path d="${dome}" fill="url(#jelly)" stroke="${INK}" stroke-width="8"/></g>` +
+      `<clipPath id="drop"><path d="${dome}"/></clipPath><g clip-path="url(#drop)">${sugar}</g>` +
+      `<ellipse cx="${cx - w * 0.17}" cy="${base - h * 0.68}" rx="${w * 0.1}" ry="${w * 0.17}" fill="#fff" opacity=".5" transform="rotate(30 ${cx - w * 0.17} ${base - h * 0.68})"/>`
+    );
+  };
+  const jelly = '<radialGradient id="jelly" cx=".42" cy=".35" r=".75"><stop offset="0" stop-color="#ff8a80"/><stop offset=".45" stop-color="#e8303c"/><stop offset="1" stop-color="#8e0f22"/></radialGradient>';
+
+  save('sourgumdropk', rect(0, 0, 1000, 1000, '#2f5d62')
+    + `<g transform="rotate(-6 500 580)" filter="url(#sh)">${board(190, 270, 124)}</g>`
+    + gumdrop(785, 865, 320), jelly);
+}
+// Xawele: the whole board of twelve holes across the square, a new drawing in the colours of the script, the seeds laid
+// out as it lays them.
+{
+  const hole = (x, y, r, rim = '#000') => circle(x, y, r * 0.9, 'url(#pit)', `stroke="${rim}" stroke-width="${r * 0.2}"`);
+  const seed = (x, y, r) => circle(x, y, r, 'url(#seed)', `stroke="#e01818" stroke-width="${r * 0.13}" filter="url(#small)"`);
+  const six = [[-1, -1], [-1, 1], [-1, 0], [1, -1], [1, 1], [1, 0]];
+  const places = {
+    1: [[0, 0]], 2: [[0, -1], [0, 1]], 3: [[0, -1], [0, 0], [0, 1]], 4: [[-1, -1], [-1, 1], [1, -1], [1, 1]],
+    5: [[-1, -1], [-1, 1], [1, -1], [1, 1], [0, 0]], 6: six, 9: [...six, [0, 1], [0, -1], [0, 0]],
+  };
+  const seeds = (x, y, r, n) => places[n].map(([dx, dy]) => seed(x + dx * r * 0.36, y + dy * r * 0.36, r * 0.155)).join('');
+  // more than nine: the pattern of nine with the number in a box
+  const fill = (x, y, r, n) => n <= 9 ? seeds(x, y, r, n) : seeds(x, y, r, 9)
+    + rect(x - r * 0.24, y - r * 0.2, r * 0.48, r * 0.4, '#fff', `stroke="#e01818" stroke-width="${r * 0.025}"`)
+    + `<text x="${x}" y="${y + r * 0.115}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="${r * 0.32}" fill="#e01818">${n}</text>`;
+  const x = i => 120 + i * 152;
+  const defs = '<filter id="small" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="2" dy="6" stdDeviation="4" flood-opacity=".55"/></filter>'
+    + '<radialGradient id="seed" cx=".38" cy=".34" r=".72"><stop offset="0" stop-color="#e4ffe0"/><stop offset=".55" stop-color="#98fb98"/><stop offset="1" stop-color="#4fbe57"/></radialGradient>'
+    + '<radialGradient id="pit" cx=".5" cy=".58" r=".6"><stop offset="0" stop-color="#b4623a"/><stop offset=".7" stop-color="#a0522d"/><stop offset="1" stop-color="#6e3418"/></radialGradient>'
+    + grad('wood', [[0, '#e58231'], [0.5, '#d2691e'], [1, '#a95112']]);
+  save('xawele', rect(0, 0, 1000, 1000, '#2b1a10')
+    + '<g transform="rotate(-30 500 565)">'
+    + rect(24, 395, 952, 340, 'url(#wood)', 'rx="60" stroke="#5c2a08" stroke-width="8" filter="url(#sh)"')
+    + range(6).map(i => hole(x(i), 485, 76) + hole(x(i), 645, 76, i === 4 ? '#fff' : '#000')).join('')
+    + [4, 1, 6, 2, 5, 3].map((n, i) => fill(x(i), 485, 76, n)).join('')
+    + [1, 12, 3, 4, 2, 5].map((n, i) => fill(x(i), 645, 76, n)).join('')
+    + '</g>', defs);
+}
+// Hnefatafl: the king besieged, on a 7×7 board turned by forty-five degrees, a new drawing in the colours of the original
+// pieces and squares.
+{
+  const line = (x1, y1, x2, y2, w) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#000" stroke-width="${w}"/>`;
+  const cx = 500, cy = 568, cell = 71, side = cell * 7, u = cell * Math.SQRT2 / 2;
+  const x0 = cx - side / 2, y0 = cy - side / 2;
+  const p = (i, j) => [cx + (i - j) * u, cy + (i + j) * u];
+  const stone = (x, y, r, fill) => circle(x, y, r, `url(#${fill})`, 'filter="url(#pc)"');
+  const men = (list, fill) => list.map(([i, j]) => stone(...p(i, j), 31, fill)).join('');
+  const whites = [[-1, 0], [1, 0], [0, -1], [0, 1]];
+  const blacks = [[-3, 0], [-3, -1], [-3, 1], [3, 0], [3, -1], [3, 1], [0, -3], [-1, -3], [1, -3], [0, 3], [-1, 3], [1, 3], [-2, 0], [2, 0], [0, -2], [0, 2]];
+  const king = stone(cx, cy, 44, 'white') + line(cx, cy - 46, cx, cy + 46, 9) + line(cx - 46, cy, cx + 46, cy, 9);
+  const defs = '<filter id="pc" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="4" dy="8" stdDeviation="6" flood-opacity=".55"/></filter>'
+    + '<radialGradient id="white" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f4f4f4"/><stop offset="1" stop-color="#bdbdbd"/></radialGradient>'
+    + '<radialGradient id="black" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#5a5a5a"/><stop offset=".45" stop-color="#161616"/><stop offset="1" stop-color="#000"/></radialGradient>'
+    + grad('wood', [[0, '#a86d0a'], [0.5, '#8e5900'], [1, '#714600']], 'x1="0" y1="0" x2="1" y2="1"');
+  save('hnefatafl', rect(0, 0, 1000, 1000, '#21170a')
+    + `<g transform="rotate(45 ${cx} ${cy})">` + rect(x0, y0, side, side, 'url(#wood)', 'filter="url(#sh)"')
+    + range(8).map(i => line(x0 + i * cell, y0, x0 + i * cell, y0 + side, 4) + line(x0, y0 + i * cell, x0 + side, y0 + i * cell, 4)).join('')
+    + '</g>' + men(blacks, 'black') + men(whites, 'white') + king, defs);
+}
+// Space Logic Adventure: a new drawing in the colours of the game. The astronaut runs for the ship while the tiles
+// behind them fall away.
+{
+  const poly = (points, fill) => `<polygon points="${points.map((p) => p.map((v) => v.toFixed(1)).join(',')).join(' ')}" fill="${fill}"/>`;
+  let seed = 7;
+  const random = () => ((seed = (seed * 48271) % 2147483647) / 2147483647);
+  const sky = rect(0, 0, 1000, 1000, 'url(#space)')
+    + range(30).map((i) => {
+      const o = -1000 + i * 100;
+      return `<path d="M0 ${o} L1000 ${o + 700} M0 ${o + 700} L1000 ${o}" stroke="#7da0b8" stroke-opacity=".07" stroke-width="2" fill="none"/>`;
+    }).join('')
+    + range(70).map(() => `<circle cx="${(random() * 1000).toFixed()}" cy="${(random() * 1000).toFixed()}" r="${(random() * 2.4 + 0.6).toFixed(1)}" fill="#cfe9ff" opacity="${(random() * 0.6 + 0.2).toFixed(2)}"/>`).join('');
+  // An isometric tile: (cx, cy) is the middle of its top, a half its width.
+  const tile = (cx, cy, a, opacity = 1, extra = '') => {
+    const b = a * 0.7, h = a * 0.22;
+    const top = [[cx, cy - b], [cx + a, cy], [cx, cy + b], [cx - a, cy]];
+    const inner = (k) => top.map(([x, y]) => [cx + (x - cx) * k, cy + (y - cy) * k]);
+    const lines = range(5).map((i) => {
+      const t = (i + 1) / 6;
+      return `<path d="M${(cx - a * 0.74 + a * 0.74 * t).toFixed(1)} ${(cy - b * 0.74 * t).toFixed(1)} l${(a * 0.74).toFixed(1)} ${(b * 0.74).toFixed(1)}" stroke="#eef6ff" stroke-opacity=".45" stroke-width="${(a * 0.02).toFixed(1)}"/>`;
+    }).join('');
+    return `<g opacity="${opacity}" ${extra}>`
+      + poly([top[3], top[2], [cx, cy + b + h], [cx - a, cy + h]], '#b5432a')
+      + poly([top[2], top[1], [cx + a, cy + h], [cx, cy + b + h]], '#f0683f')
+      + poly(top, '#f0683f') + poly(inner(0.9), '#f6f8fa') + poly(inner(0.74), '#8e9ca6') + lines + '</g>';
+  };
+  // A blocky astronaut in violet with the feet at (x, y).
+  const astronaut = (x, y, s) => {
+    const box = (cx, cy, w, d, h, up, front, side) => {
+      const t = d * 0.7;
+      return poly([[cx - w, cy - h], [cx - w + d, cy - h - t], [cx + w + d, cy - h - t], [cx + w, cy - h]], up)
+        + poly([[cx - w, cy - h], [cx + w, cy - h], [cx + w, cy], [cx - w, cy]], front)
+        + poly([[cx + w, cy - h], [cx + w + d, cy - h - t], [cx + w + d, cy - t], [cx + w, cy]], side);
+    };
+    return `<g transform="translate(${x} ${y}) scale(${s})">`
+      + '<ellipse cx="10" cy="0" rx="62" ry="17" fill="#000" opacity=".35"/>'
+      + box(-20, -2, 14, 18, 46, '#c955b8', '#a83f9a', '#7d2a74') + box(22, -2, 14, 18, 46, '#c955b8', '#a83f9a', '#7d2a74')
+      + box(2, -46, 40, 30, 62, '#e27ad2', '#c04fb0', '#8d3383')
+      + box(-50, -62, 9, 14, 46, '#e27ad2', '#b0479f', '#7d2a74') + box(54, -62, 9, 14, 46, '#e27ad2', '#b0479f', '#7d2a74')
+      + box(2, -110, 48, 38, 78, '#f4a5e6', '#d965c8', '#9c3c90')
+      + '<rect x="-32" y="-175" width="68" height="44" rx="10" fill="#1a3344"/><rect x="-27" y="-170" width="58" height="34" rx="8" fill="#32c8ff"/>'
+      + '<path d="M-20 -163 h20 l-16 20 h-4z" fill="#d9f6ff" opacity=".85"/>'
+      + '<rect x="-14" y="-92" width="32" height="20" rx="4" fill="#7d2a74"/><circle cx="-6" cy="-82" r="4" fill="#32c8ff"/><circle cx="8" cy="-82" r="4" fill="#ffd34d"/>'
+      + '</g>';
+  };
+  // A small white and blue ship, centred at (x, y).
+  const ship = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">`
+    + '<ellipse cx="0" cy="62" rx="130" ry="30" fill="#000" opacity=".35"/>'
+    + poly([[-150, 30], [-40, -10], [10, 30], [-70, 75]], '#3f6fb5') + poly([[40, -70], [150, -105], [110, -30], [50, -10]], '#3f6fb5')
+    + poly([[-100, 45], [60, -75], [125, -80], [120, -30], [-40, 75]], '#e9eef4')
+    + poly([[-100, 45], [-40, 75], [-40, 95], [-105, 62]], '#9aa8b8') + poly([[-40, 75], [120, -30], [120, -8], [-40, 95]], '#b9c5d3')
+    + poly([[-30, 2], [40, -50], [80, -45], [10, 14]], '#2b4f86') + poly([[-18, 0], [38, -42], [60, -40], [6, 4]], '#32c8ff')
+    + poly([[60, -75], [120, -125], [125, -80]], '#2b4f86') + poly([[-150, 30], [-70, 75], [-70, 86], [-150, 42]], '#2b4f86')
+    + '</g>';
+
+  const step = (i) => [110 + i * 98, 880 - i * 68.6];
+  // The tiles that fall, the farthest drawn last: how far down, how much is left, how it has turned.
+  const falling = [[3, 0, 0.85, 0], [2, 16, 0.62, -5], [1, 40, 0.4, 9], [0, 70, 0.22, -14]].map(([i, drop, left, turn]) => {
+    const [x, y] = step(i);
+    return tile(x, y + drop, 98, left, turn ? `transform="rotate(${turn} ${x} ${y + drop})"` : '');
+  }).join('');
+  save('space-logic-adventure', sky + falling + [7, 6, 5, 4].map((i) => tile(...step(i), 98)).join('')
+    + ship(step(7)[0] + 6, step(7)[1] - 62, 0.92) + astronaut(step(4)[0] - 8, step(4)[1] + 8, 1.28),
+  '<radialGradient id="space" cx=".5" cy=".55" r=".75"><stop offset="0" stop-color="#2c4152"/><stop offset="1" stop-color="#121a22"/></radialGradient>');
+}
+/* Senken: a block of town made up for the cover, drawn by the game's own map renderer at the pictures' full
+   size, on a slab of earth against the sky. The slab, the sky and the clouds are new. */
+{
+  const data = 'senken/public/data/';
+  const text = (p) => read(data + p).toString('latin1');
+  const server = new SenkenServer({ tilesData: text('img/tiles.data'), games: { 'growcity.game': text('games/growcity.game') }, seed: 1 });
+  server.command('login player x');
+  server.command('selectgame growcity.game');
+  const { tiles, objects } = server;
+  const pictures = await new SenkenPictures(tiles.shapes).load((file) => new Uint8Array(read(data + 'img/' + file)));
+
+  // nine squares by nine, with room around them for what rises above the ground
+  const PAD = 6, SIDE = 9 + 2 * PAD, W = SIDE * 128 + 200, H = SIDE * 64 + 900;
+  const map = new SenkenMap(tiles, objects, SIDE, SIDE, objects.emptyObj);
+  const put = (what, x, y) => map.setType(x + PAD, y + PAD, objects.byName(what), true);
+  for (let y = 0; y < 9; y++) for (let x = 0; x < 9; x++) put(x === 4 || y === 4 ? 'Road' : 'Grassland', x, y);
+  for (const [what, ...at] of [
+    ['Hospital', 0, 0], ['Police', 2, 0], ['FireStation', 0, 2], ['MiniSchool', 2, 2],
+    ['Apartment3', 5, 0], ['Apartment3', 7, 0], ['Office2', 5, 2], ['Apartment2', 6, 2], ['Apartment', 7, 2],
+    ['Office', 5, 3], ['Restaurant', 6, 3], ['Trees', 8, 2], ['Office2', 8, 3],
+    ['Park', 0, 5], ['Pool', 2, 5], ['House2', 3, 5], ['House', 3, 6], ['Rowhouse', 0, 7], ['SingleHouse', 1, 7],
+    ['Sfhouses', 2, 7], ['Trees', 3, 7], ['House', 0, 8], ['Trees', 1, 8], ['House2', 2, 8], ['SingleHouse', 3, 8],
+    ['School', 5, 5], ['House', 7, 5], ['SingleHouse', 8, 5], ['Gas', 7, 6], ['House2', 8, 6], ['Rowhouse', 5, 7],
+    ['Restaurant', 6, 7], ['Trees', 7, 7], ['House', 8, 7], ['Trees', 5, 8], ['Sfhouses', 6, 8],
+    ['SingleHouse', 7, 8], ['Trees', 8, 8],
+  ]) put(what, ...at);
+  // the squares around the block draw nothing
+  const seen = Object.create(tiles);
+  seen.picture = (obj, ...rest) => (obj === objects.emptyObj ? null : tiles.picture(obj, ...rest));
+  // drawn on black and on white, so that the difference gives what is transparent
+  const [black, white] = [0, 255].map((ground) => {
+    const screen = new SenkenScreen(map, W, H);
+    screen.zoom(1);
+    screen.moveTo(-100, -500);
+    const frame = new SenkenFrame(W, H);
+    frame.clear = () => { frame.data.fill(ground); for (let i = 3; i < frame.data.length; i += 4) frame.data[i] = 255; };
+    const line = frame.line.bind(frame);
+    // the owners' outlines are the only lines that are not level: left out
+    frame.line = (x1, y1, x2, y2, ...rest) => { if (y1 === y2) line(x1, y1, x2, y2, ...rest); };
+    senkenDraw(frame, screen, seen, pictures);
+    return frame.data;
+  });
+  const out = new Uint8ClampedArray(W * H * 4);
+  let x0 = W, y0 = H, x1 = 0, y1 = 0;
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      const i = (y * W + x) * 4, a = 255 - (white[i] - black[i]);
+      if (a <= 0) continue;
+      for (let c = 0; c < 3; c++) out[i + c] = Math.round((black[i + c] * 255) / a);
+      out[i + 3] = a;
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x + 1); y0 = Math.min(y0, y); y1 = Math.max(y1, y + 1);
+    }
+  }
+  const tw = x1 - x0, th = y1 - y0, cut = new Uint8ClampedArray(tw * th * 4);
+  for (let y = 0; y < th; y++) cut.set(out.subarray(((y0 + y) * W + x0) * 4, ((y0 + y) * W + x1) * 4), y * tw * 4);
+
+  // the ground's front corner, at (cx, front), is the lowest point of the drawing
+  const cx = 500, front = 800, wide = 990;
+  const s = wide / (9 * 128), half = wide / 2, tall = wide / 4, deep = wide * 0.055;
+  const left = [cx - half, front - tall], right = [cx + half, front - tall], back = front - 2 * tall;
+  const edge = 'stroke="#14141c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"';
+  const cloud = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})" fill="#fff" opacity=".85"><ellipse cx="0" cy="0" rx="70" ry="28"/><ellipse cx="-28" cy="-18" rx="38" ry="28"/><ellipse cx="26" cy="-24" rx="44" ry="32"/></g>`;
+
+  save('senken', rect(0, 0, 1000, 1000, 'url(#sky)')
+    + cloud(110, 330, 1) + cloud(880, 290, 0.8) + cloud(930, 820, 1.1) + cloud(70, 760, 0.7)
+    + `<ellipse cx="${cx}" cy="${front + deep + 14}" rx="${half * 0.9}" ry="${tall * 0.22}" fill="#000" opacity=".22"/>`
+    + `<path d="M${left} L${cx},${front} L${cx},${front + deep} L${left[0]},${left[1] + deep} Z" fill="#8a5a33" ${edge}/>`
+    + `<path d="M${cx},${front} L${right} L${right[0]},${right[1] + deep} L${cx},${front + deep} Z" fill="#6b4226" ${edge}/>`
+    + `<path d="M${cx},${back} L${right} L${cx},${front} L${left} Z" fill="#4fdc2f"/>`
+    + `<image href="${uri('.png', encodePng(tw, th, cut))}" x="${cx - (tw * s) / 2}" y="${front - th * s}" width="${tw * s}" height="${th * s}"/>`,
+  grad('sky', [[0, '#2d6fc4'], [1, '#a8daf5']]));
+}
+/* Grugnetto's Falling Blocks: the mascot built of blocks in a well, the right ear
+   still falling. A new drawing; the blocks of the floor are in the game's colours,
+   those of Netris's terminal. */
+{
+  const s = 43, X = (1000 - 14 * s) / 2, Y = 272, E = '#f08aa4';
+  const terminal = { 2: '#0000ee', 3: '#cd00cd', 4: '#00cdcd', 5: '#cdcd00', 6: '#00cd00', 7: '#cd0000', 1: '#e5e5e5' };
+  const colour = { P: '#f8adbf', E, S: '#ec7593', K: '#1b1b22', N: '#8c2f4b', ...terminal };
+  // A block with a light upper edge and a dark lower one.
+  const block = (x, y, fill) => rect(x + 1.5, y + 1.5, s - 3, s - 3, fill, `rx="${s * 0.14}"`)
+    + rect(x + s * 0.14, y + s * 0.1, s * 0.72, s * 0.14, '#fff', 'opacity=".35" rx="3"')
+    + rect(x + s * 0.14, y + s * 0.76, s * 0.72, s * 0.14, '#000', 'opacity=".22" rx="3"');
+  const well = [
+    '..............', '..............',
+    '.EE...........', '..EE..........', '..PPPPPPPPPP..', '.PPPPPPPPPPPP.', '.PPPPPPPPPPPP.',
+    '.PPPKPPPPKPPP.', '.PPPKPPPPKPPP.', '.PPPSSSSSSPPP.', '.PPSSNSSNSSPP.', '.PPSSNSSNSSPP.', '..PPSSSSSSPP..',
+    '555226.7333.66', '4552277.133366'];
+  let body = rect(0, 0, 1000, 1000, 'url(#night)')
+    + rect(X - 10, Y - 6, 14 * s + 20, well.length * s + 12, '#070b0a', 'rx="18" stroke="#3a5b48" stroke-width="3" filter="url(#sh)"');
+  well.forEach((row, r) => [...row].forEach((c, i) => { if (colour[c]) body += block(X + i * s, Y + r * s, colour[c]); }));
+  // The right ear: its empty place, and the piece above on its way there.
+  const ear = [[11, 0], [12, 0], [10, 1], [11, 1]];
+  body += ear.map(([i, r]) => rect(X + i * s + 4, Y + (2 + r) * s + 4, s - 8, s - 8, 'none', `stroke="${E}" stroke-width="3" stroke-dasharray="8 7" rx="5" opacity=".7"`)).join('');
+  body += ear.map(([i, r]) => block(X + i * s, Y + r * s - 2, E)).join('');
+  save('grugnettos-falling-blocks', body,
+    '<radialGradient id="night" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#24452f"/><stop offset="1" stop-color="#0b100f"/></radialGradient>');
 }
 console.log('art written');
