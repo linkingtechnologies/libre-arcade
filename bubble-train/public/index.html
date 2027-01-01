@@ -20,6 +20,13 @@
   @media(max-width:430px){.specials{grid-template-columns:1fr}}
   @media (max-height:700px){.app{gap:6px}.brand span,.foot{display:none}.frame{width:min(100%,calc((100svh - 126px)*4/3),900px)}.controls button{min-height:42px;padding:.35rem}.hud{inset:6px 6px auto}}
   @media (min-width:760px){.controls{display:none}.foot{padding-bottom:4px}}
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 700px) {
+  header { position: relative; }
+  header > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  header > .top-actions { margin-left: auto; }
+}
 </style>
 </head>
 <body>
