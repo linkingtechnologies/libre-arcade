@@ -1,0 +1,33 @@
+Toy Cars is a physics based 2-D racer.
+
+There are three modes of play.
+i) Timed Race: You just race around the track and try to get the best time you can.
+ii) Hot Potato: Inspired by an old arcade game I do not know the name of. One car has a bomb sitting on top of it. If you crash into this car the bomb jumps to your car. When the time runs out, the bomb explodes and the player carrying it explodes with it and loses the game thereby rendering the other players the winners.
+iii) Knock 'Em Out: Like in the old Micromachines game on some old game consoles. All players are on the same screen, and the screen follows the player in the lead. If you go off the screen you are knocked out. All players are restarted once there is one player left. When all players except one are knocked out the remaining player earns one point.
+
+Many vehicles per game can take part, some human controlled, some computer controlled.
+
+A separate track editor is included in the standard distribution.
+
+Support for the XBox 360 Gamepad has been implemented for the Mac OS X and Windows versions. In Mac OS X one needs to install a driver first. The driver recommended is the one available here: http://tattiebogle.net/index.php/ProjectRoot/Xbox360Controller/OsxDriver
+
+In Linux or Mac OS X one can install new tracks and cars in the ~/.toycars/ directory and the game should find them there and allow one to play them.
+
+Player 1: arrow keys
+Player 2: w,s,a,d
+Player 3: i,k,j,l
+Player 4: 8,5,4,6 (on the keypad)
+
+Press 'c' to change camera mode.
+
+If there are more than two human controlled players in the game, then auto acceleration will be enabled. In this case the use of the accelerate key will be unnecessary.
+
+Run toycars -h to see a list of available command line options.
+
+Known issues:
+* Slow downs may occur when using more than one car model in a single game. This is due to not having enough vram to hold all the sprite data.
+* Minimaps are not displayed correctly in the windows version.
+
+Created by Ruben Zilibowitz
+rzilibowitz@users.sourceforge.net
+http://sourceforge.net/projects/toycars

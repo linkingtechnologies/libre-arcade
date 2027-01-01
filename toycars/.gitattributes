@@ -1,0 +1,6 @@
+# The original and the files taken from it are compared byte for byte: no line-ending conversion.
+reference/** -text
+public/data/** -text
+test/fixtures/** -text
+public/data/data.js text eol=lf
+*.sh text eol=lf

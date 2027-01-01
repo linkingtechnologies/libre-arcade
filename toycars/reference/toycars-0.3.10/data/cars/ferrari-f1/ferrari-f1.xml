@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<car>
+    <title>Ferrari F1</title>
+    <author>Ruben Henner Zilibowitz</author>
+    <sprite framewidth="80.000000" frameheight="80.000000">ferrari-f1-sprite.png</sprite>
+    <geometry>
+        <convex>31.500000,-2.000000; 31.500000,2.000000; 0.550000,5.300000; 0.550000,-5.300000; </convex>
+        <convex>-27.000000,12.000000; -27.000000,-12.000000; 2.000000,-12.000000; 8.571400,0.000000; 2.000000,12.000000; </convex>
+        <convex>-32.500000,-6.500000; -20.000000,-6.500000; -20.000000,6.500000; -32.500000,6.500000; </convex>
+        <convex>24.000000,-10.500000; 30.000000,-10.500000; 30.000000,10.500000; 24.000000,10.500000; </convex>
+    </geometry>
+    <properties axelwidth="18.000000" frontaxel="19.000000" rearaxel="22.000000" frontwheelinset="1.500000" frontwheelradius="7.000000" rearwheelradius="8.000000" mass="500.000000" inertia="300.000000" frontwheelinertia="1.300000" rearwheelinertia="1.300000" drag="2.000000" rollingresistance="0.060000" />
+    <wheelsprite framewidth="80.000000" frameheight="80.000000" layer="above">ferrari-wheel-sprite.png</wheelsprite>
+    <front_SR_Pacejka>3.000000, 1.400000, 7.000000, -0.600000</front_SR_Pacejka>
+    <front_SA_Pacejka>3.700000, 1.350000, 17.000000, -0.400000</front_SA_Pacejka>
+    <rear_SR_Pacejka>3.000000, 1.450000, 8.000000, -0.600000</rear_SR_Pacejka>
+    <rear_SA_Pacejka>4.000000, 1.350000, 18.000000, -0.400000</rear_SA_Pacejka>
+</car>

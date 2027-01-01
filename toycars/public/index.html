@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toy Cars: a top-down racing game</title>
+<meta name="description" content="Toy Cars, Ruben Henner Zilibowitz's racing game from 2005, in the browser: timed races, hot potato and knock-out on seven tracks, against the computer or friends.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="../../index.html" data-say="arcade">Libre Arcade</a>
+  <h1>Toy Cars</h1>
+  <nav>
+    <button type="button" id="sound" aria-pressed="true">Sound: on</button>
+    <button type="button" data-choose="en" aria-label="English">EN</button>
+    <button type="button" data-choose="it" aria-label="Italiano">IT</button>
+    <button type="button" id="open-help" data-say="help">Help &amp; credits</button>
+  </nav>
+</header>
+
+<main id="stage">
+  <canvas id="screen" width="800" height="600" tabindex="0" role="img" aria-label="Toy Cars"></canvas>
+  <p id="note" role="status" data-say="loading">Loading...</p>
+  <button type="button" id="back" data-say="back" hidden>Back</button>
+  <div id="race" hidden>
+    <button type="button" id="show-pads" data-say="pads" aria-pressed="false">Pads</button>
+    <button type="button" id="camera" data-say="camera">Camera</button>
+    <button type="button" id="pause">Pause</button>
+    <button type="button" id="to-menu" data-say="menu">Menu</button>
+  </div>
+  <div id="pads" hidden>
+    <div class="pad-group steer">
+      <button type="button" data-pad="left">&#9664;</button>
+      <button type="button" data-pad="right">&#9654;</button>
+    </div>
+    <div class="pad-group drive">
+      <button type="button" data-pad="reverse">&#9660;</button>
+      <button type="button" data-pad="gas">&#9650;</button>
+    </div>
+  </div>
+  <noscript><p>Toy Cars needs JavaScript.</p></noscript>
+</main>
+
+<dialog id="help">
+  <div data-language="en">
+    <h2>How to play</h2>
+    <p>Small cars on seven tracks, seen from above. Choose <b>New Game</b>, a kind of race and a track, then add the drivers one at a time, people or computer, each with a car. <b>Done</b> starts: a timed race needs at least one driver, the other games two.</p>
+    <ul>
+      <li><b>Timed Race</b>: four laps. At the end you see your time and your best lap.</li>
+      <li><b>Hot Potato</b>: one car carries a bomb. Bump hard into another car to pass it on. When the time is up, whoever has it is out.</li>
+      <li><b>Knock 'em Out</b>: one view follows the leaders. A car that drops off the screen is out; the last one left scores a point and everybody starts again.</li>
+    </ul>
+    <h3>Controls</h3>
+    <ul>
+      <li>Menus: <b>up</b>, <b>down</b> and <b>Enter</b>, <b>Esc</b> to go back, or click or tap a box.</li>
+      <li>Driver 1: <b>arrow keys</b>. Driver 2: <b>W A S D</b>. Driver 3: <b>I J K L</b>. Driver 4: number pad <b>8 4 5 6</b>. Up accelerates, down brakes and reverses.</li>
+      <li>With three or more people the cars accelerate by themselves.</li>
+      <li><b>C</b> changes the view, <b>P</b> pauses, <b>Esc</b> goes back to the menu.</li>
+      <li>Touch or mouse: the buttons on the screen drive the first person's car. <b>Pads</b> shows or hides them.</li>
+      <li>The screen is split in two when the first two drivers are people: driver 1 on the right, driver 2 on the left.</li>
+    </ul>
+    <h3>Credits</h3>
+    <p>Toy Cars 0.3.10, copyright © 2005-2009 Ruben Henner Zilibowitz: the game, its pictures, sounds and tracks (Hairpin by Jeff Hanson). The title song is left out and the cars have new names. <a href="CREDITS.md">Full credits and licence</a>.</p>
+    <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <div data-language="it" hidden>
+    <h2>Come si gioca</h2>
+    <p>Macchinine su sette piste, viste dall'alto. Scegli <b>Nuova partita</b>, il tipo di gara e la pista, poi aggiungi i piloti uno alla volta, persone o computer, ognuno con un'auto. <b>Fatto</b> dà il via: la gara a tempo vuole almeno un pilota, gli altri giochi due.</p>
+    <ul>
+      <li><b>Gara a tempo</b>: quattro giri. Alla fine vedi il tuo tempo e il giro migliore.</li>
+      <li><b>Patata bollente</b>: un'auto porta una bomba. Urta forte un'altra auto per passargliela. Quando scade il tempo, chi ce l'ha è fuori.</li>
+      <li><b>Eliminazione</b>: una sola inquadratura segue i primi. Chi esce dallo schermo è fuori; l'ultimo rimasto fa un punto e tutti ripartono.</li>
+    </ul>
+    <h3>Comandi</h3>
+    <ul>
+      <li>Menu: <b>su</b>, <b>giù</b> e <b>Invio</b>, <b>Esc</b> per tornare indietro, oppure clicca o tocca una casella.</li>
+      <li>Pilota 1: <b>frecce</b>. Pilota 2: <b>W A S D</b>. Pilota 3: <b>I J K L</b>. Pilota 4: tastierino <b>8 4 5 6</b>. Su accelera, giù frena e va in retromarcia.</li>
+      <li>Con tre o più persone le auto accelerano da sole.</li>
+      <li><b>C</b> cambia la vista, <b>P</b> mette in pausa, <b>Esc</b> torna al menu.</li>
+      <li>Tocco o mouse: i pulsanti sullo schermo guidano l'auto della prima persona. <b>Tasti</b> li mostra o li nasconde.</li>
+      <li>Lo schermo si divide in due quando i primi due piloti sono persone: il pilota 1 a destra, il 2 a sinistra.</li>
+    </ul>
+    <h3>Crediti</h3>
+    <p>Toy Cars 0.3.10, copyright © 2005-2009 Ruben Henner Zilibowitz: il gioco, le immagini, i suoni e le piste (Hairpin di Jeff Hanson). La canzone del titolo non c'è e le auto hanno nomi nuovi. <a href="CREDITS.md">Crediti completi e licenza</a>.</p>
+    <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <button type="button" id="close-help" data-say="close">Close</button>
+</dialog>
+
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

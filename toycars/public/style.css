@@ -1,0 +1,77 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  font: 14px system-ui, sans-serif;
+}
+[hidden] { display: none !important; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; padding: 6px 10px; background: #1c1c34; }
+.top a { color: #fff; }
+.top h1 { margin: 0; font-size: 18px; }
+.top nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.top nav button { font: inherit; padding: 4px 8px; border: 1px solid #9e9efc; border-radius: 4px; background: transparent; color: #fff; cursor: pointer; }
+.top nav button[data-choose][aria-pressed='true'] { background: #9e9efc; color: #000; }
+
+#stage {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+#screen { display: block; position: absolute; outline: none; }
+#note { position: absolute; margin: 0; padding: 0 16px; text-align: center; }
+
+#back, #race button { font: inherit; padding: 6px 10px; border: 1px solid #fff8; border-radius: 6px; background: #0008; color: #fff; cursor: pointer; }
+#back { position: absolute; top: 8px; left: 8px; }
+#race { position: absolute; top: 8px; right: 8px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; max-width: 60%; }
+#show-pads[aria-pressed='true'] { background: #fff4; }
+
+.pad-group { position: absolute; bottom: calc(var(--dials, 70px) + 8px); display: flex; gap: 10px; }
+.steer { left: max(8px, env(safe-area-inset-left)); }
+.drive { right: max(8px, env(safe-area-inset-right)); }
+[data-pad] {
+  width: clamp(52px, 16vw, 76px);
+  aspect-ratio: 1;
+  font-size: 26px;
+  border: 2px solid #fff9;
+  border-radius: 50%;
+  background: #0006;
+  color: #fff;
+  touch-action: none;
+  cursor: pointer;
+}
+[data-pad].held { background: #fff8; color: #000; }
+
+dialog { max-width: min(36rem, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; border: 2px solid #9e9efc; border-radius: 6px; padding: 14px 18px; background: #fff; color: #000; }
+dialog::backdrop { background: #0009; }
+dialog h2 { margin: 0 0 8px; font-size: 18px; }
+dialog h3 { margin: 12px 0 4px; font-size: 15px; }
+dialog ul { padding-left: 20px; }
+dialog button { font: inherit; padding: 6px 16px; cursor: pointer; }
+
+/* The name sits in the middle of the page. Narrower windows have no room for that. */
+@media (min-width: 680px) {
+  .top { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  .top > a { justify-self: start; }
+  .top > nav { justify-self: end; }
+}
+
+@media (max-width: 480px) {
+  .top { padding: 4px 8px; }
+  .top nav { width: 100%; justify-content: flex-end; }
+}

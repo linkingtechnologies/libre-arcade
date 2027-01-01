@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<car>
+   <title>Concept Sedan</title>
+   <author>Ruben Henner Zilibowitz</author>
+   <sprite framewidth="80" frameheight="80">concept_sedan.png</sprite>
+   <geometry>
+      <convex>-35,-10; -28,-14; 31,-14; 34,-7; 34,7; 31,14; -28,14; -35,10</convex>
+   </geometry>
+   <properties axelwidth="32" frontaxel="25" rearaxel="23" frontwheelinset="4.75" frontwheelradius="7" rearwheelradius="8" mass="580" inertia="400" frontwheelinertia="1.3" rearwheelinertia="1.3" drag="4" rollingresistance="0.06" />
+   <wheelsprite framewidth="80" frameheight="80" layer="below">concept_sedan_wheel.png</wheelsprite>
+   <front_SR_Pacejka>3.0, 1.4, 7.0, -0.6</front_SR_Pacejka>
+   <front_SA_Pacejka>3.0, 1.35, 13.5, -0.4</front_SA_Pacejka>
+   <rear_SR_Pacejka>3.0, 1.4, 7.0, -0.6</rear_SR_Pacejka>
+   <rear_SA_Pacejka>3.0, 1.35, 13.5, -0.4</rear_SA_Pacejka>
+</car>

@@ -1,0 +1,12 @@
+This is the toplevel directory for all the toycars programs including the game itself. See the
+readme files associated with each subdirectory for more information.
+
+There are three binaries that this package installs when you run "make install". They are:
+
+toycars
+toycars_track_editor
+toycars_vehicle_editor
+
+Enjoy,
+
+Ruben Henner Zilibowitz

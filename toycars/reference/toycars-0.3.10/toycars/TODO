@@ -1,0 +1,34 @@
+Things to do...
+
+- Nicer interface (use FLTK).
+- Network play. Probably will need to play without car/car collisions in network play.
+- More tracks
+- More cars
+- More tilesets and graphical features
+- Maintain highscores
+- Handbrake
+- Adjust Pacejka Curves for all cars
+- Preferences option to set volume for music and sound
+- Maybe change to using a new sprites library or something like that?
+- Figure out a way to draw nicer anti-aliased text in OpenGL
+- More music tracks and better quality than current highly compressed ogg file. Maybe should distribute music separately?
+- Consider a different graphics engine that doesn't involve using sprites for the cars (i.e. use 3d models instead).
+- Work on improving the Hot Potato Mode AI
+- Powerups and projectiles
+- Support for steering and pedals controller hardware (need to get some to test with).
+- Add keys to control car brakes
+- Option to control with the mouse
+- Change to more versatile GUI especially for the preferences so users can set controls and such things more easily.
+- XBox 360 Controller on Linux compatibility.
+- Checkpoints (so one can have a figure 8 map for example).
+- Bridges.
+- More arcade elements?
+- RK4 and other integration schemes?
+- Collision detection optimisation to permit very large numbers of players in the game.
+- Implement proper weight transfer using simulation of suspension
+- Have skid marks
+- Have nicer tile transitions (use an alpha mask?) or alternatively compute a track edge
+- Have more wall tiles (Hugh's request). Eg triangular tiles.
+- Fix the car getting stuck on the grass against the wall bug (for ais and humans)
+- Make driving on grass physics better somehow (less slippery)
+- Get motion blur to work. This should help remove the seams in the roto-zoomed tiles by blurring them.
