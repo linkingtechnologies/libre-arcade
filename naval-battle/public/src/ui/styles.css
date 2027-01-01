@@ -92,3 +92,10 @@ button:focus-visible,.cell:focus-visible{outline:3px solid var(--accent-2);outli
   .turn{font-size:.86rem}
   .battle-footer{padding:5px 7px}
 }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 900px) {
+  .app-header { position: relative; }
+  .app-header > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .header-actions { margin-left: auto; }
+}
