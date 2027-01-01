@@ -59,7 +59,7 @@ behind these rules, not just the rules themselves, and
    (frozen, untouched upstream snapshot), `specs/port-map.md`
    (function-by-function mapping), `PROVENANCE.md`, `THIRD_PARTY_NOTICES.md`,
    `SOFTWARE_ARCHAEOLOGY.md` (this game's own recovery story, linking back
-   to the root one). See `klondike/`, `briscola/`, `netris/`.
+   to the root one). See `klondike/`, `briscola/`, `grugnettos-falling-blocks/`.
 2. **Restored**: the original JS/HTML/CSS itself, vendored and cleaned for
    safe embedding (telemetry/ads stripped, vulnerable deps bumped) but
    otherwise untouched. No `reference/` — `public/` already *is* the
@@ -127,7 +127,7 @@ like a port.
   through 2025).
 - Never use a trademarked game's name ("Tetris", etc.) as a folder name, a
   page title, or any of our own branding — only as attribution when it's
-  literally the historical project's own name (`netris/`, because Netris is
+  literally the historical project's own name (Netris, because that is
   what its author called it). See `SOFTWARE_ARCHAEOLOGY.md` for why this
   matters beyond just trademark risk.
 
@@ -218,6 +218,28 @@ maintainer asks.
   switch. Game names are not translated.
 - It plays with keyboard, mouse and touch. If one of these is missing, the
   game's `README.md` says so.
+
+Header, help dialog and tab title are the same from game to game
+(`xawele/public/index.html` is a model):
+
+- Header, in this order: the "Libre Arcade" link on the left, the game's name as
+  `<h1>`, then the buttons: EN and IT as two buttons, the current one marked
+  (`aria-pressed`), then "Help & credits" ("Aiuto e crediti"). A game may add
+  buttons of its own, such as sound. On a phone the header wraps and the name
+  stays visible.
+- The name sits in the middle of the page, not in the space left between the
+  link and the buttons (`grugnettos-falling-blocks/public/style.css`: a grid of `1fr auto 1fr`).
+  Where the buttons leave no room for that, the header may keep the name to one
+  side. Measure it at desktop and phone widths, and check that nothing overlaps.
+- Help dialog: "How to play" ("Come si gioca") as `h2`, then "Controls"
+  ("Comandi") and "Credits" ("Crediti") as `h3`. The credits link to the full
+  text in `CREDITS.md` ("Full credits and licence", "Crediti completi e
+  licenza") and end with the credit line. The button is "Close" ("Chiudi"), and
+  the dialog opens scrolled to the top.
+- Tab title: the name, then what kind of game it is, as in "Xawele: an awele
+  (mancala) game".
+- `scripts/serve.mjs` serves `.md` as `text/plain`, so the credits link does not
+  download the file in a preview.
 
 ## Project language
 
