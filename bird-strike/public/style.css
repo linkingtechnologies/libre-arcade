@@ -148,3 +148,11 @@ kbd {
 }
 
 a { color: #8fd8ff; }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 660px) {
+  header { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
+  header > a { grid-column: 1; justify-self: start; }
+  header > h1 { grid-column: 2; }
+  header > .tools { grid-column: 3; justify-self: end; }
+}
