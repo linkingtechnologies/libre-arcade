@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SourGumdropK: a Kakuro puzzle game</title>
+<meta name="description" content="SourGumdropK, the Kakuro game by Rod Gerstad, in the browser: 200 puzzles, candidates, step by step hints, your own puzzles.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="../../index.html" data-say="arcade">Libre Arcade</a>
+  <h1>SourGumdropK</h1>
+  <nav>
+    <button type="button" data-choose="en" aria-label="English">EN</button>
+    <button type="button" data-choose="it" aria-label="Italiano">IT</button>
+    <button type="button" id="open-help" data-say="help">Help &amp; credits</button>
+  </nav>
+</header>
+
+<main id="stage">
+  <section id="window">
+    <header class="title-bar"><img src="icon.png" alt="" width="16" height="16"><span id="window-title">SourGumdropK</span></header>
+    <div id="window-contents"></div>
+  </section>
+  <noscript><p>SourGumdropK needs JavaScript.</p></noscript>
+</main>
+
+<div id="layers"></div>
+<input type="file" id="file" accept=".xml,.txt,text/xml,text/plain" hidden>
+
+<dialog id="help">
+  <div data-language="en">
+    <h2>How to play Kakuro</h2>
+    <p>Write the digits 1 to 9 in the white cells so that every strip, across and down, adds up to the number at its start. A digit appears only once in a strip.</p>
+    <p>At the start every cell shows all nine <em>candidates</em>. Remove the impossible ones until you know the digit.</p>
+    <h3>Mouse</h3>
+    <ul>
+      <li>Left button on a small digit: remove that candidate. Right button: set it as the answer. Middle button: colour it.</li>
+      <li><b>R</b> resets the cell, even when you cannot see it.</li>
+      <li>Click a sum to see its possible combinations; right button on the middle of a cell to see its solution.</li>
+      <li><b>&lt;</b> undoes, <b>&lt;&lt;</b> undoes until there is no contradiction, <b>?</b> looks for a hint. The other buttons look for one with a single method: when a button turns red, left button applies the hint, right button drops it. Middle button (or Alt and click) explains the method.</li>
+    </ul>
+    <h3>Touch</h3>
+    <ul>
+      <li>Tap a cell to get large digit buttons.</li>
+      <li>Press and hold for the right button. On a method button with no hint, press and hold explains the method.</li>
+    </ul>
+    <h3>Keyboard</h3>
+    <ul>
+      <li>Arrows choose a cell. <b>1</b>–<b>9</b> remove a candidate; with <b>Shift</b> they set the answer.</li>
+      <li><b>R</b> resets the cell, <b>U</b> or <b>Backspace</b> undoes, <b>H</b> or <b>?</b> looks for a hint.</li>
+    </ul>
+    <h3>Credits</h3>
+    <p>SourGumdropK 2.10, copyright © 2008–2011 Rod Gerstad. Free software under the GNU General Public License, version 2 or later. There is no warranty. <a href="CREDITS.md">Full credits</a>.</p>
+    <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <div data-language="it" hidden>
+    <h2>Come si gioca a Kakuro</h2>
+    <p>Scrivi le cifre da 1 a 9 nelle caselle bianche in modo che ogni striscia, orizzontale e verticale, dia la somma scritta al suo inizio. In una striscia ogni cifra compare una volta sola.</p>
+    <p>All'inizio ogni casella mostra tutti i nove <em>candidati</em>. Togli quelli impossibili finché conosci la cifra.</p>
+    <h3>Mouse</h3>
+    <ul>
+      <li>Tasto sinistro su una cifra piccola: togli quel candidato. Tasto destro: sceglila come risposta. Tasto centrale: colorala.</li>
+      <li><b>R</b> ripristina la casella, anche quando non si vede.</li>
+      <li>Clic su una somma per vedere le combinazioni possibili; tasto destro al centro di una casella per vederne la soluzione.</li>
+      <li><b>&lt;</b> annulla, <b>&lt;&lt;</b> annulla finché non ci sono contraddizioni, <b>?</b> cerca un suggerimento. Gli altri pulsanti lo cercano con un solo metodo: quando un pulsante diventa rosso, il tasto sinistro applica il suggerimento e il destro lo scarta. Il tasto centrale (o Alt e clic) spiega il metodo.</li>
+    </ul>
+    <h3>Tocco</h3>
+    <ul>
+      <li>Tocca una casella per avere i pulsanti grandi con le cifre.</li>
+      <li>Tieni premuto per il tasto destro. Su un pulsante di un metodo senza suggerimento, tenendo premuto ne leggi la spiegazione.</li>
+    </ul>
+    <h3>Tastiera</h3>
+    <ul>
+      <li>Le frecce scelgono la casella. <b>1</b>–<b>9</b> tolgono un candidato; con <b>Maiusc</b> scelgono la risposta.</li>
+      <li><b>R</b> ripristina la casella, <b>U</b> o <b>Backspace</b> annulla, <b>H</b> o <b>?</b> cerca un suggerimento.</li>
+    </ul>
+    <h3>Crediti</h3>
+    <p>SourGumdropK 2.10, copyright © 2008–2011 Rod Gerstad. Software libero secondo la GNU General Public License, versione 2 o successive. Senza alcuna garanzia. <a href="CREDITS.md">Crediti completi</a>.</p>
+    <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <button type="button" id="close-help" data-say="close">Close</button>
+</dialog>
+
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

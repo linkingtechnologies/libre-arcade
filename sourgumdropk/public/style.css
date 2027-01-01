@@ -1,0 +1,99 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #2f5d62;
+  color: #fff;
+  font: 14px system-ui, sans-serif;
+}
+[hidden] { display: none !important; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; padding: 6px 10px; }
+.top a { color: #fff; }
+.top h1 { margin: 0; font-size: 18px; }
+.top nav { display: flex; gap: 4px; }
+.top nav button { font: inherit; padding: 4px 8px; border: 1px solid #9cc; border-radius: 4px; background: transparent; color: #fff; cursor: pointer; }
+.top nav button[aria-pressed='true'] { background: #9cc; color: #000; }
+
+#stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+/* On a phone held upright the board sits high, above the digit buttons. */
+@media (orientation: portrait) and (max-width: 600px) {
+  #stage { align-items: flex-start; }
+}
+
+/* ------------------------------------------------------------ the original's windows */
+#window, .panel { width: max-content; background: #f0f0f0; color: #000; box-shadow: 0 4px 18px #0006; }
+.title-bar, .panel > header { display: flex; align-items: center; gap: 6px; padding: 3px 6px; background: #fff; border-bottom: 1px solid #ccc; font: 12px 'Segoe UI', system-ui, sans-serif; }
+.window-body.grid, .tk.grid { display: grid; grid-auto-columns: max-content; grid-auto-rows: max-content; justify-content: start; align-content: start; } /* Tk's grid keeps to the top left */
+.window-body.pack-column, .tk.pack-column { display: flex; flex-direction: column; align-items: center; }
+.window-body.pack-row, .tk.pack-row { display: flex; flex-direction: row; align-items: center; }
+
+.tk { position: relative; margin: 0; padding: 0; line-height: 1.15; white-space: pre; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; }
+.tk.fixed { overflow: hidden; }
+button.tk, div.tk-label { display: flex; border-radius: 0; cursor: default; }
+button.tk { cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: manipulation; }
+button.tk.is-disabled { cursor: default; }
+button.tk:not(.is-disabled):hover { background-color: var(--active) !important; }
+/* Sizes of Windows' Tk. */
+.cell button.tk { line-height: 11px; }
+.cell button.tk-checkbutton { width: 9px; height: 14px; padding: 0 !important; border: 0 !important; justify-content: center; align-items: center; }
+.cell button.tk-menubutton { min-width: 8px; padding: 0 !important; }
+.cell.fixed > button.tk-menubutton[style*='flex-end'] { min-width: 15px; }
+.cell button.tk-menubutton.big { height: 16px; line-height: 16px; }
+button.tk.toolbar-button { min-width: 16px !important; height: 19px; line-height: 15px; }
+.tk.grid.toolbar-wrapped { grid-template-columns: repeat(10, 42px); }
+.toolbar-wrapped > button.tk.toolbar-button { grid-area: auto !important; justify-self: stretch !important; height: 34px; justify-content: center; }
+button.tk.menubar { padding: 4px 6px !important; }
+.cell.is-selected { outline: 2px solid #00f; outline-offset: -2px; }
+.tk-text { resize: none; font: 13px 'Courier New', Courier, monospace; white-space: pre; max-width: calc(100vw - 40px); }
+.tk-listbox { list-style: none; overflow: hidden auto; cursor: pointer; font-family: 'Courier New', Courier, monospace; }
+.tk-listbox li { padding: 0 2px; white-space: pre; }
+.tk-listbox li.selected { background: #0078d7; color: #fff; }
+
+.menu { position: fixed; z-index: 40; margin: 0; padding: 2px; list-style: none; max-height: calc(100dvh - 8px); overflow-y: auto; background: #f0f0f0; color: #000; border: 1px solid #999; box-shadow: 2px 3px 8px #0005; }
+.menu .menu { position: static; max-height: none; margin-left: 12px; box-shadow: none; }
+.menu button { display: block; width: 100%; padding: 3px 18px 3px 8px; border: 0; background: transparent; text-align: left; white-space: pre; color: inherit; cursor: pointer; }
+.menu button:hover:not(:disabled) { background: #cce4ff; }
+.menu button:disabled { color: #999; cursor: default; }
+.menu button.cascade::after { content: ' ▸'; }
+
+/* ------------------------------------------------------------ extra windows, messages */
+#layers .overlay { position: fixed; inset: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; align-content: center; gap: 8px; background: #0007; }
+/* The digit buttons leave the board in sight and within reach: another cell can be tapped at once. */
+#layers .overlay.low { align-content: flex-end; padding-bottom: 6px; background: none; pointer-events: none; }
+.overlay.low .panel { pointer-events: auto; }
+.panel > header { justify-content: space-between; gap: 16px; }
+.panel > header button { border: 0; background: none; font-size: 18px; line-height: 1; cursor: pointer; }
+.panel-body { display: flex; flex-direction: column; align-items: center; padding: 4px; }
+.panel.message { max-width: min(460px, calc(100vw - 16px)); width: auto; }
+.panel.message .panel-body { padding: 12px 16px; font: 13px/1.4 'Segoe UI', system-ui, sans-serif; }
+.panel.message p { margin: 0 0 12px; white-space: pre-line; max-height: 70vh; overflow-y: auto; }
+.panel.message button, .picker button, #close-help { font: inherit; padding: 6px 14px; border: 1px solid #888; border-radius: 4px; background: #e4e4e4; color: #000; cursor: pointer; }
+
+.picker .panel-body { gap: 6px; padding: 6px; }
+.picker .modes { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; max-width: 340px; }
+.picker button[aria-pressed='true'] { background: #99cccc; border-color: #366; }
+.picker .digits { display: grid; grid-template-columns: repeat(5, 60px); gap: 4px; }
+.picker .digits button { height: 44px; padding: 0; background: #fff; font: 700 20px 'Courier New', Courier, monospace; }
+.picker .digits button.is-removed { color: #bbb; background: #eee; }
+.picker .digits button.is-answer { background: #99cccc; }
+
+dialog { max-width: min(560px, calc(100vw - 16px)); max-height: calc(100dvh - 16px); overflow-y: auto; border: 0; border-radius: 8px; color: #000; line-height: 1.45; }
+dialog::backdrop { background: #0008; }
+dialog h2 { margin-top: 0; font-size: 18px; }
+dialog h3 { font-size: 15px; margin-bottom: 4px; }
+
+/* A phone on its side: the digit buttons go beside the board. */
+@media (orientation: landscape) and (max-height: 500px) {
+  #layers .overlay.low { align-content: center; justify-content: flex-end; padding: 0 6px 0 0; }
+  .picker .digits { grid-template-columns: repeat(3, 56px); }
+  .picker .digits button { height: 38px; }
+  .picker .modes { flex-direction: column; }
+  .picker .panel-body button { padding-block: 4px; }
+}

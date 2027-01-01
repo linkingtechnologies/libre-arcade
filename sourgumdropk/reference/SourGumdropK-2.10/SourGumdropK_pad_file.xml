@@ -1,0 +1,97 @@
+<?xml version="1.0" ?>
+<XML_DIZ_INFO>
+	<MASTER_PAD_VERSION_INFO>
+		<MASTER_PAD_VERSION>3.01</MASTER_PAD_VERSION>
+		<MASTER_PAD_EDITOR>PADGen 3.0.1.37 http://www.padgen.org</MASTER_PAD_EDITOR>
+		<MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set that is used by shareware authors to disseminate information to anyone interested in their software products. To find out more go to http://www.asp-shareware.org/pad</MASTER_PAD_INFO>
+	</MASTER_PAD_VERSION_INFO>
+	<Company_Info>
+		<Company_Name>Rod Gerstad</Company_Name>
+		<Address_1>None</Address_1>
+		<Address_2>None</Address_2>
+		<City_Town>None</City_Town>
+		<State_Province>None</State_Province>
+		<Zip_Postal_Code />
+		<Country>UK</Country>
+		<Company_WebSite_URL>http://sourgumdrop.org.uk</Company_WebSite_URL>
+		<Contact_Info>
+			<Author_First_Name>Rod</Author_First_Name>
+			<Author_Last_Name>Gerstad</Author_Last_Name>
+			<Author_Email>rodg@sourgumdrop.org.uk</Author_Email>
+			<Contact_First_Name>Rod</Contact_First_Name>
+			<Contact_Last_Name>Gerstad</Contact_Last_Name>
+			<Contact_Email>rodg@sourgumdrop.org.uk</Contact_Email>
+		</Contact_Info>
+		<Support_Info>
+			<Sales_Email>rodg@sourgumdrop.org.uk</Sales_Email>
+			<Support_Email>rodg@sourgumdrop.org.uk</Support_Email>
+			<General_Email>rodg@sourgumdrop.org.uk</General_Email>
+			<Sales_Phone />
+			<Support_Phone />
+			<General_Phone />
+			<Fax_Phone />
+		</Support_Info>
+	</Company_Info>
+	<Program_Info>
+		<Program_Name>SourGumdropK</Program_Name>
+		<Program_Version>2.10</Program_Version>
+		<Program_Release_Month>05</Program_Release_Month>
+		<Program_Release_Day>19</Program_Release_Day>
+		<Program_Release_Year>2011</Program_Release_Year>
+		<Program_Cost_Dollars>0</Program_Cost_Dollars>
+		<Program_Cost_Other_Code />
+		<Program_Cost_Other />
+		<Program_Type>Freeware</Program_Type>
+		<Program_Release_Status>Minor Update</Program_Release_Status>
+		<Program_Install_Support>No Install Support</Program_Install_Support>
+		<Program_OS_Support>WinXP,Windows Vista Starter,Windows Vista Home Basic,Windows Vista Home Premium,Windows Vista Home Basic x64,Windows Vista Home Premium x64, Windows 7,Unix,Linux,Linux Console,Linux Gnome,Linux GPL,Linux Open Source, Mac OS X</Program_OS_Support>
+		<Program_Language>English</Program_Language>
+		<Program_Change_Info>Added features to enable editing of incorrectly specified puzzles.</Program_Change_Info>
+		<Program_Specific_Category>Games</Program_Specific_Category>
+		<Program_Category_Class>Games &amp; Entertainment::Puzzle &amp; Word Games</Program_Category_Class>
+		<Program_System_Requirements>Python and Python-tk</Program_System_Requirements>
+		<File_Info>
+			<File_Size_Bytes>704633</File_Size_Bytes>
+			<File_Size_K>70</File_Size_K>
+			<File_Size_MB>0.07</File_Size_MB>
+		</File_Info>
+		<Expire_Info>
+			<Has_Expire_Info>N</Has_Expire_Info>
+			<Expire_Count />
+			<Expire_Based_On>Days</Expire_Based_On>
+			<Expire_Other_Info />
+			<Expire_Month />
+			<Expire_Day />
+			<Expire_Year />
+		</Expire_Info>
+	</Program_Info>
+	<Program_Descriptions>
+		<English>
+			<Keywords>cross sum, kakuro program, kakuro source code, kakuro puzzle, kakuro method, kakuro hint, kakuro format, kakuro download, kakuro free download, kakuro python, kakuro source code, kakuro linux, kakuro difficulty rating</Keywords>
+			<Char_Desc_45>A fun Kakuro game with hints</Char_Desc_45>
+			<Char_Desc_80>A fun Kakuro game with hints</Char_Desc_80>
+			<Char_Desc_250>Play Kakuro with SourGumdropK and discover new methods. Pop-up the possible combinations for any row or column. Hints for fifteen solving methods. Error checking. Undo mechanism. Built-in puzzles. Puzzle input and saving methods. Difficulty ratings.</Char_Desc_250>
+			<Char_Desc_450>Play Kakuro with SourGumdropK and discover new methods. An interface that lets you concentrate on solving the puzzle. A mouse click will pop-up the possible combinations for any row or column. Hints for fifteen solving methods. Error checking. Undo mechanism. Built-in puzzles. Puzzle input and saving methods. Difficulty ratings. Cell and candidate colouring for pattern discovery. Source code included.</Char_Desc_450>
+			<Char_Desc_2000>Play Kakuro with SourGumdropK and discover new methods. Finish that puzzle that's got you stumped - just enter the clues and use SourGumdropK to guide you past the problem. * An easily-used puzzle solving interface, * Continuously updated combination lists for all clues, * Hints for fifteen solving methods, * Error checking, * Undo mechanism, * Built-in puzzles, * Puzzle input methods, * Puzzle saving and reloading methods, * Difficulty ratings. Powerful but simple user interface: The user inteface minimises the effort required to work on puzzles and lets you concentrate on finding the solution. For example, at any time a single mouse click will pop-up the possible combinations for any row or column. And they are always up to date, so you don't have to remember them or use tables. You can colour cells and candidates to help identify patterns. Inconsistent or incorrect answers can be shown as you set them and all moves can be undone.  The solution for a single cell or the whole puzzle can be shown at any stage.  You can select the hint which is easiest to understand or the one which removes the most candidates. Hint algorithms: Simple Filter, Impossible Combinations, Unique intersections, Candidate Bounds, Unique candidates, Possible Permutations, Isolated Necks, Hidden Singles, Hidden Pairs, Hidden Triples, Naked Pairs, Naked Triples, Naked Quads, Xwing. Internal and external puzzles: SourGumdropK's built-in puzzles are given a difficulty rating depending on the algorithms required in their solution and puzzles can be selected based on their difficulty. Puzzles can be read from files or entered via a built-in editor. SourGumdropK can solve all puzzles. Entered puzzles are checked for internal consistency and for having a single solution. The appearance of the program can be set using a configuration option. The Python source code is included. </Char_Desc_2000>
+		</English>
+	</Program_Descriptions>
+	<Web_Info>
+		<Application_URLs>
+			<Application_Info_URL>http://sourgumdrop.org.uk/k_index.html</Application_Info_URL>
+			<Application_Order_URL>http://sourgumdrop.org.uk/all_downloads.html</Application_Order_URL>
+			<Application_Screenshot_URL>http://sourgumdrop.org.uk/images/kakuro_v2.png</Application_Screenshot_URL>
+			<Application_Icon_URL>http://sourgumdrop.org.uk/pad/SourGumdropK_icon.png</Application_Icon_URL>
+			<Application_XML_File_URL>http://sourgumdrop.org.uk/pad/SourGumdropK_pad_file.xml</Application_XML_File_URL>
+		</Application_URLs>
+		<Download_URLs>
+			<Primary_Download_URL>http://sourgumdrop.org.uk/pad/SourGumdropK.zip</Primary_Download_URL>
+			<Secondary_Download_URL />
+			<Additional_Download_URL_1 />
+			<Additional_Download_URL_2 />
+		</Download_URLs>
+	</Web_Info>
+	<Permissions>
+		<Distribution_Permissions>GPL see http://www.gnu.org/copyleft/gpl.html</Distribution_Permissions>
+		<EULA>GPL see http://www.gnu.org/copyleft/gpl.html</EULA>
+	</Permissions>
+</XML_DIZ_INFO>
