@@ -17,3 +17,10 @@ dialog::backdrop { background: #000a; }
 .dialog-inner h2, .dialog-inner p { margin: 0; }
 .dialog-inner a { color: #9ecbff; }
 @media (pointer:fine) { .tap { opacity: .82; } }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 480px) {
+  .toolbar { position: relative; }
+  .toolbar > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .toolbar > .actions { margin-left: auto; }
+}
