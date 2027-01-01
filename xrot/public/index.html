@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XRot</title>
+<meta name="description" content="XRot: You don’t move the ball: you turn the whole maze until it falls into the red zone. Masao Shiraishi’s Unix game, ported from its C code with its seven courses.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="../../index.html">Libre Arcade</a>
+  <h1>XRot</h1>
+  <div class="tools">
+    <button type="button" id="records" data-text="records"></button>
+    <button type="button" id="help" data-text="help"></button>
+    <button type="button" id="language" data-text="language"></button>
+  </div>
+</header>
+<main>
+  <canvas id="screen" width="300" height="225" role="img" data-label="screen"></canvas>
+  <div class="pad" id="pad-left">
+    <button type="button" class="turn" data-key="left" data-label="left">⟲</button>
+    <button type="button" data-key="up" data-text="jump"></button>
+    <button type="button" data-key="down" data-text="soft"></button>
+    <button type="button" class="wide" data-key="escape" data-text="title"></button>
+  </div>
+  <div class="pad" id="pad-right">
+    <button type="button" class="turn" data-key="right" data-label="right">⟳</button>
+    <button type="button" class="wide" data-key="space" data-text="speed"></button>
+    <button type="button" class="wide" data-key="enter" data-text="restart"></button>
+  </div>
+</main>
+
+<dialog id="records-dialog">
+  <form method="dialog"><button class="close" data-text="close"></button></form>
+  <h2 data-text="records"></h2>
+  <p><label><span data-text="yourName"></span> <input id="name" maxlength="10" size="12" autocomplete="off" spellcheck="false"></label></p>
+  <div id="times"></div>
+</dialog>
+
+<dialog id="help-dialog">
+  <form method="dialog"><button class="close" data-text="close"></button></form>
+  <div data-lang="en">
+    <h2>How to play</h2>
+    <p>The ball always falls towards the bottom of the window. You do not move it: you <b>turn the whole maze</b>
+      around it, so that it rolls where you want. Bring it to the <b>red zone</b>.</p>
+
+    <h2>Controls</h2>
+    <ul>
+      <li><kbd>←</kbd> <kbd>→</kbd> or ⟲ ⟳: turn anticlockwise or clockwise.</li>
+      <li><kbd>Space</kbd> or <b>Speed</b>: more acceleration and a higher top speed, but also harder bounces.</li>
+      <li><kbd>↑</kbd> or <b>Jump</b>: when the ball is slow, a jump.</li>
+      <li><kbd>↓</kbd> or <b>Soften</b>: pressed just as the ball hits a wall, it bounces less. Useful in narrow
+        passages.</li>
+      <li><kbd>Enter</kbd> or <b>Restart</b>: start the course again.</li>
+      <li><kbd>Esc</kbd> or <b>Title</b>: back to the title.</li>
+    </ul>
+
+    <h2>Courses</h2>
+    <p>At the title press <kbd>Space</kbd>, or tap the window. Then pick a course with <kbd>1</kbd>–<kbd>7</kbd>, or
+      with the arrows and <kbd>Space</kbd>, or tap its name. The higher the number, the harder the course. Course 7 is
+      a new maze every time, and its goal is down and to the right of where you start.</p>
+    <p>Now and then the ball catches on a wall: jump, or turn the maze, to free it.</p>
+
+    <h2>Best times</h2>
+    <p>Each course keeps its three best times, on this device. Set your name under <b>Best times</b>.</p>
+
+    <h2>Credits</h2>
+    <p>XRot is by Masao Shiraishi (msiro), 1997–1998, a free game for Unix; this is version 2.0.0. The four
+      backgrounds are new, in place of the original photographs: Mars by NASA/JPL, the Grand Canyon by Bernard
+      Spragg, the redwoods by the US National Park Service, and a dyed cloth drawn for this port.
+      <a href="CREDITS.md" target="_blank">Credits and licences</a>.</p>
+    <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank"
+      rel="noopener">Libre Arcade</a>.</p>
+  </div>
+  <div data-lang="it" lang="it" hidden>
+    <h2>Come si gioca</h2>
+    <p>La palla cade sempre verso il fondo della finestra. Non la muovi tu: <b>ruoti tutto il labirinto</b>
+      intorno a lei, per farla rotolare dove vuoi. Portala nella <b>zona rossa</b>.</p>
+
+    <h2>Comandi</h2>
+    <ul>
+      <li><kbd>←</kbd> <kbd>→</kbd> oppure ⟲ ⟳: ruota in senso antiorario o orario.</li>
+      <li><kbd>Spazio</kbd> o <b>Accelera</b>: più accelerazione e velocità massima più alta, ma anche rimbalzi più
+        forti.</li>
+      <li><kbd>↑</kbd> o <b>Salta</b>: quando la palla è lenta, un salto.</li>
+      <li><kbd>↓</kbd> o <b>Smorza</b>: premuto nell’istante in cui la palla tocca un muro, la fa rimbalzare meno.
+        Utile nei passaggi stretti.</li>
+      <li><kbd>Invio</kbd> o <b>Ricomincia</b>: ricomincia il percorso.</li>
+      <li><kbd>Esc</kbd> o <b>Titolo</b>: torna al titolo.</li>
+    </ul>
+
+    <h2>Percorsi</h2>
+    <p>Al titolo premi <kbd>Spazio</kbd>, o tocca la finestra. Poi scegli un percorso con <kbd>1</kbd>–<kbd>7</kbd>,
+      oppure con le frecce e <kbd>Spazio</kbd>, o toccandone il nome. Più alto è il numero, più è difficile. Il
+      percorso 7 è un labirinto nuovo ogni volta, e la sua meta è in basso a destra rispetto alla partenza.</p>
+    <p>Ogni tanto la palla resta impigliata in un muro: salta, o ruota il labirinto, per liberarla.</p>
+
+    <h2>Classifica</h2>
+    <p>Ogni percorso conserva i tre tempi migliori, su questo dispositivo. Il tuo nome si imposta in
+      <b>Classifica</b>.</p>
+
+    <h2>Crediti</h2>
+    <p>XRot è di Masao Shiraishi (msiro), 1997–1998, un gioco libero per Unix; questa è la versione 2.0.0. I quattro
+      sfondi sono nuovi, al posto delle fotografie originali: Marte di NASA/JPL, il Grand Canyon di Bernard Spragg,
+      le sequoie del National Park Service statunitense e una stoffa tinta disegnata per questa versione.
+      <a href="CREDITS.md" target="_blank">Crediti e licenze</a>.</p>
+    <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank"
+      rel="noopener">Libre Arcade</a>.</p>
+  </div>
+</dialog>
+<script type="module" src="src/main.js"></script>
+<script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

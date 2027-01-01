@@ -1,0 +1,23 @@
+The terms of XRot, from the README of the original (Masao Shiraishi, msiro)
+==========================================================================
+
+The original text, in Japanese (section "著作権など" of README-XRot.txt):
+
+  このソフトウェアはフリーソフトです。改変、再配布は自由です。
+  改変しての再配布も認めていますが、このREADMEと改変箇所を記したファイル
+  を添付してください。
+
+  このソフトウェアは無保証です。このソフトウェアによって生じたいかなる、
+  トラブル、損害等に対して作者は一切責任を負いません。必ずご自身の判断、
+  責任のもとにおいてご使用ください。
+
+In English (our translation, for information; the Japanese text is the one
+that counts):
+
+  This software is free. It may be modified and redistributed freely.
+  Modified versions may also be redistributed, but please attach this README
+  and a file that records the places changed.
+
+  This software comes with no warranty. The author accepts no responsibility
+  for any trouble or damage caused by it. Use it on your own judgement and at
+  your own risk.

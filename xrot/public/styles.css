@@ -1,0 +1,106 @@
+/* SPDX-FileCopyrightText: 2026 Libre Arcade contributors
+   SPDX-License-Identifier: GPL-3.0-or-later */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; overflow: hidden; }
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  background: #15151c;
+  color: #eee;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+header { display: flex; flex-wrap: wrap; gap: 4px 0.8em; align-items: center; padding: 6px 10px; font-size: 0.9rem; }
+header a { color: #ffb347; }
+header h1 { font-size: 1.05rem; }
+header .tools { display: flex; gap: 6px; margin-left: auto; }
+
+button { font: inherit; color: #fff; background: #32324a; border: 1px solid #5a5a80; border-radius: 6px; cursor: pointer; }
+header button, dialog button { padding: 3px 10px; }
+:focus-visible { outline: 3px solid #ffa500; outline-offset: 1px; }
+
+/* upright: the window on top, the two groups of buttons under the thumbs */
+main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-areas: "screen screen" "left right";
+}
+
+#screen {
+  grid-area: screen;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  image-rendering: pixelated;
+  touch-action: none;
+}
+
+.pad { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; align-content: end; min-height: 0; }
+#pad-left { grid-area: left; }
+#pad-right { grid-area: right; }
+.pad button {
+  min-height: 44px;
+  overflow: hidden;
+  font-size: 0.95rem;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.pad button.turn { grid-column: 1 / -1; min-height: 72px; font-size: 2.4rem; line-height: 1; }
+.pad button.wide { grid-column: 1 / -1; }
+.pad button.down { background: #ffa500; color: #000; }
+
+/* sideways: the buttons at the two sides of the window */
+@media (orientation: landscape) {
+  main {
+    grid-template-columns: minmax(100px, 170px) minmax(0, 1fr) minmax(100px, 170px);
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-areas: "left screen right";
+  }
+  .pad { align-content: center; }
+}
+
+@media (orientation: landscape) and (max-height: 420px) {
+  header { padding: 3px 10px; }
+  main { padding: 4px 8px; }
+  .pad { gap: 4px; }
+  .pad button { min-height: 40px; }
+  .pad button.turn { min-height: 56px; }
+}
+
+dialog {
+  margin: auto;
+  width: min(40rem, 94vw);
+  max-height: 90dvh;
+  padding: 1rem 1.2rem;
+  background: #f3f1ea;
+  color: #222;
+  border: 3px solid #ffa500;
+  border-radius: 8px;
+  line-height: 1.45;
+}
+dialog::backdrop { background: #000a; }
+dialog h2 { margin: 1rem 0 0.4rem; font-size: 1.1rem; }
+dialog p, dialog ul { margin: 0.5rem 0; }
+dialog ul { padding-left: 1.2rem; }
+dialog a { color: #8a4b00; }
+dialog .close { float: right; }
+kbd { padding: 0 0.3em; border: 1px solid #999; border-radius: 4px; background: #fff; }
+input { font: inherit; padding: 2px 6px; }
+
+#times { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 0.4rem 1.2rem; }
+#times h3 { font-size: 0.95rem; }
+#times ol { padding-left: 1.4rem; }
+#times li span { display: inline-block; width: 6.2rem; white-space: pre; }
+#times li span + span { width: auto; font-variant-numeric: tabular-nums; }

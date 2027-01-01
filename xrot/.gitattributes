@@ -1,0 +1,4 @@
+# Frozen originals: keep them byte for byte.
+reference/** -text
+# The oracle runs in a Unix shell.
+tools/oracle/* text eol=lf

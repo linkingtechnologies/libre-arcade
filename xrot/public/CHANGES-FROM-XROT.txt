@@ -1,0 +1,41 @@
+What this version changes in XRot 2.0.0
+=======================================
+
+XRot is by Masao Shiraishi (msiro). The licence of the original (see
+LICENSE-XRot.txt) allows changed versions to be passed on together with its
+README (README-XRot.txt) and a list of the changes. This is the list.
+
+Made by the Libre Arcade project, 2026.
+
+1. The program is translated from C and X11 to JavaScript and runs in a web
+   browser. It draws the same 300x225 window.
+
+2. The four backgrounds are new. The original photographs are not included:
+   the Grand Canyon (Bernard Spragg, CC0), redwoods (US National Park
+   Service, CC0), a dyed cloth drawn by a program, and Mars (NASA/JPL,
+   public domain). Like the originals they are 200x200 in 64 colours.
+
+3. Times are counted in steps of the game (3 hundredths of a second each)
+   instead of being read from the clock. The game stands still while the page
+   is hidden or a help or best-times window is open. The original's warning
+   for a slow machine (the result in red) has therefore gone.
+
+4. Best times are kept by the browser, not in a file shared by the users of a
+   machine. The name is typed on the page ("player" if none is given) instead
+   of coming from the login name or the -name option. The -record option is
+   replaced by the "Best times" window.
+
+5. The "q" key and the line "push 'q' to exit" are removed: a page is left by
+   leaving it.
+
+6. The view is always 200x200. The original could shrink it on a slow
+   machine (check_sp.c).
+
+7. The game window has an Italian translation besides the original English.
+
+8. The page adds buttons for touch screens, taps on the window (to go on and
+   to pick a course), a help text, a language switch and a link to Libre
+   Arcade.
+
+9. When a course is chosen, the list with that line alone stays for one step
+   of the game; in the original it stays while the course is being built.
