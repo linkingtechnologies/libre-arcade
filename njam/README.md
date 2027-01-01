@@ -1,6 +1,6 @@
 # Njam 1.21
 
-**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/njam/index.html)**
+**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/njam/public/index.html)**
 
 Player interface: **Italiano / English**, selectable from Options. The choice is remembered locally. — Browser preservation port
 

@@ -1,6 +1,6 @@
 # BriscoLab
 
-**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/briscola/index.html)**
+**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/briscola/public/index.html)**
 
 *Preserving, porting and benchmarking Briscola AIs*
 

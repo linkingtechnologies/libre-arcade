@@ -1,6 +1,6 @@
 # 🐽’s Naval Battle
 
-**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/naval-battle/index.html)**
+**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/naval-battle/public/index.html)**
 
 **Classic naval battle, rebuilt from preserved open-source game AIs.**
 

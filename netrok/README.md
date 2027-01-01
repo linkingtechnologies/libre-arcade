@@ -1,6 +1,6 @@
 # Netrok 0.95 — Web Edition
 
-**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/netrok/index.html)**
+**[▶ Play here](https://linkingtechnologies.github.io/libre-arcade/netrok/public/index.html)**
 
 A browser edition of **Netrok 0.95**, the 2004 platform game by Ioan-Tudor Parvulescu.
 
