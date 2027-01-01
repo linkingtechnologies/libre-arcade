@@ -97,3 +97,10 @@ dialog ul { padding-left: 1.2rem; }
 dialog a { color: #8a4b00; }
 dialog .close { float: right; }
 kbd { padding: 0 0.3em; border: 1px solid #999; border-radius: 4px; background: #fff; }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 400px) {
+  header { position: relative; }
+  header > h1 { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  header > .tools { margin-left: auto; }
+}
