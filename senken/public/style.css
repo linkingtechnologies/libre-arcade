@@ -184,3 +184,13 @@ thead th:first-child { text-align: left; }
 dialog a { color: #1d5c14; }
 
 dialog h2, dialog h3 { margin: 0.3em 0; }
+
+/* The name sits in the middle of the page. The menus take a line of their own. */
+@media (min-width: 701px) {
+  header { position: relative; }
+  header > h1 { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  header > h1 { top: 6px; translate: -50% 0; line-height: 28px; }
+  header::before { content: ''; order: 1; flex-basis: 100%; margin-top: -6px; }
+  header > label, header > .tools { order: 1; }
+  header > .page { margin-left: auto; }
+}
