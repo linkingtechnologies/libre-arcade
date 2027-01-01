@@ -118,3 +118,10 @@ button, a { font: inherit; }
   .status { bottom: 12px; font-size: 14px; }
   .generation-panel { width: min(82%, 360px); }
 }
+
+/* The name sits in the middle of the page. The counters take its place at the side. */
+@media (min-width: 700px) {
+  .lab-brand { grid-column: 2; grid-row: 1; }
+  .game-stats { grid-column: 1; grid-row: 1; justify-self: start; }
+  .game-menu { grid-column: 3; grid-row: 1; }
+}
