@@ -17,7 +17,7 @@ files. `public/data/` and the other files of `src/` and `web/` are the package's
 | `src/hearts.js` | (new) | `484a953cc43016dca10c85b920df851eebdaebfa9082d6135f19ed5bf7b1ee77` | |
 | `src/frontend.js` | (new) | `4b19e243b9b7076ae40abfdd59ab7f1aa27f5f90a875354be1be7281acdf3b63` | |
 | `web/app.js` | `99ecaad4b03fb526ed3e126ac779189ec738462315c4ab6789d7928715228fc7` | `7c3e4b8e1de59de3b219dc6c9f6a6eebf67ab08f42745ec8546fb51bff7541a0` | +177 -37 |
-| `web/style.css` | `8ebcc43b204ff3e9413d97813b4e08e416abe138ce40f30b8f4c46609604a8f5` | `a342863fabc0fd23bf33ab2d70f32cedff77e20f0578e5bf1bf9ae3ad473c378` | +42 -2 |
+| `web/style.css` | `8ebcc43b204ff3e9413d97813b4e08e416abe138ce40f30b8f4c46609604a8f5` | `f21aabf5376d0de704902c15ff62ecdda519d6954928d61dbe9b21a28d6b059e` | +49 -2 |
 | `web/sounds.js` | (new) | `4eef23e6d664dc7f161f598f55aa43bbb5e474dc484347ce45dc6313c1a2ed97` | |
 | `index.html` | `52bf231f7af0aeb3acd6d8288fe46ef1d0f27382b660ddedc38542b49d1a12f9` | `e3b98b38855c0dbafc802ac1fec701dcf9848cdd9237977503791652195225c3` | +7 -0 |
 
@@ -50,6 +50,7 @@ By file:
   the title, the sound test and the choice of the level see a press that ended before the page's next frame; Z, X, Shift and Backspace
   are A, B and SELECT, and so are the SELECT, B and A buttons of the touch pad.
 - `sounds.js` (new): the list of the page's sounds for the sound test (checked against `audio.js` by `test/production.test.mjs`).
+- `style.css`: on wide windows the name sits in the middle of the page, as in the collection's other games.
 - `style.css`: the cards (the days' introductions, the results, the pause, the sound test) are sized by the height of the board with
   container queries, with the window's own media queries as the fallback, and their button stays in view, so that none of them scrolls
   inside itself on a phone upright or in a short window; the buttons SELECT, B and A of the touch pad.

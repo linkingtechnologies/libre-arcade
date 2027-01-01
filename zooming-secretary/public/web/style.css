@@ -148,3 +148,10 @@ canvas { display:block; width:100%; height:100%; border:1px solid #234f5d; borde
   .title-office { height:42px; margin:8px 0 5px; transform:scale(.82); }
   .title-restoration { bottom:5px; }
 }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 800px) {
+  .topbar { position: relative; }
+  .topbar > h1 { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .topbar > .actions { margin-left: auto; }
+}
