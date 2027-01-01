@@ -2242,3 +2242,10 @@ html.reduced-motion .victory-pawn {
     box-shadow: none;
   }
 }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 560px) {
+  .topbar { position: relative; min-height: 48px; }
+  .topbar > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .top-actions { margin-left: auto; }
+}
