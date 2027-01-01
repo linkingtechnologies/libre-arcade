@@ -58,7 +58,7 @@
     },
     {
       "path": "public/shared/arcade.css",
-      "sha256": "b11680d3af1127b92a4ca48fd0fabc1b4f2b7aa59dccee1c5502b01e744989b4",
+      "sha256": "62c48d6be62ad952473d4498d0de1f8da36c4113453b25829b401c777f4ec792",
       "category": "New Libre Arcade code",
       "author": "Libre Arcade contributors",
       "source": "this repository",

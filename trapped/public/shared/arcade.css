@@ -21,3 +21,10 @@ body{display:flex;flex-direction:column;height:100vh;height:100dvh}
 dialog.dlg{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;max-width:min(38rem,92vw);max-height:80vh;overflow:auto}
 dialog.dlg::backdrop{background:rgba(0,0,0,.6)}
 dialog.dlg a{color:var(--accent)}
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 1200px) {
+  .bar { position: relative; }
+  .bar > h1 { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .bar > .mature { margin-left: auto; }
+}

@@ -10,7 +10,7 @@ Status `ok` = cleared; `ok-with-note` = cleared with an open point described in 
 | `public/app.js` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `26ca4fa5caaeff48…` | ok | no |  |
 | `public/i18n.js` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `8be1d3c423d22108…` | ok | no |  |
 | `public/index.html` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `bf243beb1a147344…` | ok | no |  |
-| `public/shared/arcade.css` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `b11680d3af1127b9…` | ok | no |  |
+| `public/shared/arcade.css` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `62c48d6be62ad952…` | ok | no |  |
 | `public/shared/arcade.js` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `a425bd65646faaa3…` | ok | no |  |
 | `public/story/enhance.js` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `9cfed51acc136188…` | ok | no |  |
 | `public/story/theme.css` | New Libre Arcade code | Libre Arcade contributors | this repository | GPL-3.0-only | `13ec6d6d051f0a5b…` | ok | no |  |
