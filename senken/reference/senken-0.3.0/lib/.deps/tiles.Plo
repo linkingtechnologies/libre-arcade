@@ -1,0 +1,19 @@
+tiles.lo : \
+ tiles.c /usr/include/stdlib.h /usr/include/sys/cdefs.h \
+ /usr/include/machine/ansi.h /usr/include/stdio.h /usr/include/ctype.h \
+ /usr/include/runetype.h /usr/include/string.h tiles.h map.h \
+ heightmap.h player.h mapspot.h function.h
+tiles.c :
+/usr/include/stdlib.h :
+/usr/include/sys/cdefs.h :
+/usr/include/machine/ansi.h :
+/usr/include/stdio.h :
+/usr/include/ctype.h :
+/usr/include/runetype.h :
+/usr/include/string.h :
+tiles.h :
+map.h :
+heightmap.h :
+player.h :
+mapspot.h :
+function.h :

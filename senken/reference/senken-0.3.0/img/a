@@ -1,0 +1,690 @@
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\312\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190520, 298523}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190520
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "OK\r\n", 1024)                 = 4
+gettimeofday({1068190520, 299545}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190520, 299858}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\314\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190520, 440047}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190520, 440415}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\316\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190520, 562047}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190520, 562415}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\320\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190520, 684596}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190520, 685050}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\322\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190520, 806349}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190520, 806718}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\324\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190520, 928426}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190520, 928794}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\326\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 50409}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 50776}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\330\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 172031}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 172400}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\332\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 294646}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 295092}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\334\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 416358}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190521
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "* WEATHER 95 cloudy\r\n* CURTIME 8"..., 1024) = 46
+write(1, "Error loading weather picture: c"..., 38) = 38
+gettimeofday({1068190521, 418723}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 419688}, NULL) = 0
+write(3, "\f\0\7\0001\0`\3\17\0`\3\0\0\0\0\210\2\0\0\36\0\0\0\26"..., 112) = 112
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 420567}, NULL) = 0
+write(3, "B\0\7\0008\0`\3\f\0`\3\0\0\25\0\35\0\25\0\35\0\0\0\35\0"..., 1080) = 1080
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 421052}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\336\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 550879}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 551248}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\340\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 672558}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 672928}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\342\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 794430}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 794882}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\344\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190521, 932843}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190521, 933212}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\346\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 54480}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 54984}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\350\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 176641}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 177011}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\352\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 298671}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 299039}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\354\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 422689}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190522
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "* WEATHER 89 partcloudy\r\n* CURTI"..., 1024) = 50
+write(1, "Error loading weather picture: p"..., 42) = 42
+gettimeofday({1068190522, 425314}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 426272}, NULL) = 0
+write(3, "\f\0\7\0001\0`\3\17\0`\3\0\0\0\0\210\2\0\0\36\0\0\0\26"..., 112) = 112
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 427144}, NULL) = 0
+write(3, "B\0\7\0008\0`\3\f\0`\3\0\0\25\0\35\0\25\0\35\0\0\0\35\0"..., 1080) = 1080
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 427627}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\356\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 557040}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 557409}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\360\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 679032}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 679401}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\362\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 846565}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 846938}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\364\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190522, 968621}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190522, 968990}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\366\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 94101}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 94468}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\370\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 224739}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 225188}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\372\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 347527}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 347896}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\374\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 487976}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190523
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "* WEATHER 97 sunny\r\n* CURTIME 88"..., 1024) = 45
+write(1, "Error loading weather picture: s"..., 37) = 37
+gettimeofday({1068190523, 490356}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 491328}, NULL) = 0
+write(3, "\f\0\7\0001\0`\3\17\0`\3\0\0\0\0\210\2\0\0\36\0\0\0\26"..., 112) = 112
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 492207}, NULL) = 0
+write(3, "B\0\7\0008\0`\3\f\0`\3\0\0\25\0\35\0\25\0\35\0\0\0\35\0"..., 1080) = 1080
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 492693}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\376\2\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 623396}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 623765}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\0\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 746033}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 746524}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\2\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 867826}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 868194}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\4\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190523, 989340}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190523, 989709}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\6\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 111329}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 111696}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\10\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 232578}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 232946}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\n\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 354252}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 354620}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\f\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 475966}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 476335}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\16\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 597390}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190524
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "OK\r\n", 1024)                 = 4
+gettimeofday({1068190524, 598368}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 598680}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\20\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 720014}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 720383}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\22\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 841058}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 841425}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\24\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190524, 979636}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190524, 980007}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\26\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 101533}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 101905}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\30\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 222904}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 223276}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\32\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 344155}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 344526}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\34\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 465837}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 466209}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\36\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 587148}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 587515}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1 \3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 708413}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190525
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "* WEATHER 67 partcloudy\r\n* CURTI"..., 1024) = 50
+write(1, "Error loading weather picture: p"..., 42) = 42
+gettimeofday({1068190525, 710795}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 711756}, NULL) = 0
+write(3, "\f\0\7\0001\0`\3\17\0`\3\0\0\0\0\210\2\0\0\36\0\0\0\26"..., 112) = 112
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 712638}, NULL) = 0
+write(3, "B\0\7\0008\0`\3\f\0`\3\0\0\25\0\35\0\25\0\35\0\0\0\35\0"..., 1080) = 1080
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 713125}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1\"\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 842551}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 842923}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1$\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190525, 963869}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190525, 964241}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1&\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 85581}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 85938}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1(\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 208215}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 208589}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1*\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 329614}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 329988}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1,\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 468931}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 469306}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1.\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 590475}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 590848}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\0010\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 712233}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190526
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "* WEATHER 64 cloudy\r\n* CURTIME 8"..., 1024) = 46
+write(1, "Error loading weather picture: c"..., 38) = 38
+gettimeofday({1068190526, 714723}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 715769}, NULL) = 0
+write(3, "\f\0\7\0001\0`\3\17\0`\3\0\0\0\0\210\2\0\0\36\0\0\0\26"..., 112) = 112
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 716654}, NULL) = 0
+write(3, "B\0\7\0008\0`\3\f\0`\3\0\0\25\0\35\0\25\0\35\0\0\0\35\0"..., 1080) = 1080
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 717143}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\0012\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 846291}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 846663}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\0014\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190526, 968166}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190526, 968538}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\0016\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190527, 89434}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190527, 89806}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\0018\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190527, 215141}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190527, 215583}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1:\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190527, 337038}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190527, 337487}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1<\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190527, 458778}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190527, 459150}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1>\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190527, 580080}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190527, 580453}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1@\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190527, 701921}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190527, 702293}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1B\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190527, 866712}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190527
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "OK\r\n", 1024)                 = 4
+gettimeofday({1068190527, 867703}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190527, 868017}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1D\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 37364}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 37733}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1F\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 167720}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 168093}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1H\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 289836}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 290209}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1J\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 412660}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 413035}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1L\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 534151}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 534524}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1N\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 656508}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 656876}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1P\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 778122}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 778493}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1R\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190528, 903015}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+time(NULL)                              = 1068190528
+write(8, "NOOP\r\n", 6)                 = 6
+read(8, "* WEATHER 63 sunny\r\n* CURTIME 89"..., 1024) = 45
+write(1, "Error loading weather picture: s"..., 37) = 37
+gettimeofday({1068190528, 905588}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 906558}, NULL) = 0
+write(3, "\f\0\7\0001\0`\3\17\0`\3\0\0\0\0\210\2\0\0\36\0\0\0\26"..., 112) = 112
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 907448}, NULL) = 0
+write(3, "B\0\7\0008\0`\3\f\0`\3\0\0\25\0\35\0\25\0\35\0\0\0\35\0"..., 1080) = 1080
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190528, 907935}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1T\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190529, 37816}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190529, 38191}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1V\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190529, 159873}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190529, 160241}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1X\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190529, 281102}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190529, 281475}, NULL) = 0
+write(5, "\222\3\n\0000\0`\3\v\0\200\3 \3X\2\0\0\0\0\37\3W\2\0\0"..., 44) = 44
+read(5, 0xbfffd920, 32)                 = -1 EAGAIN (Resource temporarily unavailable)
+select(6, [5], NULL, NULL, NULL)        = 1 (in [5])
+read(5, "\1\1Z\3\0\0\0\0&\0`\2\0\0\0\0\0\0\0\0\1\0\0\0 \206\246"..., 32) = 32
+gettimeofday({1068190529, 423928}, NULL) = 0
+ioctl(3, FIONREAD, [0])                 = 0
+poll([{fd=3, events=POLLIN}, {fd=6, events=POLLIN}], 2, 0) = 0
+gettimeofday({1068190529, 424293}, NULL) = 0

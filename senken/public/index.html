@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Senken: a city building game</title>
+  <meta name="description" content="Buy land, lay roads and build in the towns of Senken, a city building game from 2003.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="../../index.html">Libre Arcade</a>
+    <h1>Senken</h1>
+    <label><span data-text="town">Town</span>
+      <select id="town">
+        <option value="bigcity">Big city</option>
+        <option value="easy" selected>Easy</option>
+        <option value="growcity">Grow city</option>
+        <option value="iowa">Iowa</option>
+        <option value="justplay">Just play</option>
+        <option value="makemoney">Make money</option>
+      </select>
+    </label>
+    <label><span data-text="tool">Tool</span>
+      <select id="tool">
+        <option value="" data-text="move">Move the map</option>
+        <option value="about" data-text="about">About a square</option>
+        <optgroup data-group="land" label="Land">
+          <option value="-5" data-text="buyLand">Buy land</option>
+          <option value="-7" data-text="buyAll">Buy land and buildings</option>
+          <option value="-8" data-text="sellLand">Sell land</option>
+          <option value="254" data-text="demolish">Demolish</option>
+          <option value="-10" data-text="flatten">Flatten</option>
+          <option value="-3" data-text="raise">Raise</option>
+          <option value="-4" data-text="lower">Lower</option>
+        </optgroup>
+        <optgroup data-group="zones" label="Zones and roads">
+          <option value="ZoneHouse" data-text="zoneHouse">Housing</option>
+          <option value="ZoneOffice" data-text="zoneOffice">Offices</option>
+          <option value="ZoneIndustrial" data-text="zoneIndustrial">Industry</option>
+          <option value="ZoneCommercial" data-text="zoneCommercial">Shops</option>
+          <option value="ZoneFarm" data-text="zoneFarm">Farming</option>
+          <option value="DumpEmpty" data-text="dump">Landfill</option>
+          <option value="Road" data-text="road">Road</option>
+        </optgroup>
+        <optgroup data-group="nature" label="Nature">
+          <option value="Trees" data-text="trees">Trees</option>
+          <option value="Park" data-text="park">Park</option>
+          <option value="Pool" data-text="pool">Swimming pool</option>
+          <option value="Golf" data-text="golf">Golf course</option>
+        </optgroup>
+        <optgroup data-group="services" label="Services">
+          <option value="MiniSchool" data-text="miniSchool">Small school</option>
+          <option value="School" data-text="school">School</option>
+          <option value="University" data-text="university">University</option>
+          <option value="Sheriff" data-text="sheriff">Sheriff</option>
+          <option value="Police" data-text="police">Police station</option>
+          <option value="Clinic" data-text="clinic">Clinic</option>
+          <option value="Hospital" data-text="hospital">Hospital</option>
+          <option value="FireStation" data-text="fire">Fire station</option>
+        </optgroup>
+        <optgroup data-group="utilities" label="Power and water">
+          <option value="PowerGas" data-text="gas">Gas power plant</option>
+          <option value="PowerCoal" data-text="coal">Coal power plant</option>
+          <option value="PowerNuclear" data-text="nuclear">Nuclear power plant</option>
+          <option value="Well" data-text="well">Well</option>
+          <option value="Tower" data-text="tower">Water tower</option>
+        </optgroup>
+      </select>
+    </label>
+    <div class="tools">
+      <button type="button" id="turn-left" data-label="turnLeft">⟲</button>
+      <button type="button" id="turn-right" data-label="turnRight">⟳</button>
+      <button type="button" id="farther" data-label="farther">−</button>
+      <button type="button" id="closer" data-label="closer">+</button>
+      <button type="button" id="reports-open" data-text="reports">Reports</button>
+    </div>
+    <div class="page">
+      <button type="button" data-choose="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-choose="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button>
+      <button type="button" id="help-open" data-text="help">Help &amp; credits</button>
+    </div>
+  </header>
+  <main>
+    <canvas id="map" tabindex="0" data-label="map"></canvas>
+    <p id="status" role="status">Loading…</p>
+  </main>
+  <footer>
+    <output id="date"></output>
+    <label><span data-text="speed">Speed</span>
+      <select id="speed">
+        <option value="paused" data-text="paused">Paused</option>
+        <option value="slow" data-text="slow">Slow</option>
+        <option value="normal" data-text="normal" selected>Normal</option>
+        <option value="fast" data-text="fast">Fast</option>
+        <option value="fastest" data-text="fastest">Fastest</option>
+      </select>
+    </label>
+    <span><span data-text="funds">Funds</span>: <output id="funds">$0</output></span>
+    <span><span data-text="cost">Cost</span>: <output id="cost">$0</output></span>
+    <span id="message" role="status"></span>
+  </footer>
+
+  <dialog id="notice" aria-labelledby="notice-title">
+    <h2 id="notice-title"></h2>
+    <p id="notice-text"></p>
+    <p id="notice-more"></p>
+    <form method="dialog"><button data-text="close">Close</button></form>
+  </dialog>
+
+  <dialog id="reports" data-label="reports">
+    <nav role="tablist">
+      <button type="button" role="tab" data-tab="goal" data-text="goal">Goal</button>
+      <button type="button" role="tab" data-tab="finances" data-text="finances">Finances</button>
+      <button type="button" role="tab" data-tab="loans" data-text="loans">Loans</button>
+      <button type="button" role="tab" data-tab="taxes" data-text="taxes">Taxes</button>
+      <button type="button" role="tab" data-tab="statistics" data-text="statistics">Statistics</button>
+      <button type="button" role="tab" data-tab="population" data-text="population">Population</button>
+      <button type="button" role="tab" data-tab="mood" data-text="mood">Mood</button>
+    </nav>
+    <div id="report" role="tabpanel"></div>
+    <p id="outcome" role="status"></p>
+    <form method="dialog"><button data-text="close">Close</button></form>
+  </dialog>
+
+  <dialog id="square" aria-labelledby="square-title">
+    <h2 id="square-title"></h2>
+    <div id="square-lines"></div>
+    <form method="dialog"><button data-text="close">Close</button></form>
+  </dialog>
+
+  <dialog id="help">
+    <div lang="en" data-help="en">
+      <h2>How to play</h2>
+      <p>A city building game by Tim Martin, from 2003. In six towns you can buy and sell land, shape it, lay
+        roads and put up buildings. Days go by: zones fill up, taxes come in and upkeep goes out.</p>
+      <h3>Controls</h3>
+      <ul>
+        <li>Pick a tool, then press on the map and drag to mark an area or a road; let go to order it. You build
+          only on your own land (green lines). Red means it cannot be done there, or there is not the money.
+          Escape cancels.</li>
+        <li>Each town has a goal, shown when it opens. You are told when it is met or missed, and the town goes on.
+          “Reports” shows the goal again, the income statement, statistics, the population by age and what people
+          think.</li>
+        <li>In “Reports” you can also borrow, pay a loan back and set the four tax rates.</li>
+        <li>Speed: from paused to a day every half second. The clock also stops while a window is open or the
+          page is out of sight. Money can go below zero; then only a sale of
+          land worth more than the debt goes through.</li>
+        <li>About a square: right click it without dragging, or pick “About a square” in the tools and press on it. It
+          tells the owner, the value and what it lacks, such as power or water.</li>
+        <li>A building covers the ground drawn under it; with large ones press on their lower half.</li>
+        <li>Move: with “Move the map” drag it; with a tool use the right button or two fingers. Arrow keys
+          always work.</li>
+        <li>Closer and farther: the + and − buttons or keys, the mouse wheel, or two fingers.</li>
+        <li>Turn the town: the ⟲ and ⟳ buttons, or the Q and E keys.</li>
+        <li>Centre on a place: double click or double tap it.</li>
+      </ul>
+      <h3>Credits</h3>
+      <p>Senken is by Tim Martin. The buildings, roads and zones were drawn by Frédéric Rodrigo, the other
+        pictures by Tim Martin. The game is free software under the GNU General Public License, version 2.
+        <a href="CREDITS.md">Full credits and licence</a>.</p>
+      <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank"
+        rel="noopener">Libre Arcade</a>.</p>
+    </div>
+    <div lang="it" data-help="it" hidden>
+      <h2>Come si gioca</h2>
+      <p>Un gioco di Tim Martin del 2003 in cui si costruisce una città. In sei città puoi comprare e vendere
+        terreni, modellarli, tracciare strade e costruire edifici. I giorni passano: le zone si riempiono, entrano
+        le tasse ed escono le spese di manutenzione.</p>
+      <h3>Comandi</h3>
+      <ul>
+        <li>Scegli uno strumento, poi premi sulla mappa e trascina per segnare un’area o una strada; al rilascio
+          l’ordine parte. Costruisci solo sul tuo terreno (righe verdi). Il rosso significa che lì non si può, o
+          che i soldi non bastano. Esc annulla.</li>
+        <li>Ogni città ha un obiettivo, mostrato quando si apre. Vieni avvisato quando è raggiunto o mancato, e
+          la città continua. “Rapporti” mostra di nuovo l’obiettivo, il bilancio, le statistiche, la popolazione
+          per età e che cosa pensa la gente.</li>
+        <li>In “Rapporti” puoi anche chiedere un prestito, estinguerlo e fissare le quattro aliquote.</li>
+        <li>Velocità: da pausa fino a un giorno ogni mezzo secondo. L’orologio si ferma anche con una finestra
+          aperta o con la pagina non in vista. La cassa può andare sotto zero; allora passa solo una
+          vendita di terreno che vale più del debito.</li>
+        <li>Informazioni su una casella: clic destro senza trascinare, oppure scegli “Informazioni sulla casella”
+          tra gli strumenti e premici sopra. Dice di chi è, quanto vale e che cosa le manca, per esempio energia o
+          acqua.</li>
+        <li>Un edificio copre il terreno disegnato sotto di sé; per quelli grandi premi sulla metà bassa.</li>
+        <li>Spostarsi: con “Sposta la mappa” trascinala; con uno strumento usa il tasto destro o due dita. Le
+          frecce funzionano sempre.</li>
+        <li>Avvicinarsi e allontanarsi: pulsanti o tasti + e −, rotella del mouse, o due dita.</li>
+        <li>Girare la città: pulsanti ⟲ e ⟳, o tasti Q ed E.</li>
+        <li>Centrare un punto: doppio clic o doppio tocco.</li>
+      </ul>
+      <h3>Crediti</h3>
+      <p>Senken è di Tim Martin. Edifici, strade e zone sono disegni di Frédéric Rodrigo, le altre immagini di
+        Tim Martin. Il gioco è software libero con la licenza GNU General Public License, versione 2.
+        <a href="CREDITS.md">Crediti completi e licenza</a>.</p>
+      <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank"
+        rel="noopener">Libre Arcade</a>.</p>
+    </div>
+    <form method="dialog"><button data-text="close">Close</button></form>
+  </dialog>
+
+  <script type="module" src="src/app.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+srcdir = @srcdir@
+VPATH = @srcdir@
+
+INSTALL = @INSTALL@
+
+prefix = @prefix@
+DIR = $(DESTDIR)$(prefix)/share/senken/img/
+
+SHELL = /bin/sh
+
+FILES = tiles.data *.xpm *.png f_small_green.bmp
+DIRS = terrain zone road power government house industrial commercial
+
+all:
+
+install:
+	$(INSTALL) -d $(DIR)
+	for file in $(FILES); \
+	do \
+		$(INSTALL) -m 755 $$file $(DIR) || exit 1; \
+	done
+
+	for dir in $(DIRS); \
+	do \
+		$(INSTALL) -d $(DIR)/$$dir || exit 1; \
+	done
+
+	for dir in $(DIRS); \
+	do \
+	    for file in $$dir/*.*; \
+	    do \
+		$(INSTALL) -m 755 $$file $(DIR)/$$dir/ || exit 1; \
+	    done \
+	done
+
+clean:
+
+distclean: clean
+	rm -f Makefile
+

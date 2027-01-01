@@ -1,0 +1,27 @@
+srcdir = @srcdir@
+VPATH = @srcdir@
+
+INSTALL = @INSTALL@
+
+prefix = @prefix@
+DIR = $(DESTDIR)$(prefix)/share/senken/games/
+
+SHELL = /bin/sh
+
+FILES = *.game
+
+all:
+
+install:
+	$(INSTALL) -d $(DIR)
+	for file in $(FILES); \
+	do \
+		$(INSTALL) -m 755 $$file $(DIR) || exit 1; \
+	done
+
+
+clean:
+
+distclean: clean
+	rm -f Makefile
+

@@ -1,0 +1,60 @@
+#
+# Geography
+#
+mapsizex: 200
+mapsizey: 200
+num_rivers: 3
+amount_mountains: 20
+land_bumpy_perc: 10
+land_changeheight_cost: 1000
+maxfarm_payforland: 2000
+maxfarm_fromfield: 5
+initial_land_type: grassland
+initial_land_extra: fill-12-25-20-forest
+
+#
+# Initial structures/population
+#
+initial_population: 5000
+amount_farms: 0
+initial_towns: 1
+initial_town_radius: 75
+initial_housing: 100
+initial_perc_empty: 50
+initial_land_radius: 0
+initial_land_population_center: true
+initial_run_days: 90
+initial_player_money: 50000
+
+#
+# Goal
+#
+start_date: 1/1/1980
+goal_deadline: 1/1/1990
+goal_gdp: 20000000
+goal_description: Grow the GDP to $20 million by the year 1990.
+
+#
+# People
+#
+min_working_age: 18
+life_expectancy: 50
+birth_rate: 50
+probability_have_kids: 40
+
+#
+# Growth
+#
+immigrants_month: ( $avghappiness - 100 ) * ( $population / 100 ) + ( $random % $jobsavail ) - $num_needhousing - $num_needjobs - $peopleleft
+investment_month: 1000000 + ( $gdp / 5 ) + ( $population_change * 25000 )
+max_investment_month: 12 * ( 3000000 + ( $gdp / 5 ) )
+needservices_density: 100
+debt_ceiling: 1000000 + ( $networth / 2 )
+maxfarm_payforland: 10000
+company_startcash: ( ( $hirecost * 2 ) * $maxworkers ) + 10000
+
+#
+# Game
+#
+land_mustconnect: no
+

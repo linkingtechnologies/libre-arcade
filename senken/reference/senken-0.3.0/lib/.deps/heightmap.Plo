@@ -1,0 +1,10 @@
+heightmap.lo : \
+ heightmap.c /usr/include/stdlib.h \
+ /usr/include/sys/cdefs.h /usr/include/machine/ansi.h \
+ /usr/include/stdio.h heightmap.h
+heightmap.c :
+/usr/include/stdlib.h :
+/usr/include/sys/cdefs.h :
+/usr/include/machine/ansi.h :
+/usr/include/stdio.h :
+heightmap.h :

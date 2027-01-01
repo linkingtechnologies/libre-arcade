@@ -1,0 +1,56 @@
+#
+# Geography
+#
+mapsizex: 150
+mapsizey: 150
+num_rivers: 2
+amount_mountains: 0
+land_bumpy_perc: 15
+land_changeheight_cost: 1000
+maxfarm_payforland: 2000
+maxfarm_fromfield: 5
+
+#
+# Initial structures/population
+#
+initial_population: 0
+amount_farms: 0
+initial_player_money: 2000000
+initial_land_radius: 25
+
+#
+# Goal
+#
+start_date: 1/1/1990
+goal_deadline: 1/1/2025
+goal_justplay: 1
+goal_description: Have fun!
+
+#
+# People
+#
+min_working_age: 18
+life_expectancy: 50
+birth_rate: 50
+probability_have_kids: 40
+needservices_density: 10
+
+#
+# Growth
+#
+immigrants_month: ( $avghappiness - 100 ) * ( $population / 100 ) + ( $random % $jobsavail ) - $num_needhousing - $num_needjobs
+investment_month: 1000000 + ( $gdp / 5 )
+max_investment_month: 12 * ( 3000000 + ( $gdp / 5 ) )
+needservices_density: 100
+debt_ceiling: 1000000 + ( $networth / 2 )
+maxfarm_payforland: 10000
+company_startcash: ( ( $hirecost * 2 ) * $maxworkers ) + 10000
+nominal_income_taxrate: 15
+nominal_bus_income_taxrate: 15
+nominal_sales_taxrate: 7
+
+#
+# Game
+#
+land_mustconnect: no
+

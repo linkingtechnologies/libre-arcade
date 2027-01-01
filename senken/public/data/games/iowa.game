@@ -1,0 +1,53 @@
+#
+# Geography
+#
+mapsizex: 100
+mapsizey: 100
+num_rivers: 1
+amount_mountains: 0
+land_changeheight_cost: 1000
+maxfarm_payforland: 2000
+maxfarm_fromfield: 5
+
+#
+# Initial structures/population
+#
+initial_population: 50
+amount_farms: 0
+initial_towns: 0
+initial_housing: 100
+initial_perc_empty: 50
+initial_land_radius: 20
+initial_land_population_center: true
+
+#
+# Goal
+#
+start_date: 1/1/1980
+goal_deadline: 1/1/1990
+goal_production: 200
+goal_description: Produce 200 food in a single month. You have 10 years
+
+#
+# People
+#
+min_working_age: 18
+life_expectancy: 50
+birth_rate: 50
+probability_have_kids: 40
+
+#
+# Growth
+#
+immigrants_month: ( $avghappiness - 100 ) * ( $population / 50 ) + ( $random % 60 ) + ( $random % $jobsavail ) - $num_needhousing - $num_needjobs
+investment_month: 1000000 + ( $gdp / 20 )
+max_investment_month: 12 * ( 3000000 + ( $gdp / 20 ) )
+needservices_density: 100
+debt_ceiling: 1000000 + ( $networth / 2 )
+maxfarm_payforland: 10000
+
+#
+# Game
+#
+land_mustconnect: no
+

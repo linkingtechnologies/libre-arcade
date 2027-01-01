@@ -1,0 +1,25 @@
+function.lo : \
+ function.c /usr/include/stdlib.h /usr/include/sys/cdefs.h \
+ /usr/include/machine/ansi.h /usr/include/stdio.h \
+ /usr/include/string.h /usr/include/ctype.h /usr/include/runetype.h \
+ /usr/include/limits.h /usr/include/sys/_posix.h \
+ /usr/include/machine/limits.h /usr/include/sys/syslimits.h map.h \
+ tiles.h heightmap.h function.h player.h mapspot.h
+function.c :
+/usr/include/stdlib.h :
+/usr/include/sys/cdefs.h :
+/usr/include/machine/ansi.h :
+/usr/include/stdio.h :
+/usr/include/string.h :
+/usr/include/ctype.h :
+/usr/include/runetype.h :
+/usr/include/limits.h :
+/usr/include/sys/_posix.h :
+/usr/include/machine/limits.h :
+/usr/include/sys/syslimits.h :
+map.h :
+tiles.h :
+heightmap.h :
+function.h :
+player.h :
+mapspot.h :

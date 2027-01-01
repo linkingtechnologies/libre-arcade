@@ -1,0 +1,88 @@
+A correction of the original's drawing, made by Libre Arcade (2026), not by its
+authors. A building of one square by two was drawn half a square off and, seen
+from a quarter turn, on the wrong ground. draw.sh applies this so that the port
+can be compared with the corrected drawing. GPL-2.0-only, as the code it changes.
+
+--- a/src/sdlwin.c
++++ b/src/sdlwin.c
+@@ -335,6 +335,34 @@
+     reset_alpha(alpha, sdlscreen);
+ }
+ 
++/* The same picture, left and right swapped. */
++static SDL_Surface *
++mirrored(SDL_Surface *image)
++{
++    SDL_Surface *ret = SDL_ConvertSurface(image, image->format, image->flags);
++    int bytes;
++    int x, y, i;
++
++    if (!ret) return NULL;
++
++    SDL_LockSurface(ret);
++    bytes = ret->format->BytesPerPixel;
++    for (y = 0; y < ret->h; y++) {
++	Uint8 *row = (Uint8 *)ret->pixels + y * ret->pitch;
++
++	for (x = 0; x < ret->w / 2; x++) {
++	    for (i = 0; i < bytes; i++) {
++		Uint8 t = row[x * bytes + i];
++		row[x * bytes + i] = row[(ret->w - 1 - x) * bytes + i];
++		row[(ret->w - 1 - x) * bytes + i] = t;
++	    }
++	}
++    }
++    SDL_UnlockSurface(ret);
++
++    return ret;
++}
++
+ static void
+ show_tile(display_t *display, tiles_t *tiles, screen_t *screen, mapobj_t mapobj,
+ 	  int x, int y, int sx, int sy,
+@@ -387,9 +415,18 @@
+ 	    if (tile->ispattern) {
+ 		ShowPattern(sdlscreen, image, drawsquare, specials);
+ 	    } else {
+-		ShowImg(sdlscreen, image,
+-			x - ((sy-1)*tilesizex/2), y - heightsquare->dir.topleft*tileheight - tile->extray[dirview][zoom] - (sx-1+sy-1)*tilesizey/2,
++		/* A building that is not square covers the ground the other way
++		 * round when seen from a quarter turn. */
++		int across = (dirview & 1) ? sy : sx;
++		SDL_Surface *turned = NULL;
++
++		if ((sx != sy) && (dirview & 1)) turned = mirrored(image);
++
++		ShowImg(sdlscreen, turned ? turned : image,
++			x - ((across-1)*tilesizex/2), y - heightsquare->dir.topleft*tileheight - tile->extray[dirview][zoom] - (sx-1+sy-1)*tilesizey/2,
+ 			specials);
++
++		if (turned) SDL_FreeSurface(turned);
+ 	    }
+ 	} else {
+ 	    ShowSolid_minus(sdlscreen, tile->color_r, tile->color_g, tile->color_b, 
+@@ -530,6 +567,24 @@
+ 
+     drawsquare.parts.boty   = y + tilesizey*(sx+sy)/2 - heightsquare.dir.botright*tileheight;
+ 
++    /* The outline of a building that is not square goes round the ground it
++     * stands on. */
++    if (sx != sy) {
++	int across = (screen_dirview & 1) ? sy : sx;
++	int down = (screen_dirview & 1) ? sx : sy;
++	int base = y - (across+down-2)*tilesizey/2;
++
++	drawsquare.parts.topx   = x + (down-across)*tilesizex/2 + tilesizex/2;
++	drawsquare.parts.rightx = drawsquare.parts.topx + across*tilesizex/2;
++	drawsquare.parts.leftx  = drawsquare.parts.topx - down*tilesizex/2;
++	drawsquare.parts.botx   = drawsquare.parts.topx + (across-down)*tilesizex/2;
++
++	drawsquare.parts.topy   = base - heightsquare.dir.topleft*tileheight;
++	drawsquare.parts.righty = base + across*tilesizey/2 - heightsquare.dir.topright*tileheight;
++	drawsquare.parts.lefty  = base + down*tilesizey/2 - heightsquare.dir.botleft*tileheight;
++	drawsquare.parts.boty   = base + (across+down)*tilesizey/2 - heightsquare.dir.botright*tileheight;
++    }
++
+     /*
+      * xxx
+      */

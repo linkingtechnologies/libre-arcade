@@ -1,0 +1,55 @@
+#
+# Geography
+#
+mapsizex: 150
+mapsizey: 150
+num_rivers: 2
+amount_mountains: 0
+land_bumpy_perc: 15
+land_changeheight_cost: 1000
+maxfarm_payforland: 2000
+maxfarm_fromfield: 5
+
+#
+# Initial structures/population
+#
+initial_population: 0
+amount_farms: 0
+initial_player_money: 0
+
+#
+# Goal
+#
+start_date: 1/1/1990
+goal_deadline: 1/1/1995
+goal_profit: 1
+goal_population: 2000
+goal_description: Earn a profit with a population of at least 2000 by 1995
+
+#
+# People
+#
+min_working_age: 18
+life_expectancy: 50
+birth_rate: 50
+probability_have_kids: 40
+nominal_income_taxrate: 8
+nominal_property_taxrate: 1
+needservices_density: 10
+
+#
+# Growth
+#
+immigrants_month: ( $avghappiness - 100 ) * ( $population / 100 ) + ( $random % $jobsavail ) - $num_needhousing - $num_needjobs
+investment_month: 1000000 + ( $gdp / 5 )
+max_investment_month: 12 * ( 3000000 + ( $gdp / 5 ) )
+needservices_density: 100
+debt_ceiling: 1000000 + ( $networth / 2 )
+maxfarm_payforland: 10000
+company_startcash: ( ( $hirecost * 2 ) * $maxworkers ) + 10000
+
+#
+# Game
+#
+land_mustconnect: no
+

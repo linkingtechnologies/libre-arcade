@@ -1,0 +1,9 @@
+mapspot.lo : \
+ mapspot.c /usr/include/stdlib.h /usr/include/sys/cdefs.h \
+ /usr/include/machine/ansi.h /usr/include/math.h mapspot.h
+mapspot.c :
+/usr/include/stdlib.h :
+/usr/include/sys/cdefs.h :
+/usr/include/machine/ansi.h :
+/usr/include/math.h :
+mapspot.h :

@@ -1,0 +1,729 @@
+OBJECT: Road
+  TYPE: ROAD
+  COST: 1000
+  UPKEEP: 1200
+  POWERUSE: 0
+  WATERUSE: 0
+  DEMOLISHCOST: 100
+  LANDVALUE: 100 / ( $DIST + 3 )
+  TILE: NONE                            road/road_0.png
+  TILE: ABOVE                           road/road_end_sw.png
+  TILE: BELOW                           road/road_end_ne.png
+  TILE: ABOVE|BELOW                     road/road_0.png
+  TILE: RIGHT                           road/road_end_se.png
+  TILE: LEFT                            road/road_end_nw.png
+  TILE: RIGHT|LEFT                      road/road_1.png
+  TILE: ABOVE|RIGHT|LEFT                road/road_no_ne.png
+  TILE: BELOW|RIGHT|LEFT                road/road_no_sw.png
+  TILE: BELOW|ABOVE|RIGHT               road/road_no_nw.png
+  TILE: BELOW|ABOVE|LEFT                road/road_no_se.png
+  TILE: ABOVE|RIGHT                     road/road_turn_n.png
+  TILE: ABOVE|LEFT                      road/road_turn_e.png
+  TILE: BELOW|RIGHT                     road/road_turn_w.png
+  TILE: BELOW|LEFT                      road/road_turn_s.png
+  TILE: ALL_DIRS                        road/road_no___.png
+  TILE: SLOPE1010                       road/road_se.png
+  TILE: SLOPE0101                       road/road_nw.png
+  TILE: SLOPE1100                       road/road_sw.png
+  TILE: SLOPE0011                       road/road_ne.png
+
+OBJECT: Trees
+  TYPE: EMPTY
+  COST: 200
+  DEMOLISHCOST: -50
+  UPKEEP: 25
+  TILE: NONE				tree.png
+  TILE: SLOPE1010			tree2.png
+  TILE: SLOPE0101			tree3.png
+  TILE: SLOPE1100			tree4.png
+
+OBJECT: SingleHouse
+  TYPE: HOUSE
+  COST: 22000
+  DEMOLISHCOST: 5000
+  UPKEEP: 900
+  RENT: 4800
+  POWERUSE: 19
+  WATERUSE: 2
+  LIVE: 1
+  LANDVALUE: 1000 / $DIST
+  TILE: NONE				house/house1-045.png,house/house1-135.png,house/house1-225.png,house/house1-315.png
+
+OBJECT: SingleHouse2
+  TYPE: HOUSE
+  COST: 30000
+  DEMOLISHCOST: 7000
+  UPKEEP: 1000
+  RENT: 5000
+  POWERUSE: 17
+  WATERUSE: 2
+  LIVE: 1
+  LANDVALUE: 1200 / $DIST
+  TILE: NONE				house/house2-045.png,house/house2-135.png,house/house2-225.png,house/house2-315.png
+
+OBJECT: House
+  TYPE: HOUSE
+  COST: 20000
+  DEMOLISHCOST: 5000
+  UPKEEP: 1000
+  RENT: 5000
+  POWERUSE: 20
+  WATERUSE: 2
+  LIVE: 1
+  LANDVALUE: 1000 / $DIST
+  TILE: NONE				house1.png
+
+OBJECT: House2
+  TYPE: HOUSE
+  COST: 50000
+  DEMOLISHCOST: 15000
+  UPKEEP: 6000
+  RENT: 3000
+  POWERUSE: 30
+  WATERUSE: 3
+  LIVE: 2
+  LANDVALUE: 2000 / $DIST
+  TILE: NONE				house2.png
+
+OBJECT: Rowhouse
+  TYPE: HOUSE
+  COST: 100000
+  DEMOLISHCOST: 20000
+  UPKEEP: 10000
+  RENT: 4000
+  POWERUSE: 40
+  WATERUSE: 4
+  LIVE: 4
+  LANDVALUE: 2500 / $DIST
+  TILE: NONE				rowhouse.png
+
+OBJECT: Sfhouses
+  TYPE: HOUSE
+  COST: 150000
+  DEMOLISHCOST: 20000
+  UPKEEP: 15000
+  RENT: 6000
+  POWERUSE: 50
+  WATERUSE: 4
+  LIVE: 6
+  LANDVALUE: 3000 / $DIST
+  TILE: NONE				sfhouses.png
+
+OBJECT: Apartment
+  TYPE: HOUSE
+  COST: 150000
+  DEMOLISHCOST: 20000
+  UPKEEP: 12000
+  RENT: 3000
+  LIVE: 10
+  POWERUSE: 75
+  WATERUSE: 6
+  SIZE: 1x2
+  LANDVALUE: 500 / $DIST
+  TILE: NONE				apartment.png
+
+OBJECT: Apartment2
+  TYPE: HOUSE
+  COST: 250000
+  DEMOLISHCOST: 30000
+  UPKEEP: 20000
+  RENT: 3000
+  LIVE: 12
+  POWERUSE: 100
+  WATERUSE: 8
+  SIZE: 1x1
+  LANDVALUE: 1000 / $DIST
+  TILE: NONE				apartment2.png
+
+OBJECT: Apartment3
+  TYPE: HOUSE
+  COST: 600000
+  DEMOLISHCOST: 60000
+  UPKEEP: 50000
+  RENT: 3200
+  LIVE: 30
+  POWERUSE: 220
+  WATERUSE: 20
+  SIZE: 2x2
+  LANDVALUE: 3000 / $DIST
+  TILE: NONE				apartment3.png
+
+OBJECT: Apartment3
+  TYPE: HOUSE
+  COST: 250000
+  DEMOLISHCOST: 50000
+  UPKEEP: 50000
+  RENT: 3400
+  LIVE: 10
+  POWERUSE: 120
+  WATERUSE: 7
+  SIZE: 1x1
+  LANDVALUE: 3200 / $DIST
+  TILE: NONE				apartment4.png
+
+OBJECT: Water
+  TYPE: WATER
+  COST: 100
+  LANDVALUE: 500 / $DIST / $DIST
+  TILE: NONE				terrain/sea.png
+
+OBJECT: Dessert
+  TYPE: EMPTY
+  COST: 0
+  TILE: NONE				%dessert_pattern.png
+  TILE: SLOPEALL			%dessert_pattern.png
+
+OBJECT: Grassland
+  TYPE: EMPTY
+  COST: 100
+  TILE: NONE				#ADDDA1
+  TILE: SLOPEALL			#ADDDA1
+
+OBJECT: Forest
+  TYPE: EMPTY
+  COST: 0
+  TILE: NONE				#44B72D
+  TILE: SLOPEALL			#44B72D
+
+OBJECT: Tundra
+  TYPE: EMPTY
+  COST: 0
+  TILE: NONE				#C9C1C1
+  TILE: SLOPEALL			#C9C1C1
+
+OBJECT: Farm
+  TYPE: FARM
+  COST: 30000
+  DEMOLISHCOST: 5000
+  UPKEEP: 40000
+  POWERUSE: 30
+  WATERUSE: 10
+  LIVE: 1
+  RENT: 2000
+  LABOR: 4N
+  REVENUE: 0
+  TILE: NONE				farm.png
+
+OBJECT: Field
+  TYPE: FARM
+  COST: 500
+  DEMOLISHCOST: 10
+  UPKEEP: 5000
+  WATERUSE: 10
+  REVENUE: IF $WITHIN-4-Farm ( 32000 / $heightdiff )
+  PRODUCTION: 1
+  TILE: NONE				%field_pattern.png
+  TILE: SLOPEALL			%field_pattern.png
+
+OBJECT: Office
+  TYPE: OFFICE
+  COST: 50000
+  DEMOLISHCOST: 5000
+  UPKEEP: 50000
+  REVENUE: 300000
+  LABOR: 2B 3P
+  POWERUSE: 50
+  WATERUSE: 3
+  LANDVALUE: 1000 / $DIST
+  TILE: NONE				office.png
+
+OBJECT: Office2
+  TYPE: OFFICE
+  COST: 350000
+  DEMOLISHCOST: 50000
+  UPKEEP: 200000
+  REVENUE: 1200000
+  LABOR: 5B 15P
+  POWERUSE: 175
+  WATERUSE: 5
+  LANDVALUE: 3000 / $DIST
+  TILE: NONE				office2.png
+
+OBJECT: Warehouse
+  TYPE: INDUSTRIAL
+  COST: 50000
+  DEMOLISHCOST: 15000
+  UPKEEP: 20000
+  REVENUE: $workers * 25000
+  LABOR: 3U 2B
+  POWERUSE: 50
+  WATERUSE: 8
+  LANDVALUE: -1000 / $DIST
+  TILE: NONE				industrial/warehouse-045.png,industrial/warehouse-135.png,industrial/warehouse-225.png,industrial/warehouse-315.png
+
+OBJECT: Tanks
+  TYPE: INDUSTRIAL
+  COST: 75000
+  DEMOLISHCOST: 25000
+  UPKEEP: 20000
+  REVENUE: $workers * 35000
+  LABOR: 1U 4B
+  POWERUSE: 250
+  WATERUSE: 20
+  LANDVALUE: -2000 / $DIST
+  TILE: NONE				industrial/tanks-045.png,industrial/tanks-135.png,industrial/tanks-225.png,industrial/tanks-315.png
+
+OBJECT: Conserverie
+  TYPE: INDUSTRIAL
+  COST: 60000
+  DEMOLISHCOST: 20000
+  UPKEEP: 22000
+  REVENUE: $workers * 34000
+  LABOR: 2U 3B
+  POWERUSE: 400
+  WATERUSE: 16
+  LANDVALUE: -2100 / $DIST
+  TILE: NONE				industrial/conserverie-045.png,industrial/conserverie-135.png,industrial/conserverie-225.png,industrial/conserverie-315.png
+
+OBJECT: MiniFactory
+  TYPE: INDUSTRIAL
+  COST: 100000
+  DEMOLISHCOST: 25000
+  UPKEEP: 50000
+  REVENUE: $workers * 35000
+  LABOR: 4U 6B
+  POWERUSE: 200
+  WATERUSE: 20
+  LANDVALUE: -1000 / $DIST
+  TILE: NONE				minifactory.png
+
+OBJECT: Factory
+  TYPE: INDUSTRIAL
+  COST: 200000
+  DEMOLISHCOST: 35000
+  UPKEEP: 100000
+  REVENUE: $workers * 40000
+  LABOR: 20B
+  POWERUSE: 350
+  WATERUSE: 35
+  LANDVALUE: -1000 / $DIST
+  TILE: NONE				factory.png
+
+OBJECT: Factory2
+  TYPE: INDUSTRIAL
+  COST: 300000
+  DEMOLISHCOST: 50000
+  UPKEEP: 250000
+  REVENUE: $workers * 45000
+  LABOR: 39B 1P
+  POWERUSE: 600
+  WATERUSE: 65
+  LANDVALUE: -5000 / $DIST
+  SIZE: 2x2
+  TILE: NONE				factory2.png
+
+OBJECT: Park
+  TYPE: ENTERTAINMENT
+  COST: 10000
+  DEMOLISHCOST: 100
+  UPKEEP: 10000
+  LABOR: 1U
+  WATERUSE: 5
+  RANGE: 12
+  SIZE: 2x2
+  TILE: NONE				park.png
+
+OBJECT: Pool
+  TYPE: ENTERTAINMENT
+  COST: 50000
+  DEMOLISHCOST: 10000
+  UPKEEP: 20000
+  LABOR: 3U 1B
+  RANGE: 20
+  POWERUSE: 10
+  WATERUSE: 25
+  SIZE: 1x2
+  TILE: NONE				pool.png
+
+OBJECT: Golf
+  TYPE: ENTERTAINMENT
+  COST: 500000
+  DEMOLISHCOST: 100
+  UPKEEP: 50000
+  LABOR: 7U 2B 1P
+  POWERUSE: 150
+  WATERUSE: 150
+  RANGE: 40
+  SIZE: 6x6
+  TILE: NONE				golfcourse.png
+
+OBJECT: ZoneHouse
+  TYPE: ZONING
+  COST: 100
+  DEMOLISHCOST: 10
+  LANDVALUE: 10 / $DIST
+  UPKEEP: 300
+  TILE: NONE				zone/house.png
+
+OBJECT: ZoneIndustrial
+  TYPE: ZONING
+  COST: 100
+  DEMOLISHCOST: 10
+  LANDVALUE: -100 / $DIST
+  UPKEEP: 600
+  TILE: NONE				zone/industry.png
+
+OBJECT: ZoneCommercial
+  TYPE: ZONING
+  COST: 100
+  DEMOLISHCOST: 10
+  LANDVALUE: -50 / $DIST
+  UPKEEP: 600
+  TILE: NONE				zone/commerce.png
+
+OBJECT: ZoneOffice
+  TYPE: ZONING
+  COST: 100
+  DEMOLISHCOST: 10
+  LANDVALUE: -20 / $DIST
+  UPKEEP: 600
+  TILE: NONE				zone/office.png
+
+OBJECT: ZoneFarm
+  TYPE: ZONING
+  COST: 10
+  DEMOLISHCOST: 10
+  LANDVALUE: -10 / $DIST
+  UPKEEP: 120
+  TILE: NONE				zone/farm.png
+  TILE: SLOPEALL			%zone/farm_slope.png
+
+OBJECT: MiniSchool
+  TYPE: SCHOOL
+  COST: 100000
+  DEMOLISHCOST: 20000
+  LANDVALUE: 100
+  STUDENTS: 50
+  UPKEEP: 4000 + ( 2000 * $STUDENTS )
+  LABOR: 1B
+  POWERUSE: 20
+  WATERUSE: 2
+  SIZE: 2x2
+  TILE: NONE				minischool.png
+
+OBJECT: School
+  TYPE: SCHOOL
+  COST: 250000
+  DEMOLISHCOST: 50000
+  LANDVALUE: 100
+  STUDENTS: 300
+  UPKEEP: 25000 + ( 2000 * $STUDENTS )
+  LABOR: 2B 8P
+  POWERUSE: 300
+  WATERUSE: 5
+  SIZE: 2x2
+  TILE: NONE				school.png
+
+OBJECT: University
+  TYPE: SCHOOL
+  COST: 2000000
+  DEMOLISHCOST: 150000
+  LANDVALUE: 500
+  STUDENTS: 2000
+  UPKEEP: 300000 + ( 4000 * $STUDENTS )
+  LABOR: 14B 40P
+  POWERUSE: 4000
+  WATERUSE: 50
+  SIZE: 4x4
+  TILE: NONE				university.png
+
+OBJECT: Sheriff
+  TYPE: POLICE
+  COST: 30000
+  DEMOLISHCOST: 10000
+  LANDVALUE: 50
+  UPKEEP: 6000
+  LABOR: 1B
+  POWERUSE: 20
+  WATERUSE: 1
+  RANGE: 10
+  TILE: NONE				police.png
+
+OBJECT: Police
+  TYPE: POLICE
+  COST: 100000
+  DEMOLISHCOST: 20000
+  LANDVALUE: 50
+  UPKEEP: 48000
+  LABOR: 5B
+  POWERUSE: 50
+  WATERUSE: 2
+  RANGE: 25
+  SIZE: 2x2
+  TILE: NONE				government/police-045.png,government/police-135.png,government/police-225.png,government/police-315.png
+
+OBJECT: Clinic
+  TYPE: HOSPITAL
+  COST: 50000
+  DEMOLISHCOST: 20000
+  LANDVALUE: 50
+  UPKEEP: 30000
+  LABOR: 1U 1P
+  POWERUSE: 30
+  WATERUSE: 2
+  RANGE: 10
+  TILE: NONE				hospital.png
+
+OBJECT: Hospital
+  TYPE: HOSPITAL
+  COST: 200000
+  DEMOLISHCOST: 50000
+  LANDVALUE: 50
+  UPKEEP: 140000
+  LABOR: 2U 2B 6P
+  POWERUSE: 100
+  WATERUSE: 4
+  RANGE: 25
+  SIZE: 2x2
+  TILE: NONE				hospital2.png
+
+OBJECT: FireStation
+  TYPE: FIRE
+  COST: 100000
+  DEMOLISHCOST: 10000
+  LANDVALUE: 50
+  UPKEEP: 40000
+  LABOR: 3B
+  POWERUSE: 50
+  WATERUSE: 10
+  RANGE: 20
+  SIZE: 2x2
+  TILE: NONE				government/firedept-045.png,government/firedept-135.png,government/firedept-225.png,government/firedept-315.png
+
+OBJECT: FoodStand
+  TYPE: COMMERCIAL
+  COST: 20000
+  DEMOLISHCOST: 3000
+  LANDVALUE: 10
+  UPKEEP: 20000
+  REVENUE: $PATRONS * 1500
+  MAXPATRONS: 100
+  RANGE: 10
+  PATRONPERC: 80
+  LABOR: 2U
+  POWERUSE: 30
+  WATERUSE: 3
+  TILE: NONE				commercial/foodstand-045.png,commercial/foodstand-135.png,commercial/foodstand-225.png,commercial/foodstand-315.png
+
+OBJECT: Restaurant
+  TYPE: COMMERCIAL
+  COST: 100000
+  DEMOLISHCOST: 10000
+  LANDVALUE: 20
+  UPKEEP: 50000
+  REVENUE: $PATRONS * 2000
+  MAXPATRONS: 150
+  RANGE: 10
+  PATRONPERC: 75
+  LABOR: 4U 2B
+  POWERUSE: 60
+  WATERUSE: 6
+  TILE: NONE				commercial/restaurant-045.png,commercial/restaurant-135.png,commercial/restaurant-225.png,commercial/restaurant-315.png
+
+OBJECT: MiniRestaurant
+  TYPE: COMMERCIAL
+  COST: 40000
+  DEMOLISHCOST: 5000
+  LANDVALUE: -20
+  UPKEEP: 20000
+  REVENUE: $PATRONS * 1000
+  MAXPATRONS: 75
+  RANGE: 6
+  PATRONPERC: 75
+  LABOR: 2U
+  POWERUSE: 30
+  WATERUSE: 3
+  TILE: NONE				minirestaurant.png
+
+OBJECT: HardwareStore
+  TYPE: COMMERCIAL
+  COST: 70000
+  DEMOLISHCOST: 8000
+  LANDVALUE: 20
+  UPKEEP: 40000
+  REVENUE: $PATRONS * 2500
+  MAXPATRONS: 100
+  RANGE: 10
+  PATRONPERC: 40
+  LABOR: 3U 2B
+  POWERUSE: 100
+  WATERUSE: 6
+  TILE: NONE				commercial/hardware-045.png,commercial/hardware-135.png,commercial/hardware-225.png,commercial/hardware-315.png
+
+OBJECT: Gas
+  TYPE: COMMERCIAL
+  COST: 25000
+  DEMOLISHCOST: 15000
+  LANDVALUE: -20
+  UPKEEP: 10000
+  REVENUE: $PATRONS * 500
+  MAXPATRONS: 150
+  RANGE: 20
+  PATRONPERC: 50
+  LABOR: 1U
+  POWERUSE: 20
+  WATERUSE: 2
+  TILE: NONE				commercial/gas-045.png,commercial/gas-135.png,commercial/gas-225.png,commercial/gas-315.png
+
+OBJECT: ConvenienceStore
+  TYPE: COMMERCIAL
+  COST: 25000
+  DEMOLISHCOST: 5000
+  LANDVALUE: -20
+  UPKEEP: 20000
+  REVENUE: $PATRONS * 600
+  MAXPATRONS: 200
+  RANGE: 10
+  PATRONPERC: 80
+  LABOR: 2U
+  POWERUSE: 20
+  WATERUSE: 2
+  TILE: NONE				conveniencestore.png
+
+OBJECT: Supermarket
+  TYPE: COMMERCIAL
+  COST: 140000
+  DEMOLISHCOST: 15000
+  LANDVALUE: 50
+  UPKEEP: 200000
+  REVENUE: $PATRONS * 1300
+  MAXPATRONS: 500
+  LABOR: 8U 1B 1P
+  POWERUSE: 350
+  WATERUSE: 15
+  RANGE: 25
+  PATRONPERC: 90
+  SIZE: 2x2
+  TILE: NONE				supermarket.png
+
+OBJECT: Bar
+  TYPE: COMMERCIAL
+  COST: 25000
+  DEMOLISHCOST: 5000
+  LANDVALUE: -150
+  UPKEEP: 10000
+  REVENUE: $PATRONS * 1500
+  MAXPATRONS: 110
+  RANGE: 15
+  PATRONPERC: 30
+  LABOR: 3B
+  POWERUSE: 20
+  WATERUSE: 3
+  TILE: NONE				bar.png
+
+OBJECT: Brothel
+  TYPE: COMMERCIAL
+  COST: 35000
+  DEMOLISHCOST: 5000
+  LANDVALUE: -250
+  UPKEEP: 12000
+  REVENUE: $PATRONS * 3000
+  MAXPATRONS: 80
+  RANGE: 20
+  PATRONPERC: 20
+  LABOR: 4U 1P
+  POWERUSE: 30
+  WATERUSE: 4
+  TILE: NONE				brothel.png
+
+OBJECT: PowerCoal
+  TYPE: POWER
+  COST: 100000
+  DEMOLISHCOST: 25000
+  LANDVALUE: -5000 / $DIST
+  SIZE: 2x2
+  UPKEEP: 200000
+  LABOR: 5U 5B 2P
+  POWERUSE: -100000
+  WATERUSE: 10
+  TILE: NONE				coal.png
+
+OBJECT: PowerGas
+  TYPE: POWER
+  COST: 50000
+  DEMOLISHCOST: 15000
+  LANDVALUE: -2500 / $DIST
+  SIZE: 1x1
+  UPKEEP: 50000
+  LABOR: 2U 3B
+  POWERUSE: -15000
+  WATERUSE: 5
+  TILE: NONE				powergas.png
+
+OBJECT: PowerNuclear
+  TYPE: POWER
+  COST: 500000
+  DEMOLISHCOST: 250000
+  LANDVALUE: -3500 / $DIST
+  SIZE: 3x3
+  UPKEEP: 75000
+  LABOR: 5B 5P
+  POWERUSE: -200000
+  WATERUSE: 300
+  TILE: NONE				power/nuclear-045.png,power/nuclear-135.png,power/nuclear-225.png,power/nuclear-315.png
+
+OBJECT: Well
+  TYPE: WATERUTIL
+  RANGE: 3
+  COST: 50000
+  DEMOLISHCOST: 5000
+  LANDVALUE: 0
+  UPKEEP: 5000
+  LABOR: 1U 1B
+  POWERUSE: 40
+  WATERUSE: -2000
+  CAPACITY: 100
+  TILE: NONE				pump.png
+
+OBJECT: Tower
+  TYPE: WATERUTIL
+  COST: 150000
+  RANGE: 0
+  DEMOLISHCOST: 5000
+  LANDVALUE: 0
+  UPKEEP: 5000
+  POWERUSE: 100
+  WATERUSE: 5
+  CAPACITY: 10000
+  SIZE: 2x2
+  TILE: NONE				government/watertower-045.png,government/watertower-135.png,government/watertower-225.png,government/watertower-315.png
+
+OBJECT: DumpEmpty
+  TYPE: LANDFILL
+  COST: 500
+  DEMOLISHCOST: 5000
+  CAPACITY: 500
+  LANDVALUE: -3000 / $DIST
+  UPKEEP: 3000
+  TILE: NONE				dump_empty.png
+
+OBJECT: DumpFull
+  TYPE: LANDFILL
+  COST: 0
+  DEMOLISHCOST: 50000
+  CAPACITY: 0
+  LANDVALUE: -5000 / $DIST
+  UPKEEP: 1000
+  TILE: NONE				dump_full.png
+
+OBJECT: Port
+  COST: 50000
+  DEMOLISHCOST: 10000
+  LANDVALUE: -500
+  UPKEEP: 10000
+  LABOR: 5B
+  POWERUSE: 75
+  WATERUSE: 5
+  TILE: NONE				port.png
+
+OBJECT: Sewage
+  COST: 100000
+  DEMOLISHCOST: 50000
+  SIZE: 2x2
+  LANDVALUE: -2000
+  LABOR: 5B
+  POWERUSE: 100
+  WATERUSE: 0
+  UPKEEP: 20000
+  TILE: NONE				sewage.png
+

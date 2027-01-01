@@ -1,0 +1,201 @@
+# Scenario growcity: the commands that the other scripts never send.
+# Before there is a game.
+noop
+frobnicate 1 2
+populationstats
+login tester x
+selectgame nosuch.game
+selectgame
+selectgame growcity.game
+getgoal
+GetTax Income
+gettax property
+gettax business_income
+gettax sales
+gettax nothing
+gettax
+settax income 25
+settax sales 9
+settax property 3
+settax business_income 20
+settax nothing 5
+settax income
+gettax income
+setspeed 5
+refreshboard now
+set 1 2
+listdebts
+borrow 100000
+borrow 999999999
+borrow 250000
+listdebts
+# A number past the end of the list crashes the original, so none is asked for.
+payback 1
+payback
+listdebts
+finances
+!days 200
+spotinfo 0 0
+spotinfo 60 5
+spotinfo 55 6
+spotinfo 56 11
+spotinfo 58 11
+spotinfo 54 13
+spotinfo 52 14
+spotinfo 63 15
+spotinfo 68 15
+spotinfo 69 15
+spotinfo 52 16
+spotinfo 62 16
+spotinfo 64 16
+spotinfo 55 17
+spotinfo 59 17
+spotinfo 61 17
+spotinfo 68 17
+spotinfo 59 18
+spotinfo 63 18
+spotinfo 56 19
+spotinfo 61 19
+spotinfo 68 21
+spotinfo 54 23
+spotinfo 59 23
+spotinfo 61 23
+spotinfo 55 24
+spotinfo 59 25
+spotinfo 69 25
+spotinfo 38 36
+spotinfo 52 15
+spotinfo 60 20
+spotinfo 1
+# Land: buy, sell, buy what cannot be paid.
+txn_start
+txn_start
+set 10 10 --1-
+set 11 10 --1-
+set 12 10 --1-
+txn_commit
+txn_start
+set 11 10 --0-
+txn_commit
+txn_start
+set 13 10 --1-
+txn_abort
+txn_commit
+txn_start
+set 20 12 --1-
+set 21 12 --1-
+set 22 12 --1-
+set 23 12 --1-
+set 24 12 --1-
+set 25 12 --1-
+set 26 12 --1-
+set 27 12 --1-
+set 28 12 --1-
+set 29 12 --1-
+set 30 12 --1-
+set 31 12 --1-
+set 32 12 --1-
+set 33 12 --1-
+set 34 12 --1-
+set 35 12 --1-
+set 36 12 --1-
+set 37 12 --1-
+set 38 12 --1-
+set 39 12 --1-
+set 40 12 --1-
+set 41 12 --1-
+set 42 12 --1-
+set 43 12 --1-
+set 44 12 --1-
+set 45 12 --1-
+set 46 12 --1-
+set 47 12 --1-
+set 48 12 --1-
+set 49 12 --1-
+set 50 12 --1-
+set 51 12 --1-
+set 52 12 --1-
+set 53 12 --1-
+set 54 12 --1-
+set 55 12 --1-
+set 56 12 --1-
+set 57 12 --1-
+set 58 12 --1-
+set 59 12 --1-
+set 60 12 --1-
+set 61 12 --1-
+set 62 12 --1-
+set 63 12 --1-
+set 64 12 --1-
+set 65 12 --1-
+set 66 12 --1-
+set 67 12 --1-
+set 68 12 --1-
+set 69 12 --1-
+set 70 12 --1-
+set 71 12 --1-
+set 72 12 --1-
+set 73 12 --1-
+set 74 12 --1-
+set 75 12 --1-
+set 76 12 --1-
+set 77 12 --1-
+set 78 12 --1-
+set 79 12 --1-
+set 80 12 --1-
+set 81 12 --1-
+set 82 12 --1-
+set 83 12 --1-
+set 84 12 --1-
+set 85 12 --1-
+set 86 12 --1-
+set 87 12 --1-
+set 88 12 --1-
+set 89 12 --1-
+set 90 12 --1-
+set 91 12 --1-
+set 92 12 --1-
+set 93 12 --1-
+set 94 12 --1-
+set 95 12 --1-
+set 96 12 --1-
+set 97 12 --1-
+set 98 12 --1-
+set 99 12 --1-
+txn_commit
+# Building on own land and on land of nobody, raising and lowering it.
+txn_start
+set 10 10 0---
+set 12 10 e---
+set 30 30 0---
+set 10 11 -6--
+set 10 11 -4--
+set 20 30 -7--
+set 12 10 ---3
+txn_commit
+spotinfo 10 10
+spotinfo 12 10
+spotinfo 10 11
+# Demolishing the townspeople's buildings.
+txn_start
+set 55 17 .---
+set 59 17 .---
+set 61 19 .---
+set 59 18 .---
+set 61 23 .---
+set 55 6 .---
+set 61 17 .---
+set 12 10 .---
+txn_commit
+spotinfo 59 18
+finances
+stats
+!days 91
+!dump
+borrow 500000
+!days 400
+!dump
+spotinfo 55 17
+spotinfo 61 17
+getgoal
+quit

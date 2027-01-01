@@ -1,0 +1,22 @@
+{
+  "name": "senken",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Senken (Tim Martin and others, 2003), a city building game: its rules, its map and its building tools, transcribed to JavaScript and checked against the original.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs public 8080",
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs game 8080",
+    "compare": "node tools/compare.mjs",
+    "test": "node --test test/*.test.js",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "eslint": "9.39.4",
+    "globals": "14.0.0"
+  },
+  "license": "GPL-2.0-only"
+}

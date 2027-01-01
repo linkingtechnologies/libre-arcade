@@ -1,0 +1,49 @@
+
+srcdir = @srcdir@
+VPATH = @srcdir@
+
+CC = @CC@
+
+INSTALL = @INSTALL@
+
+DEFS = @DEFS@
+CPPFLAGS = -I$(srcdir)/../lib -I$(srcdir) -I$(srcdir)/.. @CPPFLAGS@ @GTK_CFLAGS@
+LIBS = ../lib/libsenken.a @LIBS@ @GTK_LIBS@
+
+prefix = @prefix@
+exec_prefix = @exec_prefix@
+
+CFLAGS = @CFLAGS@ -DCONFIG_PREFIX=\"$(prefix)\"
+LDFLAGS = @LDFLAGS@
+
+OBJS =  client.o    \
+	interface.o \
+	screen.o    \
+	sdlwin.o    \
+	callbacks.o \
+	main.o      \
+	sdl.o	    \
+	support.o \
+	SDL_rotozoom.o \
+	gtkhelp_reports.o
+
+PROG = senken
+
+all: $(PROG)
+
+install:
+	$(INSTALL) -m 755 $(PROG) $(DESTDIR)$(exec_prefix)/bin
+
+.c.o:
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c $(DEFS) -I$(srcdir) \
+	$<
+
+$(PROG): $(OBJS)
+	$(CC) -o $(PROG) $(LDFLAGS) $(OBJS) $(LIBS) 
+
+clean:
+	rm -f $(SENKEN) $(OBJS)
+
+distclean: clean
+	rm -f Makefile
+

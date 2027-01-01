@@ -1,0 +1,34 @@
+mapsizex: 150
+mapsizey: 150
+min_working_age: 18
+initial_population: 0
+immigrants_month: ( $avghappiness - 100 ) * ( $population / 50 ) + ( $random % 60 ) + ( $random % $jobsavail ) - $num_needhousing
+#immigrants_month: 10
+life_expectancy: 50
+birth_rate: 50
+investment_month: 3000000 + ( $gdp / 20 )
+max_investment_month: 12 * ( 3000000 + ( $gdp / 20 ) )
+num_rivers: 1
+amount_mountains: 2
+amount_farms: 0
+initial_land_radius: 15
+initial_towns: 0
+land_mustconnect: yes
+needservices_density: 100
+goal_description: Get a population of 2,000 people by Jan 1st 2000
+probability_have_kids: 40
+debt_ceiling: 1000000 + ( $networth / 2 )
+
+start_date: 1/1/1998
+goal_deadline: 1/1/2000
+goal_population: 2000
+
+num_lakes: 12
+initial_land_extra: fill-6-20-18-forest
+company_startmargin: 90 + ( $random % 60 )
+
+nominal_income_taxrate: 15
+nominal_bus_income_taxrate: 15
+nominal_sales_taxrate: 7
+
+slope_height: 15

@@ -1,0 +1,15 @@
+player.lo : \
+ player.c /usr/include/stdio.h /usr/include/sys/cdefs.h \
+ /usr/include/machine/ansi.h /usr/include/stdlib.h \
+ /usr/include/string.h /usr/include/time.h /usr/include/sys/_posix.h \
+ /usr/include/math.h player.h
+player.c :
+/usr/include/stdio.h :
+/usr/include/sys/cdefs.h :
+/usr/include/machine/ansi.h :
+/usr/include/stdlib.h :
+/usr/include/string.h :
+/usr/include/time.h :
+/usr/include/sys/_posix.h :
+/usr/include/math.h :
+player.h :

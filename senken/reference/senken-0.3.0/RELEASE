@@ -1,0 +1,7 @@
+cvs -d :local:/home/cvsroot checkout sarahgame
+cd sarahgame
+aclocal -I macros
+autoconf
+find . -name CVS | xargs rm -rf
+rm -rf pixmaps
+rm -rf CVSROOT

@@ -1,0 +1,8 @@
+# Frozen originals: keep them byte for byte.
+reference/** -text
+# The data files the port reads are copies of the originals.
+public/data/** -text
+# Our own scenarios: the tests compare what is played on them byte for byte.
+tools/scenarios/** text eol=lf
+# The oracle runs in a Unix shell.
+tools/oracle/* text eol=lf

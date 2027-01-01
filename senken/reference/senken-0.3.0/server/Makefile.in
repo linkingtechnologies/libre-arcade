@@ -1,0 +1,53 @@
+
+PROG = senkenserver
+
+srcdir = @srcdir@
+VPATH = @srcdir@
+
+CC = @CC@
+
+INSTALL = @INSTALL@
+
+DEFS = @DEFS@
+CPPFLAGS = -I$(srcdir)/../lib -I$(srcdir) -I$(srcdir)/.. @CPPFLAGS@
+LIBS = ../lib/libsenken.a @LIBS@ @LIBINTL@
+
+prefix = @prefix@
+exec_prefix = @exec_prefix@
+
+CFLAGS = @CFLAGS@ -DCONFIG_PREFIX=\"$(prefix)\"
+LDFLAGS = @LDFLAGS@
+
+SHELL = /bin/sh
+
+OBJS =  connections.o \
+	main.o \
+	population.o \
+	protocol.o \
+	companies.o \
+	investment.o \
+	government.o \
+	utilities.o \
+	vars.o \
+	happy.o \
+	traffic.o
+
+
+all: $(PROG)
+
+install:
+	$(INSTALL) -m 755 $(PROG) $(DESTDIR)$(exec_prefix)/bin
+
+.c.o:
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c $(DEFS) -I$(srcdir) -I. -I.. $(CFLAGS) \
+	$<
+
+senkenserver: $(OBJS)
+	$(CC) -o $(PROG) $(LDFLAGS) $(OBJS) $(LIBS) 
+
+clean:
+	rm -f $(PROG) $(OBJS)
+
+distclean: clean
+	rm -f Makefile
+

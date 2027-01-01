@@ -1,0 +1,86 @@
+dnl Process this file with autoconf to produce a configure script.
+
+AC_INIT(src/main.c)
+AM_CONFIG_HEADER(config.h)
+
+PACKAGE=senken
+
+MAJOR_VERSION=0
+MINOR_VERSION=2
+PATCH_VERSION=5
+VERSION_LABEL=""
+IS_DEVEL_VERSION=1
+IS_BETA_VERSION=0
+
+VERSION=${MAJOR_VERSION}.${MINOR_VERSION}.${PATCH_VERSION}${VERSION_LABEL}
+
+AM_INIT_AUTOMAKE($PACKAGE,$VERSION)
+
+LOCALEDIR="${ac_default_prefix}/share/locale"
+AC_DEFINE_UNQUOTED(LOCALEDIR, "$LOCALEDIR",[Local dir])
+
+
+AC_PROG_CC
+AM_PROG_CC_STDC
+AC_PROG_RANLIB
+
+
+dnl Check for Gtk+ (it checks glib too)
+pkg-config --cflags gtk+-2.0
+if test -z "$GTK_CONFIG"; then
+  GTK_CONFIG=`which pkg-config`
+fi
+AM_PATH_GTK_2_0(2.0.0, [LIBS="$LIBS $GTK_LIBS" CFLAGS="$GTK_CFLAGS $CFLAGS"],
+AC_MSG_WARN(Unable to find Gtk+ with a version >= 2.0.0))
+
+
+dnl AC_DISABLE_SHARED
+dnl AM_PROG_LIBTOOL
+
+CPPFLAGS="-I/usr/X11R6/include ${CPPFLAGS}"
+LDFLAGS="-L/usr/X11R6/lib ${LDFLAGS}"
+
+dnl Check for SDL
+SDL_VERSION=1.2.4
+AM_PATH_SDL($SDL_VERSION,
+            :,
+	    AC_MSG_ERROR([*** SDL version $SDL_VERSION not found!])
+)
+CFLAGS="$CFLAGS $SDL_CFLAGS"
+LIBS="$LIBS $SDL_LIBS"
+
+dnl SDL_image
+AC_CHECK_LIB(SDL_image, IMG_Load, LIBS=" -lSDL_image ${LIBS}",
+		AC_ERROR([SDL_image library required]))
+
+
+ALL_LINGUAS="fr"
+AM_GNU_GETTEXT(,need-ngettext)
+
+
+dnl xxx this won't work for all compilers
+dnl CPPFLAGS="-Wall -Werror ${CPPFLAGS}"
+
+
+AC_OUTPUT([
+intl/Makefile
+po/Makefile.in
+po/Makefile
+
+lib/Makefile
+server/Makefile
+src/Makefile
+
+games/Makefile
+img/Makefile
+img/commercial/Makefile
+img/government/Makefile
+img/house/Makefile
+img/industrial/Makefile
+img/power/Makefile
+img/road/Makefile
+img/terrain/Makefile
+img/zone/Makefile
+
+Makefile
+])

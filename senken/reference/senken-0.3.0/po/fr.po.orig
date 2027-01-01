@@ -1,0 +1,887 @@
+# Senken
+# Copyright (C) 2003
+# This file is distributed under the same license as the Senken package.
+# Frédéric Rodrigo <f.rodrigo@tuxfamily.org>, 2003.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2003-03-16 20:40-0500\n"
+"PO-Revision-Date: 2003-03-16 21:32-0500\n"
+"Last-Translator: \n"
+"Language-Team:  <fr@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ISO-8859-15\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 0.9.6\n"
+
+#: src/activity.c:29
+#, fuzzy
+msgid "Raise Land"
+msgstr "Élever"
+
+#: src/activity.c:30
+msgid "Lower Land"
+msgstr "Descendre"
+
+#: src/activity.c:31 src/interface.c:611 src/interface.c:625
+msgid "Road"
+msgstr "Route"
+
+#: src/activity.c:32 src/interface.c:646
+msgid "Trees"
+msgstr "Arbres"
+
+#: src/activity.c:33
+msgid "Houses"
+msgstr "Maisons"
+
+#: src/activity.c:34
+msgid "Houses2"
+msgstr "Maisons2"
+
+#: src/activity.c:35
+msgid "Work"
+msgstr "Travail"
+
+#: src/activity.c:36 src/interface.c:807
+msgid "Water"
+msgstr "Eau"
+
+#: src/activity.c:37 src/interface.c:506
+msgid "Buy Land"
+msgstr "Acheter"
+
+#: src/activity.c:38 src/interface.c:527
+msgid "Demolish"
+msgstr "Démolir"
+
+#: src/activity.c:39 src/interface.c:653
+msgid "Park"
+msgstr "Parc"
+
+#: src/activity.c:40
+msgid "Farm"
+msgstr "Ferme"
+
+#: src/activity.c:41
+msgid "Field"
+msgstr ""
+
+#: src/activity.c:42
+msgid "Irrigate"
+msgstr "Irriguer"
+
+#: src/activity.c:43
+msgid "Zone House"
+msgstr "Habitation"
+
+#: src/activity.c:44
+msgid "Zone Work"
+msgstr ""
+
+#: src/activity.c:45 src/interface.c:597
+msgid "Zone Farm"
+msgstr "Ferme"
+
+#: src/activity.c:46 src/interface.c:709
+msgid "School"
+msgstr "École"
+
+#: src/activity.c:47 src/interface.c:716
+msgid "Police"
+msgstr "Police"
+
+#: src/activity.c:48
+msgid "Fire"
+msgstr "Pompier"
+
+#: src/activity.c:49 src/interface.c:744 src/interface.c:765
+msgid "Hospital"
+msgstr "Hôpital"
+
+#: src/callbacks.c:211
+#, c-format
+msgid "Cost: %s"
+msgstr "Coût: %s"
+
+#: src/callbacks.c:661
+#, c-format
+msgid "Error changing %d,%d\n"
+msgstr "Erreur pendant le chargement de %d,%d\n"
+
+#: src/callbacks.c:736
+msgid "Error flattening\n"
+msgstr ""
+
+#: src/callbacks.c:785
+#, c-format
+msgid "Map object %s not found\n"
+msgstr "Objet %s non trouvé (carte)\n"
+
+#: src/callbacks.c:794
+msgid "Jan"
+msgstr "Janv"
+
+#: src/callbacks.c:795
+msgid "Feb"
+msgstr "Févr"
+
+#: src/callbacks.c:796
+msgid "Mar"
+msgstr "Mars"
+
+#: src/callbacks.c:797
+msgid "Apr"
+msgstr "Avr"
+
+#: src/callbacks.c:798
+msgid "May"
+msgstr "Mai"
+
+#: src/callbacks.c:799
+msgid "Jun"
+msgstr "Juin"
+
+#: src/callbacks.c:800
+msgid "Jul"
+msgstr "Juil"
+
+#: src/callbacks.c:801
+msgid "Aug"
+msgstr "Août"
+
+#: src/callbacks.c:802
+msgid "Sep"
+msgstr "Sept"
+
+#: src/callbacks.c:803
+msgid "Oct"
+msgstr "Oct"
+
+#: src/callbacks.c:804
+msgid "Nov"
+msgstr "Nov"
+
+#: src/callbacks.c:805
+msgid "Dec"
+msgstr "Déc"
+
+#: src/callbacks.c:816
+#, c-format
+# month, day, year
+msgid "%s %d, %d"
+msgstr "%$1d %$1s, %$3d"
+
+#: src/callbacks.c:895
+#, c-format
+msgid "Error loading %s"
+msgstr "Erreur pendant le chargement de: %s"
+
+#: src/callbacks.c:1080
+#, c-format
+msgid "Error execing server: %s"
+msgstr "Erreur survenue sur le serveur: %s"
+
+#: src/callbacks.c:1154
+#, c-format
+msgid "Error connecting to server: %s\n"
+msgstr "Erreur de connexion au serveur: %s\n"
+
+#: src/callbacks.c:1232 src/client.c:285
+msgid "Total"
+msgstr "Total"
+
+#: src/callbacks.c:1469
+msgid "Invalid amount\n"
+msgstr "Montant invalide\n"
+
+#: src/callbacks.c:1527
+#, c-format
+msgid "Loading tile: %s"
+msgstr "Chargement sprite: %s"
+
+#: src/callbacks.c:1553
+msgid "Contacting server"
+msgstr "Contacte le serveur"
+
+#: src/callbacks.c:1557
+msgid "Loading tiles"
+msgstr "Chargement des sprites"
+
+#: src/callbacks.c:1563
+msgid "Error initializing tiles\n"
+msgstr "Erreur pendant l'initialisation des sprties\n"
+
+#: src/callbacks.c:1572
+msgid "Getting map"
+msgstr "Récupération de la carte"
+
+#: src/callbacks.c:1879 src/callbacks.c:1896
+#, c-format
+msgid "%stax_control"
+msgstr ""
+
+#: src/callbacks.c:1882 src/callbacks.c:1900
+#, c-format
+msgid "Error find spincontrol named %s\n"
+msgstr "Erreur pendant le tours de contrôle %s\n"
+
+#: src/callbacks.c:2184
+msgid ""
+"To get your city "
+"started:                                                \n"
+"                                                                         \n"
+"1. Build some "
+"roads                                                      \n"
+"2. Build a power "
+"plant                                                   \n"
+"3. Zone some housing near roads. People should start building "
+"houses     \n"
+"4. Zone some commercial, industrial, and office nearby for people to "
+"work\n"
+"5. To keep people happy you'll need to provide services: schools, "
+"police,\n"
+"     hospital, fire stations, "
+"etc.                                       \n"
+"6. Keep track of what's going on with the Reports->Stats "
+"window          \n"
+"\n"
+msgstr ""
+"Pour démarrer votre ville:\n"
+"\n"
+"1. Construisez des routes\n"
+"2. Construisez une centrale électrique\n"
+"3. Déclarez des zones résidentielles proche des routes. Des personnes vont venir bâtir des maisons\n"
+"4. Déclarez des zones commerciale, industrielle et de bureau pour que les gens puissent aller travailler\n"
+"5. Pour rendre les gens heureux vous devais leurs fournir des services: écoles, commissariats, hôpitaux, pompiers, etc.\n"
+"6. Pour surveiller ce qui ce passe: Rapport->Statistique\n"
+"\n"
+
+#: src/client.c:88
+#, c-format
+msgid "Flush error: %s\n"
+msgstr ""
+
+#: src/client.c:100
+#, c-format
+msgid "LOGIN %s\n"
+msgstr ""
+
+#: src/client.c:286
+msgid "Total (excluding one time charges)"
+msgstr "Total (sauf quelque chose)"
+
+#: src/client.c:301
+msgid "Wrong number of arguments for LOAN\n"
+msgstr "Mauvais nombre d'arguments pour LOAN\n"
+
+#: src/client.c:312
+#, c-format
+msgid "%s at %.02f - %d%% paid off"
+msgstr "%s à %.02f - %d%% paid off"
+
+#: src/client.c:331
+msgid "Wrong number of arguments for POPULATION\n"
+msgstr "Mauvais nombre d'arguments pour POPULATION\n"
+
+#: src/client.c:356
+msgid "No popreport specified!\n"
+msgstr ""
+
+#: src/client.c:401
+msgid "boardsize requires 2 arguments!\n"
+msgstr ""
+
+#: src/client.c:407
+msgid "Error making map\n"
+msgstr "Erreur pendant la fabrication de la carte\n"
+
+#: src/client.c:418
+msgid "boardline requires 2 arguments!\n"
+msgstr ""
+
+#: src/client.c:431
+#, c-format
+msgid "Error setting spot at %d,%d\n"
+msgstr "Erreur pendant l'attribution d'une valeur à %d,%d\n"
+
+#: src/client.c:443
+msgid "boardline requires 3 arguments!\n"
+msgstr ""
+
+#: src/client.c:467
+#, c-format
+msgid "Unknown playerinfo thing: %s\n"
+msgstr ""
+
+#: src/client.c:502
+msgid "reposition requires 2 arguments!\n"
+msgstr ""
+
+#: src/client.c:538
+#, c-format
+msgid "command not understood! '%s'\n"
+msgstr "Commande inconnue: '%s'\n"
+
+#: src/client.c:622
+#, c-format
+msgid "Unexpected! %s\n"
+msgstr ""
+
+#: src/int2.c:47
+msgid "window1"
+msgstr ""
+
+#: src/int2.c:70 src/interface.c:175
+msgid "Game"
+msgstr "Jeu"
+
+#: src/int2.c:84 src/interface.c:189
+msgid "New"
+msgstr "Nouveau"
+
+#: src/int2.c:91 src/interface.c:256
+msgid "Quit"
+msgstr "Quitter"
+
+#: src/int2.c:98 src/interface.c:406
+msgid "Help"
+msgstr "Aide"
+
+#: src/int2.c:112 src/interface.c:427
+msgid "About"
+msgstr "À propos"
+
+#: src/int2.c:192 src/interface.c:1127
+msgid "window2"
+msgstr ""
+
+#: src/int2.c:215 src/interface.c:1670 src/interface.c:1852
+#: src/interface.c:1919
+msgid "OK"
+msgstr "OK"
+
+#: src/int2.c:224 src/interface.c:1159
+msgid "By Tim Martin"
+msgstr "Par Tim Martin"
+
+#: src/interface.c:152
+msgid "Senken"
+msgstr "Senken"
+
+#: src/interface.c:196
+msgid "Speed"
+msgstr "Vitesse"
+
+#: src/interface.c:210
+msgid "Fastest"
+msgstr "Très rapide"
+
+#: src/interface.c:219
+msgid "Fast"
+msgstr "Rapide"
+
+#: src/interface.c:228
+msgid "Normal"
+msgstr "Normal"
+
+#: src/interface.c:237
+msgid "Slow"
+msgstr "Lent"
+
+#: src/interface.c:246
+msgid "Paused"
+msgstr "Pause"
+
+#: src/interface.c:263 src/interface.c:448
+msgid "View"
+msgstr "Vue"
+
+#: src/interface.c:277
+msgid "Show Grid"
+msgstr "Grille"
+
+#: src/interface.c:286
+msgid "Show buildings"
+msgstr "Bâtiment"
+
+#: src/interface.c:295
+msgid "Normal View"
+msgstr "Normal"
+
+#: src/interface.c:304
+msgid "Owner View"
+msgstr ""
+
+#: src/interface.c:313
+msgid "Mine View"
+msgstr "Mine"
+
+#: src/interface.c:322
+msgid "Police coverage"
+msgstr "Zone police"
+
+#: src/interface.c:331
+msgid "Hospital coverage"
+msgstr "Zone hôpital"
+
+#: src/interface.c:340
+msgid "Fire Station coverage"
+msgstr "Zone pompier"
+
+#: src/interface.c:350 src/interface.c:1806
+msgid "Goal"
+msgstr "But"
+
+#: src/interface.c:357
+msgid "Reports"
+msgstr "Rapports"
+
+#: src/interface.c:371 src/interface.c:1884
+msgid "Stats"
+msgstr "Statistiques"
+
+#: src/interface.c:378
+msgid "Tax Rates"
+msgstr "Taux imposition"
+
+#: src/interface.c:385 src/interface.c:1421 src/interface.c:1438
+msgid "Finances"
+msgstr "Finances"
+
+#: src/interface.c:392
+msgid "Population"
+msgstr "Population"
+
+#: src/interface.c:399
+msgid "Happiness"
+msgstr "Bonheur"
+
+#: src/interface.c:420
+msgid "Quick help"
+msgstr "Aide rapide"
+
+#: src/interface.c:462
+msgid "Zoom in"
+msgstr "Zoomer"
+
+#: src/interface.c:472
+msgid "Zoom out"
+msgstr "Dé-zoomer"
+
+#: src/interface.c:482
+msgid "Rotate"
+msgstr "Rotation"
+
+#: src/interface.c:492
+msgid "Land"
+msgstr "Terrain"
+
+#: src/interface.c:513
+msgid "Buy all"
+msgstr "Acheter tout"
+
+#: src/interface.c:520
+msgid "Sell Land"
+msgstr "Vendre"
+
+#: src/interface.c:534
+msgid "Flatten"
+msgstr "Aplatir"
+
+#: src/interface.c:541
+msgid "Raise"
+msgstr "Élever"
+
+#: src/interface.c:548
+msgid "Lower"
+msgstr "Baiser"
+
+#: src/interface.c:555
+msgid "Zone"
+msgstr "Zone"
+
+#: src/interface.c:569
+msgid "Zone housing"
+msgstr "Habitation"
+
+#: src/interface.c:576
+msgid "Zone Office"
+msgstr "Bureau"
+
+#: src/interface.c:583
+msgid "Zone Industrial"
+msgstr "Industrie"
+
+#: src/interface.c:590
+msgid "Zone Commercial"
+msgstr "Commerce"
+
+#: src/interface.c:604
+msgid "Landfill"
+msgstr ""
+
+#: src/interface.c:632
+msgid "Nature"
+msgstr "Nature"
+
+#: src/interface.c:660
+msgid "Pool"
+msgstr "Piscine"
+
+#: src/interface.c:667
+msgid "Golf course"
+msgstr "Golf"
+
+#: src/interface.c:674
+msgid "Government"
+msgstr "État"
+
+#: src/interface.c:688
+msgid "Schools"
+msgstr "Écoles"
+
+#: src/interface.c:702
+msgid "Small school"
+msgstr "Petite école"
+
+#: src/interface.c:730
+msgid "Sheriff"
+msgstr "Commissariat de quartier"
+
+#: src/interface.c:737
+msgid "Police Station"
+msgstr "Commissariat"
+
+#: src/interface.c:758
+msgid "Clinic"
+msgstr "Clinique"
+
+#: src/interface.c:772
+msgid "Fire Station"
+msgstr "Pompier"
+
+#: src/interface.c:779
+msgid "Power"
+msgstr "Centrale électrique"
+
+#: src/interface.c:793
+msgid "Gas power"
+msgstr "Centrale à gaz"
+
+#: src/interface.c:800
+msgid "Coal power plant"
+msgstr "Centrale à charbon"
+
+#: src/interface.c:821
+msgid "Well"
+msgstr ""
+
+#: src/interface.c:828
+msgid "Tower"
+msgstr "Tour"
+
+#: src/interface.c:859 src/interface.c:868
+msgid "0"
+msgstr ""
+
+#: src/interface.c:870
+msgid "Current Tool"
+msgstr "Outils courant"
+
+#: src/interface.c:892
+msgid " Jan 1, 1995 "
+msgstr ""
+
+#: src/interface.c:899
+msgid "75F"
+msgstr ""
+
+#: src/interface.c:913
+msgid "$000,000"
+msgstr ""
+
+#: src/interface.c:1168
+msgid "tmartin+senken@andrew.cmu.edu"
+msgstr "tmartin+senken@andrew.cmu.edu"
+
+#: src/interface.c:1199
+msgid "New Game"
+msgstr "Nouveau"
+
+#: src/interface.c:1218
+msgid "Username:"
+msgstr "Nom d'utilisateur:"
+
+#: src/interface.c:1227
+msgid "Server:"
+msgstr "Serveur:"
+
+#: src/interface.c:1245
+msgid "Login"
+msgstr "Login"
+
+#: src/interface.c:1265
+msgid "Start local server"
+msgstr "Démarrer un serveur local"
+
+#: src/interface.c:1301
+msgid "Population Report"
+msgstr "Population"
+
+#: src/interface.c:1333
+msgid "Age"
+msgstr "Âge"
+
+#: src/interface.c:1340
+msgid "Size"
+msgstr "Taille"
+
+#: src/interface.c:1347
+msgid "Income"
+msgstr "Revenu"
+
+#: src/interface.c:1354
+msgid "Housed"
+msgstr ""
+
+#: src/interface.c:1361
+msgid "Working"
+msgstr "Travailleur"
+
+#: src/interface.c:1368
+msgid "Happy"
+msgstr "Contentement"
+
+#: src/interface.c:1375
+msgid "Ok"
+msgstr ""
+
+#: src/interface.c:1483
+msgid "Name"
+msgstr "Nom"
+
+#: src/interface.c:1490
+msgid "This month"
+msgstr "Ce mois ci"
+
+#: src/interface.c:1497
+msgid "Last month"
+msgstr "Le mois dernier"
+
+#: src/interface.c:1504
+msgid "This year"
+msgstr "Cet année"
+
+#: src/interface.c:1511
+msgid "Last Year"
+msgstr "L'année dernière"
+
+#: src/interface.c:1518
+msgid "All time"
+msgstr "Depuis le début"
+
+#: src/interface.c:1532 src/interface.c:2023
+msgid "Okay"
+msgstr "Okay"
+
+#: src/interface.c:1550
+#, c-format
+msgid "at 7% interest"
+msgstr "à 7% d'intérêt"
+
+#: src/interface.c:1559 src/interface.c:1568
+msgid "Borrow"
+msgstr "Prêt"
+
+#: src/interface.c:1588
+msgid "Loans"
+msgstr "Prêt"
+
+#: src/interface.c:1595
+msgid "Pay off loan"
+msgstr ""
+
+#: src/interface.c:1636
+msgid "Info"
+msgstr "Info"
+
+#: src/interface.c:1646
+msgid "???"
+msgstr ""
+
+#: src/interface.c:1738
+msgid "Games List"
+msgstr "Parties disponibles"
+
+#: src/interface.c:1764
+msgid "Games"
+msgstr "Jeux"
+
+#: src/interface.c:1771
+msgid "Start game"
+msgstr ""
+
+#: src/interface.c:1894
+msgid "Statistics"
+msgstr "Statistiques"
+
+#: src/interface.c:1957
+msgid "Taxes"
+msgstr "Impôts"
+
+#: src/interface.c:1996
+msgid "Business income tax:"
+msgstr "Taxe commerciale:"
+
+#: src/interface.c:2005
+msgid "Property tax:"
+msgstr "Impôt foncier:"
+
+#: src/interface.c:2014
+msgid "Income tax:"
+msgstr ""
+
+#: src/interface.c:2042
+msgid "Sales tax:"
+msgstr ""
+
+#: src/interface.c:2070
+msgid "Loading"
+msgstr "Chargement"
+
+#: src/interface.c:2090
+msgid "Loading..."
+msgstr ""
+
+#: src/screen.c:79 src/screen.c:441
+msgid "viewarea is null!\n"
+msgstr ""
+
+#: src/sdl.c:89
+msgid "Couldn't allocate memory for PNG file"
+msgstr "Impossible d'allouer de la mémoire pour les fichiers PNG"
+
+#: src/sdl.c:96
+msgid "Couldn't create image information for PNG file"
+msgstr "Impossible de créer les information pour les fichiers PNG"
+
+#: src/sdl.c:105
+msgid "Error reading the PNG file."
+msgstr "Erreur pendant le chargement d'un fichier PNG."
+
+#: src/sdl.c:112
+msgid "Could not open png file."
+msgstr "Impossible d'ouvrir un fichier PNG."
+
+#: src/sdl.c:178 src/sdl.c:195
+msgid "Out of memory"
+msgstr "Plus de mémoire disponible"
+
+#: src/sdl.c:279
+#, c-format
+msgid "load_surf: file '%s' not found or not enough memory\n"
+msgstr ""
+
+#: src/sdl.c:309
+msgid "create_surf: not enough memory to create surface...\n"
+msgstr ""
+
+#: src/sdl.c:500
+msgid "load_font: not enough memory\n"
+msgstr ""
+
+#: src/sdl.c:563
+msgid "load_fixed_font: not enough memory\n"
+msgstr ""
+
+#: src/sdl.c:726
+#, c-format
+msgid "Mode %s valid\n"
+msgstr "Mode %s valide\n"
+
+#: src/sdl.c:738
+msgid "No valid video mode found!\n"
+msgstr "Pas de mode vidéo valide trouvé!\n"
+
+#: src/sdl.c:791
+msgid " Fullscreen"
+msgstr "Plein écran"
+
+#: src/sdl.c:793
+msgid " Window"
+msgstr " En fenêtre"
+
+#: src/sdl.c:796
+#, c-format
+msgid "video_mode: %s invalid: using default mode\n"
+msgstr "video_mode: %s invalide: utilisation du mode par défaut\n"
+
+#: src/sdl.c:857
+#, c-format
+msgid "set_video_mode: cannot allocate screen: %s"
+msgstr "set_video_mode: impossible d'allouer screen: %s"
+
+#: src/sdl.c:863
+msgid "unable to create screen in hardware memory...\n"
+msgstr "Impossible de créer screen dans la RAM...\n"
+
+#: src/sdl.c:865
+msgid "unable to create double buffered screen...\n"
+msgstr "Impossible de créer un screen en double buffer\n"
+
+#: src/sdl.c:867
+msgid "unable to switch to fullscreen...\n"
+msgstr "Impossible de passer en mode plein écran...\n"
+
+#: src/sdl.c:870
+msgid "video mode format:\n"
+msgstr "Format de mode vidéo:\n"
+
+#: src/sdl.c:887
+msgid "No"
+msgstr "Non"
+
+#: src/sdl.c:887
+msgid "Yes"
+msgstr "Oui"
+
+#: src/sdl.c:889
+msgid "video hardware capabilities:\n"
+msgstr "Capacité vidéo:\n"
+
+#: src/sdl.c:890
+#, c-format
+msgid "Hardware Surfaces: %s\n"
+msgstr "Surfaces matérielles: %s\n"
+
+#: src/sdlwin.c:204
+#, c-format
+msgid "Couldn't initialize SDL: %s\n"
+msgstr "Impossible d'initialiser SDL: %s\n"
+
+#: src/sdlwin.c:220
+msgid "Unable to load font!\n"
+msgstr "Impossible de charger les fonts!\n"
+
+#: src/sdlwin.c:439
+#, c-format
+msgid "unable to get tile! obj = %d\n"
+msgstr "Impossible d'avoir le sprite! obj = %d\n"
+
+#: src/sdlwin.c:652
+#, c-format
+msgid "Error loading %s\n"
+msgstr "Erreur pendant le chargement de: %s\n"
+
+#: src/support.c:121
+#, c-format
+msgid "Couldn't find pixmap file: %s"
+msgstr "Impossible de tourver le pixmap: %s"
+
+#: src/support.c:130
+#, c-format
+msgid "Error loading pixmap file: %s"
+msgstr "Erreur pendant le chargement du pixmap: %s"
+

@@ -1,0 +1,66 @@
+{
+  "bigcity 1": {
+    "bytes": 1432685,
+    "sha256": "66396c0a9d66d8886fa205d7443ae56623c9d13aaa65fbcbccdfd8585a06592c"
+  },
+  "bigcity 2": {
+    "bytes": 1454481,
+    "sha256": "bc7f27f3ab2b9d70f690d52ee238497c42ee15e6e71d5979ae00e4a0ce4e5f4c"
+  },
+  "easy 1": {
+    "bytes": 824561,
+    "sha256": "17d23536e5f23ef6ab5649b557afb896ef54a0de927682d05da6132062a871db"
+  },
+  "easy 2": {
+    "bytes": 824696,
+    "sha256": "f387664780639cb4d75e54ec0f664c8e4ea00dde9ec59437234a42c9e933e1ef"
+  },
+  "growcity 1": {
+    "bytes": 430858,
+    "sha256": "e81018b8eda0916fa5b0351cc121b8950215512eb9fff0ac3ae7dfcee81490be"
+  },
+  "growcity 2": {
+    "bytes": 429068,
+    "sha256": "a232a96794b34fd51a36772b82301cb4065c4105624f27f342058400b9b6e962"
+  },
+  "iowa 1": {
+    "bytes": 417328,
+    "sha256": "1a5fc9a6bf75394ece0f4c875099e193be08dcf374a8152f3303d6d06c942b66"
+  },
+  "iowa 2": {
+    "bytes": 417331,
+    "sha256": "a069faa3b9287ee403d515bfd9f07aa26a04f75cfcf37f4002937e63595512b7"
+  },
+  "justplay 1": {
+    "bytes": 824544,
+    "sha256": "bb83142668c6897fe25836497deb08e279fa679338b911e03f074481103144ba"
+  },
+  "justplay 2": {
+    "bytes": 824471,
+    "sha256": "677864c679366c80be9f5f6499d3e0f34a05ad4392c73a5ddf41cf6f712f6140"
+  },
+  "makemoney 1": {
+    "bytes": 824242,
+    "sha256": "bc65cad5edcabac7df903f376aa7b09e5c5beeeeb440db979ea42e96a8409688"
+  },
+  "makemoney 2": {
+    "bytes": 824169,
+    "sha256": "cdb284fe3d1fabe8aaf24763c6219aa70b7055b83a77137767394b312a525af0"
+  },
+  "orders 1": {
+    "bytes": 953471,
+    "sha256": "630ae95577dc843259d1f53e5f87aea8944498a8be520ecb5c2ed22ff2f4486a"
+  },
+  "orders 2": {
+    "bytes": 929522,
+    "sha256": "a08f4fd0ba11aacbfc91d8493cd4b824173971b054d0cd3abfbdb4b23a67edd2"
+  },
+  "commands 1": {
+    "bytes": 150212,
+    "sha256": "591ec7fde904d89e38cd8ebb749f1110584c8b7e7a3a9b7a7c67451dcaaf6e06"
+  },
+  "commands 2": {
+    "bytes": 145633,
+    "sha256": "de72966d9301adedb75282c85416b38a19c813bde872f83c07fa9130a05197da"
+  }
+}

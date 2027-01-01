@@ -1,0 +1,19 @@
+C: LOGIN tmartin
+S: * PLAYERINFO NUMBER 1
+S: * PLAYERINFO CASH 0
+S: OK
+C: LISTGAMES
+S: * GAME easy.game
+S: * GAME growcity.game
+S: * GAME iowa.game
+S: * GAME justplay.game
+S: * GAME makemoney.game
+S: * GAME bigcity.game
+S: OK
+C: NOOP
+S: OK
+C: NOOP
+S: OK
+C: NOOP
+S: OK
+C: SELECTGAME easy.game

@@ -1,0 +1,1086 @@
+# Scenario easy with seed 1: a small town ordered by hand, then two years.
+login tester x
+selectgame easy.game
+txn_start
+set 93 7 0---
+txn_commit
+txn_start
+set 93 11 0---
+txn_commit
+txn_start
+set 93 15 0---
+txn_commit
+txn_start
+set 93 19 0---
+txn_commit
+txn_start
+set 93 23 0---
+txn_commit
+txn_start
+set 94 7 0---
+txn_commit
+txn_start
+set 94 11 0---
+txn_commit
+txn_start
+set 94 15 0---
+txn_commit
+txn_start
+set 94 19 0---
+txn_commit
+txn_start
+set 94 23 0---
+txn_commit
+txn_start
+set 95 7 0---
+txn_commit
+txn_start
+set 95 11 0---
+txn_commit
+txn_start
+set 95 15 0---
+txn_commit
+txn_start
+set 95 19 0---
+txn_commit
+txn_start
+set 95 23 0---
+txn_commit
+txn_start
+set 96 3 0---
+txn_commit
+txn_start
+set 96 7 0---
+txn_commit
+txn_start
+set 96 11 0---
+txn_commit
+txn_start
+set 96 15 0---
+txn_commit
+txn_start
+set 96 19 0---
+txn_commit
+txn_start
+set 96 23 0---
+txn_commit
+txn_start
+set 96 27 0---
+txn_commit
+txn_start
+set 97 3 0---
+txn_commit
+txn_start
+set 97 7 0---
+txn_commit
+txn_start
+set 97 11 0---
+txn_commit
+txn_start
+set 97 15 0---
+txn_commit
+txn_start
+set 97 19 0---
+txn_commit
+txn_start
+set 97 23 0---
+txn_commit
+txn_start
+set 97 27 0---
+txn_commit
+txn_start
+set 98 3 0---
+txn_commit
+txn_start
+set 98 7 0---
+txn_commit
+txn_start
+set 98 11 0---
+txn_commit
+txn_start
+set 98 15 0---
+txn_commit
+txn_start
+set 98 19 0---
+txn_commit
+txn_start
+set 98 23 0---
+txn_commit
+txn_start
+set 98 27 0---
+txn_commit
+txn_start
+set 99 3 0---
+txn_commit
+txn_start
+set 99 7 0---
+txn_commit
+txn_start
+set 99 11 0---
+txn_commit
+txn_start
+set 99 15 0---
+txn_commit
+txn_start
+set 99 19 0---
+txn_commit
+txn_start
+set 99 23 0---
+txn_commit
+txn_start
+set 99 27 0---
+txn_commit
+txn_start
+set 100 3 0---
+txn_commit
+txn_start
+set 100 7 0---
+txn_commit
+txn_start
+set 100 11 0---
+txn_commit
+txn_start
+set 100 15 0---
+txn_commit
+txn_start
+set 100 19 0---
+txn_commit
+txn_start
+set 100 23 0---
+txn_commit
+txn_start
+set 100 27 0---
+txn_commit
+txn_start
+set 101 3 0---
+txn_commit
+txn_start
+set 101 7 0---
+txn_commit
+txn_start
+set 101 11 0---
+txn_commit
+txn_start
+set 101 15 0---
+txn_commit
+txn_start
+set 101 19 0---
+txn_commit
+txn_start
+set 101 23 0---
+txn_commit
+txn_start
+set 101 27 0---
+txn_commit
+txn_start
+set 102 3 0---
+txn_commit
+txn_start
+set 102 7 0---
+txn_commit
+txn_start
+set 102 11 0---
+txn_commit
+txn_start
+set 102 15 0---
+txn_commit
+txn_start
+set 102 19 0---
+txn_commit
+txn_start
+set 102 23 0---
+txn_commit
+txn_start
+set 102 27 0---
+txn_commit
+txn_start
+set 103 3 0---
+txn_commit
+txn_start
+set 103 7 0---
+txn_commit
+txn_start
+set 103 11 0---
+txn_commit
+txn_start
+set 103 15 0---
+txn_commit
+txn_start
+set 103 19 0---
+txn_commit
+txn_start
+set 103 23 0---
+txn_commit
+txn_start
+set 103 27 0---
+txn_commit
+txn_start
+set 104 3 0---
+txn_commit
+txn_start
+set 104 7 0---
+txn_commit
+txn_start
+set 104 11 0---
+txn_commit
+txn_start
+set 104 15 0---
+txn_commit
+txn_start
+set 104 19 0---
+txn_commit
+txn_start
+set 104 23 0---
+txn_commit
+txn_start
+set 104 27 0---
+txn_commit
+txn_start
+set 105 3 0---
+txn_commit
+txn_start
+set 105 4 0---
+txn_commit
+txn_start
+set 105 5 0---
+txn_commit
+txn_start
+set 105 6 0---
+txn_commit
+txn_start
+set 105 7 0---
+txn_commit
+txn_start
+set 105 8 0---
+txn_commit
+txn_start
+set 105 9 0---
+txn_commit
+txn_start
+set 105 10 0---
+txn_commit
+txn_start
+set 105 11 0---
+txn_commit
+txn_start
+set 105 12 0---
+txn_commit
+txn_start
+set 105 13 0---
+txn_commit
+txn_start
+set 105 14 0---
+txn_commit
+txn_start
+set 105 15 0---
+txn_commit
+txn_start
+set 105 16 0---
+txn_commit
+txn_start
+set 105 17 0---
+txn_commit
+txn_start
+set 105 18 0---
+txn_commit
+txn_start
+set 105 19 0---
+txn_commit
+txn_start
+set 105 20 0---
+txn_commit
+txn_start
+set 105 21 0---
+txn_commit
+txn_start
+set 105 22 0---
+txn_commit
+txn_start
+set 105 23 0---
+txn_commit
+txn_start
+set 105 24 0---
+txn_commit
+txn_start
+set 105 25 0---
+txn_commit
+txn_start
+set 105 26 0---
+txn_commit
+txn_start
+set 105 27 0---
+txn_commit
+txn_start
+set 106 3 0---
+txn_commit
+txn_start
+set 106 7 0---
+txn_commit
+txn_start
+set 106 11 0---
+txn_commit
+txn_start
+set 106 15 0---
+txn_commit
+txn_start
+set 106 19 0---
+txn_commit
+txn_start
+set 106 23 0---
+txn_commit
+txn_start
+set 106 27 0---
+txn_commit
+txn_start
+set 107 3 0---
+txn_commit
+txn_start
+set 107 7 0---
+txn_commit
+txn_start
+set 107 11 0---
+txn_commit
+txn_start
+set 107 15 0---
+txn_commit
+txn_start
+set 107 19 0---
+txn_commit
+txn_start
+set 107 23 0---
+txn_commit
+txn_start
+set 107 27 0---
+txn_commit
+txn_start
+set 108 3 0---
+txn_commit
+txn_start
+set 108 7 0---
+txn_commit
+txn_start
+set 108 11 0---
+txn_commit
+txn_start
+set 108 15 0---
+txn_commit
+txn_start
+set 108 19 0---
+txn_commit
+txn_start
+set 108 23 0---
+txn_commit
+txn_start
+set 108 27 0---
+txn_commit
+txn_start
+set 109 3 0---
+txn_commit
+txn_start
+set 109 7 0---
+txn_commit
+txn_start
+set 109 11 0---
+txn_commit
+txn_start
+set 109 15 0---
+txn_commit
+txn_start
+set 109 19 0---
+txn_commit
+txn_start
+set 109 23 0---
+txn_commit
+txn_start
+set 109 27 0---
+txn_commit
+txn_start
+set 110 3 0---
+txn_commit
+txn_start
+set 110 7 0---
+txn_commit
+txn_start
+set 110 11 0---
+txn_commit
+txn_start
+set 110 15 0---
+txn_commit
+txn_start
+set 110 19 0---
+txn_commit
+txn_start
+set 110 23 0---
+txn_commit
+txn_start
+set 110 27 0---
+txn_commit
+txn_start
+set 111 3 0---
+txn_commit
+txn_start
+set 111 7 0---
+txn_commit
+txn_start
+set 111 11 0---
+txn_commit
+txn_start
+set 111 15 0---
+txn_commit
+txn_start
+set 111 19 0---
+txn_commit
+txn_start
+set 111 23 0---
+txn_commit
+txn_start
+set 111 27 0---
+txn_commit
+txn_start
+set 112 3 0---
+txn_commit
+txn_start
+set 112 7 0---
+txn_commit
+txn_start
+set 112 11 0---
+txn_commit
+txn_start
+set 112 15 0---
+txn_commit
+txn_start
+set 112 19 0---
+txn_commit
+txn_start
+set 112 23 0---
+txn_commit
+txn_start
+set 112 27 0---
+txn_commit
+txn_start
+set 113 3 0---
+txn_commit
+txn_start
+set 113 7 0---
+txn_commit
+txn_start
+set 113 11 0---
+txn_commit
+txn_start
+set 113 15 0---
+txn_commit
+txn_start
+set 113 19 0---
+txn_commit
+txn_start
+set 113 23 0---
+txn_commit
+txn_start
+set 113 27 0---
+txn_commit
+txn_start
+set 114 3 0---
+txn_commit
+txn_start
+set 114 7 0---
+txn_commit
+txn_start
+set 114 11 0---
+txn_commit
+txn_start
+set 114 15 0---
+txn_commit
+txn_start
+set 114 19 0---
+txn_commit
+txn_start
+set 114 23 0---
+txn_commit
+txn_start
+set 114 27 0---
+txn_commit
+txn_start
+set 115 7 0---
+txn_commit
+txn_start
+set 115 11 0---
+txn_commit
+txn_start
+set 115 15 0---
+txn_commit
+txn_start
+set 115 19 0---
+txn_commit
+txn_start
+set 115 23 0---
+txn_commit
+txn_start
+set 116 7 0---
+txn_commit
+txn_start
+set 116 11 0---
+txn_commit
+txn_start
+set 116 15 0---
+txn_commit
+txn_start
+set 116 19 0---
+txn_commit
+txn_start
+set 116 23 0---
+txn_commit
+txn_start
+set 117 7 0---
+txn_commit
+txn_start
+set 117 11 0---
+txn_commit
+txn_start
+set 117 15 0---
+txn_commit
+txn_start
+set 117 19 0---
+txn_commit
+txn_start
+set 117 23 0---
+txn_commit
+txn_start
+set 113 9 e---
+txn_commit
+txn_start
+set 90 20 --1-
+txn_commit
+txn_start
+set 89 20 --1-
+txn_commit
+txn_start
+set 88 20 --1-
+txn_commit
+txn_start
+set 87 20 --1-
+txn_commit
+txn_start
+set 86 20 --1-
+txn_commit
+txn_start
+set 85 20 --1-
+txn_commit
+txn_start
+set 84 20 --1-
+txn_commit
+txn_start
+set 83 20 --1-
+txn_commit
+txn_start
+set 83 21 --1-
+txn_commit
+txn_start
+set 83 22 --1-
+txn_commit
+txn_start
+set 83 23 --1-
+txn_commit
+txn_start
+set 83 24 --1-
+txn_commit
+txn_start
+set 83 25 --1-
+txn_commit
+txn_start
+set 83 25 g---
+txn_commit
+txn_start
+set 83 26 --1-
+txn_commit
+txn_start
+set 83 26 g---
+txn_commit
+txn_start
+set 82 24 --1-
+txn_commit
+txn_start
+set 82 24 g---
+txn_commit
+txn_start
+set 84 26 --1-
+txn_commit
+txn_start
+set 84 27 --1-
+txn_commit
+txn_start
+set 84 28 --1-
+txn_commit
+txn_start
+set 84 28 g---
+txn_commit
+txn_start
+set 99 21 h---
+txn_commit
+txn_start
+set 104 14 N---
+txn_commit
+txn_start
+set 104 16 N---
+txn_commit
+txn_start
+set 106 14 N---
+txn_commit
+txn_start
+set 106 16 N---
+txn_commit
+txn_start
+set 103 14 N---
+txn_commit
+txn_start
+set 103 16 N---
+txn_commit
+txn_start
+set 104 13 P---
+txn_commit
+txn_start
+set 104 17 O---
+txn_commit
+txn_start
+set 106 13 Q---
+txn_commit
+txn_start
+set 106 17 R---
+txn_commit
+txn_start
+set 107 14 N---
+txn_commit
+txn_start
+set 107 16 N---
+txn_commit
+txn_start
+set 103 13 N---
+txn_commit
+txn_start
+set 103 17 N---
+txn_commit
+txn_start
+set 107 13 N---
+txn_commit
+txn_start
+set 107 17 N---
+txn_commit
+txn_start
+set 102 14 P---
+txn_commit
+txn_start
+set 102 16 O---
+txn_commit
+txn_start
+set 104 12 Q---
+txn_commit
+txn_start
+set 104 18 R---
+txn_commit
+txn_start
+set 106 12 N---
+txn_commit
+txn_start
+set 106 18 N---
+txn_commit
+txn_start
+set 108 14 N---
+txn_commit
+txn_start
+set 108 16 N---
+txn_commit
+txn_start
+set 102 13 N---
+txn_commit
+txn_start
+set 102 17 N---
+txn_commit
+txn_start
+set 103 12 P---
+txn_commit
+txn_start
+set 103 18 O---
+txn_commit
+txn_start
+set 107 12 Q---
+txn_commit
+txn_start
+set 107 18 R---
+txn_commit
+txn_start
+set 108 13 N---
+txn_commit
+txn_start
+set 108 17 N---
+txn_commit
+txn_start
+set 101 14 N---
+txn_commit
+txn_start
+set 101 16 N---
+txn_commit
+txn_start
+set 109 14 N---
+txn_commit
+txn_start
+set 109 16 N---
+txn_commit
+txn_start
+set 102 12 P---
+txn_commit
+txn_start
+set 102 18 O---
+txn_commit
+txn_start
+set 108 12 Q---
+txn_commit
+txn_start
+set 108 18 R---
+txn_commit
+txn_start
+set 101 13 N---
+txn_commit
+txn_start
+set 101 17 N---
+txn_commit
+txn_start
+set 109 13 N---
+txn_commit
+txn_start
+set 109 17 N---
+txn_commit
+txn_start
+set 101 12 N---
+txn_commit
+txn_start
+set 101 18 N---
+txn_commit
+txn_start
+set 109 12 P---
+txn_commit
+txn_start
+set 109 18 O---
+txn_commit
+txn_start
+set 100 14 Q---
+txn_commit
+txn_start
+set 100 16 R---
+txn_commit
+txn_start
+set 104 10 N---
+txn_commit
+txn_start
+set 104 20 N---
+txn_commit
+txn_start
+set 106 10 N---
+txn_commit
+txn_start
+set 106 20 N---
+txn_commit
+txn_start
+set 110 14 N---
+txn_commit
+txn_start
+set 110 16 N---
+txn_commit
+txn_start
+set 100 13 P---
+txn_commit
+txn_start
+set 100 17 O---
+txn_commit
+txn_start
+set 103 10 Q---
+txn_commit
+txn_start
+set 103 20 R---
+txn_commit
+txn_start
+set 107 10 N---
+txn_commit
+txn_start
+set 107 20 N---
+txn_commit
+txn_start
+set 110 13 N---
+txn_commit
+txn_start
+set 110 17 N---
+txn_commit
+txn_start
+set 100 12 N---
+txn_commit
+txn_start
+set 100 18 N---
+txn_commit
+txn_start
+set 102 10 P---
+txn_commit
+txn_start
+set 102 20 O---
+txn_commit
+txn_start
+set 108 10 Q---
+txn_commit
+txn_start
+set 108 20 R---
+txn_commit
+txn_start
+set 110 12 N---
+txn_commit
+txn_start
+set 110 18 N---
+txn_commit
+txn_start
+set 99 14 N---
+txn_commit
+txn_start
+set 99 16 N---
+txn_commit
+txn_start
+set 104 9 N---
+txn_commit
+txn_start
+set 104 21 N---
+txn_commit
+txn_start
+set 106 9 P---
+txn_commit
+txn_start
+set 106 21 O---
+txn_commit
+txn_start
+set 111 14 Q---
+txn_commit
+txn_start
+set 111 16 R---
+txn_commit
+txn_start
+set 99 13 N---
+txn_commit
+txn_start
+set 99 17 N---
+txn_commit
+txn_start
+set 103 9 N---
+txn_commit
+txn_start
+set 103 21 N---
+txn_commit
+txn_start
+set 107 9 N---
+txn_commit
+txn_start
+set 107 21 N---
+txn_commit
+txn_start
+set 111 13 P---
+txn_commit
+txn_start
+set 111 17 O---
+txn_commit
+txn_start
+set 101 10 Q---
+txn_commit
+txn_start
+set 101 20 R---
+txn_commit
+txn_start
+set 109 10 N---
+txn_commit
+txn_start
+set 109 20 N---
+txn_commit
+txn_start
+set 99 12 N---
+txn_commit
+txn_start
+set 99 18 N---
+txn_commit
+txn_start
+set 102 9 N---
+txn_commit
+txn_start
+set 102 21 N---
+txn_commit
+txn_start
+set 108 9 P---
+txn_commit
+txn_start
+set 108 21 O---
+txn_commit
+txn_start
+set 111 12 Q---
+txn_commit
+txn_start
+set 111 18 R---
+txn_commit
+txn_start
+set 98 14 N---
+txn_commit
+txn_start
+set 98 16 N---
+txn_commit
+txn_start
+set 100 10 N---
+txn_commit
+txn_start
+set 100 20 N---
+txn_commit
+txn_start
+set 104 8 N---
+txn_commit
+txn_start
+set 104 22 N---
+txn_commit
+txn_start
+set 106 8 P---
+txn_commit
+txn_start
+set 106 22 O---
+txn_commit
+txn_start
+set 110 10 Q---
+txn_commit
+txn_start
+set 110 20 R---
+txn_commit
+txn_start
+set 112 14 N---
+txn_commit
+txn_start
+set 112 16 N---
+txn_commit
+txn_start
+set 101 9 N---
+txn_commit
+txn_start
+set 101 21 N---
+txn_commit
+txn_start
+set 109 9 N---
+txn_commit
+txn_start
+set 109 21 N---
+txn_commit
+txn_start
+set 98 13 P---
+txn_commit
+txn_start
+set 98 17 O---
+txn_commit
+txn_start
+set 103 8 Q---
+txn_commit
+txn_start
+set 103 22 R---
+txn_commit
+txn_start
+set 107 8 N---
+txn_commit
+txn_start
+set 107 22 N---
+txn_commit
+txn_start
+set 112 13 N---
+txn_commit
+txn_start
+set 112 17 N---
+txn_commit
+txn_start
+set 98 12 N---
+txn_commit
+txn_start
+set 98 18 N---
+txn_commit
+txn_start
+set 102 8 P---
+txn_commit
+txn_start
+set 102 22 O---
+txn_commit
+txn_start
+set 108 8 Q---
+txn_commit
+txn_start
+set 108 22 R---
+txn_commit
+txn_start
+set 112 12 N---
+txn_commit
+txn_start
+set 112 18 N---
+txn_commit
+txn_start
+set 99 10 N---
+txn_commit
+txn_start
+set 99 20 N---
+txn_commit
+txn_start
+set 100 9 N---
+txn_commit
+txn_start
+set 100 21 N---
+txn_commit
+txn_start
+set 110 9 P---
+txn_commit
+txn_start
+set 110 21 O---
+txn_commit
+txn_start
+set 111 10 Q---
+txn_commit
+txn_start
+set 111 20 R---
+txn_commit
+txn_start
+set 97 14 N---
+txn_commit
+txn_start
+set 97 16 N---
+txn_commit
+txn_start
+set 101 8 N---
+txn_commit
+txn_start
+set 101 22 N---
+txn_commit
+txn_start
+set 109 8 N---
+txn_commit
+txn_start
+set 109 22 N---
+txn_commit
+txn_start
+set 113 14 P---
+txn_commit
+txn_start
+set 113 16 O---
+txn_commit
+txn_start
+set 97 13 Q---
+txn_commit
+txn_start
+set 97 17 R---
+txn_commit
+!days 91
+!dump
+!days 91
+!dump
+!days 91
+!dump
+!days 91
+!dump
+!days 91
+!dump
+!days 91
+!dump
+!days 91
+!dump
+!days 91
+!dump
+!days 31
+!dump

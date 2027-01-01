@@ -1,0 +1,2536 @@
+<?xml version="1.0"?>
+<GTK-Interface>
+
+<project>
+  <name>Sarahgame</name>
+  <program_name>sarahgame</program_name>
+  <directory></directory>
+  <source_directory>src</source_directory>
+  <pixmaps_directory>pixmaps</pixmaps_directory>
+  <language>C</language>
+  <gnome_support>False</gnome_support>
+  <gettext_support>True</gettext_support>
+</project>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>window1</name>
+  <title>Senken</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkVBox</class>
+    <name>vbox1</name>
+    <homogeneous>False</homogeneous>
+    <spacing>0</spacing>
+
+    <widget>
+      <class>GtkHandleBox</class>
+      <name>handlebox1</name>
+      <shadow_type>GTK_SHADOW_OUT</shadow_type>
+      <handle_position>GTK_POS_LEFT</handle_position>
+      <snap_edge>GTK_POS_TOP</snap_edge>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+
+      <widget>
+	<class>GtkMenuBar</class>
+	<name>menubar1</name>
+	<shadow_type>GTK_SHADOW_OUT</shadow_type>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>game1</name>
+	  <label>Game</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>game1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>new1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_new1_activate</handler>
+		<last_modification_time>Wed, 07 Nov 2001 12:32:37 GMT</last_modification_time>
+	      </signal>
+	      <label>New</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>speed1</name>
+	      <label>Speed</label>
+	      <right_justify>False</right_justify>
+
+	      <widget>
+		<class>GtkMenu</class>
+		<name>speed1_menu</name>
+
+		<widget>
+		  <class>GtkRadioMenuItem</class>
+		  <name>fastest1</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_fastest1_activate</handler>
+		    <last_modification_time>Mon, 01 Jul 2002 02:53:07 GMT</last_modification_time>
+		  </signal>
+		  <label>Fastest</label>
+		  <active>False</active>
+		  <always_show_toggle>True</always_show_toggle>
+		  <group>group_speeds</group>
+		</widget>
+
+		<widget>
+		  <class>GtkRadioMenuItem</class>
+		  <name>fast1</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_fast1_activate</handler>
+		    <last_modification_time>Mon, 01 Jul 2002 02:53:07 GMT</last_modification_time>
+		  </signal>
+		  <label>Fast</label>
+		  <active>False</active>
+		  <always_show_toggle>True</always_show_toggle>
+		  <group>group_speeds</group>
+		</widget>
+
+		<widget>
+		  <class>GtkRadioMenuItem</class>
+		  <name>normal1</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_normal1_activate</handler>
+		    <last_modification_time>Mon, 01 Jul 2002 02:53:07 GMT</last_modification_time>
+		  </signal>
+		  <label>Normal</label>
+		  <active>False</active>
+		  <always_show_toggle>True</always_show_toggle>
+		  <group>group_speeds</group>
+		</widget>
+
+		<widget>
+		  <class>GtkRadioMenuItem</class>
+		  <name>slow1</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_slow1_activate</handler>
+		    <last_modification_time>Mon, 01 Jul 2002 02:53:07 GMT</last_modification_time>
+		  </signal>
+		  <label>Slow</label>
+		  <active>False</active>
+		  <always_show_toggle>True</always_show_toggle>
+		  <group>group_speeds</group>
+		</widget>
+
+		<widget>
+		  <class>GtkRadioMenuItem</class>
+		  <name>paused1</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_paused1_activate</handler>
+		    <last_modification_time>Mon, 01 Jul 2002 02:53:07 GMT</last_modification_time>
+		  </signal>
+		  <label>Paused</label>
+		  <active>True</active>
+		  <always_show_toggle>True</always_show_toggle>
+		  <group>group_speeds</group>
+		</widget>
+	      </widget>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>quit1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_quit1_activate</handler>
+		<last_modification_time>Wed, 07 Nov 2001 12:32:37 GMT</last_modification_time>
+	      </signal>
+	      <label>Quit</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>view1</name>
+	  <label>View</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>view1_menu</name>
+
+	    <widget>
+	      <class>GtkCheckMenuItem</class>
+	      <name>show_grid1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_show_grid1_activate</handler>
+		<last_modification_time>Fri, 16 Nov 2001 13:51:30 GMT</last_modification_time>
+	      </signal>
+	      <label>Show Grid</label>
+	      <active>True</active>
+	      <always_show_toggle>True</always_show_toggle>
+	    </widget>
+
+	    <widget>
+	      <class>GtkCheckMenuItem</class>
+	      <name>zone_view1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_show_buildings_activate</handler>
+		<last_modification_time>Tue, 12 Nov 2002 08:10:13 GMT</last_modification_time>
+	      </signal>
+	      <label>Show buildings</label>
+	      <active>True</active>
+	      <always_show_toggle>True</always_show_toggle>
+	    </widget>
+
+	    <widget>
+	      <class>GtkRadioMenuItem</class>
+	      <name>menu_normal_view</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_menu_normal_view_activate</handler>
+		<last_modification_time>Thu, 29 Nov 2001 12:45:45 GMT</last_modification_time>
+	      </signal>
+	      <label>Normal View</label>
+	      <active>False</active>
+	      <always_show_toggle>True</always_show_toggle>
+	      <group>group_views</group>
+	    </widget>
+
+	    <widget>
+	      <class>GtkRadioMenuItem</class>
+	      <name>menu_owner_view</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_menu_owner_view_activate</handler>
+		<last_modification_time>Thu, 29 Nov 2001 12:45:45 GMT</last_modification_time>
+	      </signal>
+	      <label>Owner View</label>
+	      <active>False</active>
+	      <always_show_toggle>True</always_show_toggle>
+	      <group>group_views</group>
+	    </widget>
+
+	    <widget>
+	      <class>GtkRadioMenuItem</class>
+	      <name>menu_mine_view</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_menu_mine_view_activate</handler>
+		<last_modification_time>Wed, 15 Jan 2003 08:50:17 GMT</last_modification_time>
+	      </signal>
+	      <label>Mine View</label>
+	      <active>False</active>
+	      <always_show_toggle>True</always_show_toggle>
+	      <group>group_views</group>
+	    </widget>
+
+	    <widget>
+	      <class>GtkRadioMenuItem</class>
+	      <name>police_coverage1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_police_coverage1_activate</handler>
+		<last_modification_time>Mon, 11 Nov 2002 05:33:53 GMT</last_modification_time>
+	      </signal>
+	      <label>Police coverage</label>
+	      <active>False</active>
+	      <always_show_toggle>True</always_show_toggle>
+	      <group>group_views</group>
+	    </widget>
+
+	    <widget>
+	      <class>GtkRadioMenuItem</class>
+	      <name>hospital_coverage1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_hospital_coverage1_activate</handler>
+		<last_modification_time>Fri, 22 Nov 2002 08:08:05 GMT</last_modification_time>
+	      </signal>
+	      <label>Hospital coverage</label>
+	      <active>False</active>
+	      <always_show_toggle>True</always_show_toggle>
+	      <group>group_views</group>
+	    </widget>
+
+	    <widget>
+	      <class>GtkRadioMenuItem</class>
+	      <name>fire_station_coverage1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_fire_station_coverage1_activate</handler>
+		<last_modification_time>Fri, 22 Nov 2002 08:08:05 GMT</last_modification_time>
+	      </signal>
+	      <label>Fire Station coverage</label>
+	      <active>True</active>
+	      <always_show_toggle>True</always_show_toggle>
+	      <group>group_views</group>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>menu_report_goal</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_menu_report_goal_activate</handler>
+		<last_modification_time>Mon, 05 Aug 2002 07:04:45 GMT</last_modification_time>
+	      </signal>
+	      <label>Goal</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>reports1</name>
+	  <label>Reports</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>reports1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>stats</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_stats_activate</handler>
+		<last_modification_time>Thu, 31 Oct 2002 07:43:22 GMT</last_modification_time>
+	      </signal>
+	      <label>Stats</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>tax_rates</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_tax_rates_activate</handler>
+		<last_modification_time>Wed, 06 Nov 2002 09:14:50 GMT</last_modification_time>
+	      </signal>
+	      <label>Tax Rates</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>finances</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_finances_activate</handler>
+		<last_modification_time>Mon, 08 Apr 2002 05:33:09 GMT</last_modification_time>
+	      </signal>
+	      <label>Finances</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>population_report</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_population_report_activate</handler>
+		<last_modification_time>Tue, 26 Feb 2002 10:43:17 GMT</last_modification_time>
+	      </signal>
+	      <label>Population</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>happiness</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_happiness_activate</handler>
+		<last_modification_time>Thu, 28 Nov 2002 01:10:56 GMT</last_modification_time>
+	      </signal>
+	      <label>Happiness</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>help1</name>
+	  <label>Help</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>help1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>quick_help</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_quick_help_activate</handler>
+		<last_modification_time>Mon, 03 Feb 2003 08:12:53 GMT</last_modification_time>
+	      </signal>
+	      <label>Quick help</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>abou1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_about1_activate</handler>
+		<last_modification_time>Wed, 07 Nov 2001 13:06:21 GMT</last_modification_time>
+	      </signal>
+	      <label>About</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+      </widget>
+    </widget>
+
+    <widget>
+      <class>GtkHandleBox</class>
+      <name>handlebox3</name>
+      <shadow_type>GTK_SHADOW_OUT</shadow_type>
+      <handle_position>GTK_POS_LEFT</handle_position>
+      <snap_edge>GTK_POS_TOP</snap_edge>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+
+      <widget>
+	<class>GtkMenuBar</class>
+	<name>menubar2</name>
+	<shadow_type>GTK_SHADOW_OUT</shadow_type>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>view2</name>
+	  <label>View</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>view2_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>zoom_in1</name>
+	      <accelerator>
+		<modifiers>0</modifiers>
+		<key>GDK_equal</key>
+		<signal>activate</signal>
+	      </accelerator>
+	      <signal>
+		<name>activate</name>
+		<handler>on_zoom_in1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Zoom in</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>zoom_out1</name>
+	      <accelerator>
+		<modifiers>0</modifiers>
+		<key>GDK_minus</key>
+		<signal>activate</signal>
+	      </accelerator>
+	      <signal>
+		<name>activate</name>
+		<handler>on_zoom_out1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Zoom out</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>rotate1</name>
+	      <accelerator>
+		<modifiers>0</modifiers>
+		<key>GDK_r</key>
+		<signal>activate</signal>
+	      </accelerator>
+	      <signal>
+		<name>activate</name>
+		<handler>on_rotate1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Rotate</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>land1</name>
+	  <label>Land</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>land1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>buy_land1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_buy_land1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Buy Land</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>buy_all1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_buy_all1_activate</handler>
+		<last_modification_time>Sat, 09 Nov 2002 07:48:50 GMT</last_modification_time>
+	      </signal>
+	      <label>Buy all</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>sell1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_sell1_activate</handler>
+		<last_modification_time>Sat, 09 Nov 2002 07:48:50 GMT</last_modification_time>
+	      </signal>
+	      <label>Sell Land</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>demolish1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_demolish1_activate</handler>
+		<last_modification_time>Sat, 09 Nov 2002 07:48:50 GMT</last_modification_time>
+	      </signal>
+	      <label>Demolish</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>flatten</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_flatten_activate</handler>
+		<last_modification_time>Wed, 04 Dec 2002 04:29:24 GMT</last_modification_time>
+	      </signal>
+	      <label>Flatten</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>raise</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_raise_activate</handler>
+		<last_modification_time>Wed, 04 Dec 2002 04:45:58 GMT</last_modification_time>
+	      </signal>
+	      <label>Raise</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>lower</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_lower_activate</handler>
+		<last_modification_time>Wed, 04 Dec 2002 04:45:58 GMT</last_modification_time>
+	      </signal>
+	      <label>Lower</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>zone1</name>
+	  <label>Zone</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>zone1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>zone_housing1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_zone_housing1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Zone housing</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>zone_office1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_zone_office1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Zone Office</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>zone_industrial1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_zone_industrial1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Zone Industrial</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>zone_commercial1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_zone_commercial1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Zone Commercial</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>zone_farm1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_zone_farm1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Zone Farm</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>landfill</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_landfill_activate</handler>
+		<last_modification_time>Wed, 12 Feb 2003 07:13:35 GMT</last_modification_time>
+	      </signal>
+	      <label>Landfill</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>road1</name>
+	  <label>Road</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>road1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>road2</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_road2_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Road</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>nature1</name>
+	  <label>Nature</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>nature1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>trees1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_trees1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Trees</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>park1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_park1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Park</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>pool1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_pool1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Pool</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>golf_course1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_golf_course1_activate</handler>
+		<last_modification_time>Sat, 07 Dec 2002 08:52:48 GMT</last_modification_time>
+	      </signal>
+	      <label>Golf course</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkMenuItem</class>
+	  <name>government1</name>
+	  <label>Government</label>
+	  <right_justify>False</right_justify>
+
+	  <widget>
+	    <class>GtkMenu</class>
+	    <name>government1_menu</name>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>schools</name>
+	      <label>Schools</label>
+	      <right_justify>False</right_justify>
+
+	      <widget>
+		<class>GtkMenu</class>
+		<name>schools_menu</name>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>small_school</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_small_school_activate</handler>
+		    <last_modification_time>Sun, 02 Feb 2003 20:46:13 GMT</last_modification_time>
+		  </signal>
+		  <label>Small school</label>
+		  <right_justify>False</right_justify>
+		</widget>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>school1</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_school1_activate</handler>
+		    <last_modification_time>Sun, 02 Feb 2003 20:46:13 GMT</last_modification_time>
+		  </signal>
+		  <label>School</label>
+		  <right_justify>False</right_justify>
+		</widget>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>university_menu</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_university_activate</handler>
+		    <last_modification_time>Sun, 19 Oct 2003 20:03:22 GMT</last_modification_time>
+		  </signal>
+		  <label>University</label>
+		  <right_justify>False</right_justify>
+		</widget>
+	      </widget>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>police1</name>
+	      <label>Police</label>
+	      <right_justify>False</right_justify>
+
+	      <widget>
+		<class>GtkMenu</class>
+		<name>police1_menu</name>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>sheriff</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_sheriff_activate</handler>
+		    <last_modification_time>Tue, 25 Feb 2003 09:54:06 GMT</last_modification_time>
+		  </signal>
+		  <label>Sheriff</label>
+		  <right_justify>False</right_justify>
+		</widget>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>police_station</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_police_station_activate</handler>
+		    <last_modification_time>Tue, 25 Feb 2003 09:54:06 GMT</last_modification_time>
+		  </signal>
+		  <label>Police Station</label>
+		  <right_justify>False</right_justify>
+		</widget>
+	      </widget>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>hospital1</name>
+	      <label>Hospital</label>
+	      <right_justify>False</right_justify>
+
+	      <widget>
+		<class>GtkMenu</class>
+		<name>hospital1_menu</name>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>clinic</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_clinic_activate</handler>
+		    <last_modification_time>Tue, 25 Feb 2003 09:54:06 GMT</last_modification_time>
+		  </signal>
+		  <label>Clinic</label>
+		  <right_justify>False</right_justify>
+		</widget>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>hospital</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_hospital_activate</handler>
+		    <last_modification_time>Tue, 25 Feb 2003 09:54:06 GMT</last_modification_time>
+		  </signal>
+		  <label>Hospital</label>
+		  <right_justify>False</right_justify>
+		</widget>
+	      </widget>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>fire_station1</name>
+	      <signal>
+		<name>activate</name>
+		<handler>on_fire_station1_activate</handler>
+		<last_modification_time>Tue, 05 Nov 2002 07:25:38 GMT</last_modification_time>
+	      </signal>
+	      <label>Fire Station</label>
+	      <right_justify>False</right_justify>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>power1</name>
+	      <label>Power</label>
+	      <right_justify>False</right_justify>
+
+	      <widget>
+		<class>GtkMenu</class>
+		<name>power1_menu</name>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>gas_power</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_gas_power_activate</handler>
+		    <last_modification_time>Mon, 03 Feb 2003 09:48:07 GMT</last_modification_time>
+		  </signal>
+		  <label>Gas power</label>
+		  <right_justify>False</right_justify>
+		</widget>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>coal_power_plant</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_coal_power_plant_activate</handler>
+		    <last_modification_time>Thu, 30 Jan 2003 08:47:03 GMT</last_modification_time>
+		  </signal>
+		  <label>Coal power plant</label>
+		  <right_justify>False</right_justify>
+		</widget>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>nuclear_power_plant</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_nuclear_power_plant_activate</handler>
+		    <last_modification_time>Sun, 23 Mar 2003 09:44:18 GMT</last_modification_time>
+		  </signal>
+		  <label>Nuclear power plant</label>
+		  <right_justify>False</right_justify>
+		</widget>
+	      </widget>
+	    </widget>
+
+	    <widget>
+	      <class>GtkMenuItem</class>
+	      <name>watermenu</name>
+	      <label>Water</label>
+	      <right_justify>False</right_justify>
+
+	      <widget>
+		<class>GtkMenu</class>
+		<name>watermenu_menu</name>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>well</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_well_activate</handler>
+		    <last_modification_time>Tue, 11 Feb 2003 07:52:13 GMT</last_modification_time>
+		  </signal>
+		  <label>Well</label>
+		  <right_justify>False</right_justify>
+		</widget>
+
+		<widget>
+		  <class>GtkMenuItem</class>
+		  <name>tower</name>
+		  <signal>
+		    <name>activate</name>
+		    <handler>on_tower_activate</handler>
+		    <last_modification_time>Tue, 11 Feb 2003 07:52:13 GMT</last_modification_time>
+		  </signal>
+		  <label>Tower</label>
+		  <right_justify>False</right_justify>
+		</widget>
+	      </widget>
+	    </widget>
+	  </widget>
+	</widget>
+      </widget>
+    </widget>
+
+    <widget>
+      <class>GtkDrawingArea</class>
+      <name>maindrawingarea</name>
+      <width>800</width>
+      <height>600</height>
+      <can_focus>True</can_focus>
+      <has_focus>True</has_focus>
+      <events>GDK_POINTER_MOTION_MASK | GDK_POINTER_MOTION_HINT_MASK | GDK_BUTTON_MOTION_MASK | GDK_BUTTON1_MOTION_MASK | GDK_BUTTON2_MOTION_MASK | GDK_BUTTON3_MOTION_MASK | GDK_BUTTON_PRESS_MASK | GDK_BUTTON_RELEASE_MASK | GDK_ENTER_NOTIFY_MASK | GDK_LEAVE_NOTIFY_MASK</events>
+      <signal>
+	<name>key_press_event</name>
+	<handler>on_maindrawingarea_key_press_event</handler>
+	<last_modification_time>Thu, 08 Nov 2001 12:33:12 GMT</last_modification_time>
+      </signal>
+      <signal>
+	<name>configure_event</name>
+	<handler>on_maindrawingarea_configure_event</handler>
+	<last_modification_time>Thu, 08 Nov 2001 12:39:27 GMT</last_modification_time>
+      </signal>
+      <signal>
+	<name>expose_event</name>
+	<handler>on_maindrawingarea_expose_event</handler>
+	<last_modification_time>Thu, 08 Nov 2001 12:56:27 GMT</last_modification_time>
+      </signal>
+      <signal>
+	<name>button_release_event</name>
+	<handler>on_maindrawingarea_button_release_event</handler>
+	<last_modification_time>Fri, 16 Nov 2001 12:24:27 GMT</last_modification_time>
+      </signal>
+      <signal>
+	<name>motion_notify_event</name>
+	<handler>on_maindrawingarea_motion_notify_event</handler>
+	<last_modification_time>Fri, 16 Nov 2001 01:40:17 GMT</last_modification_time>
+      </signal>
+      <signal>
+	<name>button_press_event</name>
+	<handler>on_maindrawingarea_button_press_event</handler>
+	<last_modification_time>Fri, 16 Nov 2001 12:24:16 GMT</last_modification_time>
+      </signal>
+      <signal>
+	<name>leave_notify_event</name>
+	<handler>on_maindrawingarea_leave_notify_event</handler>
+	<last_modification_time>Mon, 29 Jul 2002 07:53:53 GMT</last_modification_time>
+      </signal>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+    </widget>
+
+    <widget>
+      <class>GtkHBox</class>
+      <name>hbox1</name>
+      <homogeneous>False</homogeneous>
+      <spacing>0</spacing>
+      <child>
+	<padding>0</padding>
+	<expand>True</expand>
+	<fill>True</fill>
+      </child>
+
+      <widget>
+	<class>GtkEntry</class>
+	<name>currentposx</name>
+	<width>30</width>
+	<can_focus>True</can_focus>
+	<editable>True</editable>
+	<text_visible>True</text_visible>
+	<text_max_length>4</text_max_length>
+	<text>0</text>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>True</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkEntry</class>
+	<name>currentposy</name>
+	<width>30</width>
+	<can_focus>True</can_focus>
+	<editable>True</editable>
+	<text_visible>True</text_visible>
+	<text_max_length>4</text_max_length>
+	<text>0</text>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>True</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>CurrentToolLabel</name>
+	<label>Current Tool</label>
+	<justify>GTK_JUSTIFY_RIGHT</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>MessageLabel</name>
+	<label></label>
+	<justify>GTK_JUSTIFY_CENTER</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<child>
+	  <padding>0</padding>
+	  <expand>True</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>ErrorMsgLabel</name>
+	<label></label>
+	<justify>GTK_JUSTIFY_CENTER</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>CurrentTimeLabel</name>
+	<label> Jan 1, 1995 </label>
+	<justify>GTK_JUSTIFY_CENTER</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<child>
+	  <padding>3</padding>
+	  <expand>False</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>temp_label</name>
+	<label>75F</label>
+	<justify>GTK_JUSTIFY_CENTER</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkPixmap</class>
+	<name>weather_pic</name>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<build_insensitive>True</build_insensitive>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>fundslabel</name>
+	<label>$000,000</label>
+	<justify>GTK_JUSTIFY_RIGHT</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<child>
+	  <padding>3</padding>
+	  <expand>False</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>AboutWindow</name>
+  <title>window2</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkVBox</class>
+    <name>vbox2</name>
+    <homogeneous>True</homogeneous>
+    <spacing>0</spacing>
+
+    <widget>
+      <class>GtkPixmap</class>
+      <name>pixmap1</name>
+      <filename>aboutimg.xpm</filename>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+      <build_insensitive>True</build_insensitive>
+      <child>
+	<padding>0</padding>
+	<expand>True</expand>
+	<fill>True</fill>
+      </child>
+    </widget>
+
+    <widget>
+      <class>GtkFixed</class>
+      <name>fixed1</name>
+      <child>
+	<padding>0</padding>
+	<expand>True</expand>
+	<fill>False</fill>
+      </child>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>label1</name>
+	<x>112</x>
+	<y>0</y>
+	<width>208</width>
+	<height>16</height>
+	<label>By Tim Martin</label>
+	<justify>GTK_JUSTIFY_CENTER</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+      </widget>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>label47</name>
+	<x>80</x>
+	<y>24</y>
+	<width>288</width>
+	<height>16</height>
+	<label>tmartin+senken@andrew.cmu.edu</label>
+	<justify>GTK_JUSTIFY_CENTER</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+      </widget>
+
+      <widget>
+	<class>GtkButton</class>
+	<name>about_okay_button</name>
+	<x>168</x>
+	<y>48</y>
+	<width>80</width>
+	<height>24</height>
+	<can_focus>True</can_focus>
+	<signal>
+	  <name>clicked</name>
+	  <handler>on_about_ok_button_clicked</handler>
+	  <last_modification_time>Sun, 19 Oct 2003 20:10:58 GMT</last_modification_time>
+	</signal>
+	<label>Okay</label>
+	<relief>GTK_RELIEF_NORMAL</relief>
+      </widget>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>newgameWindow</name>
+  <title>New Game</title>
+  <type>GTK_WINDOW_DIALOG</type>
+  <position>GTK_WIN_POS_CENTER</position>
+  <modal>False</modal>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkFixed</class>
+    <name>fixed2</name>
+
+    <widget>
+      <class>GtkEntry</class>
+      <name>username_entry</name>
+      <x>128</x>
+      <y>40</y>
+      <width>158</width>
+      <height>22</height>
+      <can_focus>True</can_focus>
+      <editable>True</editable>
+      <text_visible>True</text_visible>
+      <text_max_length>0</text_max_length>
+      <text></text>
+    </widget>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>usernamelabel</name>
+      <x>48</x>
+      <y>48</y>
+      <width>80</width>
+      <height>16</height>
+      <label>Username:</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+    </widget>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>serverlabel</name>
+      <x>56</x>
+      <y>80</y>
+      <width>64</width>
+      <height>16</height>
+      <label>Server:</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+    </widget>
+
+    <widget>
+      <class>GtkEntry</class>
+      <name>server_entry</name>
+      <x>128</x>
+      <y>72</y>
+      <width>158</width>
+      <height>22</height>
+      <can_focus>True</can_focus>
+      <editable>True</editable>
+      <text_visible>True</text_visible>
+      <text_max_length>0</text_max_length>
+      <text></text>
+    </widget>
+
+    <widget>
+      <class>GtkButton</class>
+      <name>login_button</name>
+      <x>40</x>
+      <y>128</y>
+      <width>120</width>
+      <height>24</height>
+      <can_focus>True</can_focus>
+      <signal>
+	<name>clicked</name>
+	<handler>on_login_button_clicked</handler>
+	<last_modification_time>Fri, 02 Aug 2002 07:45:23 GMT</last_modification_time>
+      </signal>
+      <label>Login</label>
+      <relief>GTK_RELIEF_NORMAL</relief>
+    </widget>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>newgame_errormsg</name>
+      <x>8</x>
+      <y>8</y>
+      <width>288</width>
+      <height>16</height>
+      <label></label>
+      <justify>GTK_JUSTIFY_LEFT</justify>
+      <wrap>True</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+    </widget>
+
+    <widget>
+      <class>GtkButton</class>
+      <name>localserverbutton</name>
+      <x>184</x>
+      <y>96</y>
+      <width>104</width>
+      <height>24</height>
+      <can_focus>True</can_focus>
+      <signal>
+	<name>clicked</name>
+	<handler>on_localserverbutton_clicked</handler>
+	<last_modification_time>Mon, 13 Jan 2003 00:34:31 GMT</last_modification_time>
+      </signal>
+      <label>Start local server</label>
+      <relief>GTK_RELIEF_NORMAL</relief>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>popreport_window</name>
+  <signal>
+    <name>remove</name>
+    <handler>on_popreport_window_remove</handler>
+    <last_modification_time>Fri, 25 Oct 2002 04:36:05 GMT</last_modification_time>
+  </signal>
+  <title>Population Report</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <default_width>550</default_width>
+  <default_height>400</default_height>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkVBox</class>
+    <name>vbox3</name>
+    <homogeneous>False</homogeneous>
+    <spacing>0</spacing>
+
+    <widget>
+      <class>GtkScrolledWindow</class>
+      <name>scrolledwindow1</name>
+      <hscrollbar_policy>GTK_POLICY_AUTOMATIC</hscrollbar_policy>
+      <vscrollbar_policy>GTK_POLICY_AUTOMATIC</vscrollbar_policy>
+      <hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+      <vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+      <child>
+	<padding>0</padding>
+	<expand>True</expand>
+	<fill>True</fill>
+      </child>
+
+      <widget>
+	<class>GtkCList</class>
+	<name>pop_clist</name>
+	<can_focus>True</can_focus>
+	<columns>6</columns>
+	<column_widths>80,80,80,80,80,80</column_widths>
+	<selection_mode>GTK_SELECTION_SINGLE</selection_mode>
+	<show_titles>True</show_titles>
+	<shadow_type>GTK_SHADOW_IN</shadow_type>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <child_name>CList:title</child_name>
+	  <name>label32</name>
+	  <label>Age</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <child_name>CList:title</child_name>
+	  <name>label33</name>
+	  <label>Size</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <child_name>CList:title</child_name>
+	  <name>label34</name>
+	  <label>Income</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <child_name>CList:title</child_name>
+	  <name>label35</name>
+	  <label>Housed</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <child_name>CList:title</child_name>
+	  <name>label36</name>
+	  <label>Working</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <child_name>CList:title</child_name>
+	  <name>label37</name>
+	  <label>Happy</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+      </widget>
+    </widget>
+
+    <widget>
+      <class>GtkButton</class>
+      <name>popreport_okbutton</name>
+      <can_focus>True</can_focus>
+      <signal>
+	<name>clicked</name>
+	<handler>on_popreport_okbutton_clicked</handler>
+	<last_modification_time>Tue, 26 Feb 2002 10:56:11 GMT</last_modification_time>
+      </signal>
+      <label>Ok</label>
+      <relief>GTK_RELIEF_NORMAL</relief>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>Finances</name>
+  <signal>
+    <name>remove</name>
+    <handler>on_Finances_remove</handler>
+    <last_modification_time>Fri, 25 Oct 2002 04:38:10 GMT</last_modification_time>
+  </signal>
+  <title>Finances</title>
+  <type>GTK_WINDOW_DIALOG</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <default_width>700</default_width>
+  <default_height>500</default_height>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkAlignment</class>
+    <name>alignment1</name>
+    <xalign>0.5</xalign>
+    <yalign>0.5</yalign>
+    <xscale>1</xscale>
+    <yscale>1</yscale>
+
+    <widget>
+      <class>GtkVBox</class>
+      <name>vbox4</name>
+      <homogeneous>False</homogeneous>
+      <spacing>0</spacing>
+
+      <widget>
+	<class>GtkLabel</class>
+	<name>finances_title</name>
+	<height>35</height>
+	<label>Finances</label>
+	<justify>GTK_JUSTIFY_CENTER</justify>
+	<wrap>False</wrap>
+	<xalign>0.5</xalign>
+	<yalign>0.5</yalign>
+	<xpad>0</xpad>
+	<ypad>0</ypad>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>False</fill>
+	</child>
+      </widget>
+
+      <widget>
+	<class>GtkScrolledWindow</class>
+	<name>scrolledwindow2</name>
+	<hscrollbar_policy>GTK_POLICY_NEVER</hscrollbar_policy>
+	<vscrollbar_policy>GTK_POLICY_NEVER</vscrollbar_policy>
+	<hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+	<vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+	<child>
+	  <padding>0</padding>
+	  <expand>True</expand>
+	  <fill>True</fill>
+	</child>
+
+	<widget>
+	  <class>GtkAlignment</class>
+	  <name>alignment2</name>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xscale>1</xscale>
+	  <yscale>1</yscale>
+
+	  <widget>
+	    <class>GtkScrolledWindow</class>
+	    <name>scrolledwindow3</name>
+	    <hscrollbar_policy>GTK_POLICY_AUTOMATIC</hscrollbar_policy>
+	    <vscrollbar_policy>GTK_POLICY_AUTOMATIC</vscrollbar_policy>
+	    <hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+	    <vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+
+	    <widget>
+	      <class>GtkCList</class>
+	      <name>finances_clist</name>
+	      <can_focus>True</can_focus>
+	      <columns>6</columns>
+	      <column_widths>235,80,80,80,80,80</column_widths>
+	      <selection_mode>GTK_SELECTION_SINGLE</selection_mode>
+	      <show_titles>True</show_titles>
+	      <shadow_type>GTK_SHADOW_IN</shadow_type>
+
+	      <widget>
+		<class>GtkLabel</class>
+		<child_name>CList:title</child_name>
+		<name>label26</name>
+		<label>Name</label>
+		<justify>GTK_JUSTIFY_CENTER</justify>
+		<wrap>False</wrap>
+		<xalign>0.5</xalign>
+		<yalign>0.5</yalign>
+		<xpad>0</xpad>
+		<ypad>0</ypad>
+	      </widget>
+
+	      <widget>
+		<class>GtkLabel</class>
+		<child_name>CList:title</child_name>
+		<name>label27</name>
+		<label>This month</label>
+		<justify>GTK_JUSTIFY_CENTER</justify>
+		<wrap>False</wrap>
+		<xalign>0.5</xalign>
+		<yalign>0.5</yalign>
+		<xpad>0</xpad>
+		<ypad>0</ypad>
+	      </widget>
+
+	      <widget>
+		<class>GtkLabel</class>
+		<child_name>CList:title</child_name>
+		<name>label28</name>
+		<label>Last month</label>
+		<justify>GTK_JUSTIFY_CENTER</justify>
+		<wrap>False</wrap>
+		<xalign>0.5</xalign>
+		<yalign>0.5</yalign>
+		<xpad>0</xpad>
+		<ypad>0</ypad>
+	      </widget>
+
+	      <widget>
+		<class>GtkLabel</class>
+		<child_name>CList:title</child_name>
+		<name>label29</name>
+		<label>This year</label>
+		<justify>GTK_JUSTIFY_CENTER</justify>
+		<wrap>False</wrap>
+		<xalign>0.5</xalign>
+		<yalign>0.5</yalign>
+		<xpad>0</xpad>
+		<ypad>0</ypad>
+	      </widget>
+
+	      <widget>
+		<class>GtkLabel</class>
+		<child_name>CList:title</child_name>
+		<name>label30</name>
+		<label>Last Year</label>
+		<justify>GTK_JUSTIFY_CENTER</justify>
+		<wrap>False</wrap>
+		<xalign>0.5</xalign>
+		<yalign>0.5</yalign>
+		<xpad>0</xpad>
+		<ypad>0</ypad>
+	      </widget>
+
+	      <widget>
+		<class>GtkLabel</class>
+		<child_name>CList:title</child_name>
+		<name>label31</name>
+		<label>All time</label>
+		<justify>GTK_JUSTIFY_CENTER</justify>
+		<wrap>False</wrap>
+		<xalign>0.5</xalign>
+		<yalign>0.5</yalign>
+		<xpad>0</xpad>
+		<ypad>0</ypad>
+	      </widget>
+	    </widget>
+	  </widget>
+	</widget>
+      </widget>
+
+      <widget>
+	<class>GtkFixed</class>
+	<name>fixed3</name>
+	<child>
+	  <padding>0</padding>
+	  <expand>False</expand>
+	  <fill>True</fill>
+	</child>
+
+	<widget>
+	  <class>GtkButton</class>
+	  <name>finances_okay</name>
+	  <x>80</x>
+	  <y>8</y>
+	  <width>88</width>
+	  <height>30</height>
+	  <can_focus>True</can_focus>
+	  <signal>
+	    <name>clicked</name>
+	    <handler>on_finances_okay_clicked</handler>
+	    <last_modification_time>Mon, 08 Apr 2002 06:59:31 GMT</last_modification_time>
+	  </signal>
+	  <label>Okay</label>
+	  <relief>GTK_RELIEF_NORMAL</relief>
+	</widget>
+
+	<widget>
+	  <class>GtkEntry</class>
+	  <name>borrow_amount</name>
+	  <x>392</x>
+	  <y>16</y>
+	  <width>120</width>
+	  <height>24</height>
+	  <can_focus>True</can_focus>
+	  <editable>True</editable>
+	  <text_visible>True</text_visible>
+	  <text_max_length>0</text_max_length>
+	  <text></text>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <name>label39</name>
+	  <x>520</x>
+	  <y>24</y>
+	  <width>96</width>
+	  <height>16</height>
+	  <label>at 7% interest</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+
+	<widget>
+	  <class>GtkButton</class>
+	  <name>borrow_button</name>
+	  <x>632</x>
+	  <y>16</y>
+	  <width>47</width>
+	  <height>22</height>
+	  <can_focus>True</can_focus>
+	  <signal>
+	    <name>clicked</name>
+	    <handler>on_borrow_button_clicked</handler>
+	    <last_modification_time>Fri, 26 Jul 2002 07:25:20 GMT</last_modification_time>
+	  </signal>
+	  <label>Borrow</label>
+	  <relief>GTK_RELIEF_NORMAL</relief>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <name>label38</name>
+	  <x>336</x>
+	  <y>24</y>
+	  <width>41</width>
+	  <height>16</height>
+	  <label>Borrow</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+
+	<widget>
+	  <class>GtkCList</class>
+	  <name>loans_list</name>
+	  <x>328</x>
+	  <y>48</y>
+	  <width>200</width>
+	  <height>100</height>
+	  <can_focus>True</can_focus>
+	  <signal>
+	    <name>select_row</name>
+	    <handler>on_loans_list_select_row</handler>
+	    <last_modification_time>Wed, 23 Oct 2002 08:15:55 GMT</last_modification_time>
+	  </signal>
+	  <columns>1</columns>
+	  <column_widths>80</column_widths>
+	  <selection_mode>GTK_SELECTION_SINGLE</selection_mode>
+	  <show_titles>True</show_titles>
+	  <shadow_type>GTK_SHADOW_IN</shadow_type>
+
+	  <widget>
+	    <class>GtkLabel</class>
+	    <child_name>CList:title</child_name>
+	    <name>label41</name>
+	    <label>Loans</label>
+	    <justify>GTK_JUSTIFY_CENTER</justify>
+	    <wrap>False</wrap>
+	    <xalign>0.5</xalign>
+	    <yalign>0.5</yalign>
+	    <xpad>0</xpad>
+	    <ypad>0</ypad>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkButton</class>
+	  <name>payoff_button</name>
+	  <x>544</x>
+	  <y>88</y>
+	  <width>88</width>
+	  <height>24</height>
+	  <can_focus>True</can_focus>
+	  <signal>
+	    <name>clicked</name>
+	    <handler>on_payoff_button_clicked</handler>
+	    <last_modification_time>Wed, 23 Oct 2002 08:14:50 GMT</last_modification_time>
+	  </signal>
+	  <label>Pay off loan</label>
+	  <relief>GTK_RELIEF_NORMAL</relief>
+	</widget>
+      </widget>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>info_window</name>
+  <width>150</width>
+  <height>250</height>
+  <signal>
+    <name>remove</name>
+    <handler>on_info_window_remove</handler>
+    <last_modification_time>Mon, 13 Jan 2003 08:16:59 GMT</last_modification_time>
+  </signal>
+  <title>Info</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <default_width>150</default_width>
+  <default_height>150</default_height>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkVBox</class>
+    <name>vbox5</name>
+    <homogeneous>False</homogeneous>
+    <spacing>0</spacing>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>info_title</name>
+      <label>???</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+    </widget>
+
+    <widget>
+      <class>GtkScrolledWindow</class>
+      <name>scrolledwindow4</name>
+      <hscrollbar_policy>GTK_POLICY_ALWAYS</hscrollbar_policy>
+      <vscrollbar_policy>GTK_POLICY_ALWAYS</vscrollbar_policy>
+      <hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+      <vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+      <child>
+	<padding>0</padding>
+	<expand>True</expand>
+	<fill>True</fill>
+      </child>
+
+      <widget>
+	<class>GtkCList</class>
+	<name>info_clist</name>
+	<can_focus>True</can_focus>
+	<columns>2</columns>
+	<column_widths>80,80</column_widths>
+	<selection_mode>GTK_SELECTION_SINGLE</selection_mode>
+	<show_titles>True</show_titles>
+	<shadow_type>GTK_SHADOW_IN</shadow_type>
+
+	<widget>
+	  <class>Placeholder</class>
+	  <child_name>CList:title</child_name>
+	</widget>
+
+	<widget>
+	  <class>Placeholder</class>
+	  <child_name>CList:title</child_name>
+	</widget>
+      </widget>
+    </widget>
+
+    <widget>
+      <class>GtkButton</class>
+      <name>info_okay_buttom</name>
+      <can_focus>True</can_focus>
+      <signal>
+	<name>clicked</name>
+	<handler>on_info_okay_buttom_clicked</handler>
+	<last_modification_time>Sun, 21 Jul 2002 06:29:56 GMT</last_modification_time>
+      </signal>
+      <label>OK</label>
+      <relief>GTK_RELIEF_NORMAL</relief>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkMenu</class>
+  <name>menu1</name>
+</widget>
+
+<widget>
+  <class>GtkMenu</class>
+  <name>menu2</name>
+</widget>
+
+<widget>
+  <class>GtkMenu</class>
+  <name>menu3</name>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>gamelistwindow</name>
+  <signal>
+    <name>remove</name>
+    <handler>on_gamelistwindow_remove</handler>
+    <last_modification_time>Sat, 23 Nov 2002 20:45:40 GMT</last_modification_time>
+  </signal>
+  <title>Games List</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <default_width>250</default_width>
+  <default_height>150</default_height>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkVBox</class>
+    <name>vbox6</name>
+    <homogeneous>False</homogeneous>
+    <spacing>0</spacing>
+
+    <widget>
+      <class>GtkScrolledWindow</class>
+      <name>scrolledwindow5</name>
+      <hscrollbar_policy>GTK_POLICY_ALWAYS</hscrollbar_policy>
+      <vscrollbar_policy>GTK_POLICY_ALWAYS</vscrollbar_policy>
+      <hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+      <vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+      <child>
+	<padding>0</padding>
+	<expand>True</expand>
+	<fill>True</fill>
+      </child>
+
+      <widget>
+	<class>GtkCList</class>
+	<name>gamelist</name>
+	<can_focus>True</can_focus>
+	<signal>
+	  <name>select_row</name>
+	  <handler>on_gamelist_select_row</handler>
+	  <last_modification_time>Fri, 02 Aug 2002 08:41:32 GMT</last_modification_time>
+	</signal>
+	<columns>1</columns>
+	<column_widths>80</column_widths>
+	<selection_mode>GTK_SELECTION_SINGLE</selection_mode>
+	<show_titles>True</show_titles>
+	<shadow_type>GTK_SHADOW_IN</shadow_type>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <child_name>CList:title</child_name>
+	  <name>label40</name>
+	  <label>Games</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	</widget>
+      </widget>
+    </widget>
+
+    <widget>
+      <class>GtkButton</class>
+      <name>startgame_button</name>
+      <can_focus>True</can_focus>
+      <signal>
+	<name>clicked</name>
+	<handler>on_startgame_button_clicked</handler>
+	<last_modification_time>Fri, 02 Aug 2002 07:51:59 GMT</last_modification_time>
+      </signal>
+      <label>Start game</label>
+      <relief>GTK_RELIEF_NORMAL</relief>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>goal_window</name>
+  <width>400</width>
+  <height>300</height>
+  <signal>
+    <name>remove</name>
+    <handler>on_goal_window_remove</handler>
+    <last_modification_time>Sat, 23 Nov 2002 20:45:31 GMT</last_modification_time>
+  </signal>
+  <title>Goal</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkScrolledWindow</class>
+    <name>scrolledwindow6</name>
+    <hscrollbar_policy>GTK_POLICY_NEVER</hscrollbar_policy>
+    <vscrollbar_policy>GTK_POLICY_NEVER</vscrollbar_policy>
+    <hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+    <vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+
+    <widget>
+      <class>GtkViewport</class>
+      <name>viewport1</name>
+      <shadow_type>GTK_SHADOW_IN</shadow_type>
+
+      <widget>
+	<class>GtkVBox</class>
+	<name>vbox7</name>
+	<homogeneous>False</homogeneous>
+	<spacing>0</spacing>
+
+	<widget>
+	  <class>GtkScrolledWindow</class>
+	  <name>scrolledwindow7</name>
+	  <hscrollbar_policy>GTK_POLICY_NEVER</hscrollbar_policy>
+	  <vscrollbar_policy>GTK_POLICY_AUTOMATIC</vscrollbar_policy>
+	  <hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+	  <vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+	  <child>
+	    <padding>0</padding>
+	    <expand>True</expand>
+	    <fill>True</fill>
+	  </child>
+
+	  <widget>
+	    <class>GtkText</class>
+	    <name>goal_textbox</name>
+	    <can_focus>True</can_focus>
+	    <editable>False</editable>
+	    <text></text>
+	  </widget>
+	</widget>
+
+	<widget>
+	  <class>GtkFixed</class>
+	  <name>fixed4</name>
+	  <child>
+	    <padding>0</padding>
+	    <expand>False</expand>
+	    <fill>True</fill>
+	  </child>
+
+	  <widget>
+	    <class>GtkButton</class>
+	    <name>goal_window_okay_button</name>
+	    <x>160</x>
+	    <y>0</y>
+	    <width>88</width>
+	    <height>22</height>
+	    <can_focus>True</can_focus>
+	    <signal>
+	      <name>clicked</name>
+	      <handler>on_goal_window_okay_button_clicked</handler>
+	      <last_modification_time>Fri, 18 Oct 2002 08:17:36 GMT</last_modification_time>
+	    </signal>
+	    <label>OK</label>
+	    <relief>GTK_RELIEF_NORMAL</relief>
+	  </widget>
+	</widget>
+      </widget>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>stats_window</name>
+  <width>150</width>
+  <height>250</height>
+  <signal>
+    <name>remove</name>
+    <handler>on_stats_window_remove</handler>
+    <last_modification_time>Sat, 23 Nov 2002 20:45:23 GMT</last_modification_time>
+  </signal>
+  <title>Stats</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <default_width>350</default_width>
+  <default_height>400</default_height>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkVBox</class>
+    <name>vbox8</name>
+    <homogeneous>False</homogeneous>
+    <spacing>0</spacing>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>label42</name>
+      <label>Statistics</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+    </widget>
+
+    <widget>
+      <class>GtkScrolledWindow</class>
+      <name>scrolledwindow8</name>
+      <hscrollbar_policy>GTK_POLICY_AUTOMATIC</hscrollbar_policy>
+      <vscrollbar_policy>GTK_POLICY_AUTOMATIC</vscrollbar_policy>
+      <hupdate_policy>GTK_UPDATE_CONTINUOUS</hupdate_policy>
+      <vupdate_policy>GTK_UPDATE_CONTINUOUS</vupdate_policy>
+      <child>
+	<padding>0</padding>
+	<expand>True</expand>
+	<fill>True</fill>
+      </child>
+
+      <widget>
+	<class>GtkCList</class>
+	<name>stats_clist</name>
+	<can_focus>True</can_focus>
+	<columns>2</columns>
+	<column_widths>233,80</column_widths>
+	<selection_mode>GTK_SELECTION_SINGLE</selection_mode>
+	<show_titles>True</show_titles>
+	<shadow_type>GTK_SHADOW_IN</shadow_type>
+
+	<widget>
+	  <class>Placeholder</class>
+	  <child_name>CList:title</child_name>
+	</widget>
+
+	<widget>
+	  <class>Placeholder</class>
+	  <child_name>CList:title</child_name>
+	</widget>
+      </widget>
+    </widget>
+
+    <widget>
+      <class>GtkButton</class>
+      <name>stats_ok_button</name>
+      <can_focus>True</can_focus>
+      <signal>
+	<name>clicked</name>
+	<handler>on_stats_okay_buttom_clicked</handler>
+	<last_modification_time>Thu, 31 Oct 2002 07:42:12 GMT</last_modification_time>
+      </signal>
+      <label>OK</label>
+      <relief>GTK_RELIEF_NORMAL</relief>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>False</fill>
+      </child>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkWindow</class>
+  <name>taxes_window</name>
+  <title>Taxes</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <allow_shrink>False</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkFixed</class>
+    <name>fixed5</name>
+
+    <widget>
+      <class>GtkSpinButton</class>
+      <name>Incometax_control</name>
+      <x>168</x>
+      <y>32</y>
+      <width>48</width>
+      <height>24</height>
+      <can_focus>True</can_focus>
+      <climb_rate>1</climb_rate>
+      <digits>0</digits>
+      <numeric>False</numeric>
+      <update_policy>GTK_UPDATE_ALWAYS</update_policy>
+      <snap>False</snap>
+      <wrap>False</wrap>
+      <value>1</value>
+      <lower>0</lower>
+      <upper>100</upper>
+      <step>1</step>
+      <page>10</page>
+      <page_size>10</page_size>
+    </widget>
+
+    <widget>
+      <class>GtkSpinButton</class>
+      <name>Propertytax_control</name>
+      <x>168</x>
+      <y>72</y>
+      <width>48</width>
+      <height>24</height>
+      <can_focus>True</can_focus>
+      <climb_rate>1</climb_rate>
+      <digits>0</digits>
+      <numeric>False</numeric>
+      <update_policy>GTK_UPDATE_ALWAYS</update_policy>
+      <snap>False</snap>
+      <wrap>False</wrap>
+      <value>1</value>
+      <lower>0</lower>
+      <upper>100</upper>
+      <step>1</step>
+      <page>10</page>
+      <page_size>10</page_size>
+    </widget>
+
+    <widget>
+      <class>GtkSpinButton</class>
+      <name>Business_Incometax_control</name>
+      <x>168</x>
+      <y>112</y>
+      <width>48</width>
+      <height>24</height>
+      <can_focus>True</can_focus>
+      <climb_rate>1</climb_rate>
+      <digits>0</digits>
+      <numeric>False</numeric>
+      <update_policy>GTK_UPDATE_ALWAYS</update_policy>
+      <snap>False</snap>
+      <wrap>False</wrap>
+      <value>1</value>
+      <lower>0</lower>
+      <upper>100</upper>
+      <step>1</step>
+      <page>10</page>
+      <page_size>10</page_size>
+    </widget>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>label45</name>
+      <x>32</x>
+      <y>120</y>
+      <width>120</width>
+      <height>16</height>
+      <label>Business income tax:</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+    </widget>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>label44</name>
+      <x>24</x>
+      <y>80</y>
+      <width>128</width>
+      <height>16</height>
+      <label>Property tax:</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+    </widget>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>label43</name>
+      <x>16</x>
+      <y>40</y>
+      <width>144</width>
+      <height>16</height>
+      <label>Income tax:</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+    </widget>
+
+    <widget>
+      <class>GtkButton</class>
+      <name>taxes_okbutton</name>
+      <x>88</x>
+      <y>216</y>
+      <width>88</width>
+      <height>32</height>
+      <can_focus>True</can_focus>
+      <signal>
+	<name>clicked</name>
+	<handler>on_taxes_okbutton_clicked</handler>
+	<last_modification_time>Wed, 06 Nov 2002 09:18:34 GMT</last_modification_time>
+      </signal>
+      <label>Okay</label>
+      <relief>GTK_RELIEF_NORMAL</relief>
+    </widget>
+
+    <widget>
+      <class>GtkSpinButton</class>
+      <name>Salestax_control</name>
+      <x>168</x>
+      <y>152</y>
+      <width>45</width>
+      <height>22</height>
+      <can_focus>True</can_focus>
+      <climb_rate>1</climb_rate>
+      <digits>0</digits>
+      <numeric>False</numeric>
+      <update_policy>GTK_UPDATE_ALWAYS</update_policy>
+      <snap>False</snap>
+      <wrap>False</wrap>
+      <value>1</value>
+      <lower>0</lower>
+      <upper>100</upper>
+      <step>1</step>
+      <page>10</page>
+      <page_size>10</page_size>
+    </widget>
+
+    <widget>
+      <class>GtkLabel</class>
+      <name>label46</name>
+      <x>48</x>
+      <y>160</y>
+      <width>96</width>
+      <height>16</height>
+      <label>Sales tax:</label>
+      <justify>GTK_JUSTIFY_CENTER</justify>
+      <wrap>False</wrap>
+      <xalign>0.5</xalign>
+      <yalign>0.5</yalign>
+      <xpad>0</xpad>
+      <ypad>0</ypad>
+    </widget>
+  </widget>
+</widget>
+
+<widget>
+  <class>GtkDialog</class>
+  <name>load_dialog</name>
+  <title>Loading</title>
+  <type>GTK_WINDOW_TOPLEVEL</type>
+  <position>GTK_WIN_POS_NONE</position>
+  <modal>False</modal>
+  <default_width>300</default_width>
+  <allow_shrink>True</allow_shrink>
+  <allow_grow>True</allow_grow>
+  <auto_shrink>False</auto_shrink>
+
+  <widget>
+    <class>GtkVBox</class>
+    <child_name>Dialog:vbox</child_name>
+    <name>dialog-vbox1</name>
+    <homogeneous>False</homogeneous>
+    <spacing>0</spacing>
+
+    <widget>
+      <class>GtkHBox</class>
+      <child_name>Dialog:action_area</child_name>
+      <name>dialog-action_area1</name>
+      <border_width>10</border_width>
+      <homogeneous>True</homogeneous>
+      <spacing>5</spacing>
+      <child>
+	<padding>0</padding>
+	<expand>False</expand>
+	<fill>True</fill>
+	<pack>GTK_PACK_END</pack>
+      </child>
+
+      <widget>
+	<class>GtkVBox</class>
+	<name>vbox9</name>
+	<homogeneous>False</homogeneous>
+	<spacing>0</spacing>
+	<child>
+	  <padding>0</padding>
+	  <expand>True</expand>
+	  <fill>True</fill>
+	</child>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <name>label48</name>
+	  <label>Loading...</label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	  <child>
+	    <padding>0</padding>
+	    <expand>False</expand>
+	    <fill>False</fill>
+	  </child>
+	</widget>
+
+	<widget>
+	  <class>GtkLabel</class>
+	  <name>load_status_label</name>
+	  <label></label>
+	  <justify>GTK_JUSTIFY_CENTER</justify>
+	  <wrap>False</wrap>
+	  <xalign>0.5</xalign>
+	  <yalign>0.5</yalign>
+	  <xpad>0</xpad>
+	  <ypad>0</ypad>
+	  <child>
+	    <padding>0</padding>
+	    <expand>False</expand>
+	    <fill>False</fill>
+	  </child>
+	</widget>
+      </widget>
+    </widget>
+  </widget>
+</widget>
+
+</GTK-Interface>
