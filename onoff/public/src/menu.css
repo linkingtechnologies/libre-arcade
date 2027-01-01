@@ -157,3 +157,8 @@ dialog li { margin: .35rem 0; line-height: 1.35; }
 #copyStatus { margin-left: .5rem; }
 /* The touch buttons are for playing: in the editor the Level menu is the tool bar. */
 .touchControls[data-screen="editor"] { display: none; }
+
+/* The name sits in the middle of the page. Narrower windows keep their own bar. */
+@media (min-width: 640px) {
+  .toolbar > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+}
