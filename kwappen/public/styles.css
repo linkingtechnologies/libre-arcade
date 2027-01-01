@@ -140,3 +140,11 @@ input { cursor: text; }
   nav button, nav summary { padding: 3px 7px; }
   header h1 { display: none; }
 }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 840px) {
+  header { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
+  header > a { grid-column: 1; justify-self: start; }
+  header > h1 { grid-column: 2; }
+  header > nav { grid-column: 3; justify-self: end; }
+}
