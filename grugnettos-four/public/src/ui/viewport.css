@@ -121,3 +121,10 @@ body[data-screen="menu"] .setup-card { max-height: 100%; }
    bold, blue) so it reads as a lowercase "s", not as a capital next to the
    large emoji. */
 .setup-mark span { font-size: .72em; font-weight: 800; color: var(--blue, #1559c4); }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 600px) {
+  .shell > header { position: relative; }
+  .shell > header > div:first-child { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .shell > header > nav { margin-left: auto; }
+}
