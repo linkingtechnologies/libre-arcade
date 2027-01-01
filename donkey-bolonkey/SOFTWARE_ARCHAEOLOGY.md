@@ -30,7 +30,7 @@ file's header states, verbatim: "either version 2 of the License, or (at
 your option) any later version" — the author's own explicit grant, printed
 at the top of `main.c`, `donkey.c`, and every other file, not a claim
 recovered from a wiki or a Wayback Machine capture. `PROVENANCE.md` treats
-this the same way [`netris/PROVENANCE.md`](../netris/PROVENANCE.md) treats
+this the same way [`grugnettos-falling-blocks/PROVENANCE.md`](../grugnettos-falling-blocks/PROVENANCE.md) treats
 Netris's confirmed "or later" grant: the frozen original keeps its own
 GPL-2.0-or-later notices, and this repository distributes the whole project,
 including the ported logic, under GPL-3.0-or-later.

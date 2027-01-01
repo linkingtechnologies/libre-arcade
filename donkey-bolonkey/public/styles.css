@@ -37,3 +37,9 @@ dialog::backdrop{background:rgba(0,0,0,.72)}dialog h2{margin:0 0 .7rem;font-size
   .control-dock{grid-column:2;grid-row:2;align-self:center;padding:0 env(safe-area-inset-right) 0 0}.touch-controls{flex-direction:column;gap:.45rem}.name-entry{flex-direction:column;max-width:8rem}.name-entry label{display:none}.name-entry input{width:7rem;min-height:2.4rem}.name-entry button{min-height:2.4rem}.touch-controls button{min-height:2.6rem}.circle{min-width:2.6rem}.swap{min-width:5.8rem}
 }
 @media(prefers-reduced-motion:reduce){button{scroll-behavior:auto}}
+
+/* The name sits in the middle of the page. Its buttons are too many to stand beside it. */
+@media (min-width: 701px) and (min-height: 640px) {
+  .topbar { grid-template-columns: 1fr; justify-items: center; gap: .4rem; }
+  .topbar > .brand { text-align: center; }
+}

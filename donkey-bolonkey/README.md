@@ -64,6 +64,6 @@ A headless Chromium layout pass was also performed for intro, gameplay and high-
 
 Historical Donkey Bolonkey source and level definitions: Copyright (C) 2001 David A. Capello, GPL-2.0-or-later — confirmed directly in every source file's own header ("version 2 ... or, at your option, any later version"), not inferred.
 
-This web restoration: GPL-3.0-or-later, exercising that "or later" permission — the same pattern `netris/PROVENANCE.md` uses for Netris. Replacement runtime graphics and synthesized-audio code are part of this port and use the same license.
+This web restoration: GPL-3.0-or-later, exercising that "or later" permission — the same pattern `grugnettos-falling-blocks/PROVENANCE.md` uses for Netris. Replacement runtime graphics and synthesized-audio code are part of this port and use the same license.
 
 See `PROVENANCE.md` and `THIRD_PARTY_NOTICES.md`.

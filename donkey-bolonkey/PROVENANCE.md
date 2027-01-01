@@ -18,7 +18,7 @@ unambiguously:
 
 This is the author's own textual "or later" grant — not inferred, not
 reconstructed from secondary sources — so this project exercises that
-permission the same way [`netris/PROVENANCE.md`](../netris/PROVENANCE.md)
+permission the same way [`grugnettos-falling-blocks/PROVENANCE.md`](../grugnettos-falling-blocks/PROVENANCE.md)
 does for Netris 0.52: the frozen original in `reference/dkbk/` keeps its own
 GPL-2.0-or-later notices unmodified (see `reference/dkbk/COPYING`), and this
 repository distributes the project as a whole, including the faithful
