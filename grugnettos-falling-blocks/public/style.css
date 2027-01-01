@@ -1,0 +1,234 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+:root {
+  color-scheme: dark;
+  --bg: #0a100d;
+  --panel: #16201c;
+  --border: #26362f;
+  --text: #eef3ef;
+  --muted: #9db3a8;
+  --accent: #d8ff80;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+[hidden] { display: none !important; }
+
+a { color: var(--accent); }
+
+/* The name sits in the middle of the page, whatever stands at its sides. */
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 4px 12px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.top a { justify-self: start; }
+.top h1 { margin: 0; font-size: 1.15rem; }
+.top nav { justify-self: end; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
+
+/* Too narrow for the buttons beside the name: they take a line of their own. */
+@media (max-width: 58rem) {
+  .top nav { grid-column: 1 / -1; justify-self: center; }
+}
+
+/* On a phone the long name takes two lines, and the link keeps to one. */
+@media (max-width: 30rem) {
+  .top a { white-space: nowrap; }
+  .top h1 { max-width: 8.5em; text-align: center; line-height: 1.15; }
+}
+
+@media (max-width: 22rem) {
+  .top h1 { max-width: 6.5em; }
+}
+
+button, select, input { font: inherit; }
+
+.top button, dialog button, .actions button {
+  padding: 2px 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.top button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+
+main { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+/* The choice of the game, before it starts: laid out like Grugnetto's Briscola. */
+#setup {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  padding: 12px;
+  background: radial-gradient(circle at 50% -20%, rgb(74 132 86 / 45%), transparent 60%);
+}
+
+/* The card carries the name, large; the bar does not say it a second time. */
+body:has(#setup:not([hidden])) .top h1 { opacity: 0; user-select: none; }
+
+.card {
+  --green: #3a9c63;
+  margin: auto;
+  width: min(100%, 35rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  background: #15171b;
+  border: 1px solid rgb(255 255 255 / 9%);
+  border-radius: 12px;
+  box-shadow: 0 28px 80px rgb(0 0 0 / 35%);
+}
+
+.brand { display: flex; flex-direction: column; align-items: center; line-height: 1.15; }
+.pig { font-size: 3rem; }
+.pig span { color: #b8bec8; font-size: 0.85em; }
+.name { font-size: 2.4rem; font-weight: 800; }
+
+[data-mode="match"] { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.field { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; font-weight: 600; }
+
+.field select {
+  width: 100%;
+  appearance: none;
+  padding: 0.5rem 2.5rem 0.5rem 0.8rem;
+  font-size: 1.1rem;
+  font-weight: 400;
+  text-overflow: ellipsis;
+  background: #15171b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%2348c78e' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 0.8rem center / 1rem;
+  color: var(--text);
+  border: 1px solid #3a3f4b;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.field select:disabled { opacity: 0.5; cursor: default; }
+
+.label-row { display: flex; align-items: center; gap: 0.4rem; }
+
+#open-levels {
+  padding: 0 0.2rem;
+  border: 0;
+  background: none;
+  color: #6ea8ff;
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+details { border-top: 1px solid rgb(255 255 255 / 8%); padding-top: 0.6rem; }
+summary { cursor: pointer; color: var(--muted); font-size: 0.85rem; }
+details .field { margin-top: 0.5rem; }
+
+.check { display: flex; align-items: flex-start; gap: 0.5rem; margin-top: 0.5rem; }
+.check input { margin-top: 0.35rem; accent-color: var(--green); }
+
+
+.primary, #resume {
+  padding: 0.6rem;
+  border: 0;
+  border-radius: 8px;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.primary { background: var(--green); color: #07130c; font-weight: 700; }
+#resume { background: none; color: var(--muted); font-size: 0.95rem; padding: 0; }
+
+/* Low windows, phones among them: a smaller heading and closer fields. */
+@media (max-height: 46rem) {
+  .card { gap: 0.5rem; padding: 0.9rem; }
+  [data-mode="match"] { gap: 0.5rem; }
+  .brand { flex-direction: row; justify-content: center; align-items: center; gap: 0.5rem; }
+  .pig { font-size: 1.8rem; }
+  .name { font-size: 1.6rem; }
+  .field select { padding-block: 0.3rem; font-size: 1rem; }
+  .primary { padding: 0.4rem; }
+}
+
+/* A phone with the advanced options open: the same smaller heading. */
+@media (max-width: 30rem) {
+  .card:has(details[open]) { gap: 0.4rem; padding: 0.8rem; }
+  .card:has(details[open]) [data-mode="match"] { gap: 0.4rem; }
+  .card:has(details[open]) .brand { flex-direction: row; justify-content: center; align-items: center; gap: 0.5rem; }
+  .card:has(details[open]) .pig { font-size: 1.5rem; }
+  .card:has(details[open]) .name { font-size: 1.4rem; }
+  .card:has(details[open]) .field { gap: 0.1rem; }
+  .card:has(details[open]) .field select { padding-block: 0.25rem; font-size: 1rem; }
+  .card:has(details[open]) .primary { padding: 0.35rem; }
+}
+
+/* A phone on its side: the fields stand in two columns. */
+@media (max-height: 30rem) and (min-width: 34rem) {
+  .card { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(100%, 40rem); gap: 0.35rem 0.8rem; padding-block: 0.7rem; }
+  .brand, .card details, .primary, #resume { grid-column: 1 / -1; }
+  .card [data-mode="match"] { display: contents; }
+  .card details [data-mode="match"] { display: flex; }
+  body:has(#setup:not([hidden])) .top h1 { width: 0; overflow: hidden; white-space: nowrap; }
+  body:has(#setup:not([hidden])) .top nav { grid-column: auto; justify-self: end; }
+}
+
+/* The game: the boards of the original's terminal, as large as the window allows. */
+#play { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 8px; gap: 4px; }
+.screen { flex: 1; min-height: 0; display: grid; place-items: center; container-type: size; }
+
+canvas#board {
+  width: min(100cqw, calc(100cqh * var(--ratio, 0.5)));
+  aspect-ratio: var(--ratio, 0.5);
+  background: #000;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.actions button:disabled { opacity: 0.5; cursor: default; }
+
+.status { margin: 0; min-height: 1.5rem; text-align: center; color: var(--accent); font-weight: 600; }
+
+dialog {
+  max-width: min(36rem, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: 14px 18px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+}
+
+dialog::backdrop { background: #0009; }
+dialog h2 { margin: 0 0 8px; font-size: 1.15rem; }
+dialog h3 { margin: 12px 0 4px; font-size: 1rem; }
+#levels { width: 24rem; }
+#levels ul { margin: 0; padding: 0; list-style: none; }
+#levels li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px dotted var(--border); }
+dialog ul { padding-left: 1.2rem; }
+
+kbd {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.05rem 0.35rem;
+  font-family: inherit;
+}

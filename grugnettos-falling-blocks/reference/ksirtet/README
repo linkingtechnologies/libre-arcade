@@ -1,0 +1,18 @@
+KSIRTET   : the KDE tetris   clone
+KFOULEGGS : the KDE puyopuyo clone
+----------------------------------
+Copyright (c) 1995       Eirik ENG
+Copyright (c) 1996-2001  Nicolas HADACEK (hadacek@kde.org)
+Distributed under the GNU General Public License
+
+
+This program includes two games :
+ - a clone of the well-known game Tetris.
+ - a clone of the also well-known (at least in Japan) game Puyo-Puyo.
+
+They provide multiplayers functionality and "artificial intelligence" player.
+
+Most of the core code (gtetris) has been written by Eirik Eng as an example
+for the Qt distribution (see "README.gtetris").
+
+Enjoy !

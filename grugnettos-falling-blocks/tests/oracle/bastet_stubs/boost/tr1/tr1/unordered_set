@@ -1,0 +1,11 @@
+// Stand-in for Boost's TR1 header: the set, hashing through hash_value().
+#pragma once
+#include <boost/functional/hash.hpp>
+#include <unordered_set>
+
+namespace std { namespace tr1 {
+template <class T> struct by_hash_value {
+	std::size_t operator()(const T &v) const { return hash_value(v); }
+};
+template <class T> struct unordered_set : std::unordered_set<T, by_hash_value<T> > {};
+} }

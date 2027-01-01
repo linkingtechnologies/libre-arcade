@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grugnetto's Falling Blocks: a block-stacking game</title>
+  <meta name="description" content="Grugnetto's Falling Blocks: Netris 0.52, Mark H. Weaver's terminal game, in the browser: play on your own or against a computer opponent." />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top">
+    <a href="../../index.html" data-say="arcade">Libre Arcade</a>
+    <h1>Grugnetto's Falling Blocks</h1>
+    <nav>
+      <button type="button" id="new-game" data-say="newGame" hidden>New game</button>
+      <button type="button" data-choose="en" aria-label="English">EN</button>
+      <button type="button" data-choose="it" aria-label="Italiano">IT</button>
+      <button type="button" id="open-help" data-say="help">Help &amp; credits</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section id="setup">
+      <form id="setup-form" class="card">
+        <div class="brand" aria-hidden="true">
+          <span class="pig">🐽<span>'s</span></span>
+          <span class="name">Falling Blocks</span>
+        </div>
+        <label class="field">
+          <span><span aria-hidden="true">🎮</span> <span data-say="game">Game</span></span>
+          <select id="mode" name="mode"></select>
+        </label>
+        <div data-mode="match">
+          <div class="field">
+            <span class="label-row">
+              <label for="level" data-say="skill">Opponent skill</label>
+              <button type="button" id="open-levels">ⓘ</button>
+            </span>
+            <select id="level"></select>
+          </div>
+          <label class="field">
+            <span><span aria-hidden="true">⏱️</span> <span data-say="speed">Opponent reflexes</span></span>
+            <select id="speed"></select>
+          </label>
+        </div>
+        <div data-mode="solo" hidden>
+          <label class="field">
+            <span><span aria-hidden="true">🧩</span> <span data-say="pieces">Pieces</span></span>
+            <select id="pieces"></select>
+          </label>
+        </div>
+        <details>
+          <summary><span aria-hidden="true">⚙️</span> <span data-say="advanced">Advanced options</span></summary>
+          <label class="field" data-mode="match"><span data-say="opponent">A particular opponent</span><select id="opponent"></select></label>
+          <label class="check"><input type="checkbox" id="autopilot" /><span data-say="playForMe">Let the computer play for you</span></label>
+          <label class="field" id="player-field" hidden><span data-say="whoPlays">Who plays for you</span><select id="player"></select></label>
+        </details>
+        <button type="submit" class="primary"><span aria-hidden="true">▶</span> <span data-say="play">Play</span></button>
+        <button type="button" id="resume" data-say="resume" hidden>Back to the game</button>
+      </form>
+    </section>
+    <section id="play" hidden>
+      <div class="screen">
+        <canvas id="board" role="img" aria-label="Board"></canvas>
+      </div>
+      <div class="actions">
+        <button type="button" id="faster" data-say="faster">Faster</button>
+        <button type="button" id="watch">Freeze the computer's board</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+    <noscript><p>This game needs JavaScript.</p></noscript>
+  </main>
+
+  <dialog id="levels">
+    <h2 data-say="levelsInfo">Players by level</h2>
+    <div id="levels-list"></div>
+    <p data-say="levelsNote">The year is the one of the program or method the player comes from.</p>
+    <button type="button" id="close-levels" data-say="close">Close</button>
+  </dialog>
+  <dialog id="help">
+    <div data-language="en">
+      <h2>How to play</h2>
+      <p>Pieces fall from the top of a well. Move and turn them so that they fill whole rows: a full row disappears and what is above comes down. The game ends when a new piece has no room. As in the original there is no score, and the fall does not speed up by itself.</p>
+      <p>Against the computer you are both dealt the same pieces, side by side. Clearing 2, 3 or 4 rows at once sends 1, 2 or 4 rows of junk to the other board. The one still standing wins. The skill sets how well the computer plays, its reflexes how fast it moves its pieces.</p>
+      <h3>Controls</h3>
+      <ul>
+        <li><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>L</kbd> move, <kbd>↑</kbd> or <kbd>K</kbd> turns.</li>
+        <li><kbd>Space</kbd> drops the piece, <kbd>↓</kbd> or <kbd>M</kbd> takes it one row down.</li>
+        <li><kbd>P</kbd> pauses, <kbd>R</kbd> starts again.</li>
+        <li>On your own: <kbd>F</kbd> or "Faster" makes the pieces fall faster for the rest of the game.</li>
+        <li>Against the computer: <kbd>S</kbd> or the button under the boards freezes its board, or follows it again.</li>
+        <li>Difficult pieces, and the computer playing for you, are chosen before the game.</li>
+      </ul>
+      <p>The game is played with a keyboard.</p>
+      <h3>Credits</h3>
+      <p>Grugnetto's Falling Blocks is Netris 0.52, copyright © 1994, 1995, 1996, 1999 Mark H. Weaver: the game, its screen and its rules for two, played here against the computer instead of over a network. The computer players are sr by Mark H. Weaver, xtbot by Roger Espel Llima, xlockmore's by Jouk Jansen and others, KSirtet by Eirik Eng and Nicolas Hadacek, LTris by Michael Speck, Dellacherie after Pierre Dellacherie, BCTS after Christophe Thiery and Bruno Scherrer, El-Tetris after Islam El-Ashi, NullpoMino by NullNoname, Custom Tetris by Ondřej Žára and tetrisai by Yiyuan Lee. The difficult pieces come from Bastet by Federico Poloni. Free software under the GNU GPL, version 3 or later, without any warranty. <a href="CREDITS.md">Full credits and licence</a>.</p>
+      <p>Ported to the browser by <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+    </div>
+    <div data-language="it" hidden>
+      <h2>Come si gioca</h2>
+      <p>I pezzi cadono dall'alto in un pozzo. Spostali e ruotali per completare righe intere: una riga completa sparisce e quello che sta sopra scende. La partita finisce quando un pezzo nuovo non ha posto. Come nell'originale non c'è punteggio, e la caduta non accelera da sola.</p>
+      <p>Contro il computer ricevete gli stessi pezzi, fianco a fianco. Eliminare 2, 3 o 4 righe insieme ne manda 1, 2 o 4 di spazzatura sull'altra plancia. Vince chi resta in piedi. La bravura decide quanto bene gioca il computer, i riflessi quanto in fretta muove i pezzi.</p>
+      <h3>Comandi</h3>
+      <ul>
+        <li><kbd>←</kbd> <kbd>→</kbd> o <kbd>J</kbd> <kbd>L</kbd> spostano, <kbd>↑</kbd> o <kbd>K</kbd> ruota.</li>
+        <li><kbd>Spazio</kbd> lascia cadere il pezzo, <kbd>↓</kbd> o <kbd>M</kbd> lo porta giù di una riga.</li>
+        <li><kbd>P</kbd> mette in pausa, <kbd>R</kbd> ricomincia.</li>
+        <li>Da solo: <kbd>F</kbd> o «Più veloce» fa cadere i pezzi più in fretta fino alla fine.</li>
+        <li>Contro il computer: <kbd>S</kbd> o il pulsante sotto le plance blocca la sua plancia, o riprende a seguirla.</li>
+        <li>I pezzi difficili, e il computer che gioca al posto tuo, si scelgono prima della partita.</li>
+      </ul>
+      <p>Il gioco si gioca con la tastiera.</p>
+      <h3>Crediti</h3>
+      <p>Grugnetto's Falling Blocks è Netris 0.52, copyright © 1994, 1995, 1996, 1999 Mark H. Weaver: il gioco, la sua schermata e le regole a due, qui giocate contro il computer invece che in rete. I giocatori del computer sono sr di Mark H. Weaver, xtbot di Roger Espel Llima, quello di xlockmore di Jouk Jansen e altri, KSirtet di Eirik Eng e Nicolas Hadacek, LTris di Michael Speck, Dellacherie da Pierre Dellacherie, BCTS da Christophe Thiery e Bruno Scherrer, El-Tetris da Islam El-Ashi, NullpoMino di NullNoname, Custom Tetris di Ondřej Žára e tetrisai di Yiyuan Lee. I pezzi difficili vengono da Bastet di Federico Poloni. Software libero con licenza GNU GPL, versione 3 o successiva, senza alcuna garanzia. <a href="CREDITS.md">Crediti completi e licenza</a>.</p>
+      <p>Portato nel browser da <a href="https://github.com/linkingtechnologies/libre-arcade" target="_blank" rel="noopener">Libre Arcade</a>.</p>
+    </div>
+    <button type="button" id="close-help" data-say="close">Close</button>
+  </dialog>
+
+  <script type="module" src="./src/ui.js"></script>
+  <script data-goatcounter="https://grugnetto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
