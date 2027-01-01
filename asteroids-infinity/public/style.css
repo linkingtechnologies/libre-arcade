@@ -45,3 +45,10 @@
 .porting-story summary{cursor:pointer;color:#bde9fb;font-weight:600;min-height:36px;padding:7px 2px}
 .porting-story summary:focus-visible{outline:2px solid #9ce3fa;outline-offset:2px}
 .porting-story p{margin:7px 0 9px}
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 1100px) {
+  header { position: relative; min-height: 53px; }
+  header > div:first-child { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .actions { margin-left: auto; }
+}
