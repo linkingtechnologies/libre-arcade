@@ -104,3 +104,10 @@ input { font: inherit; padding: 2px 6px; }
 #times ol { padding-left: 1.4rem; }
 #times li span { display: inline-block; width: 6.2rem; white-space: pre; }
 #times li span + span { width: auto; font-variant-numeric: tabular-nums; }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 560px) {
+  header { position: relative; }
+  header > h1 { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  header > .tools { margin-left: auto; }
+}

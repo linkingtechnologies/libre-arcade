@@ -60,3 +60,12 @@ dialog button { font: inherit; padding: 6px 16px; cursor: pointer; }
   #status { order: 5; flex-basis: 100%; }
   #undo { margin-left: auto; }
 }
+
+/* The name sits in the middle of the page. */
+.top { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
+.top > a { grid-column: 1; justify-self: start; }
+.top h1 { grid-column: 2; }
+.top > nav { grid-column: 3; justify-self: end; }
+@media (max-width: 479px) {
+  .top > nav { grid-column: 1 / -1; justify-self: center; }
+}

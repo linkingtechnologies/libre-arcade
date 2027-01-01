@@ -63,3 +63,10 @@ kbd { background: #22282d; border: 1px solid #4a5259; border-bottom-width: 2px; 
   .touch-controls { grid-column: 2; grid-row: 2; flex-direction: column; align-self: center; }
   .footer-controls { grid-column: 2; grid-row: 3; flex-direction: column; }
 }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 1120px) {
+  .topbar { position: relative; }
+  .topbar > .logo { position: absolute; left: 50%; top: 50%; translate: -50% -50%; margin: 0; }
+  .top-actions { margin-left: auto; }
+}

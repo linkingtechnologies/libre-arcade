@@ -52,3 +52,11 @@ caption { color: #6f6; font-weight: bold; }
   header h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   header nav { margin-left: auto; }
 }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 620px) {
+  header { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
+  header > a { grid-column: 1; justify-self: start; }
+  header > h1 { grid-column: 2; }
+  header > nav { grid-column: 3; justify-self: end; }
+}

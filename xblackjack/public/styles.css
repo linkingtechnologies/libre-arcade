@@ -172,3 +172,10 @@ dialog summary { margin: 1rem 0 0.4rem; font-size: 1.1rem; font-weight: bold; cu
 dialog .about { font-size: 0.85rem; color: #555; }
 dialog button { padding: 0.4rem 1rem; color: #fff; font-weight: bold; }
 dialog .close { float: right; }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 420px) {
+  body > header { position: relative; }
+  body > header > h1 { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  body > header > button { margin-left: auto; }
+}
