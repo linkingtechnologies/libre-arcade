@@ -140,3 +140,12 @@ dialog li { margin-bottom: 4px; }
   .controls .wide select { max-width: 11rem; }
   #stage { align-items: center; margin-block: 4px; }
 }
+
+/* The name sits in the middle of the page. */
+.top { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
+.top > a { grid-column: 1; justify-self: start; }
+.top h1 { grid-column: 2; }
+.top > nav { grid-column: 3; justify-self: end; }
+@media (max-width: 519px) {
+  .top > nav { grid-column: 1 / -1; justify-self: center; }
+}
