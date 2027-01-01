@@ -111,3 +111,10 @@ button { border:1px solid transparent; border-radius:11px; padding:10px 16px; fo
   .die { width:68px; height:68px; margin:5px auto 10px; font-size:2.15rem; }
   .check-row { margin-top:10px; }
 }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 900px) {
+  .topbar { position: relative; }
+  .topbar > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .top-actions { margin-left: auto; }
+}
