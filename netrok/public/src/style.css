@@ -92,3 +92,10 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
 .optionRow:has(input:disabled), .optionRow:has(select:disabled) { opacity: .6; }
 @media (max-width: 560px) { .inlineAction { width: 100%; } .inlineAction select { flex: 1; max-width: none; } .cheatActions { display: grid; grid-template-columns: 1fr; } }
 #customLevelStatus.hasCustom { color: #d8e8d0; }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 420px) {
+  .topbar { position: relative; }
+  .topbar > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  #openMenu { margin-left: auto; }
+}
