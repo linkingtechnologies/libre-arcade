@@ -30,6 +30,7 @@ body {
 /* ------------------------------------------------------------ the original's windows */
 #window, .panel { width: max-content; background: #f0f0f0; color: #000; box-shadow: 0 4px 18px #0006; }
 .title-bar, .panel > header { display: flex; align-items: center; gap: 6px; padding: 3px 6px; background: #fff; border-bottom: 1px solid #ccc; font: 12px 'Segoe UI', system-ui, sans-serif; }
+.app-icon { flex: none; width: 16px; height: 16px; background: url(icon.png) center / contain no-repeat; }
 .window-body.grid, .tk.grid { display: grid; grid-auto-columns: max-content; grid-auto-rows: max-content; justify-content: start; align-content: start; } /* Tk's grid keeps to the top left */
 .window-body.pack-column, .tk.pack-column { display: flex; flex-direction: column; align-items: center; }
 .window-body.pack-row, .tk.pack-row { display: flex; flex-direction: row; align-items: center; }

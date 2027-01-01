@@ -67,7 +67,9 @@ button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent);
 .controls label { display: flex; align-items: center; gap: 5px; }
 .controls .wide select { max-width: min(78vw, 24rem); }
 
-.stone { width: 16px; height: 16px; border-radius: 50%; box-shadow: 0 0 0 1px var(--soft); }
+.stone { flex: none; width: 16px; height: 16px; border-radius: 50%; box-shadow: 0 0 0 1px var(--soft); background: center / cover no-repeat; }
+.stone-white { background-image: url(pictures/50/p001.png); }
+.stone-black { background-image: url(pictures/50/p002.png); }
 
 #about {
   margin: 0 auto;

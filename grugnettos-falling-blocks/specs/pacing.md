@@ -13,6 +13,8 @@ Each statement has one of these marks.
   it. Open the link before quoting.
 - **[2]** second hand: one source reporting another.
 - **[P]** from a page the maintainer pasted into the work.
+- **[M]** measured here, by a script in `scripts/`.
+- **[D]** deduced from the code, by reasoning or arithmetic; not a measurement.
 
 "Not found" means not found in the versions and files named here. It does not
 mean that no version ever had it.
@@ -165,12 +167,33 @@ piece (`bastet/README`). The attacker of Custom Tetris works the same way.
 
 ## What studies of people add
 
-- Reaction. Lindstedt and Gray, "The cognitive speed-bump": 30 players, ten of
-  world championship level, in a game built for research. For world-level
-  players the time from a piece appearing to the first key, at the hardest level
-  each completed, was on average 57 ms for pieces that need no turn, 80 ms for
-  pieces with two positions and 126 ms for pieces with four. Not comparable as it
-  stands with Netris, which is a different game.
+- [W] Reaction. Lindstedt and Gray,
+  [The "cognitive speed-bump"](https://cognitivesciencesociety.org/cogsci20/papers/0020/0020.pdf)
+  (2020): 30 players in Meta-T, a game built for research, ten each of novices,
+  regional champions and world champions. Mean time from a piece appearing to
+  the first key, at the highest level each player completed:
+
+  | Pieces | Regional | World |
+  |---|---:|---:|
+  | that need no turn | 96 ms | 57 ms |
+  | with two positions | 84 ms | 80 ms |
+  | with four positions | 93 ms | 126 ms |
+
+- [W] Turning to see. Kirsh and Maglio,
+  [1994](https://doi.org/10.1207/s15516709cog1804_1): by turning a piece that is
+  still coming into view, players see all of it "150 to 300 ms earlier". Read
+  from the [authors' copy](https://adrenaline.ucsd.edu/kirsh/Articles/CogsciJournal/DistinguishingEpi_prag.pdf),
+  with text extracted by program.
+- [W] Gray and Banerjee, [2021](https://doi.org/10.1111/tops.12575), 492 players:
+  by the abstract, what limits expertise is not the speed of the keys but the
+  techniques a player finds as the fall gets faster. Only the abstract was read.
+  A figure of 499 players and 2,772 games has been quoted for this study; it was
+  not confirmed.
+- [2] Pace of players of a modern game. [Jolti](https://playjolti.com/tips/tetrio-ranks),
+  quoting TETR.IO's own statistics, gives 0.72 pieces a second for the lowest
+  rank and 3.46 for the highest (35,492 ranked players, 22 December 2026). That
+  game shows the next pieces, holds one and turns both ways: it is no scale for
+  Netris.
 - Choice of move. Sibert, Gray and Lindstedt,
   [2015](https://escholarship.org/uc/item/01w2w060): 67 players, 370,131
   placements. Their two best trained controllers picked the same placement as
@@ -185,6 +208,86 @@ piece (`bastet/README`). The attacker of Custom Tetris works the same way.
   computer for a computer, and 8 took the new one for a person. The author
   concludes that in a fast game with two boards, players hardly watch the other
   board, and tuning the win rate matters more than seeming human.
+
+## People and the port, side by side
+
+### The data
+
+[S] The Meta-T data of Lindstedt and Gray are public at
+[osf.io/78ebg](https://osf.io/78ebg/) (`Tetris_Minds_Hand_Minds_Eye.zip`,
+SHA-256 `4c030147310ebe27ebe2b556585ba67a1d44224f9113e382b7bbf4b8a0f4f4d5`,
+downloaded on 2027-01-01). They belong to their 2019 paper in Cognitive
+Psychology ([doi](https://doi.org/10.1016/j.cogpsych.2018.11.003), not read
+here). The project states no licence, so the data are not in this repository;
+only the summary numbers below are. The figures come from `scripts/meta-t.py`.
+
+- [M] With the filter of the authors' own script (one subject left out, and the
+  last level of every game) there are 213,322 pieces in 1,814 games, the count
+  reported for the study, by 239 players.
+- [M] Pieces nobody pushed down fell at 800, 718, 635, 551, 471, 387, 306, 221,
+  137 and 102 ms a row on levels 0 to 9. **Netris's 300 ms a row is their level
+  6.**
+
+### People
+
+[M] Seconds from the moment a piece appears: each number is the median of the
+players' medians. "To the drop" is the moment the player starts pushing the
+piece down; pieces never pushed are left out. "Between keys" is not a column of
+the data: it is the time from the first key to the drop, shared among the turns
+and shifts.
+
+| Players, on level 6 | Whole piece | To the drop | To the first key | Between keys |
+|---|---:|---:|---:|---:|
+| all (137) | 2.44 | 1.64 | 0.30 | 0.31 |
+| second quarter by score | 2.83 | 1.96 | 0.28 | 0.36 |
+| third quarter | 2.55 | 1.71 | 0.30 | 0.35 |
+| strongest quarter | 2.20 | 1.47 | 0.29 | 0.28 |
+| ten strongest | 1.71 | 1.03 | 0.23 | 0.19 |
+
+| Players, all levels | Whole piece | To the drop | To the first key | Between keys |
+|---|---:|---:|---:|---:|
+| all (239) | 3.00 | 2.03 | 0.47 | 0.34 |
+| weakest quarter | 3.87 | 2.63 | 0.63 | 0.42 |
+| strongest quarter | 2.23 | 1.53 | 0.33 | 0.26 |
+| ten strongest | 1.80 | 1.07 | 0.20 | 0.21 |
+
+- [M] Stronger players are quicker: the rank correlation between score and time
+  to the drop is -0.67 on all levels (237 players) and -0.57 on level 6 (125).
+- [M] Nobody of the weakest quarter played enough pieces on level 6 to be
+  counted, so the level 6 rows describe players who got that far.
+- [D] Level and skill are mixed: only good players reach a fast fall, so the
+  shorter times of higher levels are not all due to the fall.
+
+### The port
+
+[M] `scripts/pace-duels.mjs`: each paced player alone, seeds 1 to 5, the median
+of the players' medians, the same definitions, counted from the moment a piece
+starts. The port's piece is wholly in sight 0.3 s later, and acts then.
+
+| Reflexes (step) | Whole piece | To the drop | To the first key | Between keys |
+|---|---:|---:|---:|---:|
+| Very slow (0.7 s) | 3.40 | 3.10 | 0.30 | 0.88 |
+| Slow (0.5 s) | 2.60 | 2.30 | 0.30 | 0.63 |
+| Medium (0.35 s) | 2.00 | 1.70 | 0.30 | 0.44 |
+| Quick (0.2 s) | 1.40 | 1.10 | 0.30 | 0.25 |
+| Lightning (0.12 s) | 1.08 | 0.78 | 0.30 | 0.15 |
+
+- [D] A piece that needs five keys on a low board takes six steps from coming
+  into sight to the drop (4.2, 3.0, 2.1, 1.2 and 0.72 s). The whole piece takes
+  0.6 s more, 0.3 to come into sight and 0.3 to lock. The players here average
+  3.3 to 3.7 turns and shifts a piece (people on level 6, 4.8), so their pieces are quicker
+  than that.
+- [D] By the time to the drop, "Very slow" is slower than the weakest quarter,
+  "Slow" lies between that quarter and the middle player, "Medium" is close to
+  the middle player on level 6, "Quick" close to the ten strongest, and
+  "Lightning" faster than they are.
+- [D] This places the speeds, it does not calibrate them. Meta-T is another
+  game: it shows the next piece, has no drop to the floor (after "the drop" the
+  piece still has to fall), turns both ways and moves its pieces differently.
+  Nobody has been measured on Libre Arcade's Netris.
+- [D] One difference in kind: the computer types some keys in the same instant,
+  which a person does not do. The first key needs no change: the port acts
+  0.3 s after a piece starts, and people on level 6 take 0.30 s.
 
 ## What can be said
 
@@ -229,3 +332,6 @@ An AI-written summary of the same question was checked against the above.
 - KSirtet 3.5.10 and LTris 1.0.19 were not read from files on disk.
 - Where KSirtet 3.5.10 creates its computer player was not located.
 - Nothing here has been measured on people playing Libre Arcade's Netris.
+- The 2019 paper behind the Meta-T data, and a description of the data's
+  columns, were not read: the meaning of the latency columns is taken from their
+  names, the authors' script and the values.

@@ -279,13 +279,21 @@ Measured on 2027-01-01: 5 seeds, up to 600 simulated seconds, against a board
 that is kept empty, so no junk arrives. These are the computer's own numbers.
 Nothing here says how a person fares.
 
-- No piece lands with keys still to be typed, at any speed. (NullpoMino's still
-  puts 0.1% of its pieces elsewhere than if all its keys were typed at once.)
+- The number of waits among the keys is
+  `max(0, min(floor((E - 4) * 0.3 / S), L - 1))`, for `E` empty rows, `L` keys
+  and a step of `S` seconds.
+- **The waits never make a piece miss.** Typing starts when the piece has just
+  come wholly into sight, its top at the top of the board. The waits cost at most
+  `E - 4` rows of fall and a piece is at most 4 rows tall, so the last key is
+  typed while the whole piece is still above the highest occupied row. Junk does not change this: its rows lift the falling
+  piece with the pile. (This is reasoning on the code; the duels below agree.)
 - A first version counted the waits in time: 0.4% to 3.1% of the pieces landed
   too soon at "Very slow", and Custom Tetris lost all five games there.
-- The two waits before the drop do not misplace pieces, since the keys are typed
-  by then. Without them rows a minute would rise by about 30% at "Lightning" and
-  65% to 90% at "Very slow".
+- The two waits before the drop come after the keys, so they misplace only what
+  is typed after a drop: NullpoMino slides some pieces once they are down, and
+  loses that when the piece lands by itself during the waits. Without the two
+  waits rows a minute would rise by about 30% at "Lightning" and 65% to 90% at
+  "Very slow".
 - With a high pile there are few waits among the keys or none, and the keys go in
   a burst, as xtbot's did. At the slow speeds this starts earlier than at the
   fast ones.
@@ -296,6 +304,65 @@ Nothing here says how a person fares.
   to have all its keys.
 - NullpoMino's moves after the drop are made with the drop.
 - `xlock` is not paced: it already moves once for each row its piece falls.
+
+### Duels in real time, with junk
+
+`node scripts/pace-duels.mjs`, 2027-01-01: every paced player against every
+other, 3 seeds, at each of the five speeds (675 duels, 211,218 pieces).
+
+- **Six pieces** landed somewhere else than chosen, or with keys left, all of
+  them NullpoMino's slides after the drop. None of the other players had one,
+  with a low or a high pile, with or without junk arriving.
+- With all the keys typed as soon as the piece is seen, and the drop at its usual
+  time (`--control`), every number is the same. The waits among the keys change
+  what you see, not what happens.
+- So a computer player that loses has, as a rule, chosen badly: its keys went
+  where it meant them to.
+- **One exception: a piece that is never seen whole gets no key at all.** The
+  opponent waits for that, as `sr.c` does (xtbot's pieces started inside the
+  board). It happened to 375 pieces (0.18%), each among the last three of a lost
+  game. In 118 of them some move would have cleared a row, which letting the
+  piece fall did not.
+- A trial, not applied to the game (`--at-rest`): players other than `sr` type
+  their keys when such a piece comes to rest. 14 of the 675 duels ended
+  otherwise and 259 lasted longer.
+
+### The tournament again, in real time
+
+`node scripts/pace-duels.mjs --arena 50`, 2027-01-01: 50 games for every pair,
+2,250 duels at each speed. Unlike the [tournament](#tournament) below, each
+piece takes its time, so a player that needs fewer keys places sooner and sends
+junk sooner. Points of 450; the first column is the piece-by-piece tournament on
+20 rows, without its 50 points against `xlock`.
+
+| Player | Piece by piece | Very slow | Slow | Medium | Quick | Lightning |
+|---|---:|---:|---:|---:|---:|---:|
+| BCTS | 379 | 334.5 | 365 | 365.5 | 374 | 382.5 |
+| El-Tetris | 369 | 352 | 352 | 355 | 361.5 | 365 |
+| LTris | 339 | 334.5 | 335 | 320.5 | 324 | 330 |
+| Dellacherie | 325 | 324.5 | 328 | 340.5 | 330.5 | 344.5 |
+| xtbot | 253 | 265.5 | 268 | 271 | 256 | 247 |
+| NullpoMino | 176 | 168 | 159 | 171 | 154 | 154 |
+| sr | 139 | 161 | 138.5 | 146 | 151 | 139 |
+| tetrisai | 132 | 152.5 | 146.5 | 145.5 | 150.5 | 134 |
+| Custom Tetris | 114 | 129.5 | 134 | 107 | 113.5 | 125 |
+| KSirtet | 24 | 28 | 24 | 28 | 35 | 29 |
+
+- **The groups are the same at every speed**: BCTS, El-Tetris, LTris and
+  Dellacherie; then xtbot; then NullpoMino, `sr`, tetrisai and Custom Tetris
+  close together; KSirtet last. The delays give no reason to change the levels.
+- The order inside the first group moves. At "Very slow" El-Tetris passes BCTS,
+  and LTris, which places soonest of the four there (3.01 s a piece against
+  3.17 to 3.25), draws level with BCTS. Differences of about 20 points can be
+  chance.
+- NullpoMino, which shares the "Intermediate" level with xtbot, scores with the
+  group below it, as it did piece by piece (xtbot beats it 34 to 41 times in
+  50). This is a question about the levels, not about the delays; nothing was
+  changed.
+- Games stopped at 900 simulated seconds, half a point each: 349 of 2,250 at
+  "Very slow", 24 at "Lightning".
+- This says nothing about how hard each speed is for a person: both sides of a
+  duel have the same one.
 
 How other programs set speed and strength is in [`pacing.md`](pacing.md).
 
