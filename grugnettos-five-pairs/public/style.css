@@ -72,3 +72,10 @@ table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #4a3f2c; }
 th { color: var(--muted); font-weight: 600; }
 .note { color: var(--muted); font-size: 0.9rem; }
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 820px) {
+  header { position: relative; }
+  header > h1 { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  header > nav { margin-left: auto; }
+}

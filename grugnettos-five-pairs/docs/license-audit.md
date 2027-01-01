@@ -99,7 +99,7 @@ is no third-party game engine. A JavaScript port would inherit no dependency.
 Consequence: a Libre-Arcade game must **not** be called Pente, nor use its logo,
 graphics or the text of the commercial rule book. "Pente" is to be used only to
 credit the historical program. The folder `pente/` is allowed by the
-collection's rule (name of the historical project, like `netris/`), but if the
+collection's rule (name of the historical project, as with Netris), but if the
 game is published it is better renamed with the new title.
 
 Abstract rules are normally not protected by copyright; names, texts and graphics
