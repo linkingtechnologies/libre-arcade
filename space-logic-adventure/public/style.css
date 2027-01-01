@@ -205,3 +205,12 @@ html[lang="en"] [lang="it"],
 html[lang="it"] [lang="en"] {
   display: none;
 }
+
+/* The name sits in the middle of the page. */
+header { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
+header > a { grid-column: 1; justify-self: start; }
+header > h1 { grid-column: 2; }
+header > nav { grid-column: 3; justify-self: end; }
+@media (max-width: 739px) {
+  header > nav { grid-column: 1 / -1; justify-self: center; }
+}
