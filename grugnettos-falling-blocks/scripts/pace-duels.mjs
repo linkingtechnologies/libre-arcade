@@ -4,25 +4,22 @@
 //
 //     node scripts/pace-duels.mjs              times alone, then duels with junk
 //     node scripts/pace-duels.mjs --control    the keys all typed at once, the drop at its usual time
-//     node scripts/pace-duels.mjs --at-rest    trial: play a piece that rests before it was seen whole
 //     node scripts/pace-duels.mjs --arena [games a pair] [--speed 0..4]
 //
 // --arena ranks the players in real time, as tournament.mjs does piece by piece.
 //
 // Every computer player that is paced plays every other one, both through
 // NetrisMatch, on a clock that only moves when told to, with the junk of a game
-// for two. --control and --at-rest change only what this script runs, not the
-// game. The results are in ../specs/players.md and ../specs/pacing.md.
+// for two. --control changes only what this script runs, not the game. The
+// results are in ../specs/players.md and ../specs/pacing.md.
 
 import { junkFor, NetrisBoard, NetrisGame, shapeCells } from "../public/src/engine.js";
 import { LEVELS, NetrisMatch, SPEEDS } from "../public/src/match.js";
 import { position, settledBoard } from "../public/src/moves.js";
 import { PAUSE } from "../public/src/pace.js";
-import { PLAYERS } from "../public/src/players.js";
 import { fakeClock } from "../tests/replay.mjs";
 
 const CONTROL = process.argv.includes("--control");
-const AT_REST = process.argv.includes("--at-rest");
 const SEEDS = 3;
 const CAP = 900e6; // microseconds a game
 const PACED = LEVELS.flatMap((level) => level.players);
@@ -70,7 +67,7 @@ function emptyRows(game) {
 }
 
 // Records every piece of one computer player.
-function watch(match, clock, pieces, atRest) {
+function watch(match, clock, pieces) {
   const them = match.them;
   const { game } = them;
   let spawn = 0, current = null, junked = false, arranged = -1, appeared = null;
@@ -89,19 +86,6 @@ function watch(match, clock, pieces, atRest) {
     }
     play();
   };
-  if (atRest) {
-    const pace = match.pace.bind(match);
-    match.pace = () => {
-      pace();
-      // sr reads the screen in the original too, and is left alone.
-      if (match.player === "sr" || game.gameOver || match.planned === game.pieceSerial) return;
-      const settled = settledBoard(game.board);
-      settled.eraseShape(game.curShape, game.curY, game.curX);
-      if (settled.shapeFits(game.curShape, game.curY - 1, game.curX)) return;
-      match.planned = game.pieceSerial;
-      for (const command of PLAYERS[match.player].choose(game, position(game))?.commands ?? []) them.command(command);
-    };
-  }
   const command = them.command.bind(them);
   them.command = (name) => {
     const done = command(name);
@@ -129,7 +113,7 @@ function watch(match, clock, pieces, atRest) {
 }
 
 // Two computer players, or one alone when b is null.
-function run(a, b, step, seed, atRest = AT_REST) {
+function run(a, b, step, seed) {
   const clock = fakeClock();
   const make = (player, n) => new NetrisMatch({ seed, scheduler: clock, player, step, random: draws(seed * 7 + n) });
   const first = make(a, 1);
@@ -145,7 +129,7 @@ function run(a, b, step, seed, atRest = AT_REST) {
       sent[i] += lines < 2 ? 0 : junkFor(lines);
       NetrisMatch.prototype.sendJunk.call(other, other.them, lines);
     };
-    watch(match, clock, pieces[i], atRest);
+    watch(match, clock, pieces[i]);
   });
   const over = () => matches.some((match) => match.them.game.gameOver);
   while (clock.now() < CAP && !over()) clock.advance(100000);
@@ -219,19 +203,13 @@ for (const { name, step } of at >= 0 ? [] : chosen) {
   const over = (key) => median(alone.map((a) => a[key])).toFixed(2);
 
   const all = [];
-  let duels = 0, unfinished = 0, changed = 0, longer = 0;
+  let duels = 0, unfinished = 0;
   for (let i = 0; i < PACED.length; ++i) {
     for (let j = i + 1; j < PACED.length; ++j) {
       for (let seed = 1; seed <= SEEDS; ++seed) {
         const { pieces, loser } = run(PACED[i], PACED[j], step, seed);
         ++duels;
         if (loser < 0) ++unfinished;
-        if (AT_REST) {
-          // The same duel as the game plays it.
-          const usual = run(PACED[i], PACED[j], step, seed, false);
-          if (usual.loser !== loser) ++changed;
-          if (pieces[0].length + pieces[1].length > usual.pieces[0].length + usual.pieces[1].length) ++longer;
-        }
         pieces.forEach((list, side) => list.forEach((piece, n) =>
           all.push({ ...piece, player: PACED[side ? j : i], lastThree: side === loser && n >= list.length - 3 })));
       }
@@ -243,8 +221,7 @@ for (const { name, step } of at >= 0 ? [] : chosen) {
   console.log(`  alone: a piece ${over("piece")} s, to the drop ${over("drop")}, to the first key ${over("first")},`,
     `between keys ${over("gap")}; ${over("moves")} turns and shifts a piece`);
   console.log(`  ${duels} duels, ${unfinished} stopped at the time limit, ${all.length} pieces`);
-  if (AT_REST) console.log(`  against the game as it is: ${changed} duels end otherwise, ${longer} last longer`);
-  else console.log(`  never seen whole, no key typed: ${share(all, (p) => p.unseen)},`,
+  console.log(`  no key typed: ${share(all, (p) => p.unseen)},`,
     `${unseen.filter((p) => p.lastThree).length} among a loser's last three,`,
     `${unseen.filter((p) => p.couldClear).length} could have cleared a row`);
   for (const [label, test] of [
@@ -256,6 +233,9 @@ for (const { name, step } of at >= 0 ? [] : chosen) {
     const set = seen.filter(test);
     if (set.length) console.log(`  ${label}: not where chosen ${share(set, (p) => p.wrong)}, keys left ${share(set, (p) => p.pending)}`);
   }
+  const without = {};
+  for (const p of unseen) without[p.player] = (without[p.player] ?? 0) + 1;
+  console.log("  pieces with no key typed, by player:", JSON.stringify(without));
   const missed = {};
   for (const p of seen) if (p.wrong || p.pending) missed[p.player] = (missed[p.player] ?? 0) + 1;
   console.log("  pieces not where chosen, or with keys left, by player:", JSON.stringify(missed));

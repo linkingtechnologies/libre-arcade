@@ -48,6 +48,13 @@ function inSight({ board, curShape, curY, curX }) {
   return shapeCells(curShape, curY, curX).every(([row, x]) => row < board.visible && board.getRaw(row, x) < 0);
 }
 
+// The piece would not move one row down.
+function atRest({ board, curShape, curY, curX }) {
+  const settled = copyBoard(board);
+  settled.eraseShape(curShape, curY, curX);
+  return !settled.shapeFits(curShape, curY - 1, curX);
+}
+
 // The visible rows above the pile; xtbot never counts more than 19.
 function emptyRows(game) {
   const { grid } = position(game);
@@ -134,9 +141,13 @@ export class NetrisMatch {
   }
 
   // A new piece that has come into sight: choose, and type up to the first wait.
+  // Under a high pile a piece can come to rest before the whole of it is in
+  // sight. It is played where it is, as xtbot, whose pieces started inside the
+  // board, would have played it; sr goes on waiting, as sr.c does.
   pace() {
     const { game } = this.them;
-    if (this.player === "xlock" || game.gameOver || this.planned === game.pieceSerial || !inSight(game)) return;
+    if (this.player === "xlock" || game.gameOver || this.planned === game.pieceSerial) return;
+    if (!inSight(game) && (this.player === "sr" || !atRest(game))) return;
     this.planned = game.pieceSerial;
     const { keys, after } = plan(this.player, game);
     this.queue = [...schedule(keys, emptyRows(game), this.random, this.step, game.speed), ...after];

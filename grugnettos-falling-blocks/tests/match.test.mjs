@@ -125,6 +125,25 @@ test("the computer player of every level places its pieces and clears rows, at e
   }
 });
 
+test("a piece that rests before it is wholly in sight is still played, but not by sr", () => {
+  for (const player of ["bcts", "sr"]) {
+    const { match, them } = start({ player, seed: 1 });
+    // A new piece over a pile that reaches just under it, open on the left.
+    them.board.cells.fill(0);
+    them.startNewPiece(them.curShape);
+    const cells = shapeCells(them.curShape, them.curY, them.curX);
+    assert.ok(cells.some(([row]) => row >= them.board.visible), "the piece shows only in part");
+    const floor = Math.min(...cells.map(([row]) => row));
+    for (let y = 0; y < floor; ++y) {
+      for (let x = 2; x < them.board.width; ++x) them.board.setBlock(y, x, 1);
+    }
+    const before = them.curX;
+    match.theirEvent();
+    assert.equal(match.planned === them.pieceSerial, player !== "sr", player);
+    assert.equal(them.curX !== before, player !== "sr", player);
+  }
+});
+
 test("pause stops both boards and the opponent's keys", () => {
   const { clock, match, you, them } = start();
   clock.advance(450000);

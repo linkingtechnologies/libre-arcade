@@ -35,7 +35,9 @@ did at home: each game has its own rotations, spawn and rules.
   is possible in the game; only NullpoMino searches such moves, as it does at
   home.
 - **Sight.** Like `sr`, a player plans nothing until the whole piece is on the
-  visible board.
+  visible board. The one exception is the opponent of a match, for a piece that
+  comes to rest before that (see [matches](#matches-against-you)); the autopilot
+  keeps to the rule.
 - **One piece.** Netris shows no next piece, so none is used.
 - **Ties.** Where the original draws at random, the port chooses in a fixed way
   (a scramble of the piece number, or the first of the equals), so that a game
@@ -308,9 +310,9 @@ Nothing here says how a person fares.
 ### Duels in real time, with junk
 
 `node scripts/pace-duels.mjs`, 2027-01-01: every paced player against every
-other, 3 seeds, at each of the five speeds (675 duels, 211,218 pieces).
+other, 3 seeds, at each of the five speeds (675 duels, 218,119 pieces).
 
-- **Six pieces** landed somewhere else than chosen, or with keys left, all of
+- **Twelve pieces** landed somewhere else than chosen, or with keys left, all of
   them NullpoMino's slides after the drop. None of the other players had one,
   with a low or a high pile, with or without junk arriving.
 - With all the keys typed as soon as the piece is seen, and the drop at its usual
@@ -318,14 +320,13 @@ other, 3 seeds, at each of the five speeds (675 duels, 211,218 pieces).
   what you see, not what happens.
 - So a computer player that loses has, as a rule, chosen badly: its keys went
   where it meant them to.
-- **One exception: a piece that is never seen whole gets no key at all.** The
-  opponent waits for that, as `sr.c` does (xtbot's pieces started inside the
-  board). It happened to 375 pieces (0.18%), each among the last three of a lost
-  game. In 118 of them some move would have cleared a row, which letting the
-  piece fall did not.
-- A trial, not applied to the game (`--at-rest`): players other than `sr` type
-  their keys when such a piece comes to rest. 14 of the 675 duels ended
-  otherwise and 259 lasted longer.
+- **A piece that comes to rest before it is wholly in sight is played where it
+  is**, by every opponent but `sr`, which waits to see it whole as `sr.c` does.
+  Only `sr` left pieces without a key: 25, each among the last three of a lost
+  game.
+- Before this rule every opponent waited, and 375 pieces of 211,218 got no key.
+  Against that version, on the same seeds, 12 of the 675 duels end otherwise and
+  270 last longer.
 
 ### The tournament again, in real time
 
@@ -337,30 +338,30 @@ junk sooner. Points of 450; the first column is the piece-by-piece tournament on
 
 | Player | Piece by piece | Very slow | Slow | Medium | Quick | Lightning |
 |---|---:|---:|---:|---:|---:|---:|
-| BCTS | 379 | 334.5 | 365 | 365.5 | 374 | 382.5 |
-| El-Tetris | 369 | 352 | 352 | 355 | 361.5 | 365 |
-| LTris | 339 | 334.5 | 335 | 320.5 | 324 | 330 |
-| Dellacherie | 325 | 324.5 | 328 | 340.5 | 330.5 | 344.5 |
-| xtbot | 253 | 265.5 | 268 | 271 | 256 | 247 |
-| NullpoMino | 176 | 168 | 159 | 171 | 154 | 154 |
-| sr | 139 | 161 | 138.5 | 146 | 151 | 139 |
-| tetrisai | 132 | 152.5 | 146.5 | 145.5 | 150.5 | 134 |
-| Custom Tetris | 114 | 129.5 | 134 | 107 | 113.5 | 125 |
-| KSirtet | 24 | 28 | 24 | 28 | 35 | 29 |
+| BCTS | 379 | 340.5 | 357.5 | 365 | 372 | 381.5 |
+| El-Tetris | 369 | 347 | 351 | 356 | 358 | 364.5 |
+| LTris | 339 | 338 | 343.5 | 321.5 | 331 | 334 |
+| Dellacherie | 325 | 327.5 | 330 | 347 | 335 | 349.5 |
+| xtbot | 253 | 266 | 266.5 | 265 | 255 | 244 |
+| NullpoMino | 176 | 174.5 | 165 | 178 | 155 | 159 |
+| sr | 139 | 147.5 | 133.5 | 141 | 147 | 135 |
+| tetrisai | 132 | 154 | 151 | 141.5 | 149.5 | 137.5 |
+| Custom Tetris | 114 | 128 | 128 | 107 | 114.5 | 118 |
+| KSirtet | 24 | 27 | 24 | 28 | 33 | 27 |
 
 - **The groups are the same at every speed**: BCTS, El-Tetris, LTris and
   Dellacherie; then xtbot; then NullpoMino, `sr`, tetrisai and Custom Tetris
   close together; KSirtet last. The delays give no reason to change the levels.
 - The order inside the first group moves. At "Very slow" El-Tetris passes BCTS,
-  and LTris, which places soonest of the four there (3.01 s a piece against
-  3.17 to 3.25), draws level with BCTS. Differences of about 20 points can be
+  and LTris, which places soonest of the four there (2.98 s a piece against
+  3.15 to 3.24), comes close to BCTS. Differences of about 20 points can be
   chance.
 - NullpoMino, which shares the "Intermediate" level with xtbot, scores with the
-  group below it, as it did piece by piece (xtbot beats it 34 to 41 times in
-  50). This is a question about the levels, not about the delays; nothing was
-  changed.
-- Games stopped at 900 simulated seconds, half a point each: 349 of 2,250 at
-  "Very slow", 24 at "Lightning".
+  group below it, as it did piece by piece (against it xtbot takes 33.5 to 38
+  points of 50). This is a question about the levels, not about the delays;
+  nothing was changed.
+- Games stopped at 900 simulated seconds, half a point each: 377 of 2,250 at
+  "Very slow", 28 at "Lightning".
 - This says nothing about how hard each speed is for a person: both sides of a
   duel have the same one.
 
