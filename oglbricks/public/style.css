@@ -42,3 +42,10 @@ dialog{border:1px solid #58748c;background:#172434;color:#f1f7ff;border-radius:1
 /* A single compact sound switch remains visible on narrow screens. */
 .toolbar .sound-toggle{flex:0 0 auto;min-width:36px;padding:6px;line-height:1.1;font-size:17px}
 @media(max-width:360px){.toolbar-actions{gap:3px}.toolbar .sound-toggle{min-width:29px;padding:5px 3px;font-size:15px}}
+
+/* The name sits in the middle of the page. Narrower windows keep their own header. */
+@media (min-width: 720px) {
+  .toolbar { position: relative; }
+  .toolbar > .brand { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: max-content; white-space: nowrap; text-align: center; margin: 0; }
+  .toolbar-actions { margin-left: auto; }
+}
