@@ -7,8 +7,8 @@
 // Each game runs the real NetrisLoop on a clock that only moves when told to, so
 // the falls, the robot's commands and the end of the game are the game's own.
 //
-// Netris's own generator repeats itself every 150 pieces, so a long game sees
-// the same pieces over and over. Every comparison is therefore made twice: with
+// Netris's own generator repeats itself after 150 pieces at most, so a long game
+// sees the same pieces over and over. Every comparison is therefore made twice: with
 // the game's pieces, and with an even generator that exists only in these
 // scripts. For the players against each other see tournament.mjs.
 

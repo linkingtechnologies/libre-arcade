@@ -422,23 +422,54 @@ Even pieces (a generator that exists only in the benchmark):
 | KSirtet | 20 | 33 | 24 | 4 | 119 | 0 | 0.37 | 1 min |
 | xlock | 20 | 0 | 0 | 0 | 13 | 36 | 0.00 | 1 min |
 
-- Netris's generator **repeats its pieces every 150**, whatever the seed (a
-  property of `util.c`'s `Random`). Its shares of the seven pieces are also
-  uneven. Results with it say little about play on random pieces: `sr` averages
-  490 lines with it and 177 with even pieces (medians 178 and 139).
+- Netris's generator (`util.c`'s `Random`) **repeats its pieces after 150 at
+  most**, and its shares of the seven pieces are uneven. Results with it say
+  little about play on random pieces. See [the generator](#the-generator).
 - "Game time" is the time the game's own clock would have shown. Decision times
   are from one desktop computer.
 - A refused move is a command the game did not carry out. `sr` sends one now and
   then and tries again, as the original does; `xlock` moves without looking.
 - At 5,000 pieces the first four cannot be told apart.
 
+### The generator
+
+`node scripts/generator.mjs`, 2027-01-01. The generator holds one number below
+32,767, and `SRandom` keeps the seed modulo 31,751.
+
+| Cycle length | 150 | 50 | 30 | 15 | 2 | 1 |
+|---|---:|---:|---:|---:|---:|---:|
+| Seeds of 31,751 | 30,522 | 1,018 | 176 | 29 | 5 | 1 |
+
+- 96% of the seeds give a cycle of 150, the others a shorter one. **Seed 4396
+  deals the same piece forever.** The original takes a seed with `-s`; this was
+  computed from its arithmetic and checked on the port, not run on the original.
+- In a game for two, junk draws its column from the same generator, so the pieces
+  that follow move along the cycle and do not repeat as regularly.
+
+`sr` on 200 seeds, at most 5,000 pieces, rows cleared:
+
+| Pieces | Mean | Median |
+|---|---:|---:|
+| The original generator | 516 | 257 |
+| Its shares, without repeating | 364 | 245 |
+| Repeating every 150, even shares | 408 | 273 |
+| Even shares, without repeating | 272 | 189 |
+
+- `sr` does better with the original generator than with even pieces, and the
+  repetition and the uneven shares each play a part. The two effects do not add
+  up.
+- The 20 seeds of the table above give a wider gap (means 490 and 177): too few
+  games to state its size.
+
 ## Tournament
 
 `node scripts/tournament.mjs` on 2026-12-31: 50 games, seeds 1-50, at most 5,000
 pieces each. Every player is dealt the **same pieces**, from an even generator.
 
-- **Alone**, on a board of 10 rows, until it loses. A game is lost when something
-  stays above the 10th row once a piece has locked.
+- **Alone**, until it loses, on a board of 10 rows and on the original's 20. On 10
+  rows a game is lost when something stays above the 10th row once a piece has
+  locked. The 20-row runs are of 2027-01-01 (`--alone`, which leaves the duels
+  out).
 - **Duels**, every player against every other (500 games for each), with the junk
   of Netris's two-player game: 2, 3 or 4 rows completed at once send 1, 2 or 4
   rows, each with one hole. Played on 10 rows, and on the original's 20, where
@@ -504,15 +535,40 @@ Points of the row's player against the column's, out of 50:
 | KSirtet | 131 | 13 | 12 | 50 |
 | xlock | 0 | 0 | 0 | 50 |
 
+### Alone on 20 rows
+
+| Player | Games lost of 50 | Lines, mean | Lines, median | Pieces, median |
+|---|---:|---:|---:|---:|
+| Dellacherie | 0 | 1,998 | 1,998 | 5,000 |
+| El-Tetris | 0 | 1,998 | 1,998 | 5,000 |
+| BCTS | 1 | 1,984 | 1,998 | 5,000 |
+| xtbot | 1 | 1,974 | 1,998 | 5,000 |
+| LTris | 10 | 1,766 | 1,996 | 5,000 |
+| tetrisai | 47 | 584 | 367 | 954 |
+| Custom Tetris | 50 | 250 | 186 | 505 |
+| sr | 50 | 246 | 194 | 520 |
+| NullpoMino | 50 | 121 | 94 | 273 |
+| KSirtet | 50 | 38 | 33 | 123 |
+| xlock | 50 | 0 | 0 | 13 |
+
+A game that reaches 5,000 pieces stops there, at about 2,000 rows, so the first
+five can only be told apart by the games they lose.
+
 ### What it says
 
 - **BCTS and El-Tetris are the best two**, and it cannot say which is better:
   BCTS has a few more points, El-Tetris wins their own duels (29 of 50 on 20
   rows, 26 on 10) and lasts longer alone. A score between 18 and 32 of 50 can
   easily be chance.
-- **LTris is much better in a duel than alone.** It sent about 16 rows of junk
-  for every 10 it took, against 10 to 12 for the best two, and on 20 rows it is
-  third. NullpoMino gains in the same way.
+- **Lasting alone does not say who wins duels**, on the same board and pieces.
+  LTris loses 10 games of 50 alone and xtbot 1, yet LTris takes 41 points of 50
+  from xtbot, and it is third in the duels. NullpoMino lasts less than tetrisai,
+  Custom Tetris and `sr` alone, and finishes above all three.
+- LTris and NullpoMino both send about 16 rows of junk for every 10 they take,
+  against 10 to 12 for the best two.
+- The 10-row figures overstate LTris's weakness alone (73 rows): it avoids
+  clearing a single row while the pile is 12 rows high or less, limits written for
+  20 rows, so on 10 rows it always does (reasoning on the code, not measured).
 - **sr**, Netris's own robot, is in the lower half, above KSirtet and `xlock` on
   20 rows.
 - Duels on 10 rows are short (a few dozen pieces), so luck weighs more there.

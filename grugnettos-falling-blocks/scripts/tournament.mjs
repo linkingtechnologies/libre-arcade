@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
-// The players against each other on the same pieces, on a board of 10 rows:
+// The players against each other on the same pieces:
 //
-//     node scripts/tournament.mjs [games] [pieces per game]
+//     node scripts/tournament.mjs [--alone] [games] [pieces per game]
 //
 // First each plays alone until it loses. Then each meets each other one in
 // duels, with the junk of Netris's two-player game: 2, 3 or 4 rows completed at
-// once send 1, 2 or 4 rows to the opponent. The duels are played twice, on 10
-// rows and on the original's 20.
+// once send 1, 2 or 4 rows to the opponent. Both parts are played twice, on a
+// board of 10 rows and on the original's 20. --alone leaves the duels out.
 //
 // A duel is played piece by piece, not in real time: both place their n-th
 // piece, then the junk of both arrives. Neither speed nor who moves first can
@@ -179,12 +179,12 @@ function playAll(jobs, workers = Math.max(1, availableParallelism() - 1)) {
   });
 }
 
-async function alone(names, seeds, cap) {
-  console.log("\n## Alone, board of 10 rows\n");
+async function alone(names, seeds, cap, rows) {
+  console.log(`\n## Alone, board of ${rows} rows\n`);
   console.log("| Player | Games lost | Lines, mean | Lines, median | Pieces, median |");
   console.log("|---|---:|---:|---:|---:|");
   for (const name of names) {
-    const results = await playAll(seeds.map((seed) => ({ names: [name], seed, rows: 10, cap })));
+    const results = await playAll(seeds.map((seed) => ({ names: [name], seed, rows, cap })));
     console.log(`| ${name} | ${results.filter((r) => r.lost).length} | ${Math.round(mean(results.map((r) => r.lines)))} | `
       + `${median(results.map((r) => r.lines))} | ${median(results.map((r) => r.pieces))} |`);
   }
@@ -232,12 +232,14 @@ async function duels(names, seeds, cap, rows) {
 }
 
 async function main() {
-  const games = Number(process.argv[2] ?? 50);
-  const cap = Number(process.argv[3] ?? 5000);
+  const args = process.argv.slice(2).filter((arg) => arg !== "--alone");
+  const games = Number(args[0] ?? 50);
+  const cap = Number(args[1] ?? 5000);
   const names = Object.keys(PLAYERS);
   const seeds = Array.from({ length: games }, (_, i) => i + 1);
   console.log(`Tournament: seeds 1-${games}, at most ${cap} pieces each.`);
-  await alone(names, seeds, cap);
+  for (const rows of [10, 20]) await alone(names, seeds, cap, rows);
+  if (process.argv.includes("--alone")) return;
   for (const rows of [10, 20]) await duels(names, seeds, cap, rows);
 }
 

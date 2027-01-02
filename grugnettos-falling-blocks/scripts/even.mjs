@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
 // An even random generator for comparing players: Netris's own repeats itself
-// every 150 pieces. It exists only in these scripts.
+// after 150 pieces at most. It exists only in these scripts.
 
 // mulberry32, behind the same next() as NetrisRandom.
 export function evenRandom(seed) {

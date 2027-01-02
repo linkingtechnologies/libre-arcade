@@ -114,7 +114,7 @@ against their own code.
 How they were built, how they were checked and how they compare is in
 [`specs/players.md`](specs/players.md). `node scripts/tournament.mjs` plays them
 against each other on the same pieces. Netris's own random generator repeats
-its pieces every 150, as the original does.
+its pieces after 150 at most, as the original does.
 
 ## Tests
 
